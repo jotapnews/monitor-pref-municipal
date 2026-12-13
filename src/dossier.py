@@ -6,7 +6,6 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from collectors import (
     _extract_portal_news,
-    _fetch_google_news_rss,
     abs_url,
     clean_html,
     detect_destaque_junqueiropolis,
@@ -243,16 +242,7 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
         lines.extend(portal_hits)
         lines.append("")
 
-    # 5) Últimas Notícias / Posts Públicos (Google News RSS)
-    try:
-        rss_hits = _fetch_google_news_rss(target["rss_query"], max_items=4)
-        if rss_hits:
-            lines.append("<b>📰 ÚLTIMAS NOTÍCIAS E MENÇÕES PÚBLICAS</b>")
-            for r in rss_hits[:4]:
-                lines.append(f"• <b>{_esc(r['fonte'])}</b>: {_bold_brl(r['titulo'][:120])}\n  {_esc(r['link'])}")
-            lines.append("")
-    except Exception as e:
-        print(f"[dossier:rss] Erro: {e}")
+    # 5) (Removido) Google News: trazia sites nao oficiais e homonimos. So fontes oficiais.
 
     # 6) Histórico já coletado na fila local (state.json)
     hist_hits: List[str] = []

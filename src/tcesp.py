@@ -39,7 +39,7 @@ def fetch_latest_tcesp_despesas(municipio_slug: str = "junqueiropolis", max_mont
                     "ano": year,
                     "mes": month,
                     "api_url": url,
-                    "portal_url": f"https://transparencia.tce.sp.gov.br/municipios/{municipio_slug}",
+                    "portal_url": f"https://transparencia.tce.sp.gov.br/municipio/{municipio_slug}",
                     "rows": data,
                 }
         except Exception as e:
