@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799288,
+  "last_update_id": 972799289,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -486,5 +486,199 @@
       "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/CGo-/"
     }
   },
-  "painel_versao": 2
+  "painel_versao": 3,
+  "regiao_news": [
+    {
+      "cidade": "Dracena",
+      "titulo": "DRACENA COMEMORA 81 ANOS COM PROGRAMAÇÃO ESPECIAL NOS DIAS 7 E 8 DE DEZEMBRO",
+      "resumo": "Dracena celebra seus 81 anos de emancipação político-administrativa na próxima terça-feira, 8 de...",
+      "data": "04/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113818/dracena-comemora-81-anos-com-programacao-especial-nos-dias-7-e-8-de-dezembro/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "CICLOTURISMO PERCORRE ESTRADAS RURAIS E DESTACA POTENCIAL TURÍSTICO DE DRACENA",
+      "resumo": "A Prefeitura de Dracena, por meio das Secretarias de Esportes, Lazer e Juventude e de Cultura e...",
+      "data": "11/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113825/cicloturismo-percorre-estradas-rurais-e-destaca-potencial-turistico-de-dracena/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "CAMPEONATO DE NATAÇÃO REÚNE ALUNOS DE PROJETOS E ESCOLAS MUNICIPAIS DE DRACENA",
+      "resumo": "A Prefeitura de Dracena, por meio da Secretaria de Educação, realizou o 14º Campeonato de Natação...",
+      "data": "10/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113824/campeonato-de-natacao-reune-alunos-de-projetos-e-escolas-municipais-de-dracena/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "PREFEITURA REALIZA AÇÃO DE VACINAÇÃO NO BAIRRO IANDARA NESTE DOMINGO",
+      "resumo": "A Prefeitura de Dracena, por meio da Secretaria de Saúde e Higiene Pública, realizará uma ação de...",
+      "data": "10/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113821/prefeitura-realiza-acao-de-vacinacao-no-bairro-iandara-neste-domingo/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Junqueirópolis",
+      "titulo": "CCI realiza atividades de integração e confraternização com participantes",
+      "resumo": "O Centro de Convivência do Idoso (CCI) “Anna Brandt Fernandes de Souza”, de Junqueirópolis,...",
+      "data": "09/12/2026",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/noticias/0/3/2175/cci-realiza-atividades-de-integracao-e-confraternizacao-com-participantes/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Junqueirópolis",
+      "titulo": "MAGIA DO NATAL TOMA CONTA DE JUNQUEIRÓPOLIS COM ACENDER DAS LUZES E APRESENTAÇÃO MUSICAL",
+      "resumo": "Junqueirópolis deu início à programação especial de Natal na noite do último sábado (5 de...",
+      "data": "07/12/2026",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/noticias/0/3/2174/magia-do-natal-toma-conta-de-junqueiropolis-com-acender-das-luzes-e-apresentacao-musical/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Junqueirópolis",
+      "titulo": "Junqueirópolis prepara programação cultural especial para o mês de dezembro",
+      "resumo": "Agenda Cultural reúne atrações musicais, apresentações culturais, atividades recreativas e...",
+      "data": "04/12/2026",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/noticias/0/3/2173/junqueiropolis-prepara-programacao-cultural-especial-para-o-mes-de-dezembro/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Junqueirópolis",
+      "titulo": "Junqueirópolis conquista Selo Prata do TCESP – Ouvidoria Cidadã",
+      "resumo": "O Município de Junqueirópolis foi contemplado com o Selo Prata do Tribunal de Contas do Estado de...",
+      "data": "02/12/2026",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/noticias/0/3/2172/junqueiropolis-conquista-selo-prata-do-tcesp--ouvidoria-cidada/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Tupi Paulista",
+      "titulo": "A prevenção não pode ficar de lado!",
+      "resumo": "Para reduzir o risco de transmissão da Covid-19 e de outras doenças respiratórias, mantenha os...",
+      "data": "11/12/2026",
+      "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2460/a-prevencao-nao-pode-ficar-de-lado/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Tupi Paulista",
+      "titulo": "Concurso Estadual de Qualidade do Café de São Paulo",
+      "resumo": "Pelo terceiro ano consecutivo, nosso município está entre os 10 melhores do Estado no Concurso...",
+      "data": "10/12/2026",
+      "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2459/concurso-estadual-de-qualidade-do-cafe-de-sao-paulo/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Tupi Paulista",
+      "titulo": "Psiu… o Papai Noel precisa da sua ajuda!",
+      "resumo": "Arrasta para o lado e ajuda ele a puxar até o fim, porque nesta sexta tem uma surpresa chegando em...",
+      "data": "09/12/2026",
+      "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2458/psiu-o-papai-noel-precisa-da-sua-ajuda-/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Tupi Paulista",
+      "titulo": "CONVITE Á POPULAÇÃO",
+      "resumo": "Conheça “Vestígios de Maria”, documentário sobre a trajetória das Irmãs da Caridade de Ottawa em...",
+      "data": "07/12/2026",
+      "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2457/convite-a-populacao/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Irapuru",
+      "titulo": "CRAS Irapuru promove Arraiá com famílias atendidas pelo serviço.",
+      "resumo": "Na última quinta-feira, dia 27 de junho, o CRAS (Centro de Referência de Assistência Social) de...",
+      "data": "30/06/2025",
+      "link": "https://www.irapuru.sp.gov.br/portal/noticias/0/3/729/cras-irapuru-promove-arraia-com-familias-atendidas-pelo-servico/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Irapuru",
+      "titulo": "Escola Pedro Leite Ribeiro encerra os festejos juninos com grande arraiá .",
+      "resumo": "A sexta-feira, 28 de junho, foi marcada por muita alegria, cores e tradição na Escola Municipal...",
+      "data": "30/06/2025",
+      "link": "https://www.irapuru.sp.gov.br/portal/noticias/0/3/728/escola-pedro-leite-ribeiro-encerra-os-festejos-juninos-com-grande-arraia-/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Irapuru",
+      "titulo": "EMEI Seila Darci Bastazini Delgado realiza Arraiá temático com rica homenagem ao Sertão...",
+      "resumo": "A quinta-feira, 26 de junho, foi marcada por muita cultura, aprendizado e alegria na EMEI Seila...",
+      "data": "30/06/2025",
+      "link": "https://www.irapuru.sp.gov.br/portal/noticias/0/3/727/emei-seila-darci-bastazini-delgado-realiza-arraia-tematico-com-rica-homenagem-ao-sertao-nordestino/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Irapuru",
+      "titulo": "Arraiá da Creche Municipal.",
+      "resumo": "Na quarta-feira, 18 de junho, foi marcada por muita animação, música boa e trajes típicos na Creche...",
+      "data": "30/06/2025",
+      "link": "https://www.irapuru.sp.gov.br/portal/noticias/0/3/726/arraia-da-creche-municipal/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Embaixador do Japão",
+      "resumo": "Prefeito de Adamantina, José Carlos Tiveron, participa de recepção histórica ao embaixador do Japão...",
+      "data": "12/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7491/embaixador-do-japao/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Papai Noel",
+      "resumo": "Papai Noel percorre o comércio de Adamantina nesta segunda-feira e programação do Natal Mágico terá...",
+      "data": "11/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7490/papai-noel/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Fique atento",
+      "resumo": "Secretaria Municipal de Saúde de Adamantina confirma caso de esporotricose humana e reforça...",
+      "data": "11/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7489/fique-atento/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Lançamento",
+      "resumo": "Biblioteca Municipal de Adamantina recebe lançamento da nova edição do livro “Reviver Adamantina”,...",
+      "data": "11/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7488/lancamento/",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "'SEBRAE - AQUI'' PAULICÉIA",
+      "resumo": "O Sebrae Aqui é um projeto de expansão da rede Sebrae-sp, levando ajuda para micro e pequenos empresários que têm dificuldades para encontrar maneiras de viabilizar o seu negócio. Um canal de atendimento presencial voltado à promoção da competitividade do desenvolvimento sustentável. Este programa oferece serviços como: Orientações sobre a abertura e melhoria em empresas (MEI, ME e EPP), realiza",
+      "data": "26/03/2025",
+      "link": "https://pauliceia.sp.gov.br/noticias_ver/1473",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "PROJETO CRIANÇA MAIS FELIZ: UM NATAL RECHEADO DE ALEGRIA, DIVERSÃO E MOMENTOS ESPECIAIS",
+      "resumo": "UM NATAL RECHEADO DE ALEGRIA, DIVERSÃO E MOMENTOS ESPECIAIS!  A Administração Municipal de Paulicéia, por meio da Coordenadoria de Assistência Social e do Projeto Criança Mais Feliz, proporcionou às crianças e aos adolescentes um passeio especial em comemoração ao Natal, em um ambiente preparado para muita diversão, brincadeiras e novas experiências! Foi um dia marcado por sorrisos, inte",
+      "data": "11/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1700",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "CARRETA DA ALEGRIA E CHEGADA DO PAPAI NOEL FIZERAM A ALEGRIA DAS CRIANÇAS EM PAULICÉIA",
+      "resumo": "No dia 08/12 (terça-feira), a Administração Municipal proporcionou momentos de alegria e diversão para as crianças e seus familiares, com a presença da Carreta da Alegria e Chegada de Papai Noel. A população prestigiou o evento em grande número, enquanto aguardavam para realizar o passeio, assistiram as apresentações da Banda Marcial Municipal. O Prefeito Simonato juntamente com a Primeira Dama N",
+      "data": "09/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1699",
+      "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "CHEGADA DO PAPAI NOEL E CARRETA DA ALEGRIA NA PRAÇA DA AMIZADE",
+      "resumo": "DIA 08/12 A PARTIR DAS 19HS NA PRAÇA DA AMIZADE: Chegada de Papai Noel; Presença da Carreta da Alegria Acender das Luzes de Natal oficialmente; Apresentação da Banda Marcial Municipal. Traga sua família e venha prestigiar ! Créditos: Assessoria Municipal Compartilhe na Rede! (function(d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s);",
+      "data": "07/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1698",
+      "visto_em": "13/12/2026 18:46"
+    }
+  ]
 }
