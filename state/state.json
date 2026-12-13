@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799286,
+  "last_update_id": 972799288,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -485,5 +485,6 @@
       ],
       "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/CGo-/"
     }
-  }
+  },
+  "painel_versao": 2
 }
