@@ -45,21 +45,34 @@
       {
         "cargo": "PREFEITO",
         "nome_destaque": "Neto Furini (Elio Furini Neto)",
-        "aliases": ["elio furini neto", "neto furini", "elio furini", "prefeito"],
-        "instagram": "",
-        "facebook": ""
+        "aliases": [
+          "elio furini neto",
+          "neto furini",
+          "elio furini",
+          "prefeito"
+        ],
+        "instagram": "https://www.instagram.com/netofurini/",
+        "facebook": "https://www.facebook.com/furinineto/"
       },
       {
         "cargo": "VICE-PREFEITO",
         "nome_destaque": "Daniel Marques (Daniel da Silva Marques)",
-        "aliases": ["daniel da silva marques", "daniel marques", "vice-prefeito", "vice prefeito"],
+        "aliases": [
+          "daniel da silva marques",
+          "daniel marques",
+          "vice-prefeito",
+          "vice prefeito"
+        ],
         "instagram": "https://www.instagram.com/danielmarquesadv/",
-        "facebook": ""
+        "facebook": "https://www.facebook.com/oficialdanielmarques/"
       },
       {
         "cargo": "EX-PREFEITO",
         "nome_destaque": "Osmar Pinatto",
-        "aliases": ["osmar pinatto", "pinatto"],
+        "aliases": [
+          "osmar pinatto",
+          "pinatto"
+        ],
         "instagram": "https://www.instagram.com/osmar_pinatto",
         "facebook": "https://www.facebook.com/osmarpinattoprefeito"
       }
@@ -68,23 +81,36 @@
       {
         "id_camara": 20,
         "nome_destaque": "Edvaldo Carvalho (Edvaldo Aparecido Carvalho)",
-        "aliases": ["edvaldo aparecido carvalho", "edvaldo carvalho", "edvaldo"],
+        "aliases": [
+          "edvaldo aparecido carvalho",
+          "edvaldo carvalho",
+          "edvaldo"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/20/22",
-        "instagram": "",
-        "facebook": ""
+        "instagram": "https://www.instagram.com/edvaldoapcarvalho/",
+        "facebook": "https://www.facebook.com/edvaldo.carvalho.921025/"
       },
       {
         "id_camara": 39,
         "nome_destaque": "Renato Vieira (Renato Vieira de Brito)",
-        "aliases": ["renato vieira de brito", "renato vieira", "renato brito"],
+        "aliases": [
+          "renato vieira de brito",
+          "renato vieira",
+          "renato brito"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/39/22",
-        "instagram": "",
-        "facebook": ""
+        "instagram": "https://www.instagram.com/renato.vieirabrito/",
+        "facebook": "https://www.facebook.com/renato.vieirabrito/"
       },
       {
         "id_camara": 45,
         "nome_destaque": "Batata da Auto Elétrica (Reinaldo Codognato)",
-        "aliases": ["reinaldo codognato", "batata da auto eletrica", "batata", "codognato"],
+        "aliases": [
+          "reinaldo codognato",
+          "batata da auto eletrica",
+          "batata",
+          "codognato"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/45/22",
         "instagram": "https://www.instagram.com/reinaldocodognato/",
         "facebook": "https://www.facebook.com/reinaldo.codognato.5/"
@@ -92,47 +118,74 @@
       {
         "id_camara": 46,
         "nome_destaque": "Bruno da Ambulância (Bruno Herreira)",
-        "aliases": ["bruno herreira", "bruno da ambulancia"],
+        "aliases": [
+          "bruno herreira",
+          "bruno da ambulancia"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/46/22",
-        "instagram": "",
-        "facebook": "https://www.facebook.com/bruno.herreira.7"
+        "instagram": "https://www.instagram.com/vereadorbrunodaambulancia/",
+        "facebook": "https://www.facebook.com/bruno.herreira.7/"
       },
       {
         "id_camara": 47,
         "nome_destaque": "Anderson Neguin (Anderson Marcos Viana)",
-        "aliases": ["anderson marcos viana", "anderson neguin", "anderson neguim", "neguin"],
+        "aliases": [
+          "anderson marcos viana",
+          "anderson neguin",
+          "anderson neguim",
+          "neguin"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/47/22",
         "instagram": "https://www.instagram.com/anderson.neguin.1/",
-        "facebook": "https://www.facebook.com/vereadorandersonneguim/"
+        "facebook": "https://www.facebook.com/anderson.neguin.1/",
+        "outras_redes": [
+          "Facebook (Página): https://www.facebook.com/vereadorandersonneguim/"
+        ]
       },
       {
         "id_camara": 16,
         "nome_destaque": "Elizeu Adriano",
-        "aliases": ["elizeu adriano", "elizeu"],
+        "aliases": [
+          "elizeu adriano",
+          "elizeu"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/16/22",
         "instagram": "https://www.instagram.com/elizeuadriano_/",
-        "facebook": ""
+        "facebook": "https://www.facebook.com/elizeu.adriano.549/"
       },
       {
         "id_camara": 44,
         "nome_destaque": "Samir Tino (Samir Edson Tino)",
-        "aliases": ["samir edson tino", "samir tino", "samir"],
+        "aliases": [
+          "samir edson tino",
+          "samir tino",
+          "samir"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/44/22",
-        "instagram": "",
+        "instagram": "https://www.instagram.com/samirtino22/",
         "facebook": ""
       },
       {
         "id_camara": 35,
         "nome_destaque": "Dr. Adriano Lopes (Adriano de Marcos Lopes)",
-        "aliases": ["adriano de marcos lopes", "dr adriano lopes", "dr. adriano lopes", "adriano lopes"],
+        "aliases": [
+          "adriano de marcos lopes",
+          "dr adriano lopes",
+          "dr. adriano lopes",
+          "adriano lopes"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/35/22",
-        "instagram": "",
+        "instagram": "https://www.instagram.com/dr.adriano.lopes/",
         "facebook": "https://www.facebook.com/adriano.lopes.116259/"
       },
       {
         "id_camara": 42,
         "nome_destaque": "Teresinha Regodanso (Teresinha de Lourdes Freitas Regodanso)",
-        "aliases": ["teresinha de lourdes freitas regodanso", "teresinha regodanso", "teresinha"],
+        "aliases": [
+          "teresinha de lourdes freitas regodanso",
+          "teresinha regodanso",
+          "teresinha"
+        ],
         "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/42/22",
         "instagram": "https://www.instagram.com/teresinharegodanso/",
         "facebook": ""

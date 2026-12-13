@@ -121,6 +121,8 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
             lines.append(f"• Instagram: {_esc(prof['instagram'])}")
         if prof.get("facebook"):
             lines.append(f"• Facebook: {_esc(prof['facebook'])}")
+        for extra in prof.get("outras_redes", []) or []:
+            lines.append(f"• {_esc(extra)}")
         lines.append("")
 
     # 1B) Gastos oficiais da Prefeitura no TCE-SP (quando pedir sobre Prefeito/Neto, gastos ou empresa específica)
