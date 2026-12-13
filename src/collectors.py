@@ -1596,6 +1596,20 @@ def _ler_rss(url: str, max_items: int = 40) -> List[Dict[str, str]]:
     return out
 
 
+def _ler_wp_api(feed_url: str, max_items: int = 20) -> List[Dict[str, str]]:
+    """Reserva p/ sites WordPress que barram o /feed/ para servidores: API publica /wp-json/wp/v2/posts."""
+    base = re.sub(r"/feed/?$", "", feed_url.rstrip("/"))
+    raw = fetch_text(f"{base}/wp-json/wp/v2/posts?per_page={max_items}&_fields=title,link,date,excerpt", timeout=20)
+    out = []
+    for p in json.loads(raw):
+        d = str(p.get("date", ""))[:10]
+        data = f"{d[8:10]}/{d[5:7]}/{d[:4]}" if re.match(r"\d{4}-\d{2}-\d{2}", d) else ""
+        out.append({"titulo": html.unescape(clean_html((p.get("title") or {}).get("rendered", ""))).strip(),
+                    "link": p.get("link", ""), "data": data,
+                    "resumo": html.unescape(clean_html((p.get("excerpt") or {}).get("rendered", ""))).strip()[:400]})
+    return out
+
+
 def _ler_g1(url: str, max_items: int = 20) -> List[Dict[str, str]]:
     pg = fetch_text(url, timeout=25)
     out: List[Dict[str, str]] = []
@@ -1625,8 +1639,17 @@ def collect_imprensa_regional(cfg: Dict[str, Any], state: Dict[str, Any]) -> Lis
         try:
             itens = _ler_rss(fonte["url"]) if fonte.get("tipo") == "rss" else _ler_g1(fonte["url"])
         except Exception as e:
-            print(f"[imprensa:{fonte['nome']}] Erro: {e}")
-            continue
+            itens = []
+            if fonte.get("tipo") == "rss" and "/feed" in fonte["url"]:
+                try:  # feed barrado (ex.: 403 para servidores): tenta a API publica do WordPress
+                    itens = _ler_wp_api(fonte["url"])
+                    print(f"[imprensa:{fonte['nome']}] feed falhou ({e}); usei a API do site: {len(itens)} itens")
+                except Exception as e2:
+                    print(f"[imprensa:{fonte['nome']}] Erro: {e} / API: {e2}")
+            else:
+                print(f"[imprensa:{fonte['nome']}] Erro: {e}")
+            if not itens:
+                continue
         for n in itens:
             if not n.get("link") or n["link"] in conhecidos or not n.get("titulo"):
                 continue
