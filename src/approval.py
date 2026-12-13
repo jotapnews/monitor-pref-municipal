@@ -111,6 +111,48 @@ def format_approved_post(item: Dict[str, Any]) -> str:
     return "\n".join(lines).strip()
 
 
+def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
+    """Resumo explicativo automático enviado logo após cada lote de novos itens."""
+    agora_str = fmt_dt()
+    lines: List[str] = [
+        f"<b>📌 RESUMO DA ATUALIZAÇÃO ({len(sent_items)} novo(s) item(ns))</b>",
+        f"<b>Postado em:</b> {_esc(agora_str)}",
+        "",
+    ]
+    for idx, it in enumerate(sent_items, 1):
+        etq = _esc(it.get("etiqueta", "MONITORAMENTO JP"))
+        titulo = _bold_names_and_values(it.get("titulo", "")[:110])
+        resumo_raw = str(it.get("resumo", ""))
+
+        # Extrai valores R$ encontrados no item
+        vals = list(dict.fromkeys(re.findall(r"R\$\s*[\d\.]+,\d{2}", f"{it.get('titulo', '')} {resumo_raw}")))
+        vals_str = " | Valores: " + ", ".join(f"<b>{_esc(v)}</b>" for v in vals[:3]) if vals else ""
+
+        # Extrai linha explicativa ("Em linguagem simples" ou primeira linha útil)
+        explicacao = ""
+        for ln in resumo_raw.splitlines():
+            ln_s = ln.strip()
+            if "linguagem simples:" in ln_s.lower() or "final de semana:" in ln_s.lower() or ln_s.startswith("• "):
+                explicacao = ln_s[:140]
+                break
+        if not explicacao:
+            explicacao = resumo_raw.splitlines()[0][:140] if resumo_raw.splitlines() else ""
+
+        quando = _format_date_line(it.get("data_dado", ""))
+        lines.append(
+            f"{idx}. <b>[{etq}]</b> {titulo}{vals_str}\n"
+            f"   📅 {quando}\n"
+            f"   📝 {_bold_names_and_values(explicacao)}"
+        )
+
+    lines.append("")
+    lines.append("<i>Resumo automático do lote — nada publica sem sua aprovação.</i>")
+    full = "\n".join(lines).strip()
+    if len(full) > 3950:
+        full = full[:3900] + "\n...\n<i>Resumo truncado pelo limite do Telegram.</i>"
+    return full
+
+
 def enqueue_and_notify(
     tg: TelegramClient,
     chat_id: str,
@@ -119,6 +161,7 @@ def enqueue_and_notify(
     max_per_run: int = 8,
 ) -> int:
     sent = 0
+    sent_items: List[Dict[str, Any]] = []
     queue = state.setdefault("queue", {})
     seen = state.setdefault("seen_ids", [])
     hashes = state.setdefault("content_hashes", [])
@@ -141,9 +184,15 @@ def enqueue_and_notify(
             seen.append(item_id)
             if item.get("content_hash"):
                 hashes.append(item["content_hash"])
+            sent_items.append(item)
             sent += 1
         else:
             print(f"[telegram] Falha ao enviar {item_id}: {res}")
+
+    # Sempre envia um resumo explicativo consolidado do lote encontrado nesta atualização
+    if sent_items:
+        tg.send_message(chat_id, format_batch_summary(sent_items))
+
     return sent
 
 
