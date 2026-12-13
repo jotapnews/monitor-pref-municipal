@@ -311,6 +311,9 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
             f = f"Chegou à Câmara {tipo_nome} {autor}: {assunto[:1].lower() + assunto[1:]}."
         else:
             f = f"{sit}: {tipo_nome} {autor}, que {assunto[:1].lower() + assunto[1:]}."
+        explica = str(it.get("prop_explica", "")).split(";")[0].strip()
+        if explica:
+            f = f.rstrip(".") + f". Na prática: {explica}."
         out["frases"].append(_sem_numeros(f))
 
     elif tipo in ("tce", "tcep"):

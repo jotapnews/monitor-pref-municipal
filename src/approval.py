@@ -242,8 +242,8 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>Data do ocorrido/dado:</b> {_format_date_line(item.get('data_dado', fmt_dt()))}",
-        f"<b>Postado no grupo em:</b> {_esc(posted_at)}",
+        f"<b>📅 Publicado oficialmente em:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
+        f"<i>🤖 Atualizado no grupo em: {_esc(posted_at)}</i>",
     ]
     if item.get("link"):
         lines.append(f"<b>Link oficial:</b> {_esc(item['link'])}")
@@ -269,8 +269,8 @@ def format_approved_post(item: Dict[str, Any]) -> str:
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>Data do ocorrido/dado:</b> {_format_date_line(item.get('data_dado', fmt_dt()))}",
-        f"<b>Postado em:</b> {_esc(posted_at)}",
+        f"<b>📅 Publicado oficialmente em:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
+        f"<i>🤖 Atualizado no grupo em: {_esc(posted_at)}</i>",
     ]
     if item.get("link"):
         lines.append(f"<b>Link:</b> {_esc(item['link'])}")
@@ -340,7 +340,7 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
     agora_str = fmt_dt()
     lines: List[str] = [
         f"<b>📌 RESUMO DA ATUALIZAÇÃO ({len(sent_items)} novo(s) item(ns))</b>",
-        f"<b>Postado em:</b> {_esc(agora_str)}",
+        f"<i>🤖 Atualizado em: {_esc(agora_str)} — cada item mostra a data oficial de publicação</i>",
         "",
     ]
     for idx, it in enumerate(sent_items, 1):
@@ -374,7 +374,7 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
             link_txt += f'\n   📥 <a href="{_esc(pdf)}">Baixar PDF</a>'
         lines.append(
             f"{idx}. <b>[{etq}]</b> {titulo}{vals_str}\n"
-            f"   📅 {quando}\n"
+            f"   📅 Publicado: {quando}\n"
             f"   📝 {_bold_names_and_values(explicacao)}{link_txt}"
         )
 

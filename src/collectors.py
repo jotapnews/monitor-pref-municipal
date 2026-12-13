@@ -1718,6 +1718,37 @@ def _prop_simples(assunto: str) -> str:
     return a[:260] + ("…" if len(a) > 260 else "")
 
 
+_GLOSSARIO_LEIS = [
+    (r"termo de colabora[çc][ãa]o|termo de fomento", "parceria em que a Prefeitura repassa dinheiro público a uma entidade "
+     "(ONG, associação, APAE, asilo…) para ela prestar um serviço à população"),
+    (r"conv[êe]nio", "acordo entre a Prefeitura e outro órgão ou entidade, geralmente com repasse de dinheiro"),
+    (r"cr[ée]dito adicional especial", "dinheiro extra no orçamento para uma despesa que não estava prevista"),
+    (r"cr[ée]dito adicional suplementar|suplementa", "reforço de dinheiro numa despesa que já existia no orçamento"),
+    (r"subven[çc][ãa]o", "ajuda em dinheiro da Prefeitura para manter uma entidade"),
+    (r"denomina[çc][ãa]o|d[áa] nome|denomina ", "dá nome oficial a uma rua, praça ou prédio público"),
+    (r"utilidade p[úu]blica", "reconhece a entidade como de utilidade pública (ajuda a receber verbas e isenções)"),
+    (r"c[óo]digo de posturas", "muda as regras de convivência e uso de espaços na cidade (barulho, calçadas, comércio)"),
+    (r"doa[çc][ãa]o", "doação de bem (terreno, prédio, veículo) para ou da Prefeitura"),
+    (r"desafeta", "tira a função pública de uma área para que ela possa ser vendida, doada ou cedida"),
+    (r"concess[ãa]o de uso|permiss[ãa]o de uso|cess[ãa]o de uso", "empresta ou cede um bem público para alguém usar"),
+    (r"plano plurianual|\bPPA\b", "plano de gastos da Prefeitura para 4 anos"),
+    (r"diretrizes or[çc]ament[áa]rias|\bLDO\b", "regras para montar o orçamento do ano seguinte"),
+    (r"or[çc]amento anual|\bLOA\b|estima a receita", "o orçamento: quanto a Prefeitura espera arrecadar e gastar no ano"),
+    (r"t[íi]tulo de cidad[ãa]o", "homenagem: concede título de cidadão a uma pessoa"),
+    (r"veto", "o Prefeito barrou uma lei aprovada; a Câmara decide se mantém ou derruba o veto"),
+    (r"servidor|cargo|vencimento|reajuste", "trata de cargos, salários ou regras dos servidores públicos"),
+]
+
+
+def _prop_explica(assunto: str) -> str:
+    """O que isso significa na pratica + aviso quando o texto oficial e vago."""
+    partes = [exp for rx, exp in _GLOSSARIO_LEIS if re.search(rx, assunto or "", re.I)][:2]
+    if re.search(r"(entidade|institui[çc][ãa]o|associa[çc][ãa]o) que especifica", assunto or "", re.I):
+        partes.append("o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor "
+                      "(isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)")
+    return "; ".join(partes)
+
+
 def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     agora = now_sp()
@@ -1732,6 +1763,8 @@ def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict
     if not dados:
         return items
     banco = state.setdefault("proposicoes", {})
+    if banco and not any(k.count(":") >= 2 for k in banco):
+        banco.clear()  # formato antigo (sem assunto na chave): refaz a foto sem mandar cards
     primeira_vez = not banco
     autores = _prop_autores()
     pedidos = state.setdefault("proposicoes_pedidos", [])
@@ -1740,10 +1773,13 @@ def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict
     for d in dados:
         sigla = str(d.get("tipo", "")).split(" - ")[0].strip()
         numero = str(d.get("numero", "")).strip()
-        chave = f"{sigla}:{numero}"
+        # A Camara repete o MESMO numero para projetos diferentes (ex.: PL 010/2025 de vereador e do Executivo):
+        # a chave inclui o assunto para nunca confundir um com o outro.
+        assunto_chave = hashlib.sha1(norm_text(str(d.get("assunto", "")))[:120].encode()).hexdigest()[:8]
+        chave = f"{sigla}:{numero}:{assunto_chave}"
         sit = str(d.get("situacao") or "").strip() or "Sem situação"
         antes = banco.get(chave)
-        info_aut = autores.get(chave, {})
+        info_aut = autores.get(f"{sigla}:{numero}", {})
         banco[chave] = {"situacao": sit, "atualizado": d.get("dataAtualizacao", ""),
                         "autor": info_aut.get("autor") or (antes or {}).get("autor", "")}
         if primeira_vez:
@@ -1774,6 +1810,7 @@ def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict
             continue
         linhas = [
             f"📌 O que propõe (linguagem simples): {assunto}",
+            *( [f"📖 O que isso significa: {_prop_explica(d.get('assunto', ''))}"] if _prop_explica(d.get("assunto", "")) else [] ),
             f"🗂️ Tipo: {d.get('tipo', '')} | Número: {numero}",
             f"👤 Autor: {quem}",
             f"⚖️ Situação oficial: {sit}" + (f" (antes: {antes.get('situacao')})" if antes and antes.get("situacao") != sit else ""),
@@ -1793,6 +1830,7 @@ def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict
             "prop_autor": autor,
             "prop_situacao": sit,
             "prop_assunto": assunto,
+            "prop_explica": _prop_explica(d.get("assunto", "")),
         })
     del pedidos[:-400]
     if primeira_vez:
