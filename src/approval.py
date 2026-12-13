@@ -51,6 +51,65 @@ def build_buttons(item_id: str) -> Dict[str, Any]:
     }
 
 
+def build_shortcut_menu_markup() -> Dict[str, Any]:
+    """Painel de botões de atalho fixável no topo do grupo e exibido no relatório diário."""
+    return {
+        "inline_keyboard": [
+            [
+                {"text": "📊 Relatório Hoje", "callback_data": "menu:relatorio"},
+                {"text": "📋 Ver Fila", "callback_data": "menu:fila"},
+            ],
+            [
+                {"text": "💰 Gastos Prefeito", "callback_data": "menu:gastos"},
+                {"text": "🏛️ Neto Furini", "callback_data": "menu:neto"},
+            ],
+            [
+                {"text": "👤 Vereadores", "callback_data": "menu:vereadores"},
+                {"text": "🔵 Dracena", "callback_data": "menu:dracena"},
+            ],
+            [
+                {"text": "Batata", "callback_data": "menu:batata"},
+                {"text": "Renato", "callback_data": "menu:renato"},
+                {"text": "Anderson", "callback_data": "menu:anderson"},
+            ],
+            [
+                {"text": "Bruno", "callback_data": "menu:bruno"},
+                {"text": "Edvaldo", "callback_data": "menu:edvaldo"},
+                {"text": "Elizeu", "callback_data": "menu:elizeu"},
+            ],
+            [
+                {"text": "Samir", "callback_data": "menu:samir"},
+                {"text": "Adriano", "callback_data": "menu:adriano"},
+                {"text": "Teresinha", "callback_data": "menu:teresinha"},
+            ],
+        ]
+    }
+
+
+def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -> Dict[str, Any]:
+    text = (
+        "<b>📌 PAINEL DE ATALHOS — MONITORAMENTO JP</b>\n\n"
+        "Toque em qualquer botão abaixo para receber o resumo pronto (com nomes e valores em <b>negrito</b> e links oficiais):\n"
+        "• <b>Relatório Hoje / Fila</b>\n"
+        "• <b>Gastos do Prefeito (TCE-SP) / Neto Furini</b>\n"
+        "• <b>Vereadores / Dracena / Capivara individual</b>\n\n"
+        "<i>Dica: fixe esta mensagem no topo do grupo para usar sempre que quiser (ou digite /menu).</i>"
+    )
+    res = tg.send_message(chat_id, text, reply_markup=build_shortcut_menu_markup())
+    if try_pin and res.get("ok"):
+        msg_id = res["result"]["message_id"]
+        tg.pin_chat_message(chat_id, msg_id, disable_notification=True)
+    # Registra também os comandos no menu "/" do Telegram
+    tg.set_my_commands([
+        {"command": "menu", "description": "Abrir painel de botões de atalho"},
+        {"command": "relatorio", "description": "Relatório diário completo de Junqueirópolis"},
+        {"command": "fila", "description": "Ver fila de aprovação (Alerta Civil no topo)"},
+        {"command": "buscar", "description": "Capivara/dossiê de qualquer nome ou empresa"},
+        {"command": "capivara", "description": "Puxar capivara de político ou assunto"},
+    ])
+    return res
+
+
 def _format_date_line(data_dado: str) -> str:
     dinfo = describe_event_date(data_dado)
     if dinfo.get("parsed"):
@@ -237,6 +296,40 @@ def process_updates(
                 continue
 
             action, item_id = data.split(":", 1)
+
+            # Atalhos do Painel Fixado (menu:...)
+            if action == "menu":
+                key = item_id.strip().lower()
+                if key == "relatorio":
+                    tg.answer_callback_query(cb_id, "Gerando relatório diário...")
+                    tg.send_message(
+                        msg_chat_id,
+                        build_daily_report_junqueiropolis(cfg or {}, state),
+                        reply_markup=build_shortcut_menu_markup(),
+                    )
+                elif key == "fila":
+                    tg.answer_callback_query(cb_id, "Consultando fila...")
+                    pending = [
+                        it for it in queue.values()
+                        if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO")
+                    ]
+                    pending.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
+                    if not pending:
+                        tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.")
+                    else:
+                        lines = ["<b>📋 FILA DE APROVAÇÃO (Alerta Civil sempre no topo):</b>"]
+                        for idx, it in enumerate(pending[:15], 1):
+                            lines.append(
+                                f"{idx}. <b>[{_esc(it['etiqueta'])}]</b> {_esc(it['titulo'][:80])} "
+                                f"(ID: <code>{_esc(it['id'])}</code>)"
+                            )
+                        tg.send_message(msg_chat_id, "\n".join(lines))
+                else:
+                    tg.answer_callback_query(cb_id, f"Montando resumo de {key}...")
+                    tg.send_message(msg_chat_id, build_dossier(cfg or {}, state, key))
+                processed += 1
+                continue
+
             item = queue.get(item_id)
             if not item:
                 tg.answer_callback_query(cb_id, "Item não encontrado na fila.")
@@ -282,9 +375,13 @@ def process_updates(
             text = (message.get("text") or "").strip()
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
-            if text.startswith("/relatorio") or text.startswith("/resumo"):
+            if text.startswith("/menu"):
+                send_shortcut_menu(tg, msg_chat_id, try_pin=True)
+                processed += 1
+
+            elif text.startswith("/relatorio") or text.startswith("/resumo"):
                 report_text = build_daily_report_junqueiropolis(cfg or {}, state)
-                tg.send_message(msg_chat_id, report_text)
+                tg.send_message(msg_chat_id, report_text, reply_markup=build_shortcut_menu_markup())
                 processed += 1
 
             elif text.startswith("/fila"):
