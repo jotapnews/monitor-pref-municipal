@@ -326,6 +326,61 @@ ACT_HEADER_RE = re.compile(
     re.I,
 )
 
+_ATO_RE = re.compile(
+    r"((?:EXTRATO\s+D[OAE]S?\s+)?(?:TERMO\s+ADITIVO|CONTRATO|PORTARIA|DECRETO|LEI|RESOLU[ÇC][ÃA]O|"
+    r"ATA\s+DE\s+REGISTRO\s+DE\s+PRE[ÇC]OS|AVISO\s+DE\s+[A-ZÇÃÉ]+|HOMOLOGA[ÇC][ÃA]O|ADJUDICA[ÇC][ÃA]O|"
+    r"DISPENSA|INEXIGIBILIDADE|CONV[ÊE]NIO|EDITAL)[^\n]{0,6}?N[º°ºo\.]*\s*[\d\.]+/\d{2,4})",
+    re.I,
+)
+
+
+_ULTIMOS_VALORES_DIARIO: Dict[str, List[Dict[str, str]]] = {}
+_ULTIMO_PDF_DIARIO: Dict[str, str] = {}
+
+
+def _diario_valores(texto: str, max_itens: int = 6) -> List[Dict[str, str]]:
+    """Para cada valor em R$ do Diario: empresa, para que (objeto) e ato oficial. So valores com contexto."""
+    flat = re.sub(r"\s+", " ", texto)
+    achados: List[Dict[str, Any]] = []
+    vistos = set()
+    for mv in re.finditer(r"R\$\s*([\d\.]+,\d{2})", flat):
+        antes = flat[max(0, mv.start() - 1200):mv.start()]
+        if re.search(r"Item\s*\d+\s*[–-][^R]{0,160}Valor:\s*$", antes[-220:], re.I):
+            continue  # item de tabela (preco unitario): ignora
+        objeto_m = list(re.finditer(r"Objeto\s*:\s*(.+?)(?=,?\s*(?:totalizando|no valor|pelo valor|valor (?:global|total)|R\$)|$)", antes, re.I))
+        empresa_m = list(re.finditer(r"(?:Contratad[ao]|Detentora|Favorecid[ao]|Empresa)\s*:\s*(.+?)(?:\s+[–-]\s+([^.]+?/[A-Z]{2}))?\s*\.", antes, re.I))
+        if not objeto_m and not empresa_m:
+            continue
+        valor = "R$ " + mv.group(1)
+        objeto = objeto_m[-1].group(1).strip(" .,;") if objeto_m else ""
+        pr = re.search(r"prorrogad[oa] o prazo de vig[êe]ncia d[oa] (contrato|ata)\s*n[º°o]?\s*([\d/\.]+).*?at[ée] (?:o dia )?(\d{1,2} de [a-zç]+ de \d{4})", objeto, re.I)
+        if pr:
+            para = f"prorrogar o {pr.group(1).lower()} nº {pr.group(2)} até {pr.group(3)}"
+            if re.search(r"suprimid", objeto, re.I):
+                para = "reduzir quantidades e " + para
+            elif re.search(r"acrescid", objeto, re.I):
+                para = "aumentar quantidades e " + para
+        else:
+            para = objeto[:170]
+            para = para[:1].lower() + para[1:] if para else "não informado no texto do Diário"
+        empresa = ""
+        if empresa_m:
+            empresa = empresa_m[-1].group(1).strip(" .,;")
+            if empresa_m[-1].group(2):
+                empresa += f" ({empresa_m[-1].group(2).strip()})"
+        corte = objeto_m[-1].start() if objeto_m else len(antes)
+        if empresa_m:
+            corte = min(corte, empresa_m[-1].start())
+        atos = _ATO_RE.findall(antes[:corte]) or _ATO_RE.findall(antes)  # o ato publicado vem antes do objeto
+        ato = re.sub(r"\s+", " ", atos[-1]).strip().title() if atos else ""
+        chave = (valor, empresa[:30], para[:40])
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        achados.append({"valor": valor, "valor_num": parse_brl(valor), "para": para, "empresa": empresa[:90], "ato": ato[:70]})
+    achados.sort(key=lambda x: x["valor_num"], reverse=True)
+    return achados[:max_itens]
+
 
 def _summarize_diario_pdf(download_url: str, cfg: Dict[str, Any], max_acts: int = 5) -> str:
     if not download_url:
@@ -339,6 +394,7 @@ def _summarize_diario_pdf(download_url: str, cfg: Dict[str, Any], max_acts: int 
         dl_html = fetch_text(download_url, timeout=18)
         m = re.search(r'url=([^"\'>\s]+\.pdf)', dl_html, re.I)
         pdf_url = abs_url(download_url, m.group(1)) if m else download_url
+        _ULTIMO_PDF_DIARIO[download_url] = pdf_url  # endereco fixo do PDF (o /download/ muda a cada acesso)
         req = urllib.request.Request(pdf_url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=30) as r:
             pdf_bytes = r.read(15 * 1024 * 1024)
@@ -386,13 +442,24 @@ def _summarize_diario_pdf(download_url: str, cfg: Dict[str, Any], max_acts: int 
         first_txt = re.sub(r"\s+", " ", (reader.pages[0].extract_text() or "")).strip()
         if first_txt:
             parts.append(f"• Trecho inicial: {first_txt[:260]}...")
-    if valores:
-        parts.append("💰 Valores citados: " + ", ".join(valores[:4]))
+    detalhados = _diario_valores(full_sample)
+    _ULTIMOS_VALORES_DIARIO[download_url] = detalhados
+    if detalhados:
+        parts.append("💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):")
+        for d in detalhados:
+            parts.append(f"• {d['valor']} — para: {d['para']}")
+            extra = " | ".join(x for x in (f"🏢 {d['empresa']}" if d["empresa"] else "", f"📄 {d['ato']}" if d["ato"] else "") if x)
+            if extra:
+                parts.append(f"   {extra}")
+        if len(valores) > len(detalhados):
+            parts.append(f"   (+ {len(valores) - len(detalhados)} valor(es) de itens/tabelas — ver PDF)")
+    elif valores:
+        parts.append("💰 Valores citados (o texto não diz claramente para quê — ver PDF): " + ", ".join(valores[:4]))
     _, nomes = detect_destaque_junqueiropolis(cfg, full_sample[:12000])
     if nomes:
         parts.append("👤 Nomes citados no PDF: " + ", ".join(nomes[:4]))
     parts.append("📌 Em linguagem simples: " + simplificar_juridiques(full_sample[:6000]))
-    return "\n".join(parts)
+    return _mascarar_docs("\n".join(parts))
 
 
 def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -458,7 +525,10 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
                 "resumo": resumo,
                 "fonte": f"Diário Oficial de {cidade['nome']} (Site Oficial)",
                 "link": full_link,
-                "pdf": dl_url,  # download oficial do PDF da edicao
+                "pdf": _ULTIMO_PDF_DIARIO.get(dl_url, dl_url),  # PDF oficial da edicao (endereco fixo)
+                "valor_fmt": (_ULTIMOS_VALORES_DIARIO.get(dl_url) or [{}])[0].get("valor", ""),
+                "valor_para": (lambda d: (d[0]["para"] + (f" — {d[0]['empresa']}" if d[0].get("empresa") else "")) if d else "")(
+                    _ULTIMOS_VALORES_DIARIO.get(dl_url) or []),
                 "data_dado": data_dado,
                 "aviso": "",
             })
@@ -471,6 +541,82 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
 # ---------------------------------------------------------------------------
 # LEIS E ATOS DA CÂMARA DE JUNQUEIRÓPOLIS (categorias 69 e 74) — RESUMO SIMPLES
 # ---------------------------------------------------------------------------
+_MESES = {"janeiro": 1, "fevereiro": 2, "marco": 3, "março": 3, "abril": 4, "maio": 5, "junho": 6, "julho": 7,
+          "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
+
+
+def _periodo_em_dias(texto: str) -> str:
+    """'no periodo de 30 de novembro a 1º de dezembro de 2026' -> '30/11/2026 → 01/12/2026 = 2 dias'."""
+    m = re.search(r"per[ií]odo de (\d{1,2})[º°o]?\s*(?:de ([a-zç]+))?\s*(?:de (\d{4}))?\s*a\s*(\d{1,2})[º°o]?\s*de ([a-zç]+)\s*de (\d{4})",
+                  texto, re.I)
+    if not m:
+        return ""
+    try:
+        ano2, mes2 = int(m.group(6)), _MESES[m.group(5).lower()]
+        mes1 = _MESES[m.group(2).lower()] if m.group(2) else mes2
+        ano1 = int(m.group(3)) if m.group(3) else (ano2 if mes1 <= mes2 else ano2 - 1)
+        d1 = datetime(ano1, mes1, int(m.group(1)))
+        d2 = datetime(ano2, mes2, int(m.group(4)))
+    except Exception:
+        return ""
+    dur = (d2.date() - d1.date()).days + 1
+    fds = [d for d in (d1 + timedelta(days=i) for i in range(dur)) if d.weekday() >= 5]
+    txt = f"{d1:%d/%m/%Y} → {d2:%d/%m/%Y} = {dur} dia{'s' if dur != 1 else ''}"
+    if fds:
+        txt += f" | ⚠️ FINAL DE SEMANA ({', '.join(d.strftime('%d/%m') for d in fds)})"
+    return txt
+
+
+def _valores_com_contexto(texto: str, max_itens: int = 4) -> List[str]:
+    """Cada valor em R$ com a frase oficial onde aparece (para que e)."""
+    flat = re.sub(r"\s+", " ", texto)
+    out: List[str] = []
+    vistos = set()
+    for mv in re.finditer(r"R\$\s*[\d\.]+,\d{2}", flat):
+        if mv.group(0) in vistos:
+            continue
+        vistos.add(mv.group(0))
+        ini = max(flat.rfind(". ", 0, mv.start()), flat.rfind("; ", 0, mv.start()), mv.start() - 220)
+        frase = flat[ini + 1:mv.start()].strip(" .;:,")
+        frase = re.sub(r"(?i)^(art\.?\s*\d+[º°o]?\s*[-–]?\s*)", "", frase)
+        out.append(f"{mv.group(0)} — para: {frase[-170:] if frase else 'ver texto oficial'}")
+        if len(out) >= max_itens:
+            break
+    return out
+
+
+def _mascarar_docs(texto: str) -> str:
+    """Nao repete CPF/RG de pessoas no Telegram."""
+    texto = re.sub(r"\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b", "***.***.***-**", texto)
+    texto = re.sub(r"(RG\s*(?:n[º°o]\.?)?\s*)[\d\.\-xX]{5,}", r"\1***", texto)
+    return texto
+
+
+def _resolver_pdf_lei(download_url: str) -> str:
+    """Links /portal/download/legislacao/XXX mudam a cada acesso; o PDF final (/publicos/...pdf) e fixo."""
+    try:
+        h = fetch_text(download_url, timeout=15)
+        m = re.search(r'url=([^"\'>\s]+)', h, re.I)
+        if m:
+            return abs_url(download_url, m.group(1))
+    except Exception as e:
+        print(f"[leis_junq] nao resolvi PDF {download_url}: {e}")
+    return ""
+
+
+def _ler_pdf_texto(pdf_url: str, max_paginas: int = 6) -> str:
+    try:
+        import pypdf  # type: ignore
+        req = urllib.request.Request(pdf_url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=25) as r:
+            data = r.read(10 * 1024 * 1024)
+        reader = pypdf.PdfReader(io.BytesIO(data))
+        return " ".join((pg.extract_text() or "") for pg in reader.pages[:max_paginas])
+    except Exception as e:
+        print(f"[leis_junq] nao li PDF {pdf_url}: {e}")
+        return ""
+
+
 def collect_leis_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     cidade = cfg.get("cidades", {}).get("junqueiropolis", {})
@@ -499,37 +645,95 @@ def collect_leis_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
             txt = clean_html(raw_inner)
             if len(txt) < 20:
                 continue
-            item_id = make_id("lei", f"junq:{full_link}")
-            if item_id in state["seen_ids"]:
+            date_m = re.search(r"Data:\s*(\d{2}/\d{2}/\d{4})", txt)
+            data_dado = date_m.group(1) if date_m else fmt_dt()
+            # ID pelo CONTEUDO (data + texto): o link de download muda a cada acesso
+            item_id = make_id("lei", f"junq:{data_dado}:{norm_text(txt)[:240]}")
+            ja_enviada = item_id in state["seen_ids"] or any(
+                q.get("id", "").startswith("lei") and txt[:200] in q.get("resumo", "")
+                for q in state.get("queue", {}).values()
+            )
+            if ja_enviada:
+                if item_id not in state["seen_ids"]:
+                    state["seen_ids"].append(item_id)
                 added += 1
                 if added >= 2:
                     break
                 continue
 
-            date_m = re.search(r"Data:\s*(\d{2}/\d{2}/\d{4})", txt)
-            data_dado = date_m.group(1) if date_m else fmt_dt()
             sit_m = re.search(r"Situação:\s*([^A-Z]*?[A-Za-zÀ-ÿ\s]+?)(?=Autoria:|$)", txt)
             situacao = sit_m.group(1).strip() if sit_m else "Oficial"
+            aut_m = re.search(
+                r"Autoria:\s*(Mesa Diretora\s*\([^)]*\)|Presid[êe]ncia|Prefeito(?: Municipal)?|Poder Executivo|"
+                r"Vereador[a]?\s+[A-ZÀ-Ú][\wÀ-ú]+(?:\s+[A-ZÀ-Ú][\wÀ-ú]+){0,3}|Comiss[ãa]o[^.]{0,60}?(?=\s+[A-ZÀ-Ú][a-zà-ú]))",
+                txt)
+            autoria = aut_m.group(1).strip() if aut_m else ""
+            ementa = txt[aut_m.end():].strip() if aut_m else re.sub(r"^.*?Situação:\s*\S+(?:\s+vigor)?\s*", "", txt)
+            ementa = _mascarar_docs(ementa)
 
-            cat_destaque, nomes = detect_destaque_junqueiropolis(cfg, txt)
+            pdf_url = _resolver_pdf_lei(full_link)
+            nome_ato = ""
+            if pdf_url:
+                arq = urllib.parse.unquote(pdf_url.rsplit("/", 1)[-1])
+                nm = re.match(r"([a-z_]+?)_n(\d+)", arq, re.I)
+                if nm:
+                    nome_ato = f"{nm.group(1).replace('_', ' ').title()} nº {nm.group(2)}/{data_dado[-4:]}"
+            pdf_txt = _ler_pdf_texto(pdf_url) if pdf_url else ""
+            if pdf_txt:  # o nome oficial no topo do PDF vale mais que o nome do arquivo
+                m_ato = re.search(
+                    r"(ATO DA (?:MESA(?: DIRETORA)?|PRESID[ÊE]NCIA)|PORTARIA|DECRETO(?: LEGISLATIVO)?|LEI(?: COMPLEMENTAR)?|"
+                    r"RESOLU[ÇC][ÃA]O|REQUERIMENTO|INDICA[ÇC][ÃA]O|MO[ÇC][ÃA]O)\s*N[º°o\.]*\s*(\d+)\s*/\s*(\d{4})",
+                    re.sub(r"\s+", " ", pdf_txt[:1200]), re.I)
+                if m_ato:
+                    nome_ato = f"{m_ato.group(1).title()} nº {m_ato.group(2)}/{m_ato.group(3)}"
+
+            # "Sobre quem": nomes no texto do ato; "Assinam": demais nomes so no PDF (ex.: Mesa Diretora)
+            cat_destaque, nomes = detect_destaque_junqueiropolis(cfg, ementa)
+            _, nomes_pdf = detect_destaque_junqueiropolis(cfg, pdf_txt[:6000]) if pdf_txt else ("", [])
+            assinam = [n for n in nomes_pdf if n not in nomes]
             destaque_str = f" | 👤 {cat_destaque}: {', '.join(nomes)}" if nomes else ""
-            simples = simplificar_juridiques(txt)
+            simples = simplificar_juridiques(ementa)
+            if simples.lower().startswith("ato oficial publicado"):
+                frase = re.split(r"(?<=[a-z0-9”’\"])[.;]\s", ementa, maxsplit=1)[0][:200]
+                frase = re.sub(r",?\s*portador[a]? d[oa] CPF[^,]*?(?:e d[oa] RG[^,]*)?,", ",", frase)
+                for a_, b_ in (("Dispõe sobre a ", "Trata da "), ("Dispõe sobre o ", "Trata do "), ("Dispõe sobre", "Trata de"), ("Fica nomeado", "Nomeia"), ("Fica nomeada", "Nomeia"),
+                               ("Fica autorizado", "Autoriza"), ("Fica designado", "Designa"), ("Fica criado", "Cria")):
+                    if frase.startswith(a_):
+                        frase = b_ + frase[len(a_):]
+                        break
+                simples = frase
+
+            linhas = [f"📌 O que é (linguagem simples): {simples}"]
+            linhas.append(f"📄 Resumo oficial: {ementa[:320]}")
+            if nomes:
+                linhas.append(f"👤 Sobre quem: {', '.join(nomes)}")
+            if assinam:
+                linhas.append(f"✍️ Também aparecem no PDF (assinam/votam): {', '.join(assinam)}")
+            periodo = _periodo_em_dias(ementa + " " + pdf_txt[:3000])
+            if periodo:
+                linhas.append(f"🗓️ Período: {periodo}")
+            valores = _valores_com_contexto(pdf_txt or ementa)
+            if valores:
+                linhas.append("💰 Valores no ato oficial:")
+                linhas.extend(f"• {v}" for v in valores)
+            else:
+                linhas.append("💰 Valor: o ato não cita valor em R$")
+            linhas.append(f"✍️ Autoria: {autoria or 'não informada'} | Situação: {situacao}")
 
             items.append({
                 "id": item_id,
                 "priority": 2,
                 "etiqueta": f"LEIS / ATOS — JUNQUEIRÓPOLIS{destaque_str}",
                 "tag_header": f"{badge} ⚖️ LEI / ATO DA CÂMARA{destaque_str}",
-                "titulo": f"{cat_nome} ({data_dado})",
-                "resumo": (
-                    f"📌 Em linguagem simples: {simples}\n"
-                    f"📄 Texto oficial: {txt[:320]}\n"
-                    f"Situação: {situacao}"
-                ),
+                "titulo": f"{nome_ato or cat_nome} ({data_dado})",
+                "resumo": "\n".join(linhas),
                 "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
-                "link": full_link,
+                "link": pdf_url or full_link,
+                "pdf": pdf_url,
                 "data_dado": data_dado,
-                "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
+                "aviso": "Resumo automático em linguagem simples — confira o PDF oficial antes de publicar.",
+                "valor_fmt": valores[0].split(" — ")[0] if valores else "",
+                "valor_para": valores[0].split("para: ", 1)[-1] if valores else "",
             })
             added += 1
             if added >= 2:
