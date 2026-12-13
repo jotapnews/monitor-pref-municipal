@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Instalar leitor de PDF gratuito (pypdf)
+        run: pip install --quiet pypdf
+
       - name: Executar Monitoramento JP (7 etiquetas + aprovacoes)
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
