@@ -21,7 +21,8 @@
     "pncp_9bb503f17f",
     "via_a3f6c1f653",
     "pncp_76084e36dd",
-    "pncp_f42d7a930e"
+    "pncp_f42d7a930e",
+    "pncp_97e114f824"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -37,7 +38,8 @@
     "e65bb68b6ea3",
     "a6ebd71db9f5",
     "35b8a00ceb80",
-    "6bb87912dd39"
+    "6bb87912dd39",
+    "3270e91eeeec"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -376,6 +378,24 @@
       "status": "AGUARDANDO APROVAÇÃO",
       "created_at": "13/12/2026 17:05",
       "message_id": 48
+    },
+    "pncp_97e114f824": {
+      "id": "pncp_97e114f824",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Edital nº 1/2026",
+      "resumo": "🏛️ Órgão: MUNICIPIO DE JUNQUEIROPOLIS\n📌 Em linguagem simples: A Prefeitura abriu licitação para: objetivando a venda de bens móveis inservíveis de propriedade do município de junqueirópolis (veículos e pneus).\n💰 Valor: não informado no PNCP para este item (confira no link oficial)\n📄 Objeto: Objetivando a venda de bens móveis inservíveis de propriedade do Município de Junqueirópolis (veículos e pneus), de acordo com Laudo de Avaliação e Lei n.º 3896 de 01 de dezembro de 2026",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/44881449000181/2026/164",
+      "data_dado": "04/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "valor_fmt": "",
+      "valor_para": "Objetivando a venda de bens móveis inservíveis de propriedade do município de junqueirópolis (veículos e pneus)",
+      "content_hash": "3270e91eeeec",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 17:48",
+      "message_id": 53
     }
   }
 }
