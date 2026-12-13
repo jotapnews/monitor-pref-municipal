@@ -571,10 +571,23 @@ def process_updates(
                 if publish_chat_id:
                     tg.send_message(publish_chat_id, approved_text)
                 tg.answer_callback_query(cb_id, "Aprovado com sucesso!")
-                try:  # 📲 post pronto para Instagram/WhatsApp (mensagem separada = copiar inteira)
-                    tg.send_message(msg_chat_id, "📲 <b>POST PRONTO</b> — toque e segure a próxima mensagem para copiar "
-                                    "(Instagram / WhatsApp / Facebook):", reply_to_message_id=msg_id)
-                    tg.send_message(msg_chat_id, build_social_post(item), parse_mode=None)
+                try:
+                    if str(item.get("id", "")).startswith("alr_"):
+                        # Alerta NAO vira post publico (risco de parecer acusacao): vira pauta interna de apuracao
+                        tg.send_message(
+                            msg_chat_id,
+                            "🗂️ <b>PAUTA PARA APURAR</b> (uso interno — não publicar como está)\n\n"
+                            f"<b>Assunto:</b> {_esc(item.get('titulo', ''))}\n"
+                            "1. Abrir o link oficial e conferir os números do card.\n"
+                            "2. Procurar contrato/licitação no PNCP e no Diário Oficial.\n"
+                            "3. Pedir explicação à Prefeitura/Câmara (Lei de Acesso à Informação, se preciso).\n"
+                            "4. Ouvir o outro lado (empresa/pessoa citada) antes de publicar.\n"
+                            f"🔗 {_esc(item.get('link', ''))}",
+                            reply_to_message_id=msg_id)
+                    else:  # 📲 post pronto para Instagram/WhatsApp (mensagem separada = copiar inteira)
+                        tg.send_message(msg_chat_id, "📲 <b>POST PRONTO</b> — toque e segure a próxima mensagem para copiar "
+                                        "(Instagram / WhatsApp / Facebook):", reply_to_message_id=msg_id)
+                        tg.send_message(msg_chat_id, build_social_post(item), parse_mode=None)
                 except Exception as e:
                     print(f"[post] Erro ao montar post: {e}")
                 processed += 1

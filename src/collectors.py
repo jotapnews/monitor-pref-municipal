@@ -1791,6 +1791,11 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
         collected.extend(collect_proposicoes(cfg, state))
     except Exception as e:
         print(f"[proposicoes] Erro geral: {e}")
+    try:  # 🔍 alertas "para investigar" (padroes fora do comum em dados oficiais)
+        from alertas import gerar_alertas
+        collected.extend(gerar_alertas(cfg, state))
+    except Exception as e:
+        print(f"[alertas] Erro geral: {e}")
     try:
         collect_regiao(cfg, state)  # noticias oficiais da regiao (alimenta os resumos)
         collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)

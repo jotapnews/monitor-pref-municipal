@@ -144,13 +144,25 @@ def _summarize(rows: List[Dict[str, Any]], people: List[Dict[str, Any]], ref: st
                             "emp": str(r.get("nr_empenho", "")).strip(),
                             "org": _orgao_curto(str(r.get("orgao", "")))})
     maiores.sort(key=lambda x: x["vl"], reverse=True)
+    # Fornecedores com R$ 20 mil+ no mes: total, qtd de pagamentos, qtd de pagamentos ate R$ 8 mil (p/ alertas)
+    fornecedores = {}
+    for r in rows:
+        if _norm(r.get("evento", "")) != "VALOR PAGO" or "PREFEITURA" not in _norm(r.get("orgao", "")):
+            continue
+        nm = str(r.get("nm_fornecedor", "")).strip()
+        v = _val(r.get("vl_despesa"))
+        f = fornecedores.setdefault(nm, [0.0, 0, 0])
+        f[0] = round(f[0] + v, 2)
+        f[1] += 1
+        f[2] += 1 if 0 < v <= 8000 else 0
+    fornecedores = {k: v for k, v in fornecedores.items() if v[0] >= 20000}
     geral = {
         "total_pago": round(total_pago, 2),
         "total_empenhado": round(total_emp, 2),
         "top": sorted(por_forn.values(), key=lambda x: x["vl"], reverse=True)[:8],
         "maiores": maiores[:5],
     }
-    return {"pessoas": pessoas, "cats": cats, "geral": geral}
+    return {"pessoas": pessoas, "cats": cats, "geral": geral, "fornecedores": fornecedores}
 
 
 def _months_until_now() -> List[Tuple[int, int]]:
@@ -193,6 +205,8 @@ def refresh_history(cfg: Dict[str, Any], state: Dict[str, Any], slug: str = "jun
                 stale = (now - last) > timedelta(hours=3)
             except Exception:
                 stale = True
+        if entry and entry.get("linhas") and "fornecedores" not in entry:
+            stale = True  # cache antigo sem o detalhe por fornecedor: baixa de novo
         if entry and not stale:
             continue
         if fetched >= max_fetch:
