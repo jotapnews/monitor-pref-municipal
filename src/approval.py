@@ -1,7 +1,40 @@
+import html
+import re
 from typing import Any, Dict, List, Optional
 
 from collectors import fmt_dt
 from telegram_api import TelegramClient
+
+BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
+HIGHLIGHT_LABEL_RE = re.compile(
+    r"(👤\s*(?:Vereador\(es\) em destaque|Em destaque na notícia|Nomes citados no PDF):\s*)(.+)"
+)
+RANK_LINE_RE = re.compile(r"^(\d+\.\s+)([^:]+)(:\s*)(.+)$")
+
+
+def _esc(text: str) -> str:
+    return html.escape(str(text or ""), quote=False)
+
+
+def _bold_names_and_values(raw_text: str) -> str:
+    """Escapa HTML com segurança e coloca nomes em destaque e valores em R$ em negrito."""
+    out_lines: List[str] = []
+    for line in str(raw_text or "").splitlines():
+        esc_line = _esc(line)
+        # 1) Linha de ranking: "1. Nome do Vereador: R$ ..." -> nome em negrito
+        rm = RANK_LINE_RE.match(esc_line)
+        if rm:
+            esc_line = f"{rm.group(1)}<b>{rm.group(2)}</b>{rm.group(3)}{rm.group(4)}"
+        else:
+            # 2) Linha com "👤 Vereador(es) em destaque: ..." -> nomes em negrito
+            hm = HIGHLIGHT_LABEL_RE.match(esc_line)
+            if hm:
+                esc_line = f"{hm.group(1)}<b>{hm.group(2)}</b>"
+
+        # 3) Qualquer valor em R$ (incluindo /mês e /dia) em negrito
+        esc_line = BRL_RE.sub(r"<b>\1</b>", esc_line)
+        out_lines.append(esc_line)
+    return "\n".join(out_lines)
 
 
 def build_buttons(item_id: str) -> Dict[str, Any]:
@@ -18,39 +51,47 @@ def build_buttons(item_id: str) -> Dict[str, Any]:
 
 def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = None) -> str:
     status = status_override or item.get("status", "AGUARDANDO APROVAÇÃO")
+    header = _esc(item.get("tag_header", item.get("etiqueta", "MONITORAMENTO JP")))
+    titulo = _bold_names_and_values(item.get("titulo", ""))
+    resumo = _bold_names_and_values(item.get("resumo", ""))
+
     lines = [
-        f"{item.get('tag_header', item.get('etiqueta', 'MONITORAMENTO JP'))}",
-        f"ID: {item['id']} | Status: {status}",
+        f"<b>{header}</b>",
+        f"ID: <code>{_esc(item['id'])}</code> | Status: <b>{_esc(status)}</b>",
         "",
-        item.get("titulo", ""),
+        f"<b>{titulo}</b>" if "<b>" not in titulo else titulo,
         "",
-        item.get("resumo", ""),
+        resumo,
         "",
-        f"Fonte: {item.get('fonte', 'Não informada')}",
-        f"Data do dado: {item.get('data_dado', fmt_dt())}",
+        f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
+        f"<b>Data do dado:</b> {_esc(item.get('data_dado', fmt_dt()))}",
     ]
     if item.get("link"):
-        lines.append(f"Link oficial: {item['link']}")
+        lines.append(f"<b>Link oficial:</b> {_esc(item['link'])}")
     if item.get("aviso"):
-        lines.append(f"Observação: {item['aviso']}")
+        lines.append(f"<i>Observação: {_esc(item['aviso'])}</i>")
     return "\n".join(lines).strip()
 
 
 def format_approved_post(item: Dict[str, Any]) -> str:
+    etiqueta = _esc(item.get("etiqueta", "MONITORAMENTO JP"))
+    titulo = _bold_names_and_values(item.get("titulo", ""))
+    resumo = _bold_names_and_values(item.get("resumo", ""))
+
     lines = [
-        f"✅ APROVADO — {item.get('etiqueta', 'MONITORAMENTO JP')}",
+        f"<b>✅ APROVADO — {etiqueta}</b>",
         "",
-        item.get("titulo", ""),
+        f"<b>{titulo}</b>" if "<b>" not in titulo else titulo,
         "",
-        item.get("resumo", ""),
+        resumo,
         "",
-        f"Fonte: {item.get('fonte', 'Não informada')}",
-        f"Data: {item.get('data_dado', fmt_dt())}",
+        f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
+        f"<b>Data:</b> {_esc(item.get('data_dado', fmt_dt()))}",
     ]
     if item.get("link"):
-        lines.append(f"Link: {item['link']}")
+        lines.append(f"<b>Link:</b> {_esc(item['link'])}")
     if item.get("aviso"):
-        lines.append(f"Obs.: {item['aviso']}")
+        lines.append(f"<i>Obs.: {_esc(item['aviso'])}</i>")
     return "\n".join(lines).strip()
 
 
@@ -160,7 +201,8 @@ def process_updates(
                 tg.answer_callback_query(cb_id, "Envie /editar para alterar o texto.")
                 tg.send_message(
                     msg_chat_id,
-                    f"✏️ Modo edição ativado para {item_id}.\nEnvie no grupo:\n/editar {item_id} Seu novo texto aqui",
+                    f"✏️ Modo edição ativado para <code>{_esc(item_id)}</code>.\n"
+                    f"Envie no grupo:\n<code>/editar {_esc(item_id)} Seu novo texto aqui</code>",
                     reply_to_message_id=msg_id,
                 )
                 processed += 1
@@ -183,21 +225,24 @@ def process_updates(
                 if not pending:
                     tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.")
                 else:
-                    lines = ["📋 FILA DE APROVAÇÃO (Alerta Civil sempre no topo):"]
+                    lines = ["<b>📋 FILA DE APROVAÇÃO (Alerta Civil sempre no topo):</b>"]
                     for idx, it in enumerate(pending[:15], 1):
-                        lines.append(f"{idx}. [{it['etiqueta']}] {it['titulo'][:80]} (ID: {it['id']})")
+                        lines.append(
+                            f"{idx}. <b>[{_esc(it['etiqueta'])}]</b> {_esc(it['titulo'][:80])} "
+                            f"(ID: <code>{_esc(it['id'])}</code>)"
+                        )
                     tg.send_message(msg_chat_id, "\n".join(lines))
                 processed += 1
 
             elif text.startswith("/editar "):
                 parts = text.split(" ", 2)
                 if len(parts) < 3:
-                    tg.send_message(msg_chat_id, "Use: /editar <ID> <novo texto>")
+                    tg.send_message(msg_chat_id, "Use: <code>/editar ID novo texto</code>")
                     continue
                 item_id, new_body = parts[1].strip(), parts[2].strip()
                 item = queue.get(item_id)
                 if not item:
-                    tg.send_message(msg_chat_id, f"ID {item_id} não encontrado na fila.")
+                    tg.send_message(msg_chat_id, f"ID <code>{_esc(item_id)}</code> não encontrado na fila.")
                     continue
                 item["resumo"] = new_body
                 item["status"] = "AGUARDANDO APROVAÇÃO"
@@ -211,7 +256,7 @@ def process_updates(
                     )
                 else:
                     tg.send_message(msg_chat_id, updated_text, reply_markup=build_buttons(item_id))
-                tg.send_message(msg_chat_id, f"✏️ Item {item_id} atualizado e pronto para Aprovar/Ignorar.")
+                tg.send_message(msg_chat_id, f"✏️ Item <code>{_esc(item_id)}</code> atualizado e pronto para Aprovar/Ignorar.")
                 processed += 1
 
     state["last_update_id"] = last_id
