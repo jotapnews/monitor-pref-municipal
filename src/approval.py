@@ -64,6 +64,7 @@ def enqueue_and_notify(
     sent = 0
     queue = state.setdefault("queue", {})
     seen = state.setdefault("seen_ids", [])
+    hashes = state.setdefault("content_hashes", [])
 
     # Garante Alerta Civil sempre no topo
     items_sorted = sorted(items, key=lambda x: (int(x.get("priority", 9)), x.get("id", "")))
@@ -81,6 +82,8 @@ def enqueue_and_notify(
             item["message_id"] = msg_id
             queue[item_id] = item
             seen.append(item_id)
+            if item.get("content_hash"):
+                hashes.append(item["content_hash"])
             sent += 1
         else:
             print(f"[telegram] Falha ao enviar {item_id}: {res}")
