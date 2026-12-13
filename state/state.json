@@ -7,7 +7,19 @@
     "do_d860105d25",
     "do_fe2011f402",
     "pv_432a66930a",
-    "pv_4b92fe7ca2"
+    "pv_4b92fe7ca2",
+    "lei_c5b56b7f82",
+    "lei_c6708d1032",
+    "lei_d819ca7fa2",
+    "via_33b3e9ab78",
+    "via_e45f4016ad"
+  ],
+  "content_hashes": [
+    "9863aaa33f33",
+    "184d7a5f77f0",
+    "0ff71f6d6e67",
+    "f97490ab7911",
+    "3e66761c7e5b"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -121,6 +133,86 @@
       "status": "AGUARDANDO APROVAÇÃO",
       "created_at": "13/12/2026 15:09",
       "message_id": 17
+    },
+    "lei_c5b56b7f82": {
+      "id": "lei_c5b56b7f82",
+      "priority": 2,
+      "etiqueta": "LEIS / ATOS — JUNQUEIRÓPOLIS | 👤 VEREADOR: Elizeu Adriano",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ⚖️ LEI / ATO DA CÂMARA | 👤 VEREADOR: Elizeu Adriano",
+      "titulo": "Atos / Leis da Câmara (Categoria 74) (06/01/2025)",
+      "resumo": "📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.\n📄 Texto oficial: Data: 06/01/2025 Situação: Em vigor Autoria: Presidência Fica nomeado o Vereador, Elizeu Adriano, portador do CPF nº 291.068.868-25 e do RG nº 29.444.936-X, para exercer atividades inerentes ao cargo de “1º TESOUREIRO’ e o Funcionário desta Casa de Leis, Senhor Sérgio Mosqueti, portador do CPF nº 780.369.508-63 e do RG\nSituação: Em vigor",
+      "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/legislacao/GdjTj/",
+      "data_dado": "06/01/2025",
+      "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
+      "content_hash": "9863aaa33f33",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:23",
+      "message_id": 18
+    },
+    "lei_c6708d1032": {
+      "id": "lei_c6708d1032",
+      "priority": 2,
+      "etiqueta": "LEIS / ATOS — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ⚖️ LEI / ATO DA CÂMARA",
+      "titulo": "Atos / Leis da Câmara (Categoria 74) (04/12/2026)",
+      "resumo": "📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.\n📄 Texto oficial: Data: 04/12/2026 Situação: Em vigor Autoria: Presidência Dispõe sobre a eleição para renovação da Mesa Diretiva da Câmara Municipal de Junqueirópolis e seus respectivos substitutos para o BIÊNIO 2027/2028\nSituação: Em vigor",
+      "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/legislacao/hRPoA/",
+      "data_dado": "04/12/2026",
+      "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
+      "content_hash": "184d7a5f77f0",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:23",
+      "message_id": 19
+    },
+    "lei_d819ca7fa2": {
+      "id": "lei_d819ca7fa2",
+      "priority": 2,
+      "etiqueta": "LEIS / ATOS — JUNQUEIRÓPOLIS | 👤 VEREADOR: Batata da Auto Elétrica (Reinaldo Codognato)",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ⚖️ LEI / ATO DA CÂMARA | 👤 VEREADOR: Batata da Auto Elétrica (Reinaldo Codognato)",
+      "titulo": "Atos / Leis da Câmara (Categoria 69) (26/11/2026)",
+      "resumo": "📌 Em linguagem simples: Autorização oficial de viagem a trabalho representando o município/Câmara. Escolha ou decisão dos vereadores que comandam a Câmara (presidente, vice e secretários).\n📄 Texto oficial: Data: 26/11/2026 Situação: Em vigor Autoria: Mesa Diretora (biênio: 2025 - 2026) Fica autorizado o deslocamento institucional do Vereador Reinaldo Codognato à cidade de São Paulo/SP, no período de 30 de novembro a 1° de dezembro de 2026, com a finalidade de participar de audiência na Secretaria de Estado da Educação, a\nSituação: Em vigor",
+      "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/legislacao/qsP-z/",
+      "data_dado": "26/11/2026",
+      "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
+      "content_hash": "0ff71f6d6e67",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:23",
+      "message_id": 20
+    },
+    "via_33b3e9ab78": {
+      "id": "via_33b3e9ab78",
+      "priority": 2,
+      "etiqueta": "VIAGENS / GASTOS — JUNQUEIRÓPOLIS (Batata da Auto Elétrica (Reinaldo Codognato))",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ✈️ VIAGEM E GASTO — 👤 Batata da Auto Elétrica (Reinaldo Codognato)",
+      "titulo": "Viagem de Nº 13/2026 — ALESP – Assembleia Legislativa de São Paulo (R$ 2.457,72)",
+      "resumo": "👤 Vereador(es) em destaque: Batata da Auto Elétrica (Reinaldo Codognato)\n📍 Onde foi: ALESP – Assembleia Legislativa de São Paulo\n💰 Quanto custou ao município: R$ 2.457,72\n📅 Data da viagem: 29/11/2026 - 13:20\n\n📊 Ranking parcial de gastos (viagens listadas no portal):\n1. Renato Vieira (Renato Vieira de Brito): R$ 3.163,21 (~R$ 135,43/mês | ~R$ 4,45/dia)\n2. Batata da Auto Elétrica (Reinaldo Codognato): R$ 2.457,72 (~R$ 105,22/mês | ~R$ 3,46/dia)\n3. Bruno da Ambulância (Bruno Herreira): R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n4. Elizeu Adriano: R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n5. Edvaldo Carvalho (Edvaldo Aparecido Carvalho): R$ 0,00 (~R$ 0,00/mês | ~R$ 0,00/dia)\n🔗 Portal completo de viagens: https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/36/eu-reinaldo-codognato-vereador-realizei-uma-viagem-de-um-dia-a-trabalho-em-sao-paulo-capital/",
+      "data_dado": "29/11/2026 - 13:20",
+      "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+      "content_hash": "f97490ab7911",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:23",
+      "message_id": 21
+    },
+    "via_e45f4016ad": {
+      "id": "via_e45f4016ad",
+      "priority": 2,
+      "etiqueta": "VIAGENS / GASTOS — JUNQUEIRÓPOLIS (Ver no relatório oficial)",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ✈️ VIAGEM E GASTO — 👤 Ver no relatório oficial",
+      "titulo": "Viagem de Nº 12/2026 — Câmara dos Deputados - Brasília/DF (R$ 4.765,34)",
+      "resumo": "👤 Vereador(es) em destaque: Ver no relatório oficial\n📍 Onde foi: Câmara dos Deputados - Brasília/DF\n💰 Quanto custou ao município: R$ 4.765,34\n📅 Data da viagem: 30/11/2026 - 05:20\n\n📊 Ranking parcial de gastos (viagens listadas no portal):\n1. Renato Vieira (Renato Vieira de Brito): R$ 3.163,21 (~R$ 135,43/mês | ~R$ 4,45/dia)\n2. Batata da Auto Elétrica (Reinaldo Codognato): R$ 2.457,72 (~R$ 105,22/mês | ~R$ 3,46/dia)\n3. Bruno da Ambulância (Bruno Herreira): R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n4. Elizeu Adriano: R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n5. Edvaldo Carvalho (Edvaldo Aparecido Carvalho): R$ 0,00 (~R$ 0,00/mês | ~R$ 0,00/dia)\n🔗 Portal completo de viagens: https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/35/viajei-a-brasiliadf-de-30-de-novembro-a-4-de-dezembro-de-2026-em-representacao-da-camara/",
+      "data_dado": "30/11/2026 - 05:20",
+      "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+      "content_hash": "3e66761c7e5b",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:23",
+      "message_id": 22
     }
   }
 }
