@@ -9,7 +9,7 @@ Sistema 100% gratuito, open source e rodando **24h na nuvem** via GitHub Actions
 3. **🚨 ALERTA CIVIL — TOPO DA FILA** — somente INMET e Defesa Civil oficiais (códigos IBGE de Dracena e Junqueirópolis), nunca rumor. Sempre aparece no **topo da fila**.
 4. **🌧️ CHUVA CHEGANDO — JUNQ / DRACENA** — previsão Open-Meteo, sempre informando *"previsão de chuva em cerca de 40 min"* (nunca *"vai chover"*), com aviso de que previsão pode errar.
 5. **💨 VENTO CHEGANDO — JUNQ / DRACENA** — previsão Open-Meteo, sempre com velocidade e rajadas em km/h e aviso de que previsão pode errar.
-6. **⚠️ NOTÍCIA RUIM — PARA REVISAR** — somente por palavras-chave configuráveis em `config.json`, sempre com o rótulo **PARA REVISAR**, nunca publica sozinho.
+6. **⚠️ NOTÍCIA RUIM — PARA REVISAR** — (somente notícias dos sites OFICIAIS da Prefeitura/Câmara; Google News removido em 13/12/2026) somente por palavras-chave configuráveis em `config.json`, sempre com o rótulo **PARA REVISAR**, nunca publica sozinho.
 7. **🩺 COVID NA ALTA PAULISTA** — somente dado oficial de saúde (Fundação SEADE / SES-SP), só fala *"aumento"* quando o número oficial subir, sempre com data oficial do dado e aviso de possível atraso.
 
 ## Como aprovar no Telegram

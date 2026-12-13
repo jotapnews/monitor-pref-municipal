@@ -830,47 +830,7 @@ def collect_prefeito_vereadores_e_noticia_ruim(cfg: Dict[str, Any], state: Dict[
         except Exception as e:
             print(f"[pref_drac] Erro: {e}")
 
-    # 3) Notícia ruim por palavra-chave (RSS estritamente separado por cidade)
-    for city_key in ("junqueiropolis", "dracena"):
-        city = cfg["cidades"][city_key]
-        c_badge = city.get("badge", f"[{city['sigla']}]")
-        city_norm = norm_text(city["nome"])
-        try:
-            rss_items = _fetch_google_news_rss(f'"{city["nome"]}"', max_items=8)
-        except Exception as e:
-            print(f"[rss:{city_key}] Erro: {e}")
-            continue
-
-        for r in rss_items:
-            nt = norm_text(r["titulo"])
-            # Garante filtro estrito da cidade (ex: somente sobre Junqueirópolis)
-            if city_norm not in nt:
-                continue
-            matched_bad = [k for k in bad_keywords if k in nt]
-            if not matched_bad:
-                continue
-            item_id = make_id("nr", f"rss:{city_key}:{r['titulo']}")
-            if item_id in state["seen_ids"]:
-                continue
-
-            destaque_extra = ""
-            if city_key == "junqueiropolis":
-                cat_d, nomes_d = detect_destaque_junqueiropolis(cfg, r["titulo"])
-                if nomes_d:
-                    destaque_extra = f" | 👤 {cat_d}: {', '.join(nomes_d)}"
-
-            items.append({
-                "id": item_id,
-                "priority": 2,
-                "etiqueta": f"NOTÍCIA RUIM {city['sigla']} — PARA REVISAR",
-                "tag_header": f"{c_badge} ⚠️ NOTÍCIA RUIM — PARA REVISAR{destaque_extra}",
-                "titulo": r["titulo"],
-                "resumo": f"Palavra-chave: {', '.join(matched_bad[:3])}. Checar fonte original — PARA REVISAR.",
-                "fonte": f"{r['fonte']} (via RSS)",
-                "link": r["link"],
-                "data_dado": r["data"],
-                "aviso": "PARA REVISAR — nunca publica sozinho.",
-            })
+    # 3) (Removido em 13/12/2026) Google News: nao e fonte oficial. So portais oficiais acima.
 
     return items
 
