@@ -421,146 +421,252 @@ def _alvo_pessoa(cfg: Dict[str, Any], chave: str) -> Optional[Dict[str, Any]]:
 
 
 FILTROS_TITULO = {
-    "geral": "O que as prefeituras e a Câmara registraram",
-    "vereadores": "Atos, viagens e notícias dos vereadores de Junqueirópolis",
-    "dracena": "Resumo de Dracena",
-    "regiao": "Tudo o que aconteceu na Alta Paulista",
-    "imprensa": "O que a imprensa regional publicou",
+    "geral": "",
+    "junqueiropolis": "só Junqueirópolis",
+    "dracena": "só Dracena",
+    "vereadores": "vereadores de Junqueirópolis",
+    "regiao": "região da Alta Paulista",
+    "imprensa": "imprensa regional",
 }
 
 
-def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filtro: str = "geral",
-                   cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "Jeff e Maíra") -> str:
-    """Boletim INFORMATIVO: conta o que cada documento oficial diz, agrupado por quem fez, + o que se repetiu.
-    filtro: geral | vereadores | dracena | regiao | <nome de politico> (ex.: anderson, neto)."""
-    filtro = (filtro or "geral").strip().lower()
-    alvo = None
-    if filtro not in FILTROS_TITULO:
-        alvo = _alvo_pessoa(cfg or {}, filtro)
-        if not alvo:
-            filtro = "geral"
-    limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
-    novos: List[Dict[str, Any]] = []
+def _resumo_curto(res: str, limite: int = 180) -> str:
+    """Resumo que o site entrega cortado ("...de Junqueiropolis,") termina em '…' no ultimo trecho inteiro."""
+    res = re.sub(r"\s+", " ", _normal(res or "")).strip()
+    if not res:
+        return ""
+    m = re.search(r"^(.{40,}?[a-z0-9)\]”\"])[.!?](?:\s|$)", res)
+    if m and len(m.group(1)) <= limite:
+        return m.group(1) + "."
+    corte = max(res.rfind(", ", 0, limite), res.rfind("; ", 0, limite))
+    base = res[:corte] if corte > 50 else res[:limite].rsplit(" ", 1)[0]
+    return base.rstrip(" ,;:-–(") + "…"
+
+
+def _n_ascii(x: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode().lower()
+
+
+def _noticias_oficiais(state: Dict[str, Any], agora: datetime, horas: int, incluir: Optional[List[str]] = None,
+                       excluir: Optional[List[str]] = None, por_cidade: int = 2) -> List[str]:
+    """Noticias dos SITES OFICIAIS das prefeituras (data real), frase curta por noticia."""
+    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    por: Dict[str, List[Any]] = {}
+    for n in state.get("regiao_news", []):
+        cid = n.get("cidade", "")
+        if (incluir and cid not in incluir) or (excluir and cid in excluir):
+            continue
+        try:
+            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
+        except Exception:
+            continue
+        if dt.date() >= limite:
+            por.setdefault(cid, []).append((dt, n))
+    frases: List[str] = []
+    for cid in sorted(por):
+        for dt, n in sorted(por[cid], key=lambda x: x[0], reverse=True)[:por_cidade]:
+            tit = _normal(n.get("titulo", "")).strip().rstrip(".!")
+            tit = tit[:1].upper() + tit[1:]
+            res = _resumo_curto(n.get("resumo", ""), 180)
+            prefixo = f"Em {cid}, " if not incluir or len(incluir) > 1 else ""
+            frase = f"{prefixo}{tit[:1].lower() + tit[1:] if prefixo else tit} ({_quando_data(n['data'], agora)})."
+            if res and _n_ascii(res)[:30] != _n_ascii(tit)[:30]:
+                frase += f" {res}"
+            frases.append(frase)
+    return frases
+
+
+def _imprensa(state: Dict[str, Any], agora: datetime, horas: int, cidade: str = "", excluir: Optional[List[str]] = None,
+              termos: Optional[List[str]] = None, maximo: int = 4) -> List[str]:
+    """Imprensa regional (NAO oficial): cada frase ja diz a fonte e que nao e oficial."""
+    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    itens, vistos = [], set()
+    for n in state.get("imprensa_news", []):
+        try:
+            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
+        except Exception:
+            continue
+        if dt.date() < limite:
+            continue
+        blob = _n_ascii(f"{n.get('titulo', '')} {n.get('resumo', '')} {n.get('fonte', '')}")
+        if cidade and _n_ascii(cidade) not in blob:
+            continue
+        if excluir and any(_n_ascii(c) in blob for c in excluir):
+            continue
+        if termos and not any(_n_ascii(t) in blob for t in termos):
+            continue
+        chave = _n_ascii(n.get("titulo", ""))[:50]
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        itens.append((dt, n))
+    frases = []
+    for dt, n in sorted(itens, key=lambda x: x[0], reverse=True)[:maximo]:
+        tit = _normal(n.get("titulo", "")).strip().rstrip(".")
+        tit = re.sub(r"^[A-ZÀ-Ú ]{3,20}:\s*", "", tit)  # tira "FLÓRIDA:" do comeco
+        res = _resumo_curto(n.get("resumo", ""), 170)
+        frase = f"Segundo {n.get('fonte', 'a imprensa')}, imprensa não oficial, {_quando_data(n['data'], agora)}: {tit}."
+        if res and _n_ascii(res)[:30] != _n_ascii(tit)[:30]:
+            frase += f" {res}"
+        frases.append(frase)
+    return frases
+
+
+def _coletar_itens(state: Dict[str, Any], limite: datetime) -> List[Dict[str, Any]]:
+    out = []
     for it in state.get("queue", {}).values():
         try:
             criado = datetime.strptime(str(it.get("created_at", ""))[:16], "%d/%m/%Y %H:%M")
         except Exception:
             continue
-        if criado < limite:
-            continue
-        resumo_sem_ranking = re.split(r"Ranking parcial|Também aparecem no PDF", str(it.get("resumo", "")))[0]
-        blob = f"{it.get('tag_header', '')} {it.get('titulo', '')} {resumo_sem_ranking}"
-        if filtro == "vereadores" and not _frase_item(it)["grupo"].startswith("Câmara"):
-            continue
-        if filtro == "dracena" and _cidade(it) != "Dracena":
-            continue
-        if filtro in ("regiao", "imprensa"):
-            continue
-        if alvo:
-            import unicodedata
+        if criado >= limite:
+            out.append(it)
+    out.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
+    return out
 
-            def _n(x: str) -> str:
-                return unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
-            if not any(t and _n(t) in _n(blob) for t in alvo["search_terms"] if len(t) >= 4):
-                continue
-        novos.append(it)
-    novos.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
-    data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
-    periodo_txt = "nas últimas 24 horas" if horas == 24 else f"nos últimos {max(1, horas // 24)} dias"
-    if alvo:
-        nome = re.sub(r"\s*\(.*$", "", alvo["profile"].get("nome_destaque", filtro))
-        cabeca = f"Resumo sobre {nome} ({alvo.get('cargo', '').lower()}) {periodo_txt}"
-    else:
-        cabeca = f"{FILTROS_TITULO[filtro]} {periodo_txt}"
+
+def _frases_por_grupo(itens: List[Dict[str, Any]]) -> Dict[str, Any]:
+    grupos: Dict[str, List[str]] = {}
+    extra = {"prorrog": [], "viagens": [], "licit": 0}
+    for it in itens:
+        f = _frase_item(it)
+        grupos.setdefault(f["grupo"], []).extend(f["frases"])
+        extra["prorrog"].extend(f["prorrogacoes"])
+        if f["viagem"]:
+            extra["viagens"].append(f["viagem"])
+        extra["licit"] += 1 if f.get("licitacao") else 0
+    return {"grupos": grupos, **extra}
+
+
+def _brl(v: float) -> str:
+    return "R$ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _secao(titulo: str, grupos: Dict[str, List[str]], ordem_prefixos: List[str]) -> List[str]:
+    """Uma secao de cidade: subtitulos curtos (Prefeitura, Licitações, Câmara...) e frases objetivas."""
+    linhas: List[str] = []
+    nomes = sorted(grupos, key=lambda g: next((k for k, p in enumerate(ordem_prefixos) if g.startswith(p)), 99))
+    for g in nomes:
+        frases = list(dict.fromkeys(x for x in grupos[g] if x.strip(". ")))
+        if not frases:
+            continue
+        if g.startswith("Outros órgãos"):
+            sub = "Outros órgãos públicos (não é a Prefeitura)"
+        elif g.startswith("Alertas"):
+            sub = "Alerta oficial"
+        else:
+            quem = "Câmara" if g.startswith("Câmara") else "Prefeitura"
+            sub = f"{quem}, {g.split(' — ')[-1].lower()}" if " — " in g else quem
+            sub = sub.replace("gastos (tribunal de contas)", "gastos no Tribunal de Contas").replace("diário oficial", "Diário Oficial")
+        linhas.append(f"{sub}:")
+        linhas.extend(frases[:6])
+    return ([f"\n{titulo}"] + linhas) if linhas else []
+
+
+def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filtro: str = "geral",
+                   cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "Jeff e Maíra") -> str:
+    """Radio objetiva: "Fala, Jeff!" e ja entra no conteudo. Ordem: Junqueiropolis -> Dracena -> regiao.
+    filtro: geral | junqueiropolis | dracena | vereadores | regiao | imprensa | <politico>."""
+    filtro = _n_ascii((filtro or "geral").strip())
+    filtro = {"junq": "junqueiropolis", "região": "regiao"}.get(filtro, filtro)
+    alvo = None
+    if filtro not in FILTROS_TITULO:
+        alvo = _alvo_pessoa(cfg or {}, filtro)
+        if not alvo:
+            filtro = "geral"
     nome = ouvinte or "pessoal"
-    partes = [f"Olá, {nome}! Aqui é o boletim Monitoramento J P, {data_txt}. {cabeca}."]
-    if filtro == "regiao":
-        bloco = _bloco_regiao(state, agora, horas)
-        partes.append(f"\nComeçando pelos sites oficiais das prefeituras da região:")
-        partes.extend(bloco or ["Nenhuma notícia nova nos sites oficiais das prefeituras nesse período."])
-    elif filtro == "imprensa":
-        pass
-    elif not novos:
-        partes.append("Não houve nenhuma publicação nova nas fontes oficiais nesse período"
-                      + (" sobre essa pessoa." if alvo else "."))
-    else:
-        grupos: Dict[str, List[str]] = {}
-        prorrog, viagens, licit = [], [], 0
-        for it in novos:
-            f = _frase_item(it)
-            licit += 1 if f.get("licitacao") else 0
-            grupos.setdefault(f["grupo"], []).extend(f["frases"])
-            prorrog.extend(f["prorrogacoes"])
-            if f["viagem"]:
-                viagens.append(f["viagem"])
-        ordem = sorted(grupos, key=lambda g: (0 if g.startswith("Alerta") else 1 if "Junqueirópolis" in g and
-                                               g.startswith("Prefeitura") else 2 if g.startswith("Câmara") else 3, g))
-        transicoes = ["Começando {pel} {g}", "Agora, {n}, vamos para {g}", "Seguindo para {g}", "E olha só, {n}, sobre {g}",
-                      "Também sobre {g}"]
-        k = 0
-        for g in ordem:
-            frases = list(dict.fromkeys(x for x in grupos[g] if x.strip(". ")))
-            if not frases:
-                continue
-            g_falado = g.replace(" — ", ", ")
-            artigo = "os" if g_falado.startswith(("Alertas", "Outros")) else "a"
-            g_falado = f"{artigo} {g_falado[:1].lower() + g_falado[1:]}" if g_falado.startswith(("Alertas", "Outros")) \
-                else f"{artigo} {g_falado}"
-            pel = "pelos" if artigo == "os" else "pela"
-            sem_artigo = g_falado.split(" ", 1)[1]
-            linha_t = transicoes[min(k, len(transicoes) - 1)]
-            partes.append("\n" + linha_t.format(g=sem_artigo if "{pel}" in linha_t else g_falado, n=nome, pel=pel) + ":")
-            k += 1
-            partes.extend(frases[:6])
-        comum = []
-        if len(prorrog) >= 2:
-            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v, _ in prorrog)
-            comum.append(f"{len(prorrog)} contratos foram prorrogados, somando R$ "
-                         + f"{total:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
-        if len(viagens) >= 2:
-            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v in viagens)
-            comum.append(f"{len(viagens)} viagens de vereadores, com custo total de R$ "
-                         + f"{total:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
-        if licit >= 2:
-            comum.append(f"{licit} licitações abertas pela Prefeitura")
-        if comum:
-            partes.append(f"\nResumindo, {nome}, o que se repetiu no período: " + "; ".join(comum) + ".")
+    dias = max(1, horas // 24)
+    periodo = "últimas 24 horas" if horas <= 24 else f"últimos {dias} dias"
+    data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
+    limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
+    itens = _coletar_itens(state, limite)
+
     if alvo:
+        pessoa = re.sub(r"\s*\(.*$", "", alvo["profile"].get("nome_destaque", filtro))
+        cab = f"Fala, {nome}! Tudo sobre {pessoa}, {periodo}."
+    else:
+        extra = FILTROS_TITULO[filtro]
+        cab = f"Fala, {nome}! {data_txt.capitalize()}, {periodo}" + (f", {extra}" if extra else "") + "."
+    partes = [cab]
+    ordem = ["Alertas", "Prefeitura de Junqueirópolis — Diário", "Prefeitura de Junqueirópolis — Licitações",
+             "Prefeitura de Junqueirópolis — Gastos", "Outros órgãos", "Câmara de Junqueirópolis — Atos",
+             "Câmara de Junqueirópolis — Viagens", "Câmara de Junqueirópolis — Notícias", "Prefeitura de Dracena"]
+
+    if alvo:
+        resumo_sem_ranking = lambda it: re.split(r"Ranking parcial|Também aparecem no PDF", str(it.get("resumo", "")))[0]
+        termos = [t for t in alvo["search_terms"] if len(t) >= 4]
+        meus = [it for it in itens if any(_n_ascii(t) in _n_ascii(f"{it.get('tag_header', '')} {it.get('titulo', '')} "
+                                                                      f"{resumo_sem_ranking(it)}") for t in termos)]
+        g = _frases_por_grupo(meus)
+        partes.extend(_secao("", g["grupos"], ordem)[1:] or ["Nada novo nas fontes oficiais sobre essa pessoa no período."])
         try:
             from tce_historico import _all_regs, _cache_range, fmt_brl
             regs = [r for r in _all_regs(state, "pessoas", alvo["profile"].get("nome_destaque", "")) if r["vl"] > 0]
             if regs:
-                total = sum(r["vl"] for r in regs)
-                ult = regs[0]
-                partes.append(f"\nNo Tribunal de Contas, de {_cache_range(state).split(';')[0]}, há {len(regs)} pagamentos "
-                              f"feitos no nome dessa pessoa, somando {fmt_brl(total)}. O último foi de {fmt_brl(ult['vl'])} "
-                              f"pela {ult['org']}, registrado em {ult['dt']}. O Tribunal não informa o motivo do pagamento.")
-            elif state.get("tce_hist"):
-                partes.append("\nNo Tribunal de Contas não há pagamento direto no nome dessa pessoa desde janeiro de 2025.")
+                partes.append(f"No Tribunal de Contas, de {_cache_range(state).split(';')[0]}: {len(regs)} pagamentos no nome dele, "
+                              f"total {fmt_brl(sum(r['vl'] for r in regs))}; o último, {fmt_brl(regs[0]['vl'])} em {regs[0]['dt']}. "
+                              "O Tribunal não informa o motivo.")
         except Exception as e:
             print(f"[boletim] TCE pessoa: {e}")
-    if filtro in ("geral", "dracena"):
-        bloco = _bloco_regiao(state, agora, horas, so_cidade="Dracena" if filtro == "dracena" else "", por_cidade=2)
-        if bloco:
-            if filtro == "geral":
-                partes.append(f"\nAgora, {nome}, um giro pela região, nos sites oficiais das prefeituras:")
-            partes.extend(bloco)
-    # Imprensa regional: SEMPRE separada e avisada como nao oficial
-    if filtro in ("geral", "regiao", "dracena", "imprensa") or alvo:
-        termos_p = None
-        if alvo:  # so nomes com 2+ palavras (evita homonimo)
-            termos_p = [t for t in alvo["search_terms"] if len(t.split()) >= 2]
-        bloco_i = _bloco_imprensa(state, agora, horas, cidade="Dracena" if filtro == "dracena" else "",
-                                  termos=termos_p, maximo=12 if filtro == "imprensa" else (8 if filtro == "regiao" else 5))
-        if bloco_i:
-            partes.append(f"\nE na imprensa regional, {nome}, lembrando que não é fonte oficial e vale conferir antes de publicar:")
-            partes.extend(bloco_i)
-        elif filtro == "imprensa":
-            partes.append("Nenhuma notícia da imprensa regional sobre a Alta Paulista nesse período.")
+        partes.extend(_imprensa(state, agora, horas, termos=[t for t in alvo["search_terms"] if len(t.split()) >= 2]))
+    else:
+        g = _frases_por_grupo(itens)
+        gr = g["grupos"]
+        g_junq = {k: v for k, v in gr.items() if "Dracena" not in k}
+        g_drac = {k: v for k, v in gr.items() if "Dracena" in k}
+        if filtro == "vereadores":
+            g_junq = {k: v for k, v in g_junq.items() if k.startswith("Câmara")}
+        mostrar_junq = filtro in ("geral", "junqueiropolis", "vereadores")
+        mostrar_drac = filtro in ("geral", "dracena")
+        mostrar_reg = filtro in ("geral", "regiao", "imprensa")
+        if mostrar_junq:
+            sec = _secao("JUNQUEIRÓPOLIS", g_junq, ordem)
+            if filtro != "vereadores":
+                ofi = _noticias_oficiais(state, agora, horas, incluir=["Junqueirópolis"])
+                imp = _imprensa(state, agora, horas, cidade="Junqueirópolis")
+                if ofi:
+                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ["Notícias da Prefeitura:"] + ofi
+                if imp:
+                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ["Na imprensa:"] + imp
+            partes.extend(sec or ["\nJUNQUEIRÓPOLIS", "Nada novo no período."])
+        if mostrar_drac:
+            sec = _secao("DRACENA", g_drac, ordem)
+            ofi = _noticias_oficiais(state, agora, horas, incluir=["Dracena"])
+            imp = _imprensa(state, agora, horas, cidade="Dracena")
+            if ofi:
+                sec = (sec or ["\nDRACENA"]) + ["Notícias da Prefeitura:"] + ofi
+            if imp:
+                sec = (sec or ["\nDRACENA"]) + ["Na imprensa:"] + imp
+            partes.extend(sec or ["\nDRACENA", "Nada novo no período."])
+        if mostrar_reg:
+            sec: List[str] = []
+            if filtro != "imprensa":
+                ofi = _noticias_oficiais(state, agora, horas, excluir=["Junqueirópolis", "Dracena"])
+                if ofi:
+                    sec += ["Sites oficiais das prefeituras:"] + ofi
+                parados = []
+                for n in state.get("regiao_news", []):
+                    pass
+            imp = _imprensa(state, agora, horas, excluir=["Junqueirópolis", "Dracena"] if filtro != "imprensa" else None,
+                            maximo=10 if filtro in ("imprensa", "regiao") else 4)
+            if imp:
+                sec += ["Na imprensa:"] + imp
+            partes.extend(["\nREGIÃO"] + (sec or ["Nada novo no período."]))
+        comum = []
+        if len(g["prorrog"]) >= 2 and filtro in ("geral", "junqueiropolis", "dracena"):
+            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v, _ in g["prorrog"])
+            comum.append(f"{len(g['prorrog'])} contratos prorrogados, somando {_brl(total)}")
+        if len(g["viagens"]) >= 2 and filtro in ("geral", "junqueiropolis", "vereadores"):
+            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v in g["viagens"])
+            comum.append(f"{len(g['viagens'])} viagens de vereadores, custo total {_brl(total)}")
+        if g["licit"] >= 2 and filtro in ("geral", "junqueiropolis"):
+            comum.append(f"{g['licit']} licitações abertas")
+        if comum:
+            partes.append(f"\nResumindo, {nome.split(' e ')[0] if ' e ' not in nome else nome}: " + "; ".join(comum) + ".")
     pend = sum(1 for it in state.get("queue", {}).values()
                if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"))
-    partes.append(f"\nNa fila de aprovação: {pend} itens aguardando. Os links estão no grupo.")
-    partes.append(f"É isso, {nome}! Até o próximo boletim.")
+    partes.append(f"\nFila: {pend} para aprovar. Até mais, {nome}!")
     texto = "\n".join(partes)
     texto = re.sub(r"…\.", "…", texto)
     texto = re.sub(r"\.\.+", ".", texto)

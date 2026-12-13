@@ -85,8 +85,9 @@ def build_resumos_markup() -> Dict[str, Any]:
                ("Samir", "samir"), ("Adriano", "adriano"), ("Teresinha", "teresinha")]
     rows = [
         [{"text": "📰 Geral 24h", "callback_data": "res:geral:24"}, {"text": "📰 Geral 7 dias", "callback_data": "res:geral:168"}],
-        [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores:168"},
-         {"text": "🔵 Dracena", "callback_data": "res:dracena:168"}],
+        [{"text": "🟢 Só Junqueirópolis", "callback_data": "res:junqueiropolis:72"},
+         {"text": "🔵 Só Dracena", "callback_data": "res:dracena:168"}],
+        [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores:168"}],
         [{"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao:168"},
          {"text": "🗞️ Imprensa regional", "callback_data": "res:imprensa:72"}],
     ]
@@ -561,8 +562,10 @@ def process_updates(
                 else:
                     dias_m = re.search(r"\b(\d{1,3})\b", text)
                     alvo_txt = " ".join(p_ for p_ in partes_cmd if not p_.isdigit())
-                    alvo_txt = {"região": "regiao", "regional": "regiao", "geral": "geral"}.get(alvo_txt.lower(), alvo_txt)
-                    padrao = 30 if alvo_txt.lower() not in ("geral", "vereadores", "dracena", "regiao") else 7
+                    alvo_txt = {"região": "regiao", "regional": "regiao", "geral": "geral", "junq": "junqueiropolis",
+                                "junqueirópolis": "junqueiropolis"}.get(alvo_txt.lower(), alvo_txt)
+                    padrao = 30 if alvo_txt.lower() not in ("geral", "vereadores", "dracena", "regiao", "imprensa",
+                                                            "junqueiropolis") else 7
                     enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)) if dias_m else padrao, 60),
                                    filtro=alvo_txt, cfg=cfg, ouvinte=quem)
                 processed += 1
