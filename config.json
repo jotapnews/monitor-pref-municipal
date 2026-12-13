@@ -1,0 +1,115 @@
+{
+  "sistema": "Monitoramento JP",
+  "owner_id": 551453458,
+  "timezone": "America/Sao_Paulo",
+  "publish_chat_id": "",
+  "cidades": {
+    "junqueiropolis": {
+      "nome": "Junqueirópolis",
+      "sigla": "JUNQ",
+      "ibge": "3526001",
+      "lat": -21.5142,
+      "lon": -51.4336,
+      "diario_oficial_url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial",
+      "noticias_prefeitura_url": "https://www.junqueiropolis.sp.gov.br/portal/noticias",
+      "noticias_camara_url": "https://www.cmjunqueiropolis.sp.gov.br/portal/noticias"
+    },
+    "dracena": {
+      "nome": "Dracena",
+      "sigla": "DRACENA",
+      "ibge": "3514403",
+      "lat": -21.4825,
+      "lon": -51.5336,
+      "diario_oficial_url": "https://www.dracena.sp.gov.br/portal/diario-oficial",
+      "noticias_prefeitura_url": "https://www.dracena.sp.gov.br/portal/noticias",
+      "noticias_camara_url": ""
+    }
+  },
+  "etiqueta_prefeito_vereadores": {
+    "termos_prefeito_junq": [
+      "prefeito",
+      "prefeita",
+      "gabinete do prefeito",
+      "chefe do executivo"
+    ],
+    "termos_vereadores_junq": [
+      "vereador",
+      "vereadores",
+      "vereadora",
+      "câmara municipal",
+      "sessão ordinária",
+      "sessão extraordinária",
+      "mesa diretora"
+    ],
+    "termos_prefeito_dracena": [
+      "prefeito",
+      "prefeita",
+      "gabinete do prefeito"
+    ]
+  },
+  "etiqueta_chuva": {
+    "precipitacao_min_mm": 0.5,
+    "cooldown_horas": 2
+  },
+  "etiqueta_vento": {
+    "velocidade_min_kmh": 35.0,
+    "rajada_min_kmh": 50.0,
+    "cooldown_horas": 2
+  },
+  "etiqueta_noticia_ruim": {
+    "palavras_chave": [
+      "acidente",
+      "incêndio",
+      "incendio",
+      "homicídio",
+      "homicidio",
+      "assalto",
+      "roubo",
+      "furto",
+      "alagamento",
+      "enchente",
+      "desabamento",
+      "queda de energia",
+      "falta de água",
+      "falta de agua",
+      "interdição",
+      "interdicao",
+      "operação policial",
+      "operacao policial",
+      "prisão",
+      "prisao",
+      "morte",
+      "óbito",
+      "obito",
+      "grave",
+      "emergência",
+      "emergencia",
+      "dengue",
+      "tempestade",
+      "vendaval",
+      "granizo"
+    ]
+  },
+  "etiqueta_covid": {
+    "seade_csv_url": "https://repositorio.seade.gov.br/dataset/ba7bdfa7-88b4-49b7-bec2-797b4c5f5576/resource/1814ef9a-d40f-4b00-bd08-7dd79bf1f06f/download/dados_covid_sp.csv",
+    "municipios_alta_paulista": [
+      "Dracena",
+      "Junqueirópolis",
+      "Tupi Paulista",
+      "Adamantina",
+      "Osvaldo Cruz",
+      "Lucélia",
+      "Panorama",
+      "Paulicéia",
+      "Ouro Verde",
+      "Monte Castelo",
+      "Irapuru",
+      "Pacaembu",
+      "Flórida Paulista"
+    ]
+  },
+  "limites": {
+    "max_itens_por_execucao": 8,
+    "max_seen_ids": 1500
+  }
+}
