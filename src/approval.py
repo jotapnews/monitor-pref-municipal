@@ -262,10 +262,11 @@ def process_updates(
     state: Dict[str, Any],
     publish_chat_id: str = "",
     cfg: Optional[Dict[str, Any]] = None,
+    poll_timeout: int = 0,
 ) -> int:
     last_id = int(state.get("last_update_id") or 0)
     offset = last_id + 1 if last_id > 0 else None
-    updates = tg.get_updates(offset=offset)
+    updates = tg.get_updates(offset=offset, timeout=poll_timeout)
     if not updates:
         return 0
 

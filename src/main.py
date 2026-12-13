@@ -1,4 +1,5 @@
 import argparse
+import time
 import os
 import sys
 
@@ -17,6 +18,12 @@ def main() -> int:
     parser.add_argument("--mode", choices=["full", "callbacks", "daily-report", "menu"], default="full")
     parser.add_argument("--config", default="config.json")
     parser.add_argument("--state", default="state/state.json")
+    parser.add_argument(
+        "--listen",
+        type=int,
+        default=0,
+        help="Modo Resposta Rapida: segundos escutando o Telegram ao vivo (long polling) apos o ciclo",
+    )
     args = parser.parse_args()
 
     token = (os.environ.get("TELEGRAM_TOKEN") or "").strip()
@@ -58,6 +65,32 @@ def main() -> int:
 
     trim_seen(state, max_seen=max_seen)
     save_json(args.state, state)
+
+    # 3) Modo Resposta Rapida: fica escutando cliques e comandos ao vivo (resposta em 1-3 s)
+    if args.listen > 0:
+        deadline = time.monotonic() + args.listen
+        total = 0
+        print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
+        while True:
+            remaining = int(deadline - time.monotonic())
+            if remaining < 5:
+                break
+            try:
+                n = process_updates(
+                    tg, chat_id, owner_id, state,
+                    publish_chat_id=publish_chat_id, cfg=cfg,
+                    poll_timeout=min(25, remaining - 2),
+                )
+            except Exception as e:  # nunca derruba o robo por um clique com erro
+                print(f"[listen] Erro ao processar atualizacao: {e}")
+                time.sleep(3)
+                continue
+            if n:
+                total += n
+                save_json(args.state, state)
+                print(f"[listen] {n} acao(oes) respondida(s) na hora")
+        print(f"[listen] Fim da escuta. Total respondido: {total}")
+        save_json(args.state, state)
     return 0
 
 

@@ -1,8 +1,8 @@
 name: Aprovacoes Monitoramento JP
+# Desativado no agendamento: agora o "Monitoramento JP" (5 em 5 min) ja escuta
+# os botoes ao vivo (Modo Resposta Rapida). Continua disponivel para rodar manualmente.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
         run: |
-          python src/main.py --mode callbacks
+          python src/main.py --mode callbacks --listen 240
 
       - name: Salvar estado das aprovacoes
         run: |

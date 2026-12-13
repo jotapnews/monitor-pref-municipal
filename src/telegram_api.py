@@ -10,7 +10,13 @@ class TelegramClient:
         self.token = token.strip()
         self.base_url = f"https://api.telegram.org/bot{self.token}"
 
-    def _call(self, method: str, payload: Optional[Dict[str, Any]] = None, retries: int = 3) -> Dict[str, Any]:
+    def _call(
+        self,
+        method: str,
+        payload: Optional[Dict[str, Any]] = None,
+        retries: int = 3,
+        http_timeout: int = 25,
+    ) -> Dict[str, Any]:
         url = f"{self.base_url}/{method}"
         data = None
         headers = {
@@ -25,7 +31,7 @@ class TelegramClient:
         for attempt in range(1, retries + 1):
             try:
                 req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-                with urllib.request.urlopen(req, timeout=25) as resp:
+                with urllib.request.urlopen(req, timeout=http_timeout) as resp:
                     return json.loads(resp.read().decode("utf-8"))
             except urllib.error.HTTPError as e:
                 err_body = ""
@@ -111,15 +117,18 @@ class TelegramClient:
     def set_my_commands(self, commands: List[Dict[str, str]]) -> Dict[str, Any]:
         return self._call("setMyCommands", {"commands": commands})
 
-    def get_updates(self, offset: Optional[int] = None, limit: int = 100) -> List[Dict[str, Any]]:
+    def get_updates(
+        self, offset: Optional[int] = None, limit: int = 100, timeout: int = 0
+    ) -> List[Dict[str, Any]]:
+        # timeout > 0 = long polling: o Telegram segura a conexao ate chegar um clique/mensagem
         payload: Dict[str, Any] = {
             "limit": limit,
-            "timeout": 0,
+            "timeout": int(timeout),
             "allowed_updates": ["message", "callback_query"],
         }
         if offset is not None:
             payload["offset"] = offset
-        res = self._call("getUpdates", payload)
+        res = self._call("getUpdates", payload, retries=2, http_timeout=int(timeout) + 15)
         if not res.get("ok"):
             return []
         return res.get("result", [])

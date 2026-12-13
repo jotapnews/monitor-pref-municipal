@@ -5,8 +5,10 @@ on:
     # 20:00 no horário de Brasília (UTC-3) = 23:00 UTC
     - cron: '0 23 * * *'
 
+# Fora do grupo monitor-jp: o relatorio so le o estado (nao salva nada),
+# assim ele nunca e cancelado enquanto o monitor esta escutando.
 concurrency:
-  group: monitor-jp
+  group: relatorio-diario-jp
   cancel-in-progress: false
 
 jobs:
