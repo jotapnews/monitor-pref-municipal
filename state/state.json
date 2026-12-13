@@ -22,7 +22,11 @@
     "via_a3f6c1f653",
     "pncp_76084e36dd",
     "pncp_f42d7a930e",
-    "pncp_97e114f824"
+    "pncp_97e114f824",
+    "lei_7ec05c73fb",
+    "lei_2f8adec651",
+    "lei_2b641ad4bb",
+    "lei_bdb1557e62"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -39,7 +43,8 @@
     "a6ebd71db9f5",
     "35b8a00ceb80",
     "6bb87912dd39",
-    "3270e91eeeec"
+    "3270e91eeeec",
+    "3197ce9ff69e"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -396,6 +401,25 @@
       "status": "AGUARDANDO APROVAÇÃO",
       "created_at": "13/12/2026 17:48",
       "message_id": 53
+    },
+    "lei_bdb1557e62": {
+      "id": "lei_bdb1557e62",
+      "priority": 2,
+      "etiqueta": "LEIS / ATOS — JUNQUEIRÓPOLIS | 👤 VEREADOR: Renato Vieira (Renato Vieira de Brito)",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ⚖️ LEI / ATO DA CÂMARA | 👤 VEREADOR: Renato Vieira (Renato Vieira de Brito)",
+      "titulo": "Ato Da Mesa nº 19/2026 (26/11/2026)",
+      "resumo": "📌 O que é (linguagem simples): Autorização oficial de viagem a trabalho representando o município/Câmara.\n📄 Resumo oficial: Fica autorizado o deslocamento institucional do Vereador Renato Vieira de Brito à cidade de Brasília/DF, no período de 30 de novembro a 04 de dezembro de 2026, para participar da 4ª edição do Intercâmbio Legislativo, promovida pela Câmara dos Deputados entre os dias 1º e 3 de dezembro de 2026.\n👤 Sobre quem: Renato Vieira (Renato Vieira de Brito)\n✍️ Também aparecem no PDF (assinam/votam): Edvaldo Carvalho (Edvaldo Aparecido Carvalho), Batata da Auto Elétrica (Reinaldo Codognato), Bruno da Ambulância (Bruno Herreira)\n🗓️ Período: 30/11/2026 → 04/12/2026 = 5 dias\n💰 Valor: o ato não cita valor em R$\n✍️ Autoria: Mesa Diretora (biênio: 2025 - 2026) | Situação: Em vigor",
+      "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/publicos/ato_da_mesa_n19_29090140.pdf",
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/publicos/ato_da_mesa_n19_29090140.pdf",
+      "data_dado": "26/11/2026",
+      "aviso": "Resumo automático em linguagem simples — confira o PDF oficial antes de publicar.",
+      "valor_fmt": "",
+      "valor_para": "",
+      "content_hash": "3197ce9ff69e",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 18:24",
+      "message_id": 55
     }
   },
   "viagens_cache": {
