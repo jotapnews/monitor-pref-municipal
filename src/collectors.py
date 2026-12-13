@@ -490,9 +490,15 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
         valor_num = parse_brl(valor_str or row_txt)
         total_geral += valor_num
 
-        # Identifica vereador(es) pelo slug do link oficial + texto da linha
+        # Identifica vereador(es) pelo slug do link oficial + texto da linha (e página da viagem se faltar)
         slug_text = urllib.parse.unquote(trip_link).replace("-", " ").replace("/", " ")
         _, nomes = detect_destaque_junqueiropolis(cfg, slug_text + " " + row_txt)
+        if not nomes:
+            try:
+                detail_txt = clean_html(fetch_text(trip_link, timeout=12))
+                _, nomes = detect_destaque_junqueiropolis(cfg, detail_txt[:8000])
+            except Exception:
+                pass
         if nomes:
             cota = valor_num / len(nomes)
             for nm in nomes:
