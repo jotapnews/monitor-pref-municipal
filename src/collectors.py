@@ -574,9 +574,19 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
         valor_num = parse_brl(valor_str or row_txt)
         total_geral += valor_num
 
-        # Identifica vereador(es) pelo slug do link oficial + texto da linha (e página da viagem se faltar)
+        # 1o: integrantes OFICIAIS da pagina da viagem (fonte mais confiavel)
+        nomes: List[str] = []
+        try:
+            from dossier import _trip_details  # import tardio (evita import circular)
+            det_row = _trip_details(trip_link, state) or {}
+            if det_row.get("integrantes"):
+                _, nomes = detect_destaque_junqueiropolis(cfg, " ; ".join(det_row["integrantes"]))
+        except Exception as e:
+            print(f"[viagens_junq] integrantes {trip_link}: {e}")
+        # 2o (reserva): slug do link oficial + texto da linha
         slug_text = urllib.parse.unquote(trip_link).replace("-", " ").replace("/", " ")
-        _, nomes = detect_destaque_junqueiropolis(cfg, slug_text + " " + row_txt)
+        if not nomes:
+            _, nomes = detect_destaque_junqueiropolis(cfg, slug_text + " " + row_txt)
         if not nomes:
             try:
                 detail_txt = clean_html(fetch_text(trip_link, timeout=12))
@@ -607,7 +617,7 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
     meses_corridos = max(1.0, dias_corridos / 30.44)
     ranking_lines: List[str] = []
     if gastos_por_vereador:
-        top = sorted(gastos_por_vereador.items(), key=lambda x: x[1], reverse=True)[:5]
+        top = [kv for kv in sorted(gastos_por_vereador.items(), key=lambda x: x[1], reverse=True) if kv[1] > 0][:5]
         ranking_lines.append("📊 Ranking parcial de gastos (viagens listadas no portal):")
         for pos, (nm, v) in enumerate(top, 1):
             ranking_lines.append(
@@ -632,6 +642,38 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
             resumo_parts.append(
                 f"⚠️ FINAL DE SEMANA: {dinfo['art']} {dinfo['weekday']}, dia {dinfo['date_fmt']} ({dinfo['ago']}), foi para {tr['local']}."
             )
+        # Detalhes da pagina oficial da viagem: ida/volta, dias, quem foi, pedido/gasto/devolvido, PDF
+        det: Dict[str, Any] = {}
+        try:
+            from dossier import _trip_details  # import tardio (evita import circular)
+            det = _trip_details(tr["link"], state) or {}
+        except Exception as e:
+            print(f"[viagens_junq] detalhe {tr['link']}: {e}")
+        try:
+            ida = datetime.strptime(det.get("ida", ""), "%d/%m/%Y")
+            volta = datetime.strptime(det.get("volta") or det["ida"], "%d/%m/%Y")
+            dur = (volta.date() - ida.date()).days + 1
+            ha = (now_sp().date() - volta.date()).days
+            ha_txt = "hoje" if ha <= 0 else ("ontem" if ha == 1 else f"há {ha} dias")
+            sem = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+            resumo_parts.append(
+                f"🗓️ Período: {det['ida']} ({sem[ida.weekday()]}) → {det.get('volta') or det['ida']} "
+                f"({sem[volta.weekday()]}) = {dur} dia{'s' if dur != 1 else ''} | voltou {ha_txt}"
+            )
+            fds = [d for d in (ida + timedelta(days=i) for i in range(dur)) if d.weekday() >= 5]
+            if fds and not dinfo.get("is_weekend"):
+                resumo_parts.append(f"⚠️ FINAL DE SEMANA durante a viagem: {', '.join(d.strftime('%d/%m') for d in fds)}")
+            if det.get("integrantes"):
+                resumo_parts.append(f"👤 Quem foi (oficial): {', '.join(det['integrantes'])}")
+            if det.get("utilizado"):
+                v = f"💰 Gastou {fmt_brl(det['utilizado'])}"
+                if det.get("requisitado"):
+                    v += f" (pediu {fmt_brl(det['requisitado'])}"
+                    v += f", devolveu {fmt_brl(det['devolvido'])})" if det.get("devolvido") else ")"
+                v += f" ≈ {fmt_brl(det['utilizado'] / dur)}/dia"
+                resumo_parts.append(v)
+        except Exception:
+            pass  # pagina sem as datas: fica so a data da lista oficial
         if ranking_lines:
             resumo_parts.append("")
             resumo_parts.extend(ranking_lines)
@@ -648,6 +690,9 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
             "link": tr["link"],
             "data_dado": tr["data"],
             "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+            "pdf": det.get("pdf", ""),
+            "valor_fmt": tr["valor_str"],
+            "valor_para": f"viagem de {destaque_v} para {tr['local']}",
         })
         added += 1
         if added >= 2:

@@ -250,7 +250,12 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
                 r_txt = clean_html(row)
                 slug = urllib.parse.unquote(t_link).replace("-", " ").replace("/", " ")
                 haystack = slug + " " + r_txt
-                if target["tipo"] == "todos_vereadores" or _matches_any(haystack, terms):
+                matched = target["tipo"] == "todos_vereadores" or _matches_any(haystack, terms)
+                if not matched and target["tipo"] == "politico":
+                    # o link nem sempre tem o nome: confere os integrantes oficiais da viagem
+                    det_m = _trip_details(t_link, state)
+                    matched = _matches_any(" ".join(det_m.get("integrantes", [])), terms)
+                if matched:
                     val = parse_brl(cells[3] if len(cells) > 3 else r_txt)
                     total_val += val
                     matched_trips.append((
