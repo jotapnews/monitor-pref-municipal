@@ -35,7 +35,7 @@ def _fmt_data_dias(d: datetime) -> str:
     return txt
 
 
-def fetch_latest_tcesp_despesas(municipio_slug: str = "junqueiropolis", max_months_back: int = 4) -> Optional[Dict[str, Any]]:
+def fetch_latest_tcesp_despesas(municipio_slug: str = "junqueiropolis", max_months_back: int = 3) -> Optional[Dict[str, Any]]:
     """
     Consulta a API oficial e gratuita do Tribunal de Contas do Estado de São Paulo (TCE-SP)
     para encontrar o mês mais recente com despesas publicadas da Prefeitura.
@@ -47,7 +47,7 @@ def fetch_latest_tcesp_despesas(municipio_slug: str = "junqueiropolis", max_mont
         url = f"https://transparencia.tce.sp.gov.br/api/json/despesas/{municipio_slug}/{year}/{month}"
         try:
             req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=12) as r:
                 raw = r.read().decode("utf-8", errors="ignore")
             data = json.loads(raw) if raw.strip().startswith("[") else []
             if data:

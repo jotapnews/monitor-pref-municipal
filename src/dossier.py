@@ -18,7 +18,7 @@ from collectors import (
     simplificar_juridiques,
 )
 from tcesp import summarize_prefeitura_gastos
-from tce_historico import categories_section, person_section
+from tce_historico import categories_section, overview_section, person_section
 
 TZ_SP = timezone(timedelta(hours=-3))
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
@@ -129,7 +129,9 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
     is_pref_query = bool(prof and prof.get("cargo") in ("PREFEITO", "VICE-PREFEITO"))
     if is_pref_query or target["tipo"] == "livre" or norm_text(raw_query) in ("gastos", "gastos prefeito", "despesas"):
         forn_filter = "" if (is_pref_query or norm_text(raw_query) in ("gastos", "gastos prefeito", "despesas")) else raw_query.strip()
-        tce = summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA", fornecedor_query=forn_filter)
+        cached = [] if forn_filter else overview_section(state)
+        tce = None if cached else summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA", fornecedor_query=forn_filter)
+        lines.extend(cached)
         if tce and (tce["total_pago"] > 0 or tce["total_empenhado"] > 0):
             lines.append(f"<b>💰 GASTOS OFICIAIS DA PREFEITURA (TCE-SP — {_esc(tce['mes_nome'])}/{tce['ano']})</b>")
             if tce.get("periodo_pagamentos"):

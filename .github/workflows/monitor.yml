@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "Monitoramento JP Bot"
           git config user.email "monitoramento-jp@users.noreply.github.com"
-          git add state/state.json
+          git add state/state.json state/tce_hist.json 2>/dev/null; git add state/state.json
           git diff --cached --quiet || (git commit -m "chore: atualizar estado do monitoramento" && (git push || (git pull --rebase -X theirs && git push)))
 
       # Ciclo continuo: ao terminar, dispara a proxima execucao sozinho

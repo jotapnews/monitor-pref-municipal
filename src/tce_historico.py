@@ -88,7 +88,7 @@ def watched_people(cfg: Dict[str, Any]) -> List[Dict[str, Any]]:
 
 def _fetch_month(slug: str, y: int, m: int) -> List[Dict[str, Any]]:
     req = urllib.request.Request(API.format(slug=slug, y=y, m=m), headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         raw = r.read().decode("utf-8", errors="replace")
     data = json.loads(raw)
     return data if isinstance(data, list) else []
@@ -119,7 +119,38 @@ def _summarize(rows: List[Dict[str, Any]], people: List[Dict[str, Any]], ref: st
             if any(k in nf + " " for k in kws):
                 cats[key].append(reg)
                 break
-    return {"pessoas": pessoas, "cats": cats}
+    # Visao geral do mes (para o dossie responder na hora, sem consultar o TCE ao vivo)
+    total_pago = total_emp = 0.0
+    por_forn: Dict[str, Dict[str, Any]] = {}
+    maiores: List[Dict[str, Any]] = []
+    for r in rows:
+        if "PREFEITURA" not in _norm(r.get("orgao", "")):
+            continue  # visao geral = so Prefeitura (Camara aparece nos pagamentos por pessoa)
+        ev = _norm(r.get("evento", ""))
+        v = _val(r.get("vl_despesa"))
+        if ev == "EMPENHADO":
+            total_emp += v
+        elif ev == "VALOR PAGO":
+            total_pago += v
+            forn = str(r.get("nm_fornecedor", "")).strip()
+            f = por_forn.setdefault(forn, {"nome": forn, "vl": 0.0, "qtd": 0, "ultimo": ""})
+            f["vl"] = round(f["vl"] + v, 2)
+            f["qtd"] += 1
+            dt = str(r.get("dt_emissao_despesa", "")).strip()
+            d_new, d_old = _parse_dt(dt), _parse_dt(f["ultimo"])
+            if d_new and (not d_old or d_new > d_old):
+                f["ultimo"] = dt
+            maiores.append({"vl": round(v, 2), "forn": forn, "dt": dt,
+                            "emp": str(r.get("nr_empenho", "")).strip(),
+                            "org": _orgao_curto(str(r.get("orgao", "")))})
+    maiores.sort(key=lambda x: x["vl"], reverse=True)
+    geral = {
+        "total_pago": round(total_pago, 2),
+        "total_empenhado": round(total_emp, 2),
+        "top": sorted(por_forn.values(), key=lambda x: x["vl"], reverse=True)[:8],
+        "maiores": maiores[:5],
+    }
+    return {"pessoas": pessoas, "cats": cats, "geral": geral}
 
 
 def _months_until_now() -> List[Tuple[int, int]]:
@@ -142,6 +173,12 @@ def refresh_history(cfg: Dict[str, Any], state: Dict[str, Any], slug: str = "jun
     people = watched_people(cfg)
     hist = state.setdefault("tce_hist", {})
     now = datetime.now(TZ_SP)
+    # O TCE-SP as vezes nao responde aos servidores do GitHub (EUA): espera 20 min antes de tentar de novo
+    try:
+        if now < datetime.fromisoformat(state.get("tce_hist_pausa_ate", "")):
+            return []
+    except Exception:
+        pass
     months = _months_until_now()
     recent = set(months[-2:])
     novos: List[Dict[str, Any]] = []
@@ -163,8 +200,9 @@ def refresh_history(cfg: Dict[str, Any], state: Dict[str, Any], slug: str = "jun
         try:
             rows = _fetch_month(slug, y, m)
         except Exception as e:
-            print(f"[tce_hist] {key}: erro {e}")
-            continue
+            print(f"[tce_hist] {key}: TCE-SP nao respondeu ({e}); nova tentativa em 20 min")
+            state["tce_hist_pausa_ate"] = (now + timedelta(minutes=20)).isoformat(timespec="seconds")
+            break
         fetched += 1
         summ = _summarize(rows, people, ref=key)
         if entry:  # mes ja conhecido: o que nao existia antes e NOVO
@@ -314,6 +352,43 @@ def categories_section(state: Dict[str, Any], slug: str = "junqueiropolis") -> L
                    f"{_ref_fmt(ult)}, data registrada {_quando(ult['dt'])}")
     out.append("<i>Gastos da Prefeitura/Câmara inteira com essas empresas, pelo nome do fornecedor. "
                "O dado oficial NÃO diz quem consumiu.</i>")
+    out.append(f"Conferir no TCE-SP: {PORTAL.format(slug=slug)}")
+    out.append("")
+    return out
+
+
+def latest_overview(state: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    """Visao geral do mes mais recente ja publicado pelo TCE-SP (do cache)."""
+    hist = state.get("tce_hist", {})
+    for key in sorted(hist.keys(), reverse=True):
+        g = hist[key].get("geral")
+        if hist[key].get("linhas") and g:
+            return {"ref": key, "fetched_at": hist[key].get("fetched_at", ""), **g}
+    return None
+
+
+def overview_section(state: Dict[str, Any], slug: str = "junqueiropolis") -> List[str]:
+    from html import escape
+    ov = latest_overview(state)
+    if not ov:
+        return []
+    mes = f"{ov['ref'][5:]}/{ov['ref'][:4]}"
+    try:
+        atual = datetime.fromisoformat(ov["fetched_at"]).strftime("%d/%m/%Y %H:%M")
+    except Exception:
+        atual = ""
+    out = [f"<b>💰 GASTOS OFICIAIS DA PREFEITURA (TCE-SP — pagos em {mes}, mês mais recente publicado)</b>"]
+    if atual:
+        out.append(f"<i>Dados consultados no TCE-SP em {atual}.</i>")
+    out.append(f"Total PAGO: <b>{fmt_brl(ov['total_pago'])}</b> | Total EMPENHADO: <b>{fmt_brl(ov['total_empenhado'])}</b>")
+    for i, f in enumerate(ov["top"][:5], 1):
+        quando = f"último registro em {_quando(f['ultimo'])}" if f.get("ultimo") else ""
+        out.append(f"{i}. <b>{escape(f['nome'])}</b>: <b>{fmt_brl(f['vl'])}</b>\n   📅 {f['qtd']} pagamento(s) — {quando}")
+    if ov.get("maiores"):
+        out.append("<b>Maiores pagamentos individuais:</b>")
+        for m in ov["maiores"][:3]:
+            out.append(f"• {_quando(m['dt'])} — <b>{fmt_brl(m['vl'])}</b> para {escape(m['forn'])} "
+                       f"({escape(m['org'])}, empenho {escape(m['emp'])})")
     out.append(f"Conferir no TCE-SP: {PORTAL.format(slug=slug)}")
     out.append("")
     return out

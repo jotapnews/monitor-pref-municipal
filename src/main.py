@@ -15,6 +15,9 @@ from storage import load_json, load_state, save_json, trim_seen
 from telegram_api import TelegramClient
 
 
+TCE_KEYS = ("tce_hist", "tce_hist_pausa_ate")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Monitoramento JP — 24h na nuvem, 100% gratuito")
     parser.add_argument("--mode", choices=["full", "callbacks", "daily-report", "menu"], default="full")
@@ -36,6 +39,13 @@ def main() -> int:
 
     cfg = load_json(args.config)
     state = load_state(args.state)
+    # Historico TCE-SP fica num arquivo separado (state/tce_hist.json)
+    tce_path = os.path.join(os.path.dirname(args.state) or ".", "tce_hist.json")
+    if os.path.exists(tce_path):
+        try:
+            state.update(load_json(tce_path))
+        except Exception as e:
+            print(f"[tce_hist] Nao li {tce_path}: {e}")
     owner_id = int(cfg.get("owner_id", 551453458))
     publish_chat_id = str(cfg.get("publish_chat_id") or "").strip()
     max_per_run = int(cfg.get("limites", {}).get("max_itens_por_execucao", 8))
@@ -64,28 +74,53 @@ def main() -> int:
     if args.mode == "full":
         def _run_collectors() -> None:
             try:
-                items = collect_all(cfg, state)
-                try:  # historico oficial TCE-SP + alerta de pagamento novo no nome de politico
-                    items += payments_to_items(refresh_history(cfg, state))
-                except Exception as e:
-                    print(f"[tce_hist] Erro: {e}")
-                collected["items"] = items
+                collected["items"] = collect_all(cfg, state)
             except Exception as e:  # um coletor com erro nunca derruba o robo
                 print(f"[collectors] Erro geral: {e}")
                 collected["items"] = []
+            try:  # historico oficial TCE-SP (separado: se o TCE travar, os itens acima ja foram entregues)
+                # trabalha numa copia: o estado principal so e alterado pela linha principal
+                work = {k: state.get(k) for k in ("tce_hist", "tce_hist_pausa_ate") if k in state}
+                work["tce_hist"] = dict(work.get("tce_hist") or {})
+                tce_items = payments_to_items(refresh_history(cfg, work, max_fetch=8))
+                collected["tce_state"] = work
+                if tce_items:
+                    collected["tce_items"] = tce_items
+            except Exception as e:
+                print(f"[tce_hist] Erro: {e}")
 
         collector = threading.Thread(target=_run_collectors, daemon=True)
         collector.start()
 
+    def _save() -> None:
+        for _ in range(5):  # a coleta em segundo plano pode estar mexendo no estado
+            try:
+                save_json(args.state, {k: v for k, v in state.items() if k not in TCE_KEYS})
+                tce_part = {k: state[k] for k in TCE_KEYS if k in state}
+                if tce_part:
+                    save_json(tce_path, tce_part)
+                return
+            except RuntimeError:
+                time.sleep(0.5)
+        print("[state] Nao consegui salvar agora; salvo no fim do ciclo")
+
     def _deliver_collected() -> None:
-        new_items = collected.pop("items", None)
+        tce_state = collected.pop("tce_state", None)
+        if tce_state is not None:
+            state.update(tce_state)
+            _save()
+        for extra_key in ("items", "tce_items"):
+            _deliver_key(extra_key)
+
+    def _deliver_key(key: str) -> None:
+        new_items = collected.pop(key, None)
         if new_items is None:
             return
         print(f"[collectors] Novos itens encontrados: {len(new_items)}")
         sent_count = enqueue_and_notify(tg, chat_id, state, new_items, max_per_run=max_per_run)
         print(f"[telegram] Itens enviados para fila de aprovacao: {sent_count}")
         trim_seen(state, max_seen=max_seen)
-        save_json(args.state, state)
+        _save()
 
     # 3) Modo Resposta Rapida: escuta cliques e comandos ao vivo (resposta em 1-3 s)
     deadline = time.monotonic() + max(args.listen, 0)
@@ -93,8 +128,8 @@ def main() -> int:
     if args.listen > 0:
         print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
     while args.listen > 0:
-        if collector is not None and not collector.is_alive():
-            _deliver_collected()
+        if collector is not None:
+            _deliver_collected()  # entrega o que ja ficou pronto, sem esperar o resto
         remaining = int(deadline - time.monotonic())
         if remaining < 5:
             break
@@ -111,7 +146,7 @@ def main() -> int:
             continue
         if n:
             total += n
-            save_json(args.state, state)
+            _save()
             print(f"[listen] {n} acao(oes) respondida(s) na hora")
 
     # Garante que a coleta termina e e entregue mesmo sem escuta (ou se demorou muito)
@@ -121,7 +156,7 @@ def main() -> int:
     if args.listen > 0:
         print(f"[listen] Fim da escuta. Total respondido: {total}")
     trim_seen(state, max_seen=max_seen)
-    save_json(args.state, state)
+    _save()
     return 0
 
 
