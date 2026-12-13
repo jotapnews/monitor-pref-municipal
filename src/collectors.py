@@ -458,6 +458,7 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
                 "resumo": resumo,
                 "fonte": f"Diário Oficial de {cidade['nome']} (Site Oficial)",
                 "link": full_link,
+                "pdf": dl_url,  # download oficial do PDF da edicao
                 "data_dado": data_dado,
                 "aviso": "",
             })
@@ -1170,12 +1171,22 @@ def collect_pncp_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
             continue
         desc_short = row["descricao"][:300]
         simples = simplificar_juridiques(f"{row['titulo']} {desc_short}")
+        # "Para que" em poucas palavras: o objeto oficial ate a primeira virgula/ponto
+        para_que = re.split(r"[,;.]\s", row["descricao"].strip(), maxsplit=1)[0][:160].strip()
+        para_que = para_que[:1].upper() + para_que[1:].lower() if para_que else ""
+        if para_que and (not simples or simples.lower().startswith("ato oficial publicado")):
+            verbo = {"EDITAL / LICITAÇÃO": "A Prefeitura abriu licitação para",
+                     "ATA DE REGISTRO DE PREÇOS": "Lista de preços combinada (compra quando precisar) para",
+                     "CONTRATO": "Contrato assinado para"}.get(row["tipo"], "Contratação para")
+            simples = f"{verbo}: {para_que[:1].lower() + para_que[1:]}."
         resumo_lines = [
             f"🏛️ Órgão: {row['orgao']}",
             f"📌 Em linguagem simples: {simples}",
         ]
         if row["valor_fmt"]:
-            resumo_lines.append(f"💰 Valor estimado/global: {row['valor_fmt']}")
+            resumo_lines.append(f"💰 Valor: {row['valor_fmt']}" + (f" — para: {para_que}" if para_que else ""))
+        else:
+            resumo_lines.append("💰 Valor: não informado no PNCP para este item (confira no link oficial)")
         if desc_short:
             resumo_lines.append(f"📄 Objeto: {desc_short}")
 
@@ -1191,6 +1202,8 @@ def collect_pncp_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
             "link": row["link"],
             "data_dado": row["data"],
             "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+            "valor_fmt": row["valor_fmt"],
+            "valor_para": para_que,
         })
         added += 1
         if added >= 3:

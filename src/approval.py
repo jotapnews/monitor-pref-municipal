@@ -1,6 +1,6 @@
 import html
 import re
-from typing import Any, Dict, List, Optional
+from typing import Tuple, Any, Dict, List, Optional
 
 from collectors import describe_event_date, fmt_dt
 from dossier import build_dossier, extract_natural_query
@@ -39,16 +39,46 @@ def _bold_names_and_values(raw_text: str) -> str:
     return "\n".join(out_lines)
 
 
-def build_buttons(item_id: str) -> Dict[str, Any]:
-    return {
-        "inline_keyboard": [
-            [
-                {"text": "✅ Aprovar", "callback_data": f"approve:{item_id}"},
-                {"text": "❌ Ignorar", "callback_data": f"ignore:{item_id}"},
-                {"text": "✏️ Editar", "callback_data": f"edit:{item_id}"},
-            ]
+def item_links(item: Optional[Dict[str, Any]]) -> Tuple[str, str]:
+    """(link para abrir, link para baixar o PDF) — so URLs oficiais ja presentes no item."""
+    if not item:
+        return "", ""
+    link = str(item.get("link") or "").strip()
+    pdf = str(item.get("pdf") or "").strip()
+    if not pdf and ("/download/" in link or link.lower().endswith(".pdf")):
+        pdf = link
+    from urllib.parse import quote
+
+    def _clean(u: str) -> str:
+        if not u.startswith(("http://", "https://")):
+            return ""
+        return quote(u, safe=":/?&=#%+,;@!~*'()$-._")
+
+    return _clean(link), _clean(pdf)
+
+
+def link_buttons_row(item: Optional[Dict[str, Any]]) -> List[Dict[str, str]]:
+    link, pdf = item_links(item)
+    row: List[Dict[str, str]] = []
+    if link and link != pdf:
+        row.append({"text": "🔗 Abrir no site oficial", "url": link})
+    if pdf:
+        row.append({"text": "📥 Baixar PDF", "url": pdf})
+    return row
+
+
+def build_buttons(item_id: str, item: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    rows: List[List[Dict[str, str]]] = [
+        [
+            {"text": "✅ Aprovar", "callback_data": f"approve:{item_id}"},
+            {"text": "❌ Ignorar", "callback_data": f"ignore:{item_id}"},
+            {"text": "✏️ Editar", "callback_data": f"edit:{item_id}"},
         ]
-    }
+    ]
+    links = link_buttons_row(item)
+    if links:
+        rows.append(links)
+    return {"inline_keyboard": rows}
 
 
 def build_shortcut_menu_markup() -> Dict[str, Any]:
@@ -141,6 +171,9 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
     ]
     if item.get("link"):
         lines.append(f"<b>Link oficial:</b> {_esc(item['link'])}")
+    _lk, _pdf = item_links(item)
+    if _pdf and _pdf != item.get("link"):
+        lines.append(f"<b>📥 Baixar PDF oficial:</b> {_esc(_pdf)}")
     if item.get("aviso"):
         lines.append(f"<i>Observação: {_esc(item['aviso'])}</i>")
     return "\n".join(lines).strip()
@@ -186,6 +219,9 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
         # Extrai valores R$ encontrados no item
         vals = list(dict.fromkeys(re.findall(r"R\$\s*[\d\.]+,\d{2}", f"{it.get('titulo', '')} {resumo_raw}")))
         vals_str = " | Valores: " + ", ".join(f"<b>{_esc(v)}</b>" for v in vals[:3]) if vals else ""
+        if it.get("valor_fmt"):  # valor sempre com "para que"
+            vals_str = f"\n   💰 <b>{_esc(it['valor_fmt'])}</b>" + (
+                f" — para: {_esc(it.get('valor_para', ''))}" if it.get("valor_para") else "")
 
         # Extrai linha explicativa ("Em linguagem simples" ou primeira linha útil)
         explicacao = ""
@@ -198,10 +234,16 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
             explicacao = resumo_raw.splitlines()[0][:140] if resumo_raw.splitlines() else ""
 
         quando = _format_date_line(it.get("data_dado", ""))
+        link, pdf = item_links(it)
+        link_txt = ""
+        if link and link != pdf:
+            link_txt += f'\n   🔗 <a href="{_esc(link)}">Abrir no site oficial</a>'
+        if pdf:
+            link_txt += f'\n   📥 <a href="{_esc(pdf)}">Baixar PDF</a>'
         lines.append(
             f"{idx}. <b>[{etq}]</b> {titulo}{vals_str}\n"
             f"   📅 {quando}\n"
-            f"   📝 {_bold_names_and_values(explicacao)}"
+            f"   📝 {_bold_names_and_values(explicacao)}{link_txt}"
         )
 
     lines.append("")
@@ -235,7 +277,7 @@ def enqueue_and_notify(
         item["created_at"] = fmt_dt()
 
         text = format_queue_message(item)
-        res = tg.send_message(chat_id, text, reply_markup=build_buttons(item_id))
+        res = tg.send_message(chat_id, text, reply_markup=build_buttons(item_id, item))
         if res.get("ok"):
             msg_id = res["result"]["message_id"]
             item["message_id"] = msg_id
@@ -250,7 +292,20 @@ def enqueue_and_notify(
 
     # Sempre envia um resumo explicativo consolidado do lote encontrado nesta atualização
     if sent_items:
-        tg.send_message(chat_id, format_batch_summary(sent_items), reply_markup=build_shortcut_menu_markup())
+        menu = build_shortcut_menu_markup()
+        url_btns: List[Dict[str, str]] = []
+        for idx, it in enumerate(sent_items, 1):
+            link, pdf = item_links(it)
+            if link and link != pdf:
+                url_btns.append({"text": f"🔗 Abrir {idx}", "url": link})
+            if pdf:
+                url_btns.append({"text": f"📥 PDF {idx}", "url": pdf})
+        url_rows = [url_btns[i:i + 3] for i in range(0, min(len(url_btns), 12), 3)]
+        tg.send_message(
+            chat_id,
+            format_batch_summary(sent_items),
+            reply_markup={"inline_keyboard": url_rows + menu["inline_keyboard"]},
+        )
 
     return sent
 
@@ -421,10 +476,10 @@ def process_updates(
                         msg_chat_id,
                         int(item["message_id"]),
                         updated_text,
-                        reply_markup=build_buttons(item_id),
+                        reply_markup=build_buttons(item_id, item),
                     )
                 else:
-                    tg.send_message(msg_chat_id, updated_text, reply_markup=build_buttons(item_id))
+                    tg.send_message(msg_chat_id, updated_text, reply_markup=build_buttons(item_id, item))
                 tg.send_message(msg_chat_id, f"✏️ Item <code>{_esc(item_id)}</code> atualizado e pronto para Aprovar/Ignorar.")
                 processed += 1
 
