@@ -6,6 +6,7 @@ from typing import Any, Dict
 DEFAULT_STATE: Dict[str, Any] = {
     "last_update_id": 0,
     "seen_ids": [],
+    "content_hashes": [],
     "cooldowns": {},
     "covid_cache": {
         "last_modified": "",
@@ -38,6 +39,8 @@ def load_state(path: str) -> Dict[str, Any]:
         state.update(raw)
         if not isinstance(state.get("seen_ids"), list):
             state["seen_ids"] = []
+        if not isinstance(state.get("content_hashes"), list):
+            state["content_hashes"] = []
         if not isinstance(state.get("cooldowns"), dict):
             state["cooldowns"] = {}
         if not isinstance(state.get("covid_cache"), dict):
@@ -47,7 +50,10 @@ def load_state(path: str) -> Dict[str, Any]:
     return state
 
 
-def trim_seen(state: Dict[str, Any], max_seen: int = 1500) -> None:
+def trim_seen(state: Dict[str, Any], max_seen: int = 2000) -> None:
     seen = state.get("seen_ids", [])
     if len(seen) > max_seen:
         state["seen_ids"] = seen[-max_seen:]
+    hashes = state.get("content_hashes", [])
+    if len(hashes) > max_seen:
+        state["content_hashes"] = hashes[-max_seen:]
