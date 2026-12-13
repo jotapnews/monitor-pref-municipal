@@ -1,0 +1,38 @@
+name: Aprovacoes Monitoramento JP
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor-jp
+  cancel-in-progress: false
+
+jobs:
+  aprovacoes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Processar botoes Aprovar / Ignorar / Editar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: |
+          python src/main.py --mode callbacks
+
+      - name: Salvar estado das aprovacoes
+        run: |
+          git config user.name "Monitoramento JP Bot"
+          git config user.email "monitoramento-jp@users.noreply.github.com"
+          git add state/state.json
+          git diff --cached --quiet || (git commit -m "chore: atualizar fila de aprovacoes" && git push)
