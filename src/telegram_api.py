@@ -1,0 +1,79 @@
+import json
+import urllib.parse
+import urllib.request
+from typing import Any, Dict, List, Optional
+
+
+class TelegramClient:
+    def __init__(self, token: str):
+        self.token = token.strip()
+        self.base_url = f"https://api.telegram.org/bot{self.token}"
+
+    def _call(self, method: str, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        url = f"{self.base_url}/{method}"
+        data = None
+        headers = {"User-Agent": "MonitoramentoJP/1.0"}
+        if payload is not None:
+            data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+            headers["Content-Type"] = "application/json; charset=utf-8"
+        req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    def send_message(
+        self,
+        chat_id: str,
+        text: str,
+        reply_markup: Optional[Dict[str, Any]] = None,
+        disable_web_page_preview: bool = True,
+        reply_to_message_id: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        payload: Dict[str, Any] = {
+            "chat_id": str(chat_id).strip(),
+            "text": text,
+            "disable_web_page_preview": disable_web_page_preview,
+        }
+        if reply_markup is not None:
+            payload["reply_markup"] = reply_markup
+        if reply_to_message_id is not None:
+            payload["reply_to_message_id"] = reply_to_message_id
+        return self._call("sendMessage", payload)
+
+    def edit_message_text(
+        self,
+        chat_id: str,
+        message_id: int,
+        text: str,
+        reply_markup: Optional[Dict[str, Any]] = None,
+        disable_web_page_preview: bool = True,
+    ) -> Dict[str, Any]:
+        payload: Dict[str, Any] = {
+            "chat_id": str(chat_id).strip(),
+            "message_id": message_id,
+            "text": text,
+            "disable_web_page_preview": disable_web_page_preview,
+        }
+        if reply_markup is not None:
+            payload["reply_markup"] = reply_markup
+        return self._call("editMessageText", payload)
+
+    def answer_callback_query(self, callback_query_id: str, text: str = "", show_alert: bool = False) -> Dict[str, Any]:
+        payload = {
+            "callback_query_id": callback_query_id,
+            "text": text[:190],
+            "show_alert": show_alert,
+        }
+        return self._call("answerCallbackQuery", payload)
+
+    def get_updates(self, offset: Optional[int] = None, limit: int = 100) -> List[Dict[str, Any]]:
+        payload: Dict[str, Any] = {
+            "limit": limit,
+            "timeout": 0,
+            "allowed_updates": ["message", "callback_query"],
+        }
+        if offset is not None:
+            payload["offset"] = offset
+        res = self._call("getUpdates", payload)
+        if not res.get("ok"):
+            return []
+        return res.get("result", [])
