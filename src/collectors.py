@@ -1652,6 +1652,129 @@ def collect_imprensa_regional(cfg: Dict[str, Any], state: Dict[str, Any]) -> Lis
         print(f"[imprensa] {novos} noticia(s) nova(s) da imprensa regional (nao oficial)")
     return []
 
+
+# ---------------------------------------------------------------------------
+# PROPOSICOES DA CAMARA (dados abertos oficiais + autor da pagina)
+# Card: projeto novo e decisao (aprovado/rejeitado/vetado/retirado). Indicacoes/requerimentos/mocoes: so resumos.
+# O voto de cada vereador NAO e publicado pela Camara (so "Votado").
+# ---------------------------------------------------------------------------
+_PROP_PROJETOS = ("PL", "PLC", "PRE", "E-LOM", "EMEN", "VTO", "PDL")
+_PROP_PEDIDOS = ("IND", "REQ", "MOC")
+_PROP_URL = "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes"
+
+
+def _prop_autores() -> Dict[str, Dict[str, str]]:
+    """Autor e data das ultimas 50 proposicoes (pagina oficial)."""
+    out: Dict[str, Dict[str, str]] = {}
+    try:
+        pg = fetch_text(_PROP_URL, timeout=25)
+    except Exception as e:
+        print(f"[proposicoes] pagina: {e}")
+        return out
+    for bloco in re.split(r'<div class="prop_proposicao" data-id="', pg)[1:]:
+        txt = clean_html(bloco)
+        tipo = re.search(r"^\S*?\s*([A-Z][A-Z\-]{1,5})\s+-\s", txt)
+        num = re.search(r"Número:\s*([\d/]+)", txt)
+        aut = re.search(r"Autor:\s*(.+?)\s*\((?:Autor|Coautor)", txt)
+        dat = re.search(r"Data:\s*(\d{2}/\d{2}/\d{4})", txt)
+        if tipo and num:
+            out[f"{tipo.group(1)}:{num.group(1)}"] = {"autor": aut.group(1).strip() if aut else "",
+                                                      "data": dat.group(1) if dat else ""}
+    return out
+
+
+def _prop_simples(assunto: str) -> str:
+    a = re.sub(r"\s+", " ", assunto or "").strip()
+    a = re.sub(r"\s*e dá outras providências\.?", "", a, flags=re.I)
+    a = re.sub(r"^(Indico|Indicamos) ao Excelentíssimo Senhor Prefeito Municipal,? que estude junto ao setor competente "
+               r"da administração,? as possibilidades de ", "pede à Prefeitura: ", a, flags=re.I)
+    a = re.sub(r"^(Requeiro|Requeremos)[^,]*,\s*", "pede: ", a, flags=re.I)
+    a = re.sub(r"(?i)\s*após ouvido o (douto )?plenário e obedecidas as formalidades regimentais,?\s*", " ", a)
+    a = re.sub(r"(?i)^pede:\s*o envio de ofício (à|ao)\s*", r"pede ofício \1 ", a.strip())
+    return a[:260] + ("…" if len(a) > 260 else "")
+
+
+def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    items: List[Dict[str, Any]] = []
+    agora = now_sp()
+    anos = [agora.year] + ([agora.year - 1] if agora.month == 1 else [])
+    dados: List[Dict[str, Any]] = []
+    for ano in anos:
+        try:
+            raw = fetch_text(f"https://www.cmjunqueiropolis.sp.gov.br/portal/dados-abertos/proposicoes/{ano}", timeout=30)
+            dados += (json.loads(raw) or {}).get("dados", []) or []
+        except Exception as e:
+            print(f"[proposicoes] dados abertos {ano}: {e}")
+    if not dados:
+        return items
+    banco = state.setdefault("proposicoes", {})
+    primeira_vez = not banco
+    autores = _prop_autores()
+    pedidos = state.setdefault("proposicoes_pedidos", [])
+    junq = cfg.get("cidades", {}).get("junqueiropolis", {})
+    badge = junq.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+    for d in dados:
+        sigla = str(d.get("tipo", "")).split(" - ")[0].strip()
+        numero = str(d.get("numero", "")).strip()
+        chave = f"{sigla}:{numero}"
+        sit = str(d.get("situacao") or "").strip() or "Sem situação"
+        antes = banco.get(chave)
+        info_aut = autores.get(chave, {})
+        banco[chave] = {"situacao": sit, "atualizado": d.get("dataAtualizacao", ""),
+                        "autor": info_aut.get("autor") or (antes or {}).get("autor", "")}
+        if primeira_vez:
+            continue  # 1a vez: so guarda a foto atual (nao manda 900 cards antigos)
+        autor = banco[chave]["autor"]
+        assunto = _prop_simples(d.get("assunto", ""))
+        data_txt = info_aut.get("data") or str(d.get("dataAtualizacao", ""))[:10]
+        if re.match(r"\d{4}-\d{2}-\d{2}", data_txt):
+            y, m, dd = data_txt.split("-")
+            data_txt = f"{dd}/{m}/{y}"
+        if sigla in _PROP_PEDIDOS:
+            if antes is None:
+                pedidos.append({"tipo": sigla, "numero": numero, "autor": autor, "assunto": assunto, "data": data_txt})
+            continue
+        if sigla not in _PROP_PROJETOS:
+            continue
+        decisao = re.search(r"aprovad|rejeitad|reprovad|vetad|retirad|arquivad", sit, re.I)
+        if antes is None:
+            evento = "NOVO PROJETO NA CÂMARA"
+        elif antes.get("situacao") != sit and decisao:
+            evento = f"DECISÃO: {sit.upper()}"
+        else:
+            continue
+        cat, nomes = detect_destaque_junqueiropolis(cfg, f"{autor} {d.get('assunto', '')}")
+        quem = autor or "não informado na página"
+        item_id = make_id("prop", f"{chave}:{sit}")
+        if item_id in state["seen_ids"]:
+            continue
+        linhas = [
+            f"📌 O que propõe (linguagem simples): {assunto}",
+            f"🗂️ Tipo: {d.get('tipo', '')} | Número: {numero}",
+            f"👤 Autor: {quem}",
+            f"⚖️ Situação oficial: {sit}" + (f" (antes: {antes.get('situacao')})" if antes and antes.get("situacao") != sit else ""),
+            "ℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+        ]
+        items.append({
+            "id": item_id,
+            "priority": 2,
+            "etiqueta": f"CÂMARA — {evento}" + (f" | 👤 {', '.join(nomes)}" if nomes else ""),
+            "tag_header": f"{badge} 🗳️ {evento}" + (f" — 👤 {quem}" if autor else ""),
+            "titulo": f"{d.get('nome', '').strip()} — {sit}",
+            "resumo": "\n".join(linhas),
+            "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+            "link": _PROP_URL,
+            "data_dado": data_txt,
+            "aviso": "Confira a proposição na página oficial (busque pelo número).",
+            "prop_autor": autor,
+            "prop_situacao": sit,
+            "prop_assunto": assunto,
+        })
+    del pedidos[:-400]
+    if primeira_vez:
+        print(f"[proposicoes] foto inicial: {len(banco)} proposicoes guardadas (sem cards)")
+    return items[:6]
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -1664,6 +1787,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
     collected.extend(collect_chuva_e_vento(cfg, state))
     collected.extend(collect_covid_alta_paulista(cfg, state))
+    try:
+        collected.extend(collect_proposicoes(cfg, state))
+    except Exception as e:
+        print(f"[proposicoes] Erro geral: {e}")
     try:
         collect_regiao(cfg, state)  # noticias oficiais da regiao (alimenta os resumos)
         collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)

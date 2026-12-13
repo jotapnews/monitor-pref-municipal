@@ -295,6 +295,19 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
         acao = _verbo_ato(_primeira_frase(oficial, 260))
         out["frases"].append(_sem_numeros(f"A Câmara {acao[:1].lower() + acao[1:]}."))
 
+    elif tipo == "prop":
+        out["grupo"] = "Câmara de Junqueirópolis — Projetos"
+        sit = str(it.get("prop_situacao", ""))
+        autor = str(it.get("prop_autor", "")) or "autor não informado"
+        autor = {"Executivo": "do Executivo, a Prefeitura"}.get(autor, f"de {autor}")
+        tipo_nome = re.sub(r"\s*n[º°].*$", "", tit.split(" — ")[0]).strip().lower()
+        assunto = str(it.get("prop_assunto", "")).rstrip(".…")
+        if "NOVO PROJETO" in str(it.get("etiqueta", "")):
+            f = f"Chegou à Câmara {tipo_nome} {autor}: {assunto[:1].lower() + assunto[1:]}."
+        else:
+            f = f"{sit}: {tipo_nome} {autor}, que {assunto[:1].lower() + assunto[1:]}."
+        out["frases"].append(_sem_numeros(f))
+
     elif tipo in ("tce", "tcep"):
         out["grupo"] = f"Prefeitura de {cid} — Gastos (Tribunal de Contas)"
         mes = re.search(r"—\s*([A-Za-zçÇ]+)/(\d{4})", tit)
@@ -513,6 +526,33 @@ def _imprensa(state: Dict[str, Any], agora: datetime, horas: int, cidade: str = 
     return frases
 
 
+def _pedidos_vereadores(state: Dict[str, Any], agora: datetime, horas: int, termos: Optional[List[str]] = None,
+                        maximo_por_autor: int = 2) -> List[str]:
+    """Indicacoes/requerimentos/mocoes (dados abertos da Camara): quem pediu o que."""
+    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    por: Dict[str, List[Dict[str, Any]]] = {}
+    for p in state.get("proposicoes_pedidos", []):
+        try:
+            if datetime.strptime(p.get("data", ""), "%d/%m/%Y").date() < limite:
+                continue
+        except Exception:
+            continue
+        autor = p.get("autor") or "Autor não informado"
+        if termos and not any(_n_ascii(t) in _n_ascii(autor) for t in termos):
+            continue
+        por.setdefault(autor, []).append(p)
+    nomes_tipo = {"IND": "indicação", "REQ": "requerimento", "MOC": "moção"}
+    linhas = []
+    for autor, lst in sorted(por.items(), key=lambda kv: -len(kv[1])):
+        qtd = len(lst)
+        tipos = sorted({nomes_tipo.get(p["tipo"], p["tipo"]) for p in lst})
+        f = f"{autor} fez {qtd} {'pedido' if qtd == 1 else 'pedidos'} ({', '.join(tipos)}): "
+        f += "; ".join(_resumo_curto(p["assunto"], 150).rstrip(".…") for p in lst[:maximo_por_autor])
+        f += "." if qtd <= maximo_por_autor else f"; e mais {qtd - maximo_por_autor}."
+        linhas.append(f)
+    return linhas
+
+
 def _coletar_itens(state: Dict[str, Any], limite: datetime) -> List[Dict[str, Any]]:
     out = []
     for it in state.get("queue", {}).values():
@@ -591,15 +631,21 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
     partes = [cab]
     ordem = ["Alertas", "Prefeitura de Junqueirópolis — Diário", "Prefeitura de Junqueirópolis — Licitações",
              "Prefeitura de Junqueirópolis — Gastos", "Outros órgãos", "Câmara de Junqueirópolis — Atos",
-             "Câmara de Junqueirópolis — Viagens", "Câmara de Junqueirópolis — Notícias", "Prefeitura de Dracena"]
+             "Câmara de Junqueirópolis — Projetos", "Câmara de Junqueirópolis — Viagens",
+             "Câmara de Junqueirópolis — Notícias", "Prefeitura de Dracena"]
 
     if alvo:
         resumo_sem_ranking = lambda it: re.split(r"Ranking parcial|Também aparecem no PDF", str(it.get("resumo", "")))[0]
         termos = [t for t in alvo["search_terms"] if len(t) >= 4]
         meus = [it for it in itens if any(_n_ascii(t) in _n_ascii(f"{it.get('tag_header', '')} {it.get('titulo', '')} "
                                                                       f"{resumo_sem_ranking(it)}") for t in termos)]
+        meus += [it for it in itens if str(it.get("id", "")).startswith("prop") and it not in meus and
+                 any(_n_ascii(t) in _n_ascii(str(it.get("prop_autor", ""))) for t in termos)]
         g = _frases_por_grupo(meus)
         partes.extend(_secao("", g["grupos"], ordem)[1:] or ["Nada novo nas fontes oficiais sobre essa pessoa no período."])
+        ped = _pedidos_vereadores(state, agora, horas, termos=[t for t in alvo["search_terms"] if len(t.split()) >= 2])
+        if ped:
+            partes += ["Pedidos na Câmara:"] + ped
         try:
             from tce_historico import _all_regs, _cache_range, fmt_brl
             regs = [r for r in _all_regs(state, "pessoas", alvo["profile"].get("nome_destaque", "")) if r["vl"] > 0]
@@ -622,6 +668,9 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
         mostrar_reg = filtro in ("geral", "regiao", "imprensa")
         if mostrar_junq:
             sec = _secao("JUNQUEIRÓPOLIS", g_junq, ordem)
+            ped = _pedidos_vereadores(state, agora, horas)
+            if ped:
+                sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ["Câmara, pedidos dos vereadores:"] + ped[:6 if filtro == "vereadores" else 3]
             if filtro != "vereadores":
                 ofi = _noticias_oficiais(state, agora, horas, incluir=["Junqueirópolis"])
                 imp = _imprensa(state, agora, horas, cidade="Junqueirópolis")
