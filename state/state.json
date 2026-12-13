@@ -397,5 +397,69 @@
       "created_at": "13/12/2026 17:48",
       "message_id": 53
     }
+  },
+  "viagens_cache": {
+    "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/35/viajei-a-brasiliadf-de-30-de-novembro-a-4-de-dezembro-de-2026-em-representacao-da-camara/": {
+      "ida": "30/11/2026",
+      "volta": "04/12/2026",
+      "requisitado": 5500.0,
+      "utilizado": 4765.34,
+      "devolvido": 734.66,
+      "situacao": "Concluído",
+      "integrantes": [
+        "Renato Vieira de Brito"
+      ],
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/GqoP/"
+    },
+    "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/36/eu-reinaldo-codognato-vereador-realizei-uma-viagem-de-um-dia-a-trabalho-em-sao-paulo-capital/": {
+      "ida": "29/11/2026",
+      "volta": "02/12/2026",
+      "requisitado": 3500.0,
+      "utilizado": 2457.72,
+      "devolvido": 1042.28,
+      "situacao": "Concluído",
+      "integrantes": [
+        "Reinaldo Codognato"
+      ],
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/CRoL/"
+    },
+    "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/34/eu-renato-vieira-de-brito-vereador-realizei-uma-viagem-de-dois-dias-a-trabalho-em-sao-paulo/": {
+      "ida": "09/11/2026",
+      "volta": "12/11/2026",
+      "requisitado": 3500.0,
+      "utilizado": 3163.21,
+      "devolvido": 336.79,
+      "situacao": "Concluído",
+      "integrantes": [
+        "Renato Vieira de Brito"
+      ],
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/CBoj/"
+    },
+    "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/33/eu-bruno-herreira-e-o-vereador-elizeu-adriano-realizamos-uma-viagem-de-tres-dias-a-trabalho-em/": {
+      "ida": "03/11/2026",
+      "volta": "05/11/2026",
+      "requisitado": 4000.0,
+      "utilizado": 1796.61,
+      "devolvido": 2203.39,
+      "situacao": "Concluído",
+      "integrantes": [
+        "Bruno Herreira",
+        "Elizeu Adriano"
+      ],
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/qhoo/"
+    },
+    "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/32/eu-renato-vieira-vereador-e-o-sr-edvaldo-carvalho-presidente-realizamos-uma-viagem-de-um-dia-a/": {
+      "ida": "30/06/2026",
+      "volta": "30/06/2026",
+      "requisitado": 1000.0,
+      "utilizado": 0.0,
+      "devolvido": 0.0,
+      "situacao": "Concluído",
+      "integrantes": [
+        "Edvaldo Aparecido Carvalho",
+        "Renato Vieira de Brito"
+      ],
+      "pdf": "https://www.cmjunqueiropolis.sp.gov.br/portal/download/relatorio-viagens/CGo-/"
+    }
   }
 }
