@@ -3,6 +3,7 @@ import re
 from typing import Any, Dict, List, Optional
 
 from collectors import fmt_dt
+from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
 
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
@@ -137,6 +138,7 @@ def process_updates(
     owner_id: int,
     state: Dict[str, Any],
     publish_chat_id: str = "",
+    cfg: Optional[Dict[str, Any]] = None,
 ) -> int:
     last_id = int(state.get("last_update_id") or 0)
     offset = last_id + 1 if last_id > 0 else None
@@ -216,7 +218,12 @@ def process_updates(
             text = (message.get("text") or "").strip()
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
-            if text.startswith("/fila"):
+            if text.startswith("/relatorio") or text.startswith("/resumo"):
+                report_text = build_daily_report_junqueiropolis(cfg or {}, state)
+                tg.send_message(msg_chat_id, report_text)
+                processed += 1
+
+            elif text.startswith("/fila"):
                 pending = [
                     it for it in queue.values()
                     if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO")
