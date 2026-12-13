@@ -18,6 +18,7 @@ from collectors import (
     parse_brl,
     simplificar_juridiques,
 )
+from tcesp import summarize_prefeitura_gastos
 
 TZ_SP = timezone(timedelta(hours=-3))
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
@@ -121,6 +122,22 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
         if prof.get("facebook"):
             lines.append(f"• Facebook: {_esc(prof['facebook'])}")
         lines.append("")
+
+    # 1B) Gastos oficiais da Prefeitura no TCE-SP (quando pedir sobre Prefeito/Neto, gastos ou empresa específica)
+    is_pref_query = bool(prof and prof.get("cargo") in ("PREFEITO", "VICE-PREFEITO"))
+    if is_pref_query or target["tipo"] == "livre" or norm_text(raw_query) in ("gastos", "gastos prefeito", "despesas"):
+        forn_filter = "" if (is_pref_query or norm_text(raw_query) in ("gastos", "gastos prefeito", "despesas")) else raw_query.strip()
+        tce = summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA", fornecedor_query=forn_filter)
+        if tce and (tce["total_pago"] > 0 or tce["total_empenhado"] > 0):
+            lines.append(f"<b>💰 GASTOS OFICIAIS DA PREFEITURA (TCE-SP — {_esc(tce['mes_nome'])}/{tce['ano']})</b>")
+            lines.append(
+                f"Total PAGO: <b>{_esc(tce['total_pago_fmt'])}</b> | "
+                f"Total EMPENHADO: <b>{_esc(tce['total_empenhado_fmt'])}</b>"
+            )
+            for idx, (nm, vfmt) in enumerate(tce["top_fornecedores"][:5], 1):
+                lines.append(f"{idx}. <b>{_esc(nm)}</b>: <b>{_esc(vfmt)}</b>")
+            lines.append(f"Conferir no TCE-SP: {_esc(tce['portal_url'])}")
+            lines.append("")
 
     # 2) Viagens e Gastos na Câmara (exceto se busca for só Dracena)
     if target["tipo"] != "cidade_dracena" and junq.get("relatorio_viagens_url"):
@@ -298,8 +315,8 @@ def extract_natural_query(cfg: Dict[str, Any], text: str) -> Optional[str]:
     if re.match(r"^(?:capivara|dossi[êe]|sobre|buscar)\b", t, re.I):
         return cleaned
 
-    # Caso contrário, dispara se bater com Dracena, Vereadores ou algum político cadastrado
-    if nc in ("dracena", "vereadores", "vereador", "camara", "neto", "prefeito"):
+    # Caso contrário, dispara se bater com Dracena, Vereadores, gastos ou algum político cadastrado
+    if nc in ("dracena", "vereadores", "vereador", "camara", "neto", "prefeito", "gastos", "gastos prefeito", "despesas"):
         return cleaned
 
     pol = cfg.get("politicos_junqueiropolis", {})
