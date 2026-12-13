@@ -1041,12 +1041,121 @@ def collect_gastos_prefeito_tcesp(cfg: Dict[str, Any], state: Dict[str, Any]) ->
     return items
 
 
+def fetch_pncp_junqueiropolis(max_results: int = 10) -> List[Dict[str, Any]]:
+    """
+    Consulta a API oficial do PNCP (Portal Nacional de Contratações Públicas)
+    filtrando ESTRITAMENTE por município = Junqueirópolis/SP (nada de outras cidades).
+    Cobre Editais, Atas de Registro de Preços e Contratos.
+    """
+    url = (
+        "https://pncp.gov.br/api/search/"
+        "?q=junqueiropolis&tipos_documento=edital%7Cata%7Ccontrato"
+        "&ordenacao=-data&pagina=1&tam_pagina=10"
+    )
+    data = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/json", "Connection": "close"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = json.loads(r.read().decode("utf-8", errors="ignore"))
+            break
+        except Exception as e:
+            print(f"[pncp] Tentativa {attempt + 1} erro API PNCP: {e}")
+    if not data:
+        return []
+
+    filtered: List[Dict[str, Any]] = []
+    for it in data.get("items", []) or []:
+        mun = norm_text(str(it.get("municipio_nome") or ""))
+        uf = str(it.get("uf") or "").strip().upper()
+        orgao = norm_text(str(it.get("orgao_nome") or ""))
+        # Filtro estrito: somente Junqueirópolis/SP (nunca outras cidades!)
+        if not ((mun == "junqueiropolis" and uf == "SP") or "junqueiropolis" in orgao):
+            continue
+
+        item_url = str(it.get("item_url") or "").strip()
+        if item_url.startswith("/compras/"):
+            public_link = "https://pncp.gov.br/app/editais/" + item_url[len("/compras/"):]
+        elif item_url.startswith("/"):
+            public_link = "https://pncp.gov.br/app" + item_url
+        else:
+            public_link = "https://pncp.gov.br/app/buscar/todos?q=junqueiropolis&pagina=1"
+
+        doc_type = str(it.get("document_type") or "documento").upper()
+        tipo_label = {"EDITAL": "EDITAL / LICITAÇÃO", "ATA": "ATA DE REGISTRO DE PREÇOS", "CONTRATO": "CONTRATO"}.get(doc_type, doc_type)
+        val = it.get("valor_global")
+        val_fmt = fmt_brl(float(val)) if isinstance(val, (int, float)) and val > 0 else ""
+        dt_raw = str(it.get("data_publicacao_pncp") or "")[:10]
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", dt_raw):
+            y, m, d = dt_raw.split("-")
+            dt_fmt = f"{d}/{m}/{y}"
+        else:
+            dt_fmt = fmt_dt()
+
+        filtered.append({
+            "id_pncp": str(it.get("id") or item_url),
+            "tipo": tipo_label,
+            "titulo": str(it.get("title") or "Contratação Pública").strip(),
+            "orgao": str(it.get("orgao_nome") or "Município de Junqueirópolis").strip(),
+            "descricao": str(it.get("description") or "").strip(),
+            "valor_fmt": val_fmt,
+            "data": dt_fmt,
+            "link": public_link,
+        })
+        if len(filtered) >= max_results:
+            break
+    return filtered
+
+
+def collect_pncp_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Coletor PNCP estritamente para Junqueirópolis/SP (Editais, Atas e Contratos)."""
+    items: List[Dict[str, Any]] = []
+    junq = cfg.get("cidades", {}).get("junqueiropolis", {})
+    badge = junq.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+
+    pncp_rows = fetch_pncp_junqueiropolis(max_results=6)
+    added = 0
+    for row in pncp_rows:
+        item_id = make_id("pncp", f"junq:{row['id_pncp']}")
+        if item_id in state["seen_ids"]:
+            continue
+        desc_short = row["descricao"][:300]
+        simples = simplificar_juridiques(f"{row['titulo']} {desc_short}")
+        resumo_lines = [
+            f"🏛️ Órgão: {row['orgao']}",
+            f"📌 Em linguagem simples: {simples}",
+        ]
+        if row["valor_fmt"]:
+            resumo_lines.append(f"💰 Valor estimado/global: {row['valor_fmt']}")
+        if desc_short:
+            resumo_lines.append(f"📄 Objeto: {desc_short}")
+
+        titulo_card = f"{row['titulo']}" + (f" ({row['valor_fmt']})" if row["valor_fmt"] else "")
+        items.append({
+            "id": item_id,
+            "priority": 2,
+            "etiqueta": f"PNCP {row['tipo']} — JUNQUEIRÓPOLIS",
+            "tag_header": f"{badge} 📑 PNCP — {row['tipo']}",
+            "titulo": titulo_card,
+            "resumo": "\n".join(resumo_lines),
+            "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+            "link": row["link"],
+            "data_dado": row["data"],
+            "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+        })
+        added += 1
+        if added >= 3:
+            break
+    return items
+
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
     collected.extend(collect_alerta_civil(cfg, state))
     collected.extend(collect_diario_oficial(cfg, state))
     collected.extend(collect_gastos_prefeito_tcesp(cfg, state))
+    collected.extend(collect_pncp_junqueiropolis(cfg, state))
     collected.extend(collect_leis_junqueiropolis(cfg, state))
     collected.extend(collect_viagens_junqueiropolis(cfg, state))
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
