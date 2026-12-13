@@ -31,6 +31,87 @@ def fmt_dt(dt: Optional[datetime] = None) -> str:
     return (dt or now_sp()).strftime("%d/%m/%Y %H:%M")
 
 
+WEEKDAYS_PT = [
+    "segunda-feira",
+    "terça-feira",
+    "quarta-feira",
+    "quinta-feira",
+    "sexta-feira",
+    "sábado",
+    "domingo",
+]
+MONTHS_PT = {
+    "jan": 1, "fev": 2, "mar": 3, "abr": 4, "mai": 5, "jun": 6,
+    "jul": 7, "ago": 8, "set": 9, "out": 10, "nov": 11, "dez": 12,
+}
+
+
+def parse_pt_date(date_str: str) -> Optional[datetime]:
+    s = (date_str or "").strip()
+    if not s:
+        return None
+    m = re.search(r"(\d{2})/(\d{2})/(\d{4})", s)
+    if m:
+        try:
+            return datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), tzinfo=TZ_SP)
+        except ValueError:
+            return None
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
+    if m:
+        try:
+            return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=TZ_SP)
+        except ValueError:
+            return None
+    m = re.search(r"(\d{2})\s+([A-Za-z]{3})\s+(\d{4})", s)
+    if m:
+        mon = MONTHS_PT.get(m.group(2).lower())
+        if mon:
+            try:
+                return datetime(int(m.group(3)), mon, int(m.group(1)), tzinfo=TZ_SP)
+            except ValueError:
+                return None
+    return None
+
+
+def describe_event_date(date_str: str) -> Dict[str, Any]:
+    """Retorna dia da semana, se foi final de semana, quantos dias atrás aconteceu e frase pronta."""
+    dt = parse_pt_date(date_str)
+    if not dt:
+        return {"parsed": False, "is_weekend": False, "summary": date_str or "", "ago": ""}
+    hoje = now_sp().date()
+    delta = (hoje - dt.date()).days
+    wd_idx = dt.weekday()
+    wd_name = WEEKDAYS_PT[wd_idx]
+    is_weekend = wd_idx in (5, 6)
+    d_fmt = dt.strftime("%d/%m/%Y")
+
+    if delta == 0:
+        ago = "hoje"
+    elif delta == 1:
+        ago = "ontem (há 1 dia)"
+    elif delta > 1:
+        ago = f"há {delta} dias"
+    elif delta == -1:
+        ago = "amanhã"
+    else:
+        ago = f"em {abs(delta)} dias"
+
+    art = "num" if wd_idx in (5, 6) else "numa"
+    summary = f"{d_fmt} ({wd_name}, {ago})"
+    weekend_tag = f"⚠️ FINAL DE SEMANA ({art} {wd_name}, dia {d_fmt} — {ago})" if is_weekend else ""
+    return {
+        "parsed": True,
+        "date_fmt": d_fmt,
+        "weekday": wd_name,
+        "is_weekend": is_weekend,
+        "days_ago": delta,
+        "ago": ago,
+        "summary": summary,
+        "weekend_tag": weekend_tag,
+        "art": art,
+    }
+
+
 def make_id(prefix: str, key: str) -> str:
     digest = hashlib.sha1(key.encode("utf-8")).hexdigest()[:10]
     return f"{prefix}_{digest}"
@@ -539,12 +620,17 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
         if item_id in state["seen_ids"]:
             continue
         destaque_v = ", ".join(tr["nomes"]) if tr["nomes"] else "Ver no relatório oficial"
+        dinfo = describe_event_date(tr["data"])
         resumo_parts = [
             f"👤 Vereador(es) em destaque: {destaque_v}",
             f"📍 Onde foi: {tr['local']}",
             f"💰 Quanto custou ao município: {tr['valor_str']}",
-            f"📅 Data da viagem: {tr['data']}",
+            f"📅 Data da viagem: {tr['data']}" + (f" ({dinfo['weekday']} — aconteceu {dinfo['ago']})" if dinfo["parsed"] else ""),
         ]
+        if dinfo.get("is_weekend"):
+            resumo_parts.append(
+                f"⚠️ FINAL DE SEMANA: {dinfo['art']} {dinfo['weekday']}, dia {dinfo['date_fmt']} ({dinfo['ago']}), foi para {tr['local']}."
+            )
         if ranking_lines:
             resumo_parts.append("")
             resumo_parts.extend(ranking_lines)
@@ -1021,8 +1107,11 @@ def collect_gastos_prefeito_tcesp(cfg: Dict[str, Any], state: Dict[str, Any]) ->
         resumo_lines.append("")
         resumo_lines.append("🔎 Maiores pagamentos individuais:")
         for pg in res["maiores_pagamentos"][:3]:
+            pinfo = describe_event_date(pg["data"])
+            when_txt = f" ({pinfo['weekday']}, {pinfo['ago']})" if pinfo["parsed"] else ""
+            wk_txt = f" — ⚠️ FINAL DE SEMANA ({pinfo['art']} {pinfo['weekday']}!)" if pinfo.get("is_weekend") else ""
             resumo_lines.append(
-                f"• {pg['data']} | {pg['fornecedor']} — {pg['valor_fmt']} (Empenho {pg['empenho']})"
+                f"• {pg['data']}{when_txt} | {pg['fornecedor']} — {pg['valor_fmt']} (Empenho {pg['empenho']}){wk_txt}"
             )
     resumo_lines.append(f"🔗 Conferir dados brutos no TCE-SP: {res['api_url']}")
 
