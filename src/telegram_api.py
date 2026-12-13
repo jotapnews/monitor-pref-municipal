@@ -27,6 +27,19 @@ class TelegramClient:
                 req = urllib.request.Request(url, data=data, headers=headers, method="POST")
                 with urllib.request.urlopen(req, timeout=25) as resp:
                     return json.loads(resp.read().decode("utf-8"))
+            except urllib.error.HTTPError as e:
+                err_body = ""
+                try:
+                    err_body = e.read().decode("utf-8", errors="ignore")
+                except Exception:
+                    pass
+                print(f"[telegram] HTTP {e.code} em {method}: {err_body or e}")
+                # Se falhou por HTML malformado, tenta novamente sem parse_mode
+                if e.code == 400 and payload and payload.get("parse_mode"):
+                    fallback_payload = dict(payload)
+                    fallback_payload.pop("parse_mode", None)
+                    return self._call(method, fallback_payload, retries=1)
+                return {"ok": False, "description": err_body or str(e)}
             except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
                 last_err = e
                 print(f"[telegram] Tentativa {attempt}/{retries} falhou em {method}: {e}")
