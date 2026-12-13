@@ -1,5 +1,6 @@
 import json
-import urllib.parse
+import time
+import urllib.error
 import urllib.request
 from typing import Any, Dict, List, Optional
 
@@ -9,16 +10,29 @@ class TelegramClient:
         self.token = token.strip()
         self.base_url = f"https://api.telegram.org/bot{self.token}"
 
-    def _call(self, method: str, payload: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    def _call(self, method: str, payload: Optional[Dict[str, Any]] = None, retries: int = 3) -> Dict[str, Any]:
         url = f"{self.base_url}/{method}"
         data = None
-        headers = {"User-Agent": "MonitoramentoJP/1.0"}
+        headers = {
+            "User-Agent": "MonitoramentoJP/1.0",
+            "Connection": "close",
+        }
         if payload is not None:
             data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
             headers["Content-Type"] = "application/json; charset=utf-8"
-        req = urllib.request.Request(url, data=data, headers=headers, method="POST")
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+
+        last_err: Optional[Exception] = None
+        for attempt in range(1, retries + 1):
+            try:
+                req = urllib.request.Request(url, data=data, headers=headers, method="POST")
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
+                last_err = e
+                print(f"[telegram] Tentativa {attempt}/{retries} falhou em {method}: {e}")
+                if attempt < retries:
+                    time.sleep(1.5 * attempt)
+        return {"ok": False, "description": str(last_err)}
 
     def send_message(
         self,
@@ -37,7 +51,9 @@ class TelegramClient:
             payload["reply_markup"] = reply_markup
         if reply_to_message_id is not None:
             payload["reply_to_message_id"] = reply_to_message_id
-        return self._call("sendMessage", payload)
+        res = self._call("sendMessage", payload)
+        time.sleep(0.8)
+        return res
 
     def edit_message_text(
         self,
