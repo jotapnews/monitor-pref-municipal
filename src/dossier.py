@@ -91,6 +91,77 @@ def _resolve_target(cfg: Dict[str, Any], raw_query: str) -> Dict[str, Any]:
     }
 
 
+_DIAS_SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+
+
+def _trip_details(url: str, state: Dict[str, Any]) -> Dict[str, Any]:
+    """Le a pagina oficial da viagem (ida, volta, valores, integrantes, PDF). Viagem concluida fica em cache."""
+    cache = state.setdefault("viagens_cache", {})
+    if url in cache:
+        return cache[url]
+    try:
+        pg = fetch_text(url, timeout=12)
+    except Exception as e:
+        print(f"[dossier:viagem] {url}: {e}")
+        return {}
+    txt = clean_html(pg)
+
+    def campo(rotulo: str) -> str:
+        m = re.search(rotulo + r"\s*(.{0,40}?)(?=\s+(?:Data|Valor|Situa|Integrantes|Local|N[úu]mero)\b|$)", txt, re.I)
+        return m.group(1).strip() if m else ""
+
+    def data(rotulo: str) -> str:
+        m = re.search(rotulo + r"\s*(\d{2}/\d{2}/\d{4})", txt, re.I)
+        return m.group(1) if m else ""
+
+    det = {
+        "ida": data("Data da Viagem"),
+        "volta": data("Data do Retorno"),
+        "requisitado": parse_brl(campo("Valor Requisitado")),
+        "utilizado": parse_brl(campo("Valor Utilizado")),
+        "devolvido": parse_brl(campo("Valor Devolvido")),
+        "situacao": campo("Situação"),
+        "integrantes": list(dict.fromkeys(
+            clean_html(n) for n in re.findall(r'relv_nome_integrante[^>]*>(.*?)<', pg, re.S | re.I) if clean_html(n))),
+        "pdf": "",
+    }
+    pm = re.search(r'href=["\']([^"\']*/portal/download/relatorio-viagens/[^"\']+)["\']', pg, re.I)
+    if pm:
+        det["pdf"] = abs_url(url, pm.group(1))
+    if "conclu" in det["situacao"].lower():
+        cache[url] = det
+    return det
+
+
+def _trip_lines(det: Dict[str, Any], agora: datetime) -> List[str]:
+    out: List[str] = []
+    try:
+        ida = datetime.strptime(det["ida"], "%d/%m/%Y")
+        volta = datetime.strptime(det["volta"], "%d/%m/%Y") if det.get("volta") else ida
+    except Exception:
+        return out
+    dur = (volta.date() - ida.date()).days + 1
+    ha = (agora.date() - volta.date()).days
+    fds = [d for d in (ida + timedelta(days=i) for i in range(dur)) if d.weekday() >= 5]
+    ha_txt = "hoje" if ha <= 0 else ("ontem" if ha == 1 else f"há {ha} dias")
+    linha = (f"  🗓️ {det['ida']} ({_DIAS_SEMANA[ida.weekday()]}) → {det.get('volta') or det['ida']} "
+             f"({_DIAS_SEMANA[volta.weekday()]}) = <b>{dur} dia{'s' if dur != 1 else ''}</b> | voltou {ha_txt}")
+    if fds:
+        linha += f" | ⚠️ <b>FIM DE SEMANA</b> ({', '.join(d.strftime('%d/%m') for d in fds)})"
+    out.append(linha)
+    if det.get("integrantes"):
+        out.append(f"  👤 Quem foi: <b>{_esc(', '.join(det['integrantes']))}</b>")
+    if det.get("utilizado"):
+        v = f"  💰 Gastou <b>{_esc(fmt_brl(det['utilizado']))}</b>"
+        if det.get("requisitado"):
+            v += f" (pediu {_esc(fmt_brl(det['requisitado']))}"
+            v += f", devolveu {_esc(fmt_brl(det['devolvido']))})" if det.get("devolvido") else ")"
+        if dur:
+            v += f" ≈ {_esc(fmt_brl(det['utilizado'] / dur))}/dia"
+        out.append(v)
+    return out
+
+
 def _matches_any(text: str, terms: List[str]) -> bool:
     nt = norm_text(text)
     return any(t and t in nt for t in terms)
@@ -198,8 +269,18 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
                     f"Encontradas <b>{len(matched_trips)}</b> viagem(ns) | Total: <b>{_esc(fmt_brl(total_val))}</b> "
                     f"(<b>~{_esc(fmt_brl(total_val / meses))}/mês</b> | <b>~{_esc(fmt_brl(total_val / dias))}/dia</b>)"
                 )
-                for num, dt_v, loc, val, lnk in matched_trips[:4]:
-                    lines.append(f"• <b>{_esc(num)}</b> ({_esc(dt_v)}) — {_esc(loc)} — <b>{_esc(fmt_brl(val))}</b>\n  {_esc(lnk)}")
+                for num, dt_v, loc, val, lnk in matched_trips[:6]:
+                    lines.append(f"• <b>{_esc(num)}</b> — {_esc(loc)} — <b>{_esc(fmt_brl(val))}</b>")
+                    det = _trip_details(lnk, state)
+                    extra = _trip_lines(det, agora) if det else []
+                    if extra:
+                        lines.extend(extra)
+                    else:
+                        lines.append(f"  🗓️ Saída: {_esc(dt_v)}")
+                    links_txt = f'  🔗 <a href="{_esc(lnk)}">Abrir relatório oficial</a>'
+                    if det.get("pdf"):
+                        links_txt += f' | 📥 <a href="{_esc(det["pdf"])}">Baixar PDF</a>'
+                    lines.append(links_txt)
                 lines.append("")
         except Exception as e:
             print(f"[dossier:viagens] Erro: {e}")
@@ -219,6 +300,8 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
                     if target["tipo"] == "todos_vereadores" or _matches_any(txt, terms):
                         dm = re.search(r"Data:\s*(\d{2}/\d{2}/\d{4})", txt)
                         dt_s = dm.group(1) if dm else ""
+                        if not dt_s or len(txt) < 25:
+                            continue  # link "Baixar" solto, sem titulo/data
                         lnk = abs_url(entry["url"], href)
                         simples = simplificar_juridiques(txt)
                         found_laws.append(
