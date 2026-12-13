@@ -1599,14 +1599,15 @@ def _ler_rss(url: str, max_items: int = 40) -> List[Dict[str, str]]:
 def _ler_wp_api(feed_url: str, max_items: int = 20) -> List[Dict[str, str]]:
     """Reserva p/ sites WordPress que barram o /feed/ para servidores: API publica /wp-json/wp/v2/posts."""
     base = re.sub(r"/feed/?$", "", feed_url.rstrip("/"))
-    raw = fetch_text(f"{base}/wp-json/wp/v2/posts?per_page={max_items}&_fields=title,link,date,excerpt", timeout=20)
+    raw = fetch_text(f"{base}/wp-json/wp/v2/posts?per_page={max_items}&_fields=title,link,date,excerpt,content", timeout=25)
     out = []
     for p in json.loads(raw):
         d = str(p.get("date", ""))[:10]
         data = f"{d[8:10]}/{d[5:7]}/{d[:4]}" if re.match(r"\d{4}-\d{2}-\d{2}", d) else ""
         out.append({"titulo": html.unescape(clean_html((p.get("title") or {}).get("rendered", ""))).strip(),
                     "link": p.get("link", ""), "data": data,
-                    "resumo": html.unescape(clean_html((p.get("excerpt") or {}).get("rendered", ""))).strip()[:400]})
+                    "resumo": (html.unescape(clean_html((p.get("excerpt") or {}).get("rendered", ""))).strip()
+                               or html.unescape(clean_html((p.get("content") or {}).get("rendered", ""))).strip())[:400]})
     return out
 
 
