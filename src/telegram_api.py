@@ -87,6 +87,17 @@ class TelegramClient:
         }
         return self._call("answerCallbackQuery", payload)
 
+    def pin_chat_message(self, chat_id: str, message_id: int, disable_notification: bool = True) -> Dict[str, Any]:
+        payload = {
+            "chat_id": str(chat_id).strip(),
+            "message_id": message_id,
+            "disable_notification": disable_notification,
+        }
+        return self._call("pinChatMessage", payload)
+
+    def set_my_commands(self, commands: List[Dict[str, str]]) -> Dict[str, Any]:
+        return self._call("setMyCommands", {"commands": commands})
+
     def get_updates(self, offset: Optional[int] = None, limit: int = 100) -> List[Dict[str, Any]]:
         payload: Dict[str, Any] = {
             "limit": limit,
