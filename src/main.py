@@ -1,4 +1,5 @@
 import argparse
+import threading
 import time
 import os
 import sys
@@ -56,41 +57,65 @@ def main() -> int:
     cb_count = process_updates(tg, chat_id, owner_id, state, publish_chat_id=publish_chat_id, cfg=cfg)
     print(f"[approval] Atualizações processadas: {cb_count}")
 
-    # 2) No modo full, executa os coletores oficiais
+    # 2) Coletores oficiais rodam em segundo plano enquanto o bot ja escuta o Telegram
+    collected: dict = {}
+    collector = None
     if args.mode == "full":
-        new_items = collect_all(cfg, state)
+        def _run_collectors() -> None:
+            try:
+                collected["items"] = collect_all(cfg, state)
+            except Exception as e:  # um coletor com erro nunca derruba o robo
+                print(f"[collectors] Erro geral: {e}")
+                collected["items"] = []
+
+        collector = threading.Thread(target=_run_collectors, daemon=True)
+        collector.start()
+
+    def _deliver_collected() -> None:
+        new_items = collected.pop("items", None)
+        if new_items is None:
+            return
         print(f"[collectors] Novos itens encontrados: {len(new_items)}")
         sent_count = enqueue_and_notify(tg, chat_id, state, new_items, max_per_run=max_per_run)
-        print(f"[telegram] Itens enviados para fila de aprovação: {sent_count}")
+        print(f"[telegram] Itens enviados para fila de aprovacao: {sent_count}")
+        trim_seen(state, max_seen=max_seen)
+        save_json(args.state, state)
 
+    # 3) Modo Resposta Rapida: escuta cliques e comandos ao vivo (resposta em 1-3 s)
+    deadline = time.monotonic() + max(args.listen, 0)
+    total = 0
+    if args.listen > 0:
+        print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
+    while args.listen > 0:
+        if collector is not None and not collector.is_alive():
+            _deliver_collected()
+        remaining = int(deadline - time.monotonic())
+        if remaining < 5:
+            break
+        collecting = collector is not None and collector.is_alive()
+        try:
+            n = process_updates(
+                tg, chat_id, owner_id, state,
+                publish_chat_id=publish_chat_id, cfg=cfg,
+                poll_timeout=3 if collecting else min(25, remaining - 2),
+            )
+        except Exception as e:  # nunca derruba o robo por um clique com erro
+            print(f"[listen] Erro ao processar atualizacao: {e}")
+            time.sleep(3)
+            continue
+        if n:
+            total += n
+            save_json(args.state, state)
+            print(f"[listen] {n} acao(oes) respondida(s) na hora")
+
+    # Garante que a coleta termina e e entregue mesmo sem escuta (ou se demorou muito)
+    if collector is not None:
+        collector.join(timeout=600)
+        _deliver_collected()
+    if args.listen > 0:
+        print(f"[listen] Fim da escuta. Total respondido: {total}")
     trim_seen(state, max_seen=max_seen)
     save_json(args.state, state)
-
-    # 3) Modo Resposta Rapida: fica escutando cliques e comandos ao vivo (resposta em 1-3 s)
-    if args.listen > 0:
-        deadline = time.monotonic() + args.listen
-        total = 0
-        print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
-        while True:
-            remaining = int(deadline - time.monotonic())
-            if remaining < 5:
-                break
-            try:
-                n = process_updates(
-                    tg, chat_id, owner_id, state,
-                    publish_chat_id=publish_chat_id, cfg=cfg,
-                    poll_timeout=min(25, remaining - 2),
-                )
-            except Exception as e:  # nunca derruba o robo por um clique com erro
-                print(f"[listen] Erro ao processar atualizacao: {e}")
-                time.sleep(3)
-                continue
-            if n:
-                total += n
-                save_json(args.state, state)
-                print(f"[listen] {n} acao(oes) respondida(s) na hora")
-        print(f"[listen] Fim da escuta. Total respondido: {total}")
-        save_json(args.state, state)
     return 0
 
 

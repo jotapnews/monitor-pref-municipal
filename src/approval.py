@@ -250,7 +250,7 @@ def enqueue_and_notify(
 
     # Sempre envia um resumo explicativo consolidado do lote encontrado nesta atualização
     if sent_items:
-        tg.send_message(chat_id, format_batch_summary(sent_items))
+        tg.send_message(chat_id, format_batch_summary(sent_items), reply_markup=build_shortcut_menu_markup())
 
     return sent
 
@@ -316,7 +316,7 @@ def process_updates(
                     ]
                     pending.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
                     if not pending:
-                        tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.")
+                        tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.", reply_markup=build_shortcut_menu_markup())
                     else:
                         lines = ["<b>📋 FILA DE APROVAÇÃO (Alerta Civil sempre no topo):</b>"]
                         for idx, it in enumerate(pending[:15], 1):
@@ -324,10 +324,10 @@ def process_updates(
                                 f"{idx}. <b>[{_esc(it['etiqueta'])}]</b> {_esc(it['titulo'][:80])} "
                                 f"(ID: <code>{_esc(it['id'])}</code>)"
                             )
-                        tg.send_message(msg_chat_id, "\n".join(lines))
+                        tg.send_message(msg_chat_id, "\n".join(lines), reply_markup=build_shortcut_menu_markup())
                 else:
                     tg.answer_callback_query(cb_id, f"Montando resumo de {key}...")
-                    tg.send_message(msg_chat_id, build_dossier(cfg or {}, state, key))
+                    tg.send_message(msg_chat_id, build_dossier(cfg or {}, state, key), reply_markup=build_shortcut_menu_markup())
                 processed += 1
                 continue
 
@@ -392,7 +392,7 @@ def process_updates(
                 ]
                 pending.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
                 if not pending:
-                    tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.")
+                    tg.send_message(msg_chat_id, "📋 Fila de aprovação vazia no momento.", reply_markup=build_shortcut_menu_markup())
                 else:
                     lines = ["<b>📋 FILA DE APROVAÇÃO (Alerta Civil sempre no topo):</b>"]
                     for idx, it in enumerate(pending[:15], 1):
@@ -400,7 +400,7 @@ def process_updates(
                             f"{idx}. <b>[{_esc(it['etiqueta'])}]</b> {_esc(it['titulo'][:80])} "
                             f"(ID: <code>{_esc(it['id'])}</code>)"
                         )
-                    tg.send_message(msg_chat_id, "\n".join(lines))
+                    tg.send_message(msg_chat_id, "\n".join(lines), reply_markup=build_shortcut_menu_markup())
                 processed += 1
 
             elif text.startswith("/editar "):
@@ -432,7 +432,7 @@ def process_updates(
                 query = extract_natural_query(cfg or {}, text)
                 if query:
                     dossier_text = build_dossier(cfg or {}, state, query)
-                    tg.send_message(msg_chat_id, dossier_text)
+                    tg.send_message(msg_chat_id, dossier_text, reply_markup=build_shortcut_menu_markup())
                     processed += 1
 
     state["last_update_id"] = last_id
