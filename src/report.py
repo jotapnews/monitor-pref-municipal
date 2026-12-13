@@ -13,6 +13,7 @@ from collectors import (
     now_sp,
     parse_brl,
 )
+from tcesp import summarize_prefeitura_gastos
 
 TZ_SP = timezone(timedelta(hours=-3))
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
@@ -146,14 +147,28 @@ def build_daily_report_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]
         lines.append("• Nenhum alerta civil novo pendente hoje.")
     lines.append("")
 
-    # 2) Gastos e Viagens (ao vivo da Câmara + link Transparência Prefeitura)
-    lines.append("<b>💰 GASTOS, VIAGENS E TRANSPARÊNCIA</b>")
+    # 2) Gastos da Prefeitura (TCE-SP — onde vai cada real) + Viagens da Câmara
+    lines.append("<b>💰 GASTOS DO PREFEITO / PREFEITURA (TCE-SP)</b>")
+    tce = summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA")
+    if tce:
+        lines.append(
+            f"Mês oficial mais recente (<b>{_esc(tce['mes_nome'])}/{tce['ano']}</b>): "
+            f"Pago <b>{_esc(tce['total_pago_fmt'])}</b> | Empenhado <b>{_esc(tce['total_empenhado_fmt'])}</b>"
+        )
+        lines.append("Top fornecedores pagos:")
+        for idx, (nm, vfmt) in enumerate(tce["top_fornecedores"][:5], 1):
+            lines.append(f"{idx}. <b>{_esc(nm)}</b>: <b>{_esc(vfmt)}</b>")
+        lines.append(f"Conferir no TCE-SP: {_esc(tce['portal_url'])}")
+    else:
+        lines.append(f"• Portal Transparência Prefeitura: {_esc(junq.get('transparencia_prefeitura_url', ''))}")
+    lines.append("")
+
+    lines.append("<b>✈️ VIAGENS E GASTOS DOS VEREADORES (CÂMARA)</b>")
     viagens_lines = _get_live_viagens_summary(cfg)
     if viagens_lines:
         lines.extend(viagens_lines)
     else:
         lines.append(f"• Consultar viagens oficiais: {_esc(junq.get('relatorio_viagens_url', ''))}")
-    lines.append(f"• Gastos do Prefeito / Prefeitura (Portal Oficial): {_esc(junq.get('transparencia_prefeitura_url', ''))}")
     lines.append("")
 
     # 3) Prefeito e Vereadores
