@@ -1,5 +1,5 @@
 {
-  "last_update_id": 0,
+  "last_update_id": 972799270,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -15,7 +15,11 @@
     "via_e45f4016ad",
     "tce_7881995855",
     "via_1b64301c9f",
-    "via_7a1e270f72"
+    "via_7a1e270f72",
+    "pncp_30950eeec7",
+    "pncp_5d91c13846",
+    "pncp_9bb503f17f",
+    "via_a3f6c1f653"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -25,7 +29,11 @@
     "3e66761c7e5b",
     "b87b123fc161",
     "06cf296b1382",
-    "eaf04b6b75c3"
+    "eaf04b6b75c3",
+    "d4a8daa08338",
+    "04e74aee491f",
+    "e65bb68b6ea3",
+    "a6ebd71db9f5"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -264,9 +272,74 @@
       "data_dado": "09/11/2026 - 09:35",
       "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
       "content_hash": "eaf04b6b75c3",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 15:46",
-      "message_id": 26
+      "message_id": 26,
+      "approved_at": "13/12/2026 15:50"
+    },
+    "pncp_30950eeec7": {
+      "id": "pncp_30950eeec7",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Edital nº 112/2026",
+      "resumo": "🏛️ Órgão: MUNICIPIO DE JUNQUEIROPOLIS\n📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.\n📄 Objeto: AQUISIÇÃO DE MATERIAIS PARA MANUTENÇÃO DE CONSTRUÇÃO DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS DIRETORIAS DE OBRAS E DE ASSISTÊNCIA SOCIAL DO MUNICÍPIO DE JUNQUEIRÓPOLIS, PARA UTILIZAÇÃO EM SERVIÇOS DE MANUTENÇÃO, INFRAESTRUTURA E AÇÕES DE ATENDIMENTO À POPULAÇÃO EM SITUAÇÃO DE VUNERABILIDADE.",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/44881449000181/2026/162",
+      "data_dado": "02/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "content_hash": "d4a8daa08338",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:52",
+      "message_id": 27
+    },
+    "pncp_5d91c13846": {
+      "id": "pncp_5d91c13846",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Edital de Chamamento Público nº 5/2027",
+      "resumo": "🏛️ Órgão: SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA\n📌 Em linguagem simples: Seleção pública para entidades ou projetos receberem recursos.\n📄 Objeto: Aquisição de gêneros alimentícios, 'in natura' e manufaturados e leite pasteurizado e seus derivados através do Programa Paulista da Agricultura de Interesse Social (PPAIS), para suprir as necessidades deste Estabelecimento Penal no período de janeiro a abril de 2027",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/96291141000180/2027/220",
+      "data_dado": "09/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "content_hash": "04e74aee491f",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:52",
+      "message_id": 28
+    },
+    "pncp_9bb503f17f": {
+      "id": "pncp_9bb503f17f",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Aviso de Contratação Direta nº 3628/2026",
+      "resumo": "🏛️ Órgão: MUNICIPIO DE JUNQUEIROPOLIS\n📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.\n📄 Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS DE TRANSMISSÃO E COBERTURA AUDIOVISUAL EM REDES SOCIAIS (YOUTUBE E FACEBOOK) DO CAMPEONATO MUNICIPAL DE FÉRIAS (FUTSAL) REALIZADO PELO SETOR DE ESPORTE",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/44881449000181/2026/167",
+      "data_dado": "10/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "content_hash": "e65bb68b6ea3",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:52",
+      "message_id": 29
+    },
+    "via_a3f6c1f653": {
+      "id": "via_a3f6c1f653",
+      "priority": 2,
+      "etiqueta": "VIAGENS / GASTOS — JUNQUEIRÓPOLIS (Edvaldo Carvalho (Edvaldo Aparecido Carvalho), Renato Vieira (Renato Vieira de Brito))",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ✈️ VIAGEM E GASTO — 👤 Edvaldo Carvalho (Edvaldo Aparecido Carvalho), Renato Vieira (Renato Vieira de Brito)",
+      "titulo": "Viagem de Nº 9/2026 — Marília – Encontro Regional dos Direitos da Pessoa com Deficiência e TEA (R$ 0,00)",
+      "resumo": "👤 Vereador(es) em destaque: Edvaldo Carvalho (Edvaldo Aparecido Carvalho), Renato Vieira (Renato Vieira de Brito)\n📍 Onde foi: Marília – Encontro Regional dos Direitos da Pessoa com Deficiência e TEA\n💰 Quanto custou ao município: R$ 0,00\n📅 Data da viagem: 30/06/2026 - 11:30\n\n📊 Ranking parcial de gastos (viagens listadas no portal):\n1. Renato Vieira (Renato Vieira de Brito): R$ 3.163,21 (~R$ 135,43/mês | ~R$ 4,45/dia)\n2. Batata da Auto Elétrica (Reinaldo Codognato): R$ 2.457,72 (~R$ 105,22/mês | ~R$ 3,46/dia)\n3. Bruno da Ambulância (Bruno Herreira): R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n4. Elizeu Adriano: R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n5. Edvaldo Carvalho (Edvaldo Aparecido Carvalho): R$ 0,00 (~R$ 0,00/mês | ~R$ 0,00/dia)\n🔗 Portal completo de viagens: https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/32/eu-renato-vieira-vereador-e-o-sr-edvaldo-carvalho-presidente-realizamos-uma-viagem-de-um-dia-a/",
+      "data_dado": "30/06/2026 - 11:30",
+      "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+      "content_hash": "a6ebd71db9f5",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:52",
+      "message_id": 30
     }
   }
 }
