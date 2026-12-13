@@ -29,7 +29,9 @@
     "lei_bdb1557e62",
     "alr_4d65fb76e74a",
     "alr_4db684294bb8",
-    "alr_aab848aec230"
+    "alr_aab848aec230",
+    "prop_3df5c21c1b",
+    "prop_6eb8937419"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -50,7 +52,9 @@
     "3197ce9ff69e",
     "9691442900a6",
     "cb799e8cdc62",
-    "bf3028a6b7b6"
+    "bf3028a6b7b6",
+    "52ddb1a75420",
+    "9ac94a94a6e4"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -475,6 +479,44 @@
       "created_at": "13/12/2026 19:08",
       "message_id": 64,
       "approved_at": "13/12/2026 19:11"
+    },
+    "prop_3df5c21c1b": {
+      "id": "prop_3df5c21c1b",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: REJEITADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: REJEITADO",
+      "titulo": "Projeto de Lei  nº 010/2024 — Rejeitado",
+      "resumo": "📌 O que propõe (linguagem simples): Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e função de confiança na Prefeitura e Câmara Municipal de Junqueirópolis.\n🗂️ Tipo: PL - Projetos de Lei | Número: 10/2024\n👤 Autor: não informado na página\n⚖️ Situação oficial: Rejeitado (antes: Aprovado)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "01/05/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "",
+      "prop_situacao": "Rejeitado",
+      "prop_assunto": "Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e função de confiança na Prefeitura e Câmara Municipal de Junqueirópolis.",
+      "content_hash": "52ddb1a75420",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 19:15",
+      "message_id": 68
+    },
+    "prop_6eb8937419": {
+      "id": "prop_6eb8937419",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO",
+      "titulo": "Projeto de Lei  nº 010/2024 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Dispõe sobre o recebimento em doação de trecho de estradas rurais.\n🗂️ Tipo: PL - Projetos de Lei | Número: 10/2024\n👤 Autor: não informado na página\n⚖️ Situação oficial: Aprovado (antes: Rejeitado)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "05/05/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Dispõe sobre o recebimento em doação de trecho de estradas rurais.",
+      "content_hash": "9ac94a94a6e4",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 19:15",
+      "message_id": 69
     }
   },
   "viagens_cache": {
@@ -1192,7 +1234,8 @@
     "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
     "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
     "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/justica-ordena-que-homem-replante-mais-de-500-arvores-nativas-apos-causar-incendio-com-bituca-de-cigarro.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/justica-ordena-que-homem-replante-mais-de-500-arvores-nativas-apos-causar-incendio-com-bituca-de-cigarro.ghtml",
+    "https://altapaulistanews.com.br/brasil/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina/"
   ],
   "proposicoes": {
     "PLC:72/2026": {
@@ -5703,5 +5746,5 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<b>Postado em:</b> 13/12/2026 19:08\n\n1. <b>[🔍 PARA INVESTIGAR — JUNQUEIRÓPOLIS]</b> Muitos pagamentos pequenos para JULIANO DORTE NESPOLO-ME em 08/2026 | Valores: <b>R$ 73.248,00</b>\n   📅 08/2026\n   📝 • Empresa: JULIANO DORTE NESPOLO-ME\n   🔗 <a href=\"https://transparencia.tce.sp.gov.br/municipio/junqueiropolis\">Abrir no site oficial</a>\n2. <b>[🔍 PARA INVESTIGAR — JUNQUEIRÓPOLIS]</b> Fornecedor novo entre os grandes: GRECA DISTRIBUIDORA DE ASFALTOS LTDA. (10/2026) | Valores: <b>R$ 113.881,00</b>\n   📅 10/2026\n   📝 • Empresa: GRECA DISTRIBUIDORA DE ASFALTOS LTDA.\n   🔗 <a href=\"https://transparencia.tce.sp.gov.br/municipio/junqueiropolis\">Abrir no site oficial</a>\n3. <b>[🔍 PARA INVESTIGAR — JUNQUEIRÓPOLIS]</b> Fornecedor novo entre os grandes: OBRAS E SERVIÇOS FATOR S/A (08/2026) | Valores: <b>R$ 585.715,45</b>\n   📅 08/2026\n   📝 • Empresa: OBRAS E SERVIÇOS FATOR S/A\n   🔗 <a href=\"https://transparencia.tce.sp.gov.br/municipio/junqueiropolis\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>"
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<b>Postado em:</b> 13/12/2026 19:15\n\n1. <b>[CÂMARA — DECISÃO: REJEITADO]</b> Projeto de Lei  nº 010/2024 — Rejeitado\n   📅 01/05/2026 (sexta-feira — aconteceu há 226 dias)\n   📝 📌 O que propõe (linguagem simples): Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e funç\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n2. <b>[CÂMARA — DECISÃO: APROVADO]</b> Projeto de Lei  nº 010/2024 — Aprovado\n   📅 05/05/2026 (terça-feira — aconteceu há 222 dias)\n   📝 📌 O que propõe (linguagem simples): Dispõe sobre o recebimento em doação de trecho de estradas rurais.\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>"
 }
