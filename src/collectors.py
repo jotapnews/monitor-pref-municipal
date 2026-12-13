@@ -1424,9 +1424,10 @@ def collect_pncp_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
         para_que = re.split(r"[,;.]\s", row["descricao"].strip(), maxsplit=1)[0][:160].strip()
         para_que = para_que[:1].upper() + para_que[1:].lower() if para_que else ""
         if para_que and (not simples or simples.lower().startswith("ato oficial publicado")):
-            verbo = {"EDITAL / LICITAÇÃO": "A Prefeitura abriu licitação para",
-                     "ATA DE REGISTRO DE PREÇOS": "Lista de preços combinada (compra quando precisar) para",
-                     "CONTRATO": "Contrato assinado para"}.get(row["tipo"], "Contratação para")
+            quem = "A Prefeitura" if re.search(r"munic[ií]pio de|prefeitura", row["orgao"], re.I) else f"O órgão {row['orgao'].title()}"
+            verbo = {"EDITAL / LICITAÇÃO": f"{quem} abriu licitação para",
+                     "ATA DE REGISTRO DE PREÇOS": f"{quem} fez lista de preços combinada (compra quando precisar) para",
+                     "CONTRATO": f"{quem} assinou contrato para"}.get(row["tipo"], f"{quem}: contratação para")
             simples = f"{verbo}: {para_que[:1].lower() + para_que[1:]}."
         resumo_lines = [
             f"🏛️ Órgão: {row['orgao']}",
@@ -1561,6 +1562,96 @@ def collect_regiao(cfg: Dict[str, Any], state: Dict[str, Any], por_cidade: int =
         print(f"[regiao] {novos} noticia(s) oficial(is) nova(s) da regiao")
     return []  # nao gera cards na fila
 
+
+# ---------------------------------------------------------------------------
+# IMPRENSA REGIONAL (NAO OFICIAL): jornais/portais da Alta Paulista e G1 regional.
+# Sempre rotulada como "nao oficial — conferir". Nao vira card: alimenta os resumos.
+# ---------------------------------------------------------------------------
+def _norm_simples(t: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+
+
+def _menciona_regiao(texto: str, cidades: List[str]) -> List[str]:
+    nt = _norm_simples(texto)
+    return [c for c in cidades if re.search(rf"\b{re.escape(_norm_simples(c))}\b", nt)]
+
+
+def _ler_rss(url: str, max_items: int = 40) -> List[Dict[str, str]]:
+    from email.utils import parsedate_to_datetime
+    xml_txt = fetch_text(url, timeout=20)
+    out: List[Dict[str, str]] = []
+    for bloco in re.findall(r"<item\b.*?</item>", xml_txt, re.S | re.I)[:max_items]:
+        def tag(nome: str) -> str:
+            m = re.search(rf"<{nome}[^>]*>(.*?)</{nome}>", bloco, re.S | re.I)
+            v = m.group(1) if m else ""
+            v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+            return html.unescape(clean_html(v)).strip()
+        data = ""
+        try:
+            data = parsedate_to_datetime(tag("pubDate")).astimezone(TZ_SP).strftime("%d/%m/%Y")
+        except Exception:
+            pass
+        out.append({"titulo": tag("title"), "link": tag("link"), "data": data, "resumo": tag("description")[:400]})
+    return out
+
+
+def _ler_g1(url: str, max_items: int = 20) -> List[Dict[str, str]]:
+    pg = fetch_text(url, timeout=25)
+    out: List[Dict[str, str]] = []
+    vistos = set()
+    for m in re.finditer(r'<a[^>]*href="(https://g1\.globo\.com/[^"]*/noticia/(\d{4})/(\d{2})/(\d{2})/([^"]+?)\.ghtml)"[^>]*>(.*?)</a>',
+                         pg, re.S):
+        link = m.group(1)
+        if link in vistos:
+            continue
+        titulo = re.sub(r"\s+", " ", html.unescape(clean_html(m.group(6)))).strip()
+        if len(titulo) < 15:  # link de foto: titulo pelo endereco
+            titulo = m.group(5).replace("-", " ").capitalize()
+        vistos.add(link)
+        out.append({"titulo": titulo, "link": link, "data": f"{m.group(4)}/{m.group(3)}/{m.group(2)}", "resumo": ""})
+        if len(out) >= max_items:
+            break
+    return out
+
+
+def collect_imprensa_regional(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    banco = state.setdefault("imprensa_news", [])
+    descartados = state.setdefault("imprensa_descartados", [])
+    conhecidos = {n["link"] for n in banco} | set(descartados)
+    cidades = cfg.get("cidades_alta_paulista", [])
+    novos = 0
+    for fonte in cfg.get("imprensa_regional", []):
+        try:
+            itens = _ler_rss(fonte["url"]) if fonte.get("tipo") == "rss" else _ler_g1(fonte["url"])
+        except Exception as e:
+            print(f"[imprensa:{fonte['nome']}] Erro: {e}")
+            continue
+        for n in itens:
+            if not n.get("link") or n["link"] in conhecidos or not n.get("titulo"):
+                continue
+            if not n.get("resumo") and fonte.get("tipo") == "g1":  # G1: a cidade costuma estar no resumo
+                try:
+                    og = re.search(r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)',
+                                   fetch_text(n["link"], timeout=12), re.I)
+                    n["resumo"] = html.unescape(og.group(1)).strip() if og else ""
+                except Exception:
+                    pass
+            cits = _menciona_regiao(f"{n['titulo']} {n.get('resumo', '')}", cidades)
+            if fonte.get("filtrar_regiao") and not cits:
+                descartados.append(n["link"])  # nao e da Alta Paulista: nao consulta de novo
+                conhecidos.add(n["link"])
+                continue
+            banco.append({"fonte": fonte["nome"], "titulo": n["titulo"], "resumo": n.get("resumo", "")[:400],
+                          "data": n.get("data", ""), "link": n["link"], "cidades": cits, "visto_em": fmt_dt()})
+            conhecidos.add(n["link"])
+            novos += 1
+    del banco[:-250]
+    del descartados[:-600]
+    if novos:
+        print(f"[imprensa] {novos} noticia(s) nova(s) da imprensa regional (nao oficial)")
+    return []
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -1575,6 +1666,7 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     collected.extend(collect_covid_alta_paulista(cfg, state))
     try:
         collect_regiao(cfg, state)  # noticias oficiais da regiao (alimenta os resumos)
+        collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)
     except Exception as e:
         print(f"[regiao] Erro geral: {e}")
 

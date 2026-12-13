@@ -87,7 +87,8 @@ def build_resumos_markup() -> Dict[str, Any]:
         [{"text": "📰 Geral 24h", "callback_data": "res:geral:24"}, {"text": "📰 Geral 7 dias", "callback_data": "res:geral:168"}],
         [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores:168"},
          {"text": "🔵 Dracena", "callback_data": "res:dracena:168"}],
-        [{"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao:168"}],
+        [{"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao:168"},
+         {"text": "🗞️ Imprensa regional", "callback_data": "res:imprensa:72"}],
     ]
     linha: List[Dict[str, str]] = []
     for rotulo, chave in pessoas:
@@ -100,13 +101,20 @@ def build_resumos_markup() -> Dict[str, Any]:
     return {"inline_keyboard": rows}
 
 
+def nome_ouvinte(cfg: Optional[Dict[str, Any]], user_id: int) -> str:
+    """Jeff para o numero do dono; qualquer outro numero: Maira (config: usuarios / nome_outros_usuarios)."""
+    cfg = cfg or {}
+    return (cfg.get("usuarios", {}) or {}).get(str(user_id)) or cfg.get("nome_outros_usuarios", "Maíra")
+
+
 def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24,
-                   filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None) -> bool:
+                   filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "") -> bool:
     """Boletim informativo: primeiro POR ESCRITO, depois em AUDIO (voz Antonio) com o mesmo conteudo."""
     from audio import montar_boletim
     from collectors import now_sp
 
-    texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg)
+    texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg,
+                           ouvinte=ouvinte or (cfg or {}).get("ouvintes_boletim_automatico", "Jeff e Maíra"))
     linhas = texto.split("\n")
     html_txt = "\n".join(
         f"<b>{_esc(ln.strip())}</b>" if ln.strip().endswith(":") else _esc(ln) for ln in linhas
@@ -413,8 +421,10 @@ def process_updates(
             msg_id = msg.get("message_id")
             msg_chat_id = str(msg.get("chat", {}).get("id", chat_id))
 
-            if from_id != owner_id:
-                tg.answer_callback_query(cb_id, "Apenas o administrador pode aprovar.", show_alert=True)
+            quem = nome_ouvinte(cfg, from_id)
+            somente_dono = data.split(":", 1)[0] in ("approve", "ignore", "edit")
+            if from_id != owner_id and somente_dono:
+                tg.answer_callback_query(cb_id, "Apenas o administrador pode aprovar, ignorar ou editar.", show_alert=True)
                 continue
 
             if ":" not in data:
@@ -427,7 +437,7 @@ def process_updates(
             if action == "res":
                 filtro_r, _, horas_r = item_id.partition(":")
                 tg.answer_callback_query(cb_id, "📰 Montando o resumo (texto + áudio)...")
-                enviar_boletim(tg, msg_chat_id, state, horas=int(horas_r or 168), filtro=filtro_r, cfg=cfg)
+                enviar_boletim(tg, msg_chat_id, state, horas=int(horas_r or 168), filtro=filtro_r, cfg=cfg, ouvinte=quem)
                 processed += 1
                 continue
 
@@ -457,7 +467,7 @@ def process_updates(
                     continue
                 if key == "audio":
                     tg.answer_callback_query(cb_id, "📰 Montando o boletim (texto + áudio)...")
-                    enviar_boletim(tg, msg_chat_id, state, cfg=cfg)
+                    enviar_boletim(tg, msg_chat_id, state, cfg=cfg, ouvinte=quem)
                     processed += 1
                     continue
                 if key == "relatorio":
@@ -530,14 +540,17 @@ def process_updates(
         message = upd.get("message")
         if message:
             from_id = int(message.get("from", {}).get("id", 0))
-            if from_id != owner_id:
-                continue
             text = (message.get("text") or "").strip()
+            quem = nome_ouvinte(cfg, from_id)
+            # Outras pessoas do grupo: so leitura (boletim, resumos, menu, relatorio, fila, dossie). Editar: so o dono.
+            if from_id != owner_id and text.startswith("/editar"):
+                continue
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
             if text.startswith("/boletim"):
                 dias_m = re.search(r"(\d+)", text)
-                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24, cfg=cfg)
+                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24, cfg=cfg,
+                               ouvinte=quem)
                 processed += 1
 
             elif text.startswith("/resumo"):
@@ -551,7 +564,7 @@ def process_updates(
                     alvo_txt = {"região": "regiao", "regional": "regiao", "geral": "geral"}.get(alvo_txt.lower(), alvo_txt)
                     padrao = 30 if alvo_txt.lower() not in ("geral", "vereadores", "dracena", "regiao") else 7
                     enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)) if dias_m else padrao, 60),
-                                   filtro=alvo_txt, cfg=cfg)
+                                   filtro=alvo_txt, cfg=cfg, ouvinte=quem)
                 processed += 1
                 processed += 1
 
@@ -608,7 +621,7 @@ def process_updates(
                 processed += 1
 
             else:
-                query = extract_natural_query(cfg or {}, text)
+                query = extract_natural_query(cfg or {}, text) if from_id == owner_id else None
                 if query:
                     dossier_text = build_dossier(cfg or {}, state, query)
                     tg.send_message(msg_chat_id, dossier_text, reply_markup=build_shortcut_menu_markup())

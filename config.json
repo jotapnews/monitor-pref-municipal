@@ -308,5 +308,90 @@
     "Panorama": "site sem lista de notícias legível",
     "Ouro Verde": "site mostra notícias do G1, não da Prefeitura",
     "Pacaembu": "site só com publicações oficiais (/publicacoes)"
-  }
+  },
+  "imprensa_regional": [
+    {
+      "nome": "Folha Regional",
+      "tipo": "rss",
+      "url": "https://folharegionalnet.com.br/feed/",
+      "filtrar_regiao": false
+    },
+    {
+      "nome": "Alta Paulista News",
+      "tipo": "rss",
+      "url": "https://altapaulistanews.com.br/feed/",
+      "filtrar_regiao": true
+    },
+    {
+      "nome": "Alta Paulista JÁ",
+      "tipo": "rss",
+      "url": "https://altapaulistaja.com.br/feed/",
+      "filtrar_regiao": false
+    },
+    {
+      "nome": "Panorama da Notícia",
+      "tipo": "rss",
+      "url": "https://www.panoramadanoticia.com/rss/latest-posts",
+      "filtrar_regiao": true
+    },
+    {
+      "nome": "G1 Presidente Prudente e região",
+      "tipo": "g1",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/ultimas-noticias/",
+      "filtrar_regiao": true
+    },
+    {
+      "nome": "G1 Junqueirópolis",
+      "tipo": "g1",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
+      "filtrar_regiao": false
+    },
+    {
+      "nome": "G1 Dracena",
+      "tipo": "g1",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/dracena/",
+      "filtrar_regiao": false
+    },
+    {
+      "nome": "G1 Flora Rica",
+      "tipo": "g1",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/flora-rica/",
+      "filtrar_regiao": false
+    },
+    {
+      "nome": "G1 Flórida Paulista",
+      "tipo": "g1",
+      "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/florida-paulista/",
+      "filtrar_regiao": false
+    }
+  ],
+  "cidades_alta_paulista": [
+    "Junqueirópolis",
+    "Dracena",
+    "Tupi Paulista",
+    "Panorama",
+    "Paulicéia",
+    "Ouro Verde",
+    "Irapuru",
+    "Pacaembu",
+    "Adamantina",
+    "Flora Rica",
+    "Flórida Paulista",
+    "Nova Guataporanga",
+    "São João do Pau d'Alho",
+    "Monte Castelo",
+    "Santa Mercedes",
+    "Lucélia",
+    "Osvaldo Cruz",
+    "Mariápolis",
+    "Inúbia Paulista",
+    "Sagres",
+    "Salmourão",
+    "Alta Paulista"
+  ],
+  "usuarios": {
+    "551453458": "Jeff"
+  },
+  "nome_outros_usuarios": "Maíra",
+  "ouvintes_boletim_automatico": "Jeff e Maíra"
 }

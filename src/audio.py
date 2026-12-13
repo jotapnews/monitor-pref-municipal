@@ -246,7 +246,12 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
                                  "Saiu edição nova do Diário Oficial; o resumo automático do PDF não ficou disponível, veja o PDF no grupo.")
 
     elif tipo == "pncp":
-        out["grupo"] = f"Prefeitura de {cid} — Licitações"
+        orgao = _linha(res, "Órgão")
+        eh_prefeitura = (not orgao) or bool(re.search(r"munic[ií]pio de|prefeitura", orgao, re.I))
+        if eh_prefeitura:
+            out["grupo"] = f"Prefeitura de {cid} — Licitações"
+        else:  # outro orgao com sede na cidade (ex.: estadual): NUNCA atribuir a Prefeitura
+            out["grupo"] = f"Outros órgãos públicos em {cid} — Licitações"
         obj = _linha(res, "Objeto") or _linha(res, "Em linguagem simples")
         obj = re.sub(r"^(objetivando|visando|tendo por objeto)\s+(a|o)?\s*", "", obj, flags=re.I)
         obj = re.split(r",?\s+(de acordo com|conforme|nos termos)", obj, flags=re.I)[0]
@@ -254,7 +259,8 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
             "ata de registro de preços" if "ATA" in it.get("etiqueta", "").upper() else "contrato")
         o = _normal(_primeira_frase(obj, 320))
         o = re.sub(r"\b(para|de|da|do|em) (A|O|As|Os)\b", lambda m: f"{m.group(1)} {m.group(2).lower()}", o)
-        f = f"Abriu {tipo_l} para {o[:1].lower() + o[1:]}"
+        quem_abriu = "Abriu" if eh_prefeitura else f"O órgão {_normal(orgao).title()} abriu"
+        f = f"{quem_abriu} {tipo_l} para {o[:1].lower() + o[1:]}"
         valor = it.get("valor_fmt") or ""
         f += f", no valor de {valor}." if valor else ". O valor não foi informado no portal."
         out["frases"].append(_sem_numeros(f))
@@ -366,6 +372,45 @@ def _bloco_regiao(state: Dict[str, Any], agora: datetime, horas: int, so_cidade:
     return linhas
 
 
+def _bloco_imprensa(state: Dict[str, Any], agora: datetime, horas: int, cidade: str = "",
+                    termos: Optional[List[str]] = None, maximo: int = 6) -> List[str]:
+    """Imprensa regional (NAO oficial): manchete + 1a frase, com fonte e ha quantos dias."""
+    import unicodedata
+
+    def _n(x: str) -> str:
+        return unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode().lower()
+    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    itens = []
+    vistos = set()
+    for n in state.get("imprensa_news", []):
+        try:
+            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
+        except Exception:
+            continue
+        if dt.date() < limite:
+            continue
+        blob = _n(f"{n.get('titulo', '')} {n.get('resumo', '')}")
+        if cidade and _n(cidade) not in blob and _n(cidade) not in _n(n.get("fonte", "")):
+            continue
+        if termos and not any(_n(t) in blob for t in termos):
+            continue
+        chave = _n(n.get("titulo", ""))[:50]
+        if chave in vistos:
+            continue
+        vistos.add(chave)
+        itens.append((dt, n))
+    itens.sort(key=lambda x: x[0], reverse=True)
+    linhas = []
+    for dt, n in itens[:maximo]:
+        tit = _normal(n.get("titulo", "")).strip().rstrip(".")
+        res = _primeira_frase(_normal(n.get("resumo", "")), 200)
+        frase = f"{n.get('fonte', 'Imprensa')}, {_quando_data(n['data'], agora)}: {tit}."
+        if res and _n(res)[:30] != _n(tit)[:30]:
+            frase += f" {res.rstrip('.…')}."
+        linhas.append(frase)
+    return linhas
+
+
 def _alvo_pessoa(cfg: Dict[str, Any], chave: str) -> Optional[Dict[str, Any]]:
     try:
         from dossier import _resolve_target
@@ -379,12 +424,13 @@ FILTROS_TITULO = {
     "geral": "O que as prefeituras e a Câmara registraram",
     "vereadores": "Atos, viagens e notícias dos vereadores de Junqueirópolis",
     "dracena": "Resumo de Dracena",
-    "regiao": "Notícias oficiais das prefeituras da Alta Paulista",
+    "regiao": "Tudo o que aconteceu na Alta Paulista",
+    "imprensa": "O que a imprensa regional publicou",
 }
 
 
 def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filtro: str = "geral",
-                   cfg: Optional[Dict[str, Any]] = None) -> str:
+                   cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "Jeff e Maíra") -> str:
     """Boletim INFORMATIVO: conta o que cada documento oficial diz, agrupado por quem fez, + o que se repetiu.
     filtro: geral | vereadores | dracena | regiao | <nome de politico> (ex.: anderson, neto)."""
     filtro = (filtro or "geral").strip().lower()
@@ -408,7 +454,7 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
             continue
         if filtro == "dracena" and _cidade(it) != "Dracena":
             continue
-        if filtro == "regiao":
+        if filtro in ("regiao", "imprensa"):
             continue
         if alvo:
             import unicodedata
@@ -426,10 +472,14 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
         cabeca = f"Resumo sobre {nome} ({alvo.get('cargo', '').lower()}) {periodo_txt}"
     else:
         cabeca = f"{FILTROS_TITULO[filtro]} {periodo_txt}"
-    partes = [f"Boletim Monitoramento J P, {data_txt}. {cabeca}."]
+    nome = ouvinte or "pessoal"
+    partes = [f"Olá, {nome}! Aqui é o boletim Monitoramento J P, {data_txt}. {cabeca}."]
     if filtro == "regiao":
         bloco = _bloco_regiao(state, agora, horas)
-        partes.extend(bloco or ["Nenhuma notícia nova nos sites oficiais das prefeituras da região nesse período."])
+        partes.append(f"\nComeçando pelos sites oficiais das prefeituras da região:")
+        partes.extend(bloco or ["Nenhuma notícia nova nos sites oficiais das prefeituras nesse período."])
+    elif filtro == "imprensa":
+        pass
     elif not novos:
         partes.append("Não houve nenhuma publicação nova nas fontes oficiais nesse período"
                       + (" sobre essa pessoa." if alvo else "."))
@@ -445,11 +495,22 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
                 viagens.append(f["viagem"])
         ordem = sorted(grupos, key=lambda g: (0 if g.startswith("Alerta") else 1 if "Junqueirópolis" in g and
                                                g.startswith("Prefeitura") else 2 if g.startswith("Câmara") else 3, g))
+        transicoes = ["Começando {pel} {g}", "Agora, {n}, vamos para {g}", "Seguindo para {g}", "E olha só, {n}, sobre {g}",
+                      "Também sobre {g}"]
+        k = 0
         for g in ordem:
             frases = list(dict.fromkeys(x for x in grupos[g] if x.strip(". ")))
             if not frases:
                 continue
-            partes.append(f"\n{g}:")
+            g_falado = g.replace(" — ", ", ")
+            artigo = "os" if g_falado.startswith(("Alertas", "Outros")) else "a"
+            g_falado = f"{artigo} {g_falado[:1].lower() + g_falado[1:]}" if g_falado.startswith(("Alertas", "Outros")) \
+                else f"{artigo} {g_falado}"
+            pel = "pelos" if artigo == "os" else "pela"
+            sem_artigo = g_falado.split(" ", 1)[1]
+            linha_t = transicoes[min(k, len(transicoes) - 1)]
+            partes.append("\n" + linha_t.format(g=sem_artigo if "{pel}" in linha_t else g_falado, n=nome, pel=pel) + ":")
+            k += 1
             partes.extend(frases[:6])
         comum = []
         if len(prorrog) >= 2:
@@ -463,7 +524,7 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
         if licit >= 2:
             comum.append(f"{licit} licitações abertas pela Prefeitura")
         if comum:
-            partes.append("\nEm comum no período: " + "; ".join(comum) + ".")
+            partes.append(f"\nResumindo, {nome}, o que se repetiu no período: " + "; ".join(comum) + ".")
     if alvo:
         try:
             from tce_historico import _all_regs, _cache_range, fmt_brl
@@ -482,11 +543,24 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
         bloco = _bloco_regiao(state, agora, horas, so_cidade="Dracena" if filtro == "dracena" else "", por_cidade=2)
         if bloco:
             if filtro == "geral":
-                partes.append("\nNa região, pelos sites oficiais das prefeituras:")
+                partes.append(f"\nAgora, {nome}, um giro pela região, nos sites oficiais das prefeituras:")
             partes.extend(bloco)
+    # Imprensa regional: SEMPRE separada e avisada como nao oficial
+    if filtro in ("geral", "regiao", "dracena", "imprensa") or alvo:
+        termos_p = None
+        if alvo:  # so nomes com 2+ palavras (evita homonimo)
+            termos_p = [t for t in alvo["search_terms"] if len(t.split()) >= 2]
+        bloco_i = _bloco_imprensa(state, agora, horas, cidade="Dracena" if filtro == "dracena" else "",
+                                  termos=termos_p, maximo=12 if filtro == "imprensa" else (8 if filtro == "regiao" else 5))
+        if bloco_i:
+            partes.append(f"\nE na imprensa regional, {nome}, lembrando que não é fonte oficial e vale conferir antes de publicar:")
+            partes.extend(bloco_i)
+        elif filtro == "imprensa":
+            partes.append("Nenhuma notícia da imprensa regional sobre a Alta Paulista nesse período.")
     pend = sum(1 for it in state.get("queue", {}).values()
                if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"))
-    partes.append(f"\nNa fila de aprovação: {pend} itens aguardando você. Os links oficiais estão no grupo.")
+    partes.append(f"\nNa fila de aprovação: {pend} itens aguardando. Os links estão no grupo.")
+    partes.append(f"É isso, {nome}! Até o próximo boletim.")
     texto = "\n".join(partes)
     texto = re.sub(r"…\.", "…", texto)
     texto = re.sub(r"\.\.+", ".", texto)
