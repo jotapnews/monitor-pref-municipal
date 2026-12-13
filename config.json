@@ -6,17 +6,32 @@
   "cidades": {
     "junqueiropolis": {
       "nome": "Junqueirópolis",
-      "sigla": "JUNQ",
+      "sigla": "JUNQUEIRÓPOLIS",
+      "badge": "🟢 [JUNQUEIRÓPOLIS]",
       "ibge": "3526001",
       "lat": -21.5142,
       "lon": -51.4336,
       "diario_oficial_url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial",
       "noticias_prefeitura_url": "https://www.junqueiropolis.sp.gov.br/portal/noticias",
-      "noticias_camara_url": "https://www.cmjunqueiropolis.sp.gov.br/portal/noticias"
+      "noticias_camara_url": "https://www.cmjunqueiropolis.sp.gov.br/portal/noticias",
+      "transparencia_prefeitura_url": "https://www.junqueiropolis.sp.gov.br/portal/transparencia",
+      "relatorio_viagens_url": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "proposicoes_url": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "leis_decretos_urls": [
+        {
+          "nome": "Atos / Leis da Câmara (Categoria 69)",
+          "url": "https://www.cmjunqueiropolis.sp.gov.br/portal/leis_decretos/1/0/0/0/69/0/0/0/0/0/0/0/0/0/0/0/0/0/A/data-decrescente/simples"
+        },
+        {
+          "nome": "Atos / Leis da Câmara (Categoria 74)",
+          "url": "https://www.cmjunqueiropolis.sp.gov.br/portal/leis_decretos/1/0/0/0/74/0/0/0/0/0/0/0/0/0/0/0/0/0/A/data-decrescente/simples"
+        }
+      ]
     },
     "dracena": {
       "nome": "Dracena",
       "sigla": "DRACENA",
+      "badge": "🔵 [DRACENA]",
       "ibge": "3514403",
       "lat": -21.4825,
       "lon": -51.5336,
@@ -25,22 +40,113 @@
       "noticias_camara_url": ""
     }
   },
+  "politicos_junqueiropolis": {
+    "executivo": [
+      {
+        "cargo": "PREFEITO",
+        "nome_destaque": "Neto Furini (Elio Furini Neto)",
+        "aliases": ["elio furini neto", "neto furini", "elio furini", "prefeito"],
+        "instagram": "",
+        "facebook": ""
+      },
+      {
+        "cargo": "VICE-PREFEITO",
+        "nome_destaque": "Daniel Marques (Daniel da Silva Marques)",
+        "aliases": ["daniel da silva marques", "daniel marques", "vice-prefeito", "vice prefeito"],
+        "instagram": "https://www.instagram.com/danielmarquesadv/",
+        "facebook": ""
+      },
+      {
+        "cargo": "EX-PREFEITO",
+        "nome_destaque": "Osmar Pinatto",
+        "aliases": ["osmar pinatto", "pinatto"],
+        "instagram": "https://www.instagram.com/osmar_pinatto",
+        "facebook": "https://www.facebook.com/osmarpinattoprefeito"
+      }
+    ],
+    "vereadores": [
+      {
+        "id_camara": 20,
+        "nome_destaque": "Edvaldo Carvalho (Edvaldo Aparecido Carvalho)",
+        "aliases": ["edvaldo aparecido carvalho", "edvaldo carvalho", "edvaldo"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/20/22",
+        "instagram": "",
+        "facebook": ""
+      },
+      {
+        "id_camara": 39,
+        "nome_destaque": "Renato Vieira (Renato Vieira de Brito)",
+        "aliases": ["renato vieira de brito", "renato vieira", "renato brito"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/39/22",
+        "instagram": "",
+        "facebook": ""
+      },
+      {
+        "id_camara": 45,
+        "nome_destaque": "Batata da Auto Elétrica (Reinaldo Codognato)",
+        "aliases": ["reinaldo codognato", "batata da auto eletrica", "batata", "codognato"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/45/22",
+        "instagram": "https://www.instagram.com/reinaldocodognato/",
+        "facebook": "https://www.facebook.com/reinaldo.codognato.5/"
+      },
+      {
+        "id_camara": 46,
+        "nome_destaque": "Bruno da Ambulância (Bruno Herreira)",
+        "aliases": ["bruno herreira", "bruno da ambulancia"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/46/22",
+        "instagram": "",
+        "facebook": "https://www.facebook.com/bruno.herreira.7"
+      },
+      {
+        "id_camara": 47,
+        "nome_destaque": "Anderson Neguin (Anderson Marcos Viana)",
+        "aliases": ["anderson marcos viana", "anderson neguin", "anderson neguim", "neguin"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/47/22",
+        "instagram": "https://www.instagram.com/anderson.neguin.1/",
+        "facebook": "https://www.facebook.com/vereadorandersonneguim/"
+      },
+      {
+        "id_camara": 16,
+        "nome_destaque": "Elizeu Adriano",
+        "aliases": ["elizeu adriano", "elizeu"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/16/22",
+        "instagram": "https://www.instagram.com/elizeuadriano_/",
+        "facebook": ""
+      },
+      {
+        "id_camara": 44,
+        "nome_destaque": "Samir Tino (Samir Edson Tino)",
+        "aliases": ["samir edson tino", "samir tino", "samir"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/44/22",
+        "instagram": "",
+        "facebook": ""
+      },
+      {
+        "id_camara": 35,
+        "nome_destaque": "Dr. Adriano Lopes (Adriano de Marcos Lopes)",
+        "aliases": ["adriano de marcos lopes", "dr adriano lopes", "dr. adriano lopes", "adriano lopes"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/35/22",
+        "instagram": "",
+        "facebook": "https://www.facebook.com/adriano.lopes.116259/"
+      },
+      {
+        "id_camara": 42,
+        "nome_destaque": "Teresinha Regodanso (Teresinha de Lourdes Freitas Regodanso)",
+        "aliases": ["teresinha de lourdes freitas regodanso", "teresinha regodanso", "teresinha"],
+        "url_camara": "https://www.cmjunqueiropolis.sp.gov.br/portal/vereadores/42/22",
+        "instagram": "https://www.instagram.com/teresinharegodanso/",
+        "facebook": ""
+      }
+    ]
+  },
+  "fontes_sociais_junqueiropolis": [
+    "https://www.facebook.com/camarajunqueiropolis/",
+    "https://www.facebook.com/portalfernandoramos",
+    "https://www.facebook.com/junqueiropolisemdia",
+    "https://www.facebook.com/portaloestediario",
+    "https://www.instagram.com/tvoestediario/"
+  ],
   "etiqueta_prefeito_vereadores": {
-    "termos_prefeito_junq": [
-      "prefeito",
-      "prefeita",
-      "gabinete do prefeito",
-      "chefe do executivo"
-    ],
-    "termos_vereadores_junq": [
-      "vereador",
-      "vereadores",
-      "vereadora",
-      "câmara municipal",
-      "sessão ordinária",
-      "sessão extraordinária",
-      "mesa diretora"
-    ],
     "termos_prefeito_dracena": [
       "prefeito",
       "prefeita",
@@ -110,6 +216,7 @@
   },
   "limites": {
     "max_itens_por_execucao": 8,
-    "max_seen_ids": 1500
+    "max_seen_ids": 2000,
+    "max_content_hashes": 2000
   }
 }
