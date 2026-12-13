@@ -129,7 +129,7 @@ def link_buttons_row(item: Optional[Dict[str, Any]]) -> List[Dict[str, str]]:
     link, pdf = item_links(item)
     row: List[Dict[str, str]] = []
     if link and link != pdf:
-        row.append({"text": "🔗 Abrir no site oficial", "url": link})
+        row.append({"text": "📸 Ver post" if "instagram.com" in link else "🔗 Abrir no site oficial", "url": link})
     if pdf:
         row.append({"text": "📥 Baixar PDF", "url": pdf})
     return row
@@ -242,7 +242,7 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>📅 Publicado oficialmente em:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
+        f"<b>📅 {'Publicado no Instagram em' if str(item.get('id', '')).startswith('ig_') else 'Publicado oficialmente em'}:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
         f"<i>🤖 Atualizado no grupo em: {_esc(posted_at)}</i>",
     ]
     if item.get("link"):
@@ -269,7 +269,7 @@ def format_approved_post(item: Dict[str, Any]) -> str:
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>📅 Publicado oficialmente em:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
+        f"<b>📅 {'Publicado no Instagram em' if str(item.get('id', '')).startswith('ig_') else 'Publicado oficialmente em'}:</b> {_format_date_line(item.get('data_dado', '')) if item.get('data_dado') else 'data não informada pela fonte'}",
         f"<i>🤖 Atualizado no grupo em: {_esc(posted_at)}</i>",
     ]
     if item.get("link"):

@@ -393,5 +393,15 @@
     "551453458": "Jeff"
   },
   "nome_outros_usuarios": "Maíra",
-  "ouvintes_boletim_automatico": "Jeff e Maíra"
+  "ouvintes_boletim_automatico": "Jeff e Maíra",
+  "instagram_monitor": {
+    "ig_user_id": "17841426456019765",
+    "pagina": "JPNews (@junqueiropolisdadireita)",
+    "versao_api": "v27.0",
+    "intervalo_minutos": 20,
+    "sem_acesso": {
+      "elizeuadriano_": "conta pessoal (a Meta só deixa ler contas profissionais)",
+      "teresinharegodanso": "conta pessoal (a Meta só deixa ler contas profissionais)"
+    }
+  }
 }

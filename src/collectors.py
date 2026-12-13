@@ -5,6 +5,7 @@ import io
 import json
 import re
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -1837,6 +1838,109 @@ def collect_proposicoes(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict
         print(f"[proposicoes] foto inicial: {len(banco)} proposicoes guardadas (sem cards)")
     return items[:6]
 
+
+# ---------------------------------------------------------------------------
+# INSTAGRAM DOS POLITICOS (API oficial da Meta — Business Discovery)
+# Liga sozinho quando existir o secret META_TOKEN no GitHub. So le posts publicos de contas profissionais.
+# ---------------------------------------------------------------------------
+def _ig_handle(url: str) -> str:
+    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", url or "")
+    return m.group(1).strip("/") if m else ""
+
+
+def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    import os
+    token = (os.environ.get("META_TOKEN") or "").strip()
+    conf = cfg.get("instagram_monitor", {})
+    if not token or not conf.get("ig_user_id"):
+        return []  # desligado ate o token ser guardado no GitHub
+    agora = now_sp()
+    ig_state = state.setdefault("instagram", {"vistos": [], "ultimo": "", "erro_avisado": ""})
+    try:
+        ultimo = datetime.fromisoformat(ig_state.get("ultimo", ""))
+        if (agora - ultimo).total_seconds() < 60 * int(conf.get("intervalo_minutos", 20)):
+            return []
+    except Exception:
+        pass
+    ig_state["ultimo"] = agora.isoformat(timespec="seconds")
+    vistos = set(ig_state.get("vistos", []))
+    primeira_vez = not vistos
+    sem_acesso = conf.get("sem_acesso", {})
+    perfis = []
+    for grupo in ("executivo", "vereadores"):
+        for p in cfg.get("politicos_junqueiropolis", {}).get(grupo, []):
+            h = _ig_handle(p.get("instagram", ""))
+            if h and h not in sem_acesso:
+                perfis.append((h, p))
+    items: List[Dict[str, Any]] = []
+    badge = cfg.get("cidades", {}).get("junqueiropolis", {}).get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+    versao = conf.get("versao_api", "v27.0")
+    for handle, perfil in perfis:
+        campos = (f"business_discovery.username({handle})"
+                  "{username,name,media.limit(4){id,caption,timestamp,permalink,media_type}}")
+        url = (f"https://graph.facebook.com/{versao}/{conf['ig_user_id']}?fields="
+               + urllib.parse.quote(campos, safe="(){},.") + "&access_token=" + urllib.parse.quote(token))
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=20) as r:
+                dados = json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            corpo = e.read().decode("utf-8", errors="ignore")
+            if '"code":190' in corpo or "Session has expired" in corpo or "access token" in corpo.lower():
+                if ig_state.get("erro_avisado") != agora.strftime("%Y-%m-%d"):
+                    ig_state["erro_avisado"] = agora.strftime("%Y-%m-%d")
+                    items.append({
+                        "id": make_id("igerro", agora.strftime("%Y-%m-%d")), "priority": 1,
+                        "etiqueta": "⚠️ AVISO DO BOT — INSTAGRAM PAROU",
+                        "tag_header": "⚠️ AVISO DO BOT — token do Instagram vencido ou inválido",
+                        "titulo": "O monitor de posts do Instagram parou: o token da Meta venceu ou foi revogado",
+                        "resumo": "Gere um token novo no Graph API Explorer (Página JPNews) e atualize o secret META_TOKEN no GitHub.",
+                        "fonte": "Monitoramento JP", "link": "https://developers.facebook.com/tools/explorer/",
+                        "data_dado": fmt_dt(), "aviso": "Só você vê este aviso.",
+                    })
+                break
+            print(f"[instagram:{handle}] HTTP {e.code}: {corpo[:160]}")
+            continue
+        except Exception as e:
+            print(f"[instagram:{handle}] Erro: {e}")
+            continue
+        bd = dados.get("business_discovery", {}) or {}
+        for m in (bd.get("media", {}) or {}).get("data", []) or []:
+            mid = str(m.get("id", ""))
+            if not mid or mid in vistos:
+                continue
+            vistos.add(mid)
+            if primeira_vez:
+                continue  # 1a vez: so guarda o que ja existe (nao manda posts antigos)
+            try:
+                dt = datetime.strptime(m.get("timestamp", "")[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).astimezone(TZ_SP)
+                data_txt = dt.strftime("%d/%m/%Y %H:%M")
+            except Exception:
+                data_txt = ""
+            legenda = re.sub(r"\s+", " ", str(m.get("caption") or "")).strip()
+            simples = legenda[:500] + ("…" if len(legenda) > 500 else "")
+            nome = perfil.get("nome_destaque", handle)
+            tipo_post = {"VIDEO": "vídeo/reel", "CAROUSEL_ALBUM": "carrossel de fotos", "IMAGE": "foto"}.get(
+                str(m.get("media_type", "")), "post")
+            items.append({
+                "id": make_id("ig", mid),
+                "priority": 3,
+                "etiqueta": f"📸 INSTAGRAM — {nome}",
+                "tag_header": f"{badge} 📸 POST NOVO NO INSTAGRAM — 👤 {nome}",
+                "titulo": f"{nome} publicou {tipo_post} no Instagram (@{handle})",
+                "resumo": (f"📝 O que ele(a) escreveu: {simples or '(post sem legenda)'}\n"
+                           f"ℹ️ Rede social do político: é a versão dele(a), não é fonte oficial da Prefeitura/Câmara."),
+                "fonte": f"Instagram @{handle} (perfil público, lido pela API oficial da Meta)",
+                "link": m.get("permalink", f"https://www.instagram.com/{handle}/"),
+                "data_dado": data_txt,
+                "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
+                "ig_handle": handle,
+                "ig_legenda": simples,
+            })
+    ig_state["vistos"] = list(vistos)[-800:]
+    if primeira_vez:
+        print(f"[instagram] foto inicial: {len(vistos)} posts guardados (sem cards)")
+    return items[:6]
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -1853,6 +1957,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
         collected.extend(collect_proposicoes(cfg, state))
     except Exception as e:
         print(f"[proposicoes] Erro geral: {e}")
+    try:  # 📸 Instagram dos politicos (so liga com o secret META_TOKEN)
+        collected.extend(collect_instagram(cfg, state))
+    except Exception as e:
+        print(f"[instagram] Erro geral: {e}")
     try:  # 🔍 alertas "para investigar" (padroes fora do comum em dados oficiais)
         from alertas import gerar_alertas
         collected.extend(gerar_alertas(cfg, state))

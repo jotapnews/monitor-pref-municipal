@@ -295,6 +295,12 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
         acao = _verbo_ato(_primeira_frase(oficial, 260))
         out["frases"].append(_sem_numeros(f"A Câmara {acao[:1].lower() + acao[1:]}."))
 
+    elif tipo == "ig":
+        out["grupo"] = "Redes sociais dos políticos"
+        quem = re.sub(r"\s*\(.*$", "", tit.split(" publicou")[0])
+        leg = _resumo_curto(str(it.get("ig_legenda", "")), 200)
+        out["frases"].append(f"{quem} postou no Instagram: {leg}" if leg else f"{quem} fez um post novo no Instagram.")
+
     elif tipo == "alr":
         out["grupo"] = "Para investigar (não é acusação)"
         fatos = [ln.strip("• ").strip() for ln in res.splitlines() if ln.startswith("•")][:3]
@@ -599,7 +605,9 @@ def _secao(titulo: str, grupos: Dict[str, List[str]], ordem_prefixos: List[str])
         frases = list(dict.fromkeys(x for x in grupos[g] if x.strip(". ")))
         if not frases:
             continue
-        if g.startswith("Para investigar"):
+        if g.startswith("Redes sociais"):
+            sub = "Nas redes sociais dos políticos (versão deles, não é fonte oficial)"
+        elif g.startswith("Para investigar"):
             sub = "Para investigar, não é acusação"
         elif g.startswith("Outros órgãos"):
             sub = "Outros órgãos públicos (não é a Prefeitura)"
@@ -642,7 +650,7 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
     ordem = ["Alertas", "Prefeitura de Junqueirópolis — Diário", "Prefeitura de Junqueirópolis — Licitações",
              "Prefeitura de Junqueirópolis — Gastos", "Outros órgãos", "Câmara de Junqueirópolis — Atos",
              "Câmara de Junqueirópolis — Projetos", "Câmara de Junqueirópolis — Viagens",
-             "Câmara de Junqueirópolis — Notícias", "Para investigar", "Prefeitura de Dracena"]
+             "Câmara de Junqueirópolis — Notícias", "Redes sociais", "Para investigar", "Prefeitura de Dracena"]
 
     if alvo:
         resumo_sem_ranking = lambda it: re.split(r"Ranking parcial|Também aparecem no PDF", str(it.get("resumo", "")))[0]

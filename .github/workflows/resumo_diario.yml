@@ -30,5 +30,6 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
         run: |
           python src/main.py --mode daily-report
