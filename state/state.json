@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799291,
+  "last_update_id": 972799303,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -374,9 +374,10 @@
       "data_dado": "08/12/2026",
       "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
       "content_hash": "35b8a00ceb80",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 17:05",
-      "message_id": 47
+      "message_id": 47,
+      "approved_at": "13/12/2026 19:55"
     },
     "pncp_f42d7a930e": {
       "id": "pncp_f42d7a930e",
@@ -390,9 +391,10 @@
       "data_dado": "08/12/2026",
       "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
       "content_hash": "6bb87912dd39",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 17:05",
-      "message_id": 48
+      "message_id": 48,
+      "approved_at": "13/12/2026 19:55"
     },
     "pncp_97e114f824": {
       "id": "pncp_97e114f824",
@@ -408,9 +410,10 @@
       "valor_fmt": "",
       "valor_para": "Objetivando a venda de bens móveis inservíveis de propriedade do município de junqueirópolis (veículos e pneus)",
       "content_hash": "3270e91eeeec",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 17:48",
-      "message_id": 53
+      "message_id": 53,
+      "approved_at": "13/12/2026 19:54"
     },
     "lei_bdb1557e62": {
       "id": "lei_bdb1557e62",
@@ -427,9 +430,10 @@
       "valor_fmt": "",
       "valor_para": "",
       "content_hash": "3197ce9ff69e",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 18:24",
-      "message_id": 55
+      "message_id": 55,
+      "approved_at": "13/12/2026 19:54"
     },
     "alr_4d65fb76e74a": {
       "id": "alr_4d65fb76e74a",
@@ -443,9 +447,10 @@
       "data_dado": "08/2026",
       "aviso": "Alerta automático para apuração jornalística. Não publicar como acusação.",
       "content_hash": "9691442900a6",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 19:08",
-      "message_id": 62
+      "message_id": 62,
+      "approved_at": "13/12/2026 19:54"
     },
     "alr_4db684294bb8": {
       "id": "alr_4db684294bb8",
@@ -459,9 +464,10 @@
       "data_dado": "10/2026",
       "aviso": "Alerta automático para apuração jornalística. Não publicar como acusação.",
       "content_hash": "cb799e8cdc62",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 19:08",
-      "message_id": 63
+      "message_id": 63,
+      "approved_at": "13/12/2026 19:54"
     },
     "alr_aab848aec230": {
       "id": "alr_aab848aec230",
@@ -495,9 +501,10 @@
       "prop_situacao": "Rejeitado",
       "prop_assunto": "Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e função de confiança na Prefeitura e Câmara Municipal de Junqueirópolis.",
       "content_hash": "52ddb1a75420",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 19:15",
-      "message_id": 68
+      "message_id": 68,
+      "approved_at": "13/12/2026 19:54"
     },
     "prop_6eb8937419": {
       "id": "prop_6eb8937419",
@@ -514,9 +521,10 @@
       "prop_situacao": "Aprovado",
       "prop_assunto": "Dispõe sobre o recebimento em doação de trecho de estradas rurais.",
       "content_hash": "9ac94a94a6e4",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "APROVADO",
       "created_at": "13/12/2026 19:15",
-      "message_id": 69
+      "message_id": 69,
+      "approved_at": "13/12/2026 19:54"
     }
   },
   "viagens_cache": {
