@@ -11,6 +11,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional, Tuple
 
+from tcesp import summarize_prefeitura_gastos
+
 TZ_SP = timezone(timedelta(hours=-3))
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 MonitoramentoJP/2.0"}
 
@@ -990,11 +992,61 @@ def collect_covid_alta_paulista(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
     return items
 
 
+def collect_gastos_prefeito_tcesp(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Monitora os gastos oficiais da Prefeitura de Junqueirópolis via API do TCE-SP (onde vai cada real)."""
+    items: List[Dict[str, Any]] = []
+    junq = cfg.get("cidades", {}).get("junqueiropolis", {})
+    badge = junq.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+
+    res = summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA")
+    if not res:
+        return items
+
+    item_id = make_id("tce", f"junq:{res['ano']}:{res['mes']}")
+    if item_id in state["seen_ids"]:
+        return items
+
+    resumo_lines = [
+        f"👤 Gestão: Neto Furini (Prefeitura Municipal de Junqueirópolis)",
+        f"📅 Mês oficial mais recente no TCE-SP: {res['mes_nome']}/{res['ano']}",
+        f"💰 Total PAGO no mês: {res['total_pago_fmt']}",
+        f"📄 Total EMPENHADO no mês: {res['total_empenhado_fmt']}",
+        "",
+        "🏦 Para onde foi o dinheiro (Top 5 fornecedores pagos):",
+    ]
+    for idx, (nm, val_fmt) in enumerate(res["top_fornecedores"], 1):
+        resumo_lines.append(f"{idx}. {nm}: {val_fmt}")
+
+    if res["maiores_pagamentos"]:
+        resumo_lines.append("")
+        resumo_lines.append("🔎 Maiores pagamentos individuais:")
+        for pg in res["maiores_pagamentos"][:3]:
+            resumo_lines.append(
+                f"• {pg['data']} | {pg['fornecedor']} — {pg['valor_fmt']} (Empenho {pg['empenho']})"
+            )
+    resumo_lines.append(f"🔗 Conferir dados brutos no TCE-SP: {res['api_url']}")
+
+    items.append({
+        "id": item_id,
+        "priority": 2,
+        "etiqueta": "GASTOS PREFEITO / PREFEITURA — JUNQUEIRÓPOLIS (TCE-SP)",
+        "tag_header": f"{badge} 💰 GASTOS DO PREFEITO (TCE-SP — ONDE VAI CADA REAL)",
+        "titulo": f"Despesas oficiais da Prefeitura de Junqueirópolis — {res['mes_nome']}/{res['ano']} ({res['total_pago_fmt']})",
+        "resumo": "\n".join(resumo_lines),
+        "fonte": "Tribunal de Contas do Estado de São Paulo (TCE-SP — API Oficial)",
+        "link": res["portal_url"],
+        "data_dado": f"{res['mes_nome']}/{res['ano']}",
+        "aviso": "Dados oficiais do TCE-SP (sempre verificar no link oficial para evitar falso positivo).",
+    })
+    return items
+
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
     collected.extend(collect_alerta_civil(cfg, state))
     collected.extend(collect_diario_oficial(cfg, state))
+    collected.extend(collect_gastos_prefeito_tcesp(cfg, state))
     collected.extend(collect_leis_junqueiropolis(cfg, state))
     collected.extend(collect_viagens_junqueiropolis(cfg, state))
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
