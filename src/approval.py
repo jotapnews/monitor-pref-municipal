@@ -64,7 +64,7 @@ def item_links(item: Optional[Dict[str, Any]]) -> Tuple[str, str]:
     """(link para abrir, link para baixar o PDF) — so URLs oficiais ja presentes no item."""
     if not item:
         return "", ""
-    link = str(item.get("link") or "").strip()
+    link = str(item.get("link") or "").strip().replace("tce.sp.gov.br/municipios/", "tce.sp.gov.br/municipio/")
     pdf = str(item.get("pdf") or "").strip()
     if not pdf and ("/download/" in link or link.lower().endswith(".pdf")):
         pdf = link
@@ -277,6 +277,62 @@ def format_approved_post(item: Dict[str, Any]) -> str:
     if item.get("aviso"):
         lines.append(f"<i>Obs.: {_esc(item['aviso'])}</i>")
     return "\n".join(lines).strip()
+
+
+def build_social_post(item: Dict[str, Any]) -> str:
+    """Post pronto (Instagram/WhatsApp): manchete + o que aconteceu + data + fonte oficial + hashtags. Texto puro."""
+    from audio import _frase_item, _sem_numeros
+
+    info = _frase_item(item)
+    tipo = str(item.get("id", "")).split("_")[0]
+    frases = [f for f in info["frases"] if f.strip(". ") and "não ficou disponível" not in f]
+    corpo = re.sub(r"\s+", " ", " ".join(frases[:3])).strip()
+    corpo = re.sub(r"\.{2,}", ".", corpo)
+    cidade_t = "Dracena" if "DRACENA" in str(item.get("etiqueta", "")).upper() else "Junqueirópolis"
+    res = str(item.get("resumo", ""))
+    if tipo == "pncp":
+        org = re.search(r"Órgão:\s*(.+)", res)
+        quem = f"Prefeitura de {cidade_t}" if not org or re.search(r"munic[ií]pio|prefeitura", org.group(1), re.I) \
+            else org.group(1).strip().title()
+        manchete = f"{quem} abre licitação"
+        corpo = re.sub(r"^Abriu ", f"A {quem} abriu " if quem.startswith("Prefeitura") else f"{quem} abriu ", corpo)
+    elif tipo == "via":
+        m = re.search(r"VIAGEM E GASTO — 👤 (.+)", str(item.get("tag_header", "")))
+        quem = m.group(1).strip() if m and "relatório" not in m.group(1).lower() else "Vereador"
+        onde = re.search(r"Onde foi:\s*(.+)", res)
+        manchete = f"Vereador {quem} viaja a {onde.group(1).strip()}" if onde and quem != "Vereador" else "Viagem oficial de vereador"
+    elif tipo == "lei":
+        manchete = f"Câmara de {cidade_t} publica ato oficial"
+    elif tipo == "do":
+        manchete = f"Diário Oficial de {cidade_t}: o que foi publicado" if corpo else f"Nova edição do Diário Oficial de {cidade_t}"
+        corpo = corpo or "Confira a edição completa no link oficial."
+    elif tipo in ("tce", "tcep"):
+        manchete = f"Para onde foi o dinheiro da Prefeitura de {cidade_t}"
+    else:
+        primeira = re.split(r"(?<=[a-z0-9)])\.\s", corpo or str(item.get("titulo", "")), maxsplit=1)[0]
+        manchete = primeira if len(primeira) <= 110 else f"Novidade oficial em {cidade_t}"
+        if corpo.startswith(primeira):
+            corpo = corpo[len(primeira):].strip(" .")
+    resto = corpo
+    cidade = "Dracena" if "DRACENA" in str(item.get("etiqueta", "")).upper() and "JUNQ" not in str(item.get("etiqueta", "")).upper() \
+        else "Junqueirópolis"
+    dinfo = describe_event_date(str(item.get("data_dado", "")))
+    quando = f"{dinfo['date_fmt']} ({dinfo['weekday']})" if dinfo.get("parsed") else str(item.get("data_dado", ""))
+    linhas = [f"📢 {manchete.rstrip('.')}", ""]
+    if resto:
+        linhas += [resto.rstrip(".") + ".", ""]
+    linhas.append(f"📅 {quando}")
+    linhas.append(f"📎 Fonte oficial: {item.get('fonte', '')}")
+    link, pdf = item_links(item)
+    if link or pdf:
+        linhas.append(f"🔗 {link or pdf}")
+    tags = ["#" + cidade.replace(" ", ""), "#AltaPaulista", "#Transparência"]
+    if "via" == str(item.get("id", "")).split("_")[0]:
+        tags.append("#Câmara")
+    if str(item.get("id", "")).startswith(("pncp", "do")):
+        tags.append("#DinheiroPúblico")
+    linhas += ["", " ".join(tags)]
+    return _sem_numeros("\n".join(linhas)) if False else "\n".join(linhas)
 
 
 def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
@@ -515,6 +571,12 @@ def process_updates(
                 if publish_chat_id:
                     tg.send_message(publish_chat_id, approved_text)
                 tg.answer_callback_query(cb_id, "Aprovado com sucesso!")
+                try:  # 📲 post pronto para Instagram/WhatsApp (mensagem separada = copiar inteira)
+                    tg.send_message(msg_chat_id, "📲 <b>POST PRONTO</b> — toque e segure a próxima mensagem para copiar "
+                                    "(Instagram / WhatsApp / Facebook):", reply_to_message_id=msg_id)
+                    tg.send_message(msg_chat_id, build_social_post(item), parse_mode=None)
+                except Exception as e:
+                    print(f"[post] Erro ao montar post: {e}")
                 processed += 1
 
             elif action == "ignore":
