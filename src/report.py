@@ -203,8 +203,13 @@ def build_daily_report_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]
     lines.append("")
     lines.append("<i>Digite <b>/relatorio</b> a qualquer momento para atualizar este resumo, ou <b>/fila</b> para ver pendências. Nada publica sem sua aprovação.</i>")
 
-    full_text = "\n".join(lines).strip()
-    # Telegram message max length is 4096 chars
-    if len(full_text) > 3950:
-        full_text = full_text[:3900] + "\n...\n<i>Relatório truncado por limite do Telegram.</i>"
-    return full_text
+    # Monta respeitando o limite de 4096 chars do Telegram SEM nunca cortar tag HTML ao meio
+    safe_lines: List[str] = []
+    total_len = 0
+    for ln in lines:
+        if total_len + len(ln) + 1 > 3800:
+            safe_lines.append("<i>... (resumo condensado pelo limite do Telegram)</i>")
+            break
+        safe_lines.append(ln)
+        total_len += len(ln) + 1
+    return "\n".join(safe_lines).strip()
