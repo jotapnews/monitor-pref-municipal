@@ -146,6 +146,7 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
         "<b>📌 PAINEL DE ATALHOS — MONITORAMENTO JP</b>\n\n"
         "Toque em qualquer botão abaixo para receber o resumo pronto (com nomes e valores em <b>negrito</b> e links oficiais):\n"
         "• <b>Relatório Hoje / Fila</b>\n"
+        "• <b>🔊 Boletim em áudio</b> (voz lendo o que chegou nas últimas 24h)\n"
         "• <b>Gastos do Prefeito (TCE-SP) / Neto Furini</b>\n"
         "• <b>Vereadores / Dracena / Capivara individual</b>\n\n"
         "<i>Dica: fixe esta mensagem no topo do grupo para usar sempre que quiser (ou digite /menu).</i>"
@@ -157,6 +158,7 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
     # Registra também os comandos no menu "/" do Telegram
     tg.set_my_commands([
         {"command": "menu", "description": "Abrir painel de botões de atalho"},
+        {"command": "boletim", "description": "Boletim em áudio das últimas 24 horas"},
         {"command": "relatorio", "description": "Relatório diário completo de Junqueirópolis"},
         {"command": "fila", "description": "Ver fila de aprovação (Alerta Civil no topo)"},
         {"command": "buscar", "description": "Capivara/dossiê de qualquer nome ou empresa"},
@@ -484,7 +486,16 @@ def process_updates(
             text = (message.get("text") or "").strip()
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
-            if text.startswith("/menu"):
+            if text.startswith("/boletim"):
+                from audio import montar_boletim
+                from collectors import now_sp
+
+                enviar_audio(tg, msg_chat_id, montar_boletim(state, now_sp()),
+                             legenda="🔊 <b>Boletim Monitoramento JP</b> — últimas 24 horas",
+                             markup=build_shortcut_menu_markup())
+                processed += 1
+
+            elif text.startswith("/menu"):
                 send_shortcut_menu(tg, msg_chat_id, try_pin=True)
                 processed += 1
 

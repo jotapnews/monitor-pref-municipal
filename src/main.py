@@ -74,6 +74,15 @@ def main() -> int:
             print(f"[daily-report] Audio falhou (relatorio ja foi enviado): {e}")
         return 0 if res.get("ok") else 1
 
+    # 0) Painel de atalhos novo (uma vez por versao): aparece sozinho e tenta fixar no topo
+    PAINEL_VERSAO = 2  # v2 = com "Boletim em audio"
+    if args.mode in ("full", "callbacks") and int(state.get("painel_versao") or 0) < PAINEL_VERSAO:
+        res_menu = send_shortcut_menu(tg, chat_id, try_pin=True)
+        if res_menu.get("ok"):
+            state["painel_versao"] = PAINEL_VERSAO
+            save_json(args.state, {k: v for k, v in state.items() if k not in TCE_KEYS})
+        print(f"[menu] Painel novo enviado: ok={res_menu.get('ok')}")
+
     # 1) Sempre processa aprovações, recusas, edições, /fila e /relatorio primeiro
     cb_count = process_updates(tg, chat_id, owner_id, state, publish_chat_id=publish_chat_id, cfg=cfg)
     print(f"[approval] Atualizações processadas: {cb_count}")
