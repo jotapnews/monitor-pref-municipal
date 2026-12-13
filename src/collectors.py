@@ -9,10 +9,16 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 TZ_SP = timezone(timedelta(hours=-3))
-HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 MonitoramentoJP/1.0"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 MonitoramentoJP/2.0"}
+
+STOPWORDS = {
+    "de", "da", "do", "das", "dos", "a", "o", "as", "os", "e", "em", "na", "no",
+    "nas", "nos", "para", "por", "com", "sem", "que", "um", "uma", "ao", "aos",
+    "se", "suas", "seus", "sua", "seu", "sobre", "entre", "apos", "ate",
+}
 
 
 def now_sp() -> datetime:
@@ -32,6 +38,15 @@ def norm_text(text: str) -> str:
     text = unicodedata.normalize("NFKD", text or "")
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     return re.sub(r"\s+", " ", text.lower()).strip()
+
+
+def content_signature(text: str) -> str:
+    """Assinatura normalizada para evitar duplicação entre Instagram/Facebook/Portais."""
+    cleaned = re.sub(r"https?://\S+", " ", text or "")
+    cleaned = re.sub(r"[^a-zA-Z0-9À-ÿ\s]", " ", cleaned)
+    tokens = [w for w in norm_text(cleaned).split() if len(w) >= 3 and w not in STOPWORDS]
+    core = " ".join(tokens[:14])
+    return hashlib.sha1(core.encode("utf-8")).hexdigest()[:12]
 
 
 def clean_html(raw: str) -> str:
@@ -69,9 +84,93 @@ def set_cooldown(state: Dict[str, Any], key: str) -> None:
     state.setdefault("cooldowns", {})[key] = now_sp().isoformat()
 
 
+def parse_brl(value_str: str) -> float:
+    m = re.search(r"([\d\.]+,\d{2})", value_str or "")
+    if not m:
+        return 0.0
+    try:
+        return float(m.group(1).replace(".", "").replace(",", "."))
+    except Exception:
+        return 0.0
+
+
+def fmt_brl(val: float) -> str:
+    s = f"{val:,.2f}"
+    return "R$ " + s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def detect_destaque_junqueiropolis(cfg: Dict[str, Any], text: str) -> Tuple[str, List[str]]:
+    """
+    Identifica se há Prefeito, Vice, Ex-Prefeito ou Vereador(es) de Junqueirópolis
+    citados no texto, retornando (categoria_destaque, lista_de_nomes_em_destaque).
+    """
+    nt = norm_text(text)
+    pol = cfg.get("politicos_junqueiropolis", {})
+
+    vereadores_found: List[str] = []
+    for v in pol.get("vereadores", []):
+        for alias in v.get("aliases", []):
+            a = norm_text(alias)
+            if a and re.search(rf"\b{re.escape(a)}\b", nt):
+                if v["nome_destaque"] not in vereadores_found:
+                    vereadores_found.append(v["nome_destaque"])
+                break
+
+    exec_found: List[Tuple[str, str]] = []
+    for e in pol.get("executivo", []):
+        for alias in e.get("aliases", []):
+            a = norm_text(alias)
+            if a and re.search(rf"\b{re.escape(a)}\b", nt):
+                pair = (e["cargo"], e["nome_destaque"])
+                if pair not in exec_found:
+                    exec_found.append(pair)
+                break
+
+    if vereadores_found:
+        return ("VEREADOR", vereadores_found)
+    if exec_found:
+        return (exec_found[0][0], [p[1] for p in exec_found])
+    return ("", [])
+
+
+def simplificar_juridiques(texto: str) -> str:
+    """Traduz termos jurídicos difíceis de leis/atos municipais para linguagem simples (100% grátis, sem IA paga)."""
+    nt = norm_text(texto)
+    explicacoes: List[str] = []
+
+    regras = [
+        ("abona", "Abono de falta (o vereador não tem desconto no salário pela ausência)."),
+        ("deslocamento institucional", "Autorização oficial de viagem a trabalho representando o município/Câmara."),
+        ("credito adicional suplementar", "Autoriza acrescentar dinheiro extra no orçamento para uma despesa já prevista."),
+        ("credito adicional especial", "Autoriza criar uma nova despesa no orçamento que não estava prevista antes."),
+        ("inexigibilidade", "Contratação direta sem licitação, justificada por fornecedor único ou lei específica."),
+        ("dispensa de licitacao", "Contratação direta sem licitação dentro das hipóteses permitidas por lei."),
+        ("termo aditivo", "Prorrogação de prazo ou ajuste de valor em um contrato já existente."),
+        ("termo de colaboracao", "Repasse de verba pública para parceria com entidade/instituição."),
+        ("termo de fomento", "Repasse de verba pública para apoiar projeto de entidade/instituição."),
+        ("pregao eletronico", "Compra pública por disputa de menor preço pela internet."),
+        ("chamamento publico", "Seleção pública para entidades ou projetos receberem recursos."),
+        ("utilizacao do veiculo", "Regra sobre uso de carro oficial da Câmara/Prefeitura."),
+        ("transferida a realizacao", "Mudança de data ou horário de sessão oficial."),
+        ("estrutura organizacional", "Mudança na organização de cargos, setores ou funcionamento interno."),
+        ("revoga", "Cancela ou retira de vigor uma norma anterior."),
+        ("altera a redacao", "Muda regras ou trechos de uma lei que já existia."),
+        ("institui", "Cria oficialmente uma nova regra, programa ou comissão."),
+        ("suplementacao", "Reforço de verba no orçamento municipal."),
+        ("contas", "Análise ou aprovação da prestação de contas de dinheiro público."),
+        ("mesa diretora", "Escolha ou decisão dos vereadores que comandam a Câmara (presidente, vice e secretários)."),
+    ]
+    for chave, explicacao in regras:
+        if chave in nt and explicacao not in explicacoes:
+            explicacoes.append(explicacao)
+
+    if explicacoes:
+        return " ".join(explicacoes[:2])
+    return "Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos."
+
+
 # ---------------------------------------------------------------------------
 # ETIQUETA 3: ALERTA CIVIL (PRIORIDADE 1 — TOPO DA FILA)
-# Só INMET oficial + instruções oficiais da Defesa Civil. Nunca rumor.
 # ---------------------------------------------------------------------------
 def collect_alerta_civil(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
@@ -105,14 +204,8 @@ def collect_alerta_civil(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dic
             fim = str(aviso.get("fim") or aviso.get("data_fim") or "").strip()
             riscos = aviso.get("riscos") or []
             instrucoes = aviso.get("instrucoes") or []
-            if isinstance(riscos, list):
-                riscos_txt = "; ".join(str(x).strip() for x in riscos[:2] if x)
-            else:
-                riscos_txt = str(riscos).strip()
-            if isinstance(instrucoes, list):
-                inst_txt = "; ".join(str(x).strip() for x in instrucoes[:2] if x)
-            else:
-                inst_txt = str(instrucoes).strip()
+            riscos_txt = "; ".join(str(x).strip() for x in riscos[:2] if x) if isinstance(riscos, list) else str(riscos).strip()
+            inst_txt = "; ".join(str(x).strip() for x in instrucoes[:2] if x) if isinstance(instrucoes, list) else str(instrucoes).strip()
 
             cidades_str = " e ".join(matched_cities)
             resumo_lines = [
@@ -127,8 +220,8 @@ def collect_alerta_civil(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dic
             items.append({
                 "id": item_id,
                 "priority": 1,
-                "etiqueta": "ALERTA CIVIL",
-                "tag_header": "🚨 ALERTA CIVIL — TOPO DA FILA",
+                "etiqueta": f"ALERTA CIVIL — {cidades_str.upper()}",
+                "tag_header": f"🚨🚨 [ALERTA CIVIL — TOPO DA FILA] ({cidades_str.upper()})",
                 "titulo": f"{desc} ({cidades_str})",
                 "resumo": "\n".join(resumo_lines),
                 "fonte": "INMET / Defesa Civil (Alerta Oficial)",
@@ -140,40 +233,128 @@ def collect_alerta_civil(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dic
 
 
 # ---------------------------------------------------------------------------
-# ETIQUETA 1: DIÁRIO OFICIAL (Dracena e Junqueirópolis, sempre link oficial)
+# ETIQUETA 1: DIÁRIO OFICIAL (Dracena e Junqueirópolis, com RESUMO DO PDF)
 # ---------------------------------------------------------------------------
+ACT_HEADER_RE = re.compile(
+    r"^(?:DECRETO|PORTARIA|LEI(?:\s+MUNICIPAL|\s+COMPLEMENTAR)?|EDITAL(?:\s+DE\s+[\w\sÀ-ÿ]+)?|"
+    r"PREG[ÃA]O(?:\s+ELETR[ÔO]NICO|\s+PRESENCIAL)?|DISPENSA|INEXIGIBILIDADE|CHAMAMENTO\s+P[ÚU]BLICO|"
+    r"EXTRATO\s+DO?\s+[\w\sÀ-ÿ]+|TERMO\s+DE\s+[\w\sÀ-ÿ]+|AVISO\s+DE\s+[\w\sÀ-ÿ]+|"
+    r"CONCORR[ÊE]NCIA|CONCURSO\s+P[ÚU]BLICO|PROCESSO\s+SELETIVO|CONVOCA[ÇC][ÃA]O|ATO\s+N[º°\.])",
+    re.I,
+)
+
+
+def _summarize_diario_pdf(download_url: str, cfg: Dict[str, Any], max_acts: int = 5) -> str:
+    if not download_url:
+        return ""
+    try:
+        import pypdf  # type: ignore
+    except ImportError:
+        return ""
+
+    try:
+        dl_html = fetch_text(download_url, timeout=18)
+        m = re.search(r'url=([^"\'>\s]+\.pdf)', dl_html, re.I)
+        pdf_url = abs_url(download_url, m.group(1)) if m else download_url
+        req = urllib.request.Request(pdf_url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            pdf_bytes = r.read(15 * 1024 * 1024)
+        reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
+    except Exception as e:
+        print(f"[diario_pdf] Não foi possível ler PDF ({download_url}): {e}")
+        return ""
+
+    num_pages = len(reader.pages)
+    acts: List[str] = []
+    seen_acts = set()
+    valores: List[str] = []
+    seen_vals = set()
+    full_sample = ""
+
+    for page in reader.pages[:15]:
+        raw = page.extract_text() or ""
+        full_sample += " " + raw
+        lines = [re.sub(r"\s+", " ", ln).strip() for ln in raw.splitlines()]
+        lines = [ln for ln in lines if ln and not re.match(r"^Diário Oficial do Município|^https?://", ln, re.I)]
+
+        for idx, ln in enumerate(lines):
+            for vm in re.findall(r"R\$\s*[\d\.]+,\d{2}", ln):
+                if vm not in seen_vals:
+                    seen_vals.add(vm)
+                    valores.append(vm)
+
+            if len(acts) >= max_acts:
+                continue
+            if ACT_HEADER_RE.match(ln) and len(ln) >= 10:
+                snippet = ln[:130]
+                if idx + 1 < len(lines):
+                    nxt = lines[idx + 1]
+                    if len(nxt) >= 10 and not ACT_HEADER_RE.match(nxt) and not nxt.lower().startswith("página"):
+                        snippet = f"{snippet} — {nxt[:90]}"
+                key = norm_text(snippet[:55])
+                if key not in seen_acts:
+                    seen_acts.add(key)
+                    acts.append(f"• {snippet}")
+
+    parts = [f"Resumo automático do PDF ({num_pages} páginas — não precisa abrir para entender):"]
+    if acts:
+        parts.extend(acts)
+    else:
+        first_txt = re.sub(r"\s+", " ", (reader.pages[0].extract_text() or "")).strip()
+        if first_txt:
+            parts.append(f"• Trecho inicial: {first_txt[:260]}...")
+    if valores:
+        parts.append("💰 Valores citados: " + ", ".join(valores[:4]))
+    _, nomes = detect_destaque_junqueiropolis(cfg, full_sample[:12000])
+    if nomes:
+        parts.append("👤 Nomes citados no PDF: " + ", ".join(nomes[:4]))
+    parts.append("📌 Em linguagem simples: " + simplificar_juridiques(full_sample[:6000]))
+    return "\n".join(parts)
+
+
 def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     for cid_key, cidade in cfg.get("cidades", {}).items():
         url = cidade.get("diario_oficial_url")
         if not url:
             continue
+        badge = cidade.get("badge", f"[{cidade['sigla']}]")
         try:
             page = fetch_text(url, timeout=20)
         except Exception as e:
             print(f"[diario_oficial:{cid_key}] Erro: {e}")
             continue
 
+        dl_by_ver: Dict[str, str] = {}
+        for m in re.finditer(
+            r'href=["\']([^"\']*/portal/diario-oficial/ver/(\d+)[^"\']*)["\'](.{0,1500}?)href=["\']([^"\']*/portal/download/diario-oficial/[^"\']+)["\']',
+            page,
+            re.S | re.I,
+        ):
+            ver_id = m.group(2)
+            if ver_id not in dl_by_ver:
+                dl_by_ver[ver_id] = abs_url(url, m.group(4))
+
         matches = re.findall(
-            r'<a[^>]+href=["\']([^"\']*/portal/diario-oficial/ver/\d+[^"\']*)["\'][^>]*>(.*?)</a>',
+            r'<a[^>]+href=["\']([^"\']*/portal/diario-oficial/ver/(\d+)[^"\']*)["\'][^>]*>(.*?)</a>',
             page,
             re.S | re.I,
         )
         seen_hrefs = set()
         found_for_city = 0
-        for href, raw_inner in matches:
+        for href, ver_id, raw_inner in matches:
             full_link = abs_url(url, href)
             if full_link in seen_hrefs:
                 continue
             text = clean_html(raw_inner)
-            # Prefer the richer card link over bare "Ler online"
             if text.lower() == "ler online":
                 continue
             seen_hrefs.add(full_link)
+            dl_url = dl_by_ver.get(ver_id, "")
             item_id = make_id("do", f"{cid_key}:{full_link}")
             if item_id in state["seen_ids"]:
                 found_for_city += 1
-                if found_for_city >= 3:
+                if found_for_city >= 2:
                     break
                 continue
 
@@ -182,13 +363,16 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
             ed_m = re.search(r"(Edição[^L]*?)(?:Ler online|Baixar|Postagem|$)", text, re.I)
             titulo = (ed_m.group(1).strip() if ed_m else text[:120]).strip(" -|")
 
+            pdf_summary = _summarize_diario_pdf(dl_url, cfg)
+            resumo = pdf_summary if pdf_summary else f"Nova edição publicada no Diário Oficial Eletrônico de {cidade['nome']}."
+
             items.append({
                 "id": item_id,
                 "priority": 2,
-                "etiqueta": f"DIÁRIO OFICIAL {cidade['sigla']}",
-                "tag_header": f"📄 DIÁRIO OFICIAL {cidade['sigla']}",
+                "etiqueta": f"DIÁRIO OFICIAL — {cidade['sigla']}",
+                "tag_header": f"{badge} 📄 DIÁRIO OFICIAL",
                 "titulo": f"{titulo} — {cidade['nome']}",
-                "resumo": f"Nova edição publicada no Diário Oficial Eletrônico de {cidade['nome']}.",
+                "resumo": resumo,
                 "fonte": f"Diário Oficial de {cidade['nome']} (Site Oficial)",
                 "link": full_link,
                 "data_dado": data_dado,
@@ -201,10 +385,187 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
 
 
 # ---------------------------------------------------------------------------
-# ETIQUETA 2: PREFEITO JUNQ / VEREADORES JUNQ / PREFEITO DRACENA
+# LEIS E ATOS DA CÂMARA DE JUNQUEIRÓPOLIS (categorias 69 e 74) — RESUMO SIMPLES
+# ---------------------------------------------------------------------------
+def collect_leis_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    items: List[Dict[str, Any]] = []
+    cidade = cfg.get("cidades", {}).get("junqueiropolis", {})
+    badge = cidade.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+    leis_urls = cidade.get("leis_decretos_urls", [])
+
+    for entry in leis_urls:
+        url = entry.get("url", "")
+        cat_nome = entry.get("nome", "Leis / Atos da Câmara")
+        if not url:
+            continue
+        try:
+            page = fetch_text(url, timeout=20)
+        except Exception as e:
+            print(f"[leis_junq] Erro {url}: {e}")
+            continue
+
+        matches = re.findall(
+            r'<a[^>]+href=["\'](/portal/download/legislacao/[^"\']+)["\'][^>]*>(.*?)</a>',
+            page,
+            re.S | re.I,
+        )
+        added = 0
+        for href, raw_inner in matches:
+            full_link = abs_url(url, href)
+            txt = clean_html(raw_inner)
+            if len(txt) < 20:
+                continue
+            item_id = make_id("lei", f"junq:{full_link}")
+            if item_id in state["seen_ids"]:
+                added += 1
+                if added >= 2:
+                    break
+                continue
+
+            date_m = re.search(r"Data:\s*(\d{2}/\d{2}/\d{4})", txt)
+            data_dado = date_m.group(1) if date_m else fmt_dt()
+            sit_m = re.search(r"Situação:\s*([^A-Z]*?[A-Za-zÀ-ÿ\s]+?)(?=Autoria:|$)", txt)
+            situacao = sit_m.group(1).strip() if sit_m else "Oficial"
+
+            cat_destaque, nomes = detect_destaque_junqueiropolis(cfg, txt)
+            destaque_str = f" | 👤 {cat_destaque}: {', '.join(nomes)}" if nomes else ""
+            simples = simplificar_juridiques(txt)
+
+            items.append({
+                "id": item_id,
+                "priority": 2,
+                "etiqueta": f"LEIS / ATOS — JUNQUEIRÓPOLIS{destaque_str}",
+                "tag_header": f"{badge} ⚖️ LEI / ATO DA CÂMARA{destaque_str}",
+                "titulo": f"{cat_nome} ({data_dado})",
+                "resumo": (
+                    f"📌 Em linguagem simples: {simples}\n"
+                    f"📄 Texto oficial: {txt[:320]}\n"
+                    f"Situação: {situacao}"
+                ),
+                "fonte": "Câmara Municipal de Junqueirópolis — Legislação Oficial",
+                "link": full_link,
+                "data_dado": data_dado,
+                "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
+            })
+            added += 1
+            if added >= 2:
+                break
+    return items
+
+
+# ---------------------------------------------------------------------------
+# RELATÓRIO DE VIAGENS E GASTOS DOS VEREADORES DE JUNQUEIRÓPOLIS
+# Onde foi, quanto custou, quem mais gastou nos últimos 2 anos (por mês / por dia)
+# ---------------------------------------------------------------------------
+def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    items: List[Dict[str, Any]] = []
+    cidade = cfg.get("cidades", {}).get("junqueiropolis", {})
+    url = cidade.get("relatorio_viagens_url", "")
+    if not url:
+        return items
+    badge = cidade.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+
+    try:
+        page = fetch_text(url, timeout=20)
+    except Exception as e:
+        print(f"[viagens_junq] Erro: {e}")
+        return items
+
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I)
+    parsed_trips: List[Dict[str, Any]] = []
+    gastos_por_vereador: Dict[str, float] = {}
+    total_geral = 0.0
+
+    for row in rows:
+        link_m = re.search(r'href=["\']([^"\']*/portal/relatorio-viagem/\d+/[^"\']*)["\']', row, re.I)
+        if not link_m:
+            continue
+        trip_link = abs_url(url, link_m.group(1))
+        cells = [clean_html(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S | re.I)]
+        row_txt = clean_html(row)
+        num = cells[0] if len(cells) > 0 else "Viagem"
+        data_v = cells[1] if len(cells) > 1 else fmt_dt()
+        local = cells[2] if len(cells) > 2 else "Não informado"
+        valor_str = cells[3] if len(cells) > 3 else ""
+        valor_num = parse_brl(valor_str or row_txt)
+        total_geral += valor_num
+
+        # Identifica vereador(es) pelo slug do link oficial + texto da linha
+        slug_text = urllib.parse.unquote(trip_link).replace("-", " ").replace("/", " ")
+        _, nomes = detect_destaque_junqueiropolis(cfg, slug_text + " " + row_txt)
+        if nomes:
+            cota = valor_num / len(nomes)
+            for nm in nomes:
+                gastos_por_vereador[nm] = gastos_por_vereador.get(nm, 0.0) + cota
+
+        parsed_trips.append({
+            "num": num,
+            "data": data_v,
+            "local": local,
+            "valor_str": valor_str or fmt_brl(valor_num),
+            "valor_num": valor_num,
+            "link": trip_link,
+            "nomes": nomes,
+        })
+
+    if not parsed_trips:
+        return items
+
+    # Ranking acumulado (meses desde posse jan/2025 até hoje)
+    inicio_mandato = datetime(2025, 1, 1, tzinfo=TZ_SP)
+    dias_corridos = max(1, (now_sp() - inicio_mandato).days)
+    meses_corridos = max(1.0, dias_corridos / 30.44)
+    ranking_lines: List[str] = []
+    if gastos_por_vereador:
+        top = sorted(gastos_por_vereador.items(), key=lambda x: x[1], reverse=True)[:5]
+        ranking_lines.append("📊 Ranking parcial de gastos (viagens listadas no portal):")
+        for pos, (nm, v) in enumerate(top, 1):
+            ranking_lines.append(
+                f"{pos}. {nm}: {fmt_brl(v)} (~{fmt_brl(v / meses_corridos)}/mês | ~{fmt_brl(v / dias_corridos)}/dia)"
+            )
+
+    # Envia as viagens novas (até 2 por execução para não poluir)
+    added = 0
+    for tr in parsed_trips:
+        item_id = make_id("via", f"junq:{tr['link']}")
+        if item_id in state["seen_ids"]:
+            continue
+        destaque_v = ", ".join(tr["nomes"]) if tr["nomes"] else "Ver no relatório oficial"
+        resumo_parts = [
+            f"👤 Vereador(es) em destaque: {destaque_v}",
+            f"📍 Onde foi: {tr['local']}",
+            f"💰 Quanto custou ao município: {tr['valor_str']}",
+            f"📅 Data da viagem: {tr['data']}",
+        ]
+        if ranking_lines:
+            resumo_parts.append("")
+            resumo_parts.extend(ranking_lines)
+        resumo_parts.append(f"🔗 Portal completo de viagens: {url}")
+
+        items.append({
+            "id": item_id,
+            "priority": 2,
+            "etiqueta": f"VIAGENS / GASTOS — JUNQUEIRÓPOLIS ({destaque_v})",
+            "tag_header": f"{badge} ✈️ VIAGEM E GASTO — 👤 {destaque_v}",
+            "titulo": f"{tr['num']} — {tr['local']} ({tr['valor_str']})",
+            "resumo": "\n".join(resumo_parts),
+            "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+            "link": tr["link"],
+            "data_dado": tr["data"],
+            "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+        })
+        added += 1
+        if added >= 2:
+            break
+
+    return items
+
+
+# ---------------------------------------------------------------------------
+# ETIQUETA 2: PREFEITO / VEREADORES (com NOME EM DESTAQUE + CIDADE EM DESTAQUE)
 # + ETIQUETA 6: NOTÍCIA RUIM (por palavra-chave, sempre PARA REVISAR)
 # ---------------------------------------------------------------------------
-def _extract_portal_news(portal_url: str, max_items: int = 8) -> List[Dict[str, str]]:
+def _extract_portal_news(portal_url: str, max_items: int = 6) -> List[Dict[str, str]]:
     results: List[Dict[str, str]] = []
     if not portal_url:
         return results
@@ -225,7 +586,6 @@ def _extract_portal_news(portal_url: str, max_items: int = 8) -> List[Dict[str, 
             continue
         date_m = re.search(r"(\d{2}\s+[A-Z]{3}\s+\d{4}(?:\s*-\s*\d{2}h\d{2})?|\d{2}/\d{2}/\d{4})", txt)
         data_str = date_m.group(1) if date_m else fmt_dt()
-        # Remove prefixos repetidos de data/tempo relativo no início do título do card
         clean_title = re.sub(
             r"^(?:Há\s+\d+\s+\w+\s+|\d{2}\s+[A-Z]{3}\s+\d{4}\s*-\s*\d{2}h\d{2}\s+)+",
             "",
@@ -267,55 +627,66 @@ def _fetch_google_news_rss(query: str, max_items: int = 8) -> List[Dict[str, str
 def collect_prefeito_vereadores_e_noticia_ruim(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
     pv_cfg = cfg.get("etiqueta_prefeito_vereadores", {})
-    termos_pref_junq = [norm_text(t) for t in pv_cfg.get("termos_prefeito_junq", []) if t.strip()]
-    termos_ver_junq = [norm_text(t) for t in pv_cfg.get("termos_vereadores_junq", []) if t.strip()]
     termos_pref_drac = [norm_text(t) for t in pv_cfg.get("termos_prefeito_dracena", []) if t.strip()]
     bad_keywords = [norm_text(k) for k in cfg.get("etiqueta_noticia_ruim", {}).get("palavras_chave", []) if k.strip()]
 
-    # 1) Portais oficiais: Prefeitura Junq, Câmara Junq, Prefeitura Dracena
-    sources = [
-        ("pref_junq", "PREFEITO JUNQ", "Prefeitura de Junqueirópolis (Oficial)", cfg["cidades"]["junqueiropolis"].get("noticias_prefeitura_url"), termos_pref_junq, False),
-        ("cm_junq", "VEREADORES JUNQ", "Câmara Municipal de Junqueirópolis (Oficial)", cfg["cidades"]["junqueiropolis"].get("noticias_camara_url"), termos_ver_junq, True),
-        ("pref_drac", "PREFEITO DRACENA", "Prefeitura de Dracena (Oficial)", cfg["cidades"]["dracena"].get("noticias_prefeitura_url"), termos_pref_drac, False),
-    ]
+    junq = cfg["cidades"]["junqueiropolis"]
+    drac = cfg["cidades"]["dracena"]
+    junq_badge = junq.get("badge", "🟢 [JUNQUEIRÓPOLIS]")
+    drac_badge = drac.get("badge", "🔵 [DRACENA]")
 
-    for src_key, label, fonte_nome, url, termos, include_all_from_camara in sources:
+    # 1) Portais oficiais de Junqueirópolis (Prefeitura + Câmara)
+    for src_key, fonte_nome, url, include_all_camara in [
+        ("pref_junq", "Prefeitura de Junqueirópolis (Oficial)", junq.get("noticias_prefeitura_url"), False),
+        ("cm_junq", "Câmara Municipal de Junqueirópolis (Oficial)", junq.get("noticias_camara_url"), True),
+    ]:
         if not url:
             continue
         try:
-            news_list = _extract_portal_news(url, max_items=2 if include_all_from_camara else 6)
+            news_list = _extract_portal_news(url, max_items=2 if include_all_camara else 6)
         except Exception as e:
             print(f"[{src_key}] Erro: {e}")
             continue
 
         for n in news_list:
             nt = norm_text(n["titulo"])
+            cat_destaque, nomes = detect_destaque_junqueiropolis(cfg, n["titulo"])
             matched_bad = [k for k in bad_keywords if k in nt]
-            matched_pv = include_all_from_camara or any(t in nt for t in termos)
 
-            if matched_pv:
+            if nomes or include_all_camara:
                 item_id = make_id("pv", f"{src_key}:{n['link']}")
-                if item_id not in state["seen_ids"]:
-                    items.append({
-                        "id": item_id,
-                        "priority": 2,
-                        "etiqueta": label,
-                        "tag_header": f"🏛️ {label}",
-                        "titulo": n["titulo"],
-                        "resumo": f"Publicação oficial detectada em {fonte_nome}.",
-                        "fonte": fonte_nome,
-                        "link": n["link"],
-                        "data_dado": n["data"],
-                        "aviso": "Só publica após sua aprovação.",
-                    })
+                if item_id in state["seen_ids"]:
+                    continue
+                if nomes:
+                    destaque_txt = f"{cat_destaque}: {', '.join(nomes)}"
+                    header = f"{junq_badge} 👤 {destaque_txt}"
+                else:
+                    destaque_txt = "VEREADORES / CÂMARA"
+                    header = f"{junq_badge} 🏛️ VEREADORES / CÂMARA"
+                items.append({
+                    "id": item_id,
+                    "priority": 2,
+                    "etiqueta": f"JUNQUEIRÓPOLIS — {destaque_txt}",
+                    "tag_header": header,
+                    "titulo": n["titulo"],
+                    "resumo": (
+                        f"Publicação oficial em {fonte_nome}.\n"
+                        + (f"👤 Em destaque na notícia: {', '.join(nomes)}\n" if nomes else "")
+                        + f"🔗 Transparência/Gastos Prefeitura: {junq.get('transparencia_prefeitura_url', '')}"
+                    ).strip(),
+                    "fonte": fonte_nome,
+                    "link": n["link"],
+                    "data_dado": n["data"],
+                    "aviso": "Só publica após sua aprovação.",
+                })
             elif matched_bad:
                 item_id = make_id("nr", f"{src_key}:{n['link']}")
                 if item_id not in state["seen_ids"]:
                     items.append({
                         "id": item_id,
                         "priority": 2,
-                        "etiqueta": "NOTÍCIA RUIM — PARA REVISAR",
-                        "tag_header": "⚠️ NOTÍCIA RUIM — PARA REVISAR",
+                        "etiqueta": "NOTÍCIA RUIM JUNQUEIRÓPOLIS — PARA REVISAR",
+                        "tag_header": f"{junq_badge} ⚠️ NOTÍCIA RUIM — PARA REVISAR",
                         "titulo": n["titulo"],
                         "resumo": f"Palavra-chave detectada: {', '.join(matched_bad[:3])}. Item enviado exclusivamente PARA REVISAR.",
                         "fonte": fonte_nome,
@@ -324,9 +695,52 @@ def collect_prefeito_vereadores_e_noticia_ruim(cfg: Dict[str, Any], state: Dict[
                         "aviso": "PARA REVISAR — nunca publica sozinho.",
                     })
 
-    # 2) Notícia ruim por palavra-chave (RSS de Dracena e Junqueirópolis)
+    # 2) Portal oficial de Dracena (destaque AZUL para nunca confundir com Junqueirópolis)
+    drac_url = drac.get("noticias_prefeitura_url")
+    if drac_url:
+        try:
+            for n in _extract_portal_news(drac_url, max_items=6):
+                nt = norm_text(n["titulo"])
+                matched_bad = [k for k in bad_keywords if k in nt]
+                matched_pref = any(t in nt for t in termos_pref_drac)
+                if matched_pref:
+                    item_id = make_id("pv", f"pref_drac:{n['link']}")
+                    if item_id not in state["seen_ids"]:
+                        items.append({
+                            "id": item_id,
+                            "priority": 2,
+                            "etiqueta": "PREFEITO — DRACENA",
+                            "tag_header": f"{drac_badge} 🏛️ PREFEITO / PREFEITURA",
+                            "titulo": n["titulo"],
+                            "resumo": "Publicação oficial detectada na Prefeitura de Dracena.",
+                            "fonte": "Prefeitura de Dracena (Oficial)",
+                            "link": n["link"],
+                            "data_dado": n["data"],
+                            "aviso": "Só publica após sua aprovação.",
+                        })
+                elif matched_bad:
+                    item_id = make_id("nr", f"pref_drac:{n['link']}")
+                    if item_id not in state["seen_ids"]:
+                        items.append({
+                            "id": item_id,
+                            "priority": 2,
+                            "etiqueta": "NOTÍCIA RUIM DRACENA — PARA REVISAR",
+                            "tag_header": f"{drac_badge} ⚠️ NOTÍCIA RUIM — PARA REVISAR",
+                            "titulo": n["titulo"],
+                            "resumo": f"Palavra-chave detectada: {', '.join(matched_bad[:3])}. PARA REVISAR.",
+                            "fonte": "Prefeitura de Dracena (Oficial)",
+                            "link": n["link"],
+                            "data_dado": n["data"],
+                            "aviso": "PARA REVISAR — nunca publica sozinho.",
+                        })
+        except Exception as e:
+            print(f"[pref_drac] Erro: {e}")
+
+    # 3) Notícia ruim por palavra-chave (RSS estritamente separado por cidade)
     for city_key in ("junqueiropolis", "dracena"):
         city = cfg["cidades"][city_key]
+        c_badge = city.get("badge", f"[{city['sigla']}]")
+        city_norm = norm_text(city["nome"])
         try:
             rss_items = _fetch_google_news_rss(f'"{city["nome"]}"', max_items=8)
         except Exception as e:
@@ -335,19 +749,29 @@ def collect_prefeito_vereadores_e_noticia_ruim(cfg: Dict[str, Any], state: Dict[
 
         for r in rss_items:
             nt = norm_text(r["titulo"])
+            # Garante filtro estrito da cidade (ex: somente sobre Junqueirópolis)
+            if city_norm not in nt:
+                continue
             matched_bad = [k for k in bad_keywords if k in nt]
             if not matched_bad:
                 continue
             item_id = make_id("nr", f"rss:{city_key}:{r['titulo']}")
             if item_id in state["seen_ids"]:
                 continue
+
+            destaque_extra = ""
+            if city_key == "junqueiropolis":
+                cat_d, nomes_d = detect_destaque_junqueiropolis(cfg, r["titulo"])
+                if nomes_d:
+                    destaque_extra = f" | 👤 {cat_d}: {', '.join(nomes_d)}"
+
             items.append({
                 "id": item_id,
                 "priority": 2,
                 "etiqueta": f"NOTÍCIA RUIM {city['sigla']} — PARA REVISAR",
-                "tag_header": f"⚠️ NOTÍCIA RUIM {city['sigla']} — PARA REVISAR",
+                "tag_header": f"{c_badge} ⚠️ NOTÍCIA RUIM — PARA REVISAR{destaque_extra}",
                 "titulo": r["titulo"],
-                "resumo": f"Palavra-chave: {', '.join(matched_bad[:3])}. Checar veracidade e fonte original — PARA REVISAR.",
+                "resumo": f"Palavra-chave: {', '.join(matched_bad[:3])}. Checar fonte original — PARA REVISAR.",
                 "fonte": f"{r['fonte']} (via RSS)",
                 "link": r["link"],
                 "data_dado": r["data"],
@@ -373,6 +797,7 @@ def collect_chuva_e_vento(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
 
     agora = now_sp()
     for cid_key, cidade in cfg.get("cidades", {}).items():
+        badge = cidade.get("badge", f"[{cidade['sigla']}]")
         url = (
             "https://api.open-meteo.com/v1/forecast"
             f"?latitude={cidade['lat']}&longitude={cidade['lon']}"
@@ -391,7 +816,6 @@ def collect_chuva_e_vento(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
         winds = m15.get("wind_speed_10m", [])
         gusts = m15.get("wind_gusts_10m", [])
 
-        # Look specifically at slots 30–60 min ahead (~40 min window)
         max_prec = 0.0
         prec_slot = ""
         max_wind = 0.0
@@ -424,7 +848,7 @@ def collect_chuva_e_vento(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
                     "id": item_id,
                     "priority": 2,
                     "etiqueta": f"CHUVA CHEGANDO — {cidade['sigla']}",
-                    "tag_header": f"🌧️ CHUVA CHEGANDO — {cidade['sigla']}",
+                    "tag_header": f"{badge} 🌧️ CHUVA CHEGANDO",
                     "titulo": f"Previsão de chuva em cerca de 40 min em {cidade['nome']}",
                     "resumo": (
                         f"Há previsão de chuva em cerca de 40 min para {cidade['nome']} "
@@ -444,7 +868,7 @@ def collect_chuva_e_vento(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
                     "id": item_id,
                     "priority": 2,
                     "etiqueta": f"VENTO CHEGANDO — {cidade['sigla']}",
-                    "tag_header": f"💨 VENTO CHEGANDO — {cidade['sigla']}",
+                    "tag_header": f"{badge} 💨 VENTO CHEGANDO",
                     "titulo": f"Previsão de vento forte em {cidade['nome']} ({max_wind:.0f} km/h)",
                     "resumo": (
                         f"Previsão de vento para {cidade['nome']} por volta de {wind_slot}: "
@@ -460,9 +884,7 @@ def collect_chuva_e_vento(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
 
 
 # ---------------------------------------------------------------------------
-# ETIQUETA 7: COVID NA ALTA PAULISTA
-# Só dado oficial de saúde (SEADE / SES-SP). Só fala "aumento" quando o número
-# oficial subir. Sempre com data do dado. Nunca "surto" por rumor.
+# ETIQUETA 7: COVID NA ALTA PAULISTA (SEADE / SES-SP)
 # ---------------------------------------------------------------------------
 def collect_covid_alta_paulista(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     items: List[Dict[str, Any]] = []
@@ -479,7 +901,6 @@ def collect_covid_alta_paulista(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
             last_mod = hr.headers.get("Last-Modified", "") or ""
             etag = hr.headers.get("ETag", "") or ""
         if last_mod and last_mod == cache.get("last_modified") and cache.get("last_date"):
-            # Sem atualização nova no repositório oficial da SEADE
             return items
     except Exception as e:
         print(f"[covid] Aviso HEAD: {e}")
@@ -552,7 +973,7 @@ def collect_covid_alta_paulista(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
         "id": item_id,
         "priority": 3,
         "etiqueta": "COVID NA ALTA PAULISTA",
-        "tag_header": "🩺 COVID NA ALTA PAULISTA",
+        "tag_header": "🟣 [ALTA PAULISTA] 🩺 COVID — DADOS OFICIAIS",
         "titulo": f"Boletim oficial SEADE/SES-SP ({latest_date})",
         "resumo": f"{tendencia}\nMunicípios com registro: {detalhes}",
         "fonte": "Fundação SEADE / Secretaria de Estado da Saúde de SP (Dados Oficiais)",
@@ -568,9 +989,23 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
     collected.extend(collect_alerta_civil(cfg, state))
     collected.extend(collect_diario_oficial(cfg, state))
+    collected.extend(collect_leis_junqueiropolis(cfg, state))
+    collected.extend(collect_viagens_junqueiropolis(cfg, state))
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
     collected.extend(collect_chuva_e_vento(cfg, state))
     collected.extend(collect_covid_alta_paulista(cfg, state))
-    # Ordenar garantindo Alerta Civil (priority 1) sempre no topo
-    collected.sort(key=lambda x: (int(x.get("priority", 9)), x.get("id", "")))
-    return collected
+
+    # Deduplicação por conteúdo semelhante (evita duplicar mesma notícia em canais diferentes)
+    known_hashes = set(state.get("content_hashes", []))
+    deduped: List[Dict[str, Any]] = []
+    batch_hashes = set()
+    for it in collected:
+        sig = content_signature(f"{it.get('titulo', '')} {it.get('resumo', '')[:120]}")
+        if sig in known_hashes or sig in batch_hashes:
+            continue
+        it["content_hash"] = sig
+        batch_hashes.add(sig)
+        deduped.append(it)
+
+    deduped.sort(key=lambda x: (int(x.get("priority", 9)), x.get("id", "")))
+    return deduped
