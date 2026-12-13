@@ -5,7 +5,7 @@ import sys
 # Ensure src/ imports work when invoked from repo root
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from approval import enqueue_and_notify, process_updates
+from approval import build_shortcut_menu_markup, enqueue_and_notify, process_updates, send_shortcut_menu
 from collectors import collect_all
 from report import build_daily_report_junqueiropolis
 from storage import load_json, load_state, save_json, trim_seen
@@ -14,7 +14,7 @@ from telegram_api import TelegramClient
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Monitoramento JP — 24h na nuvem, 100% gratuito")
-    parser.add_argument("--mode", choices=["full", "callbacks", "daily-report"], default="full")
+    parser.add_argument("--mode", choices=["full", "callbacks", "daily-report", "menu"], default="full")
     parser.add_argument("--config", default="config.json")
     parser.add_argument("--state", default="state/state.json")
     args = parser.parse_args()
@@ -34,10 +34,15 @@ def main() -> int:
 
     tg = TelegramClient(token)
 
+    if args.mode == "menu":
+        res = send_shortcut_menu(tg, chat_id, try_pin=True)
+        print(f"[menu] Enviado: ok={res.get('ok')}")
+        return 0 if res.get("ok") else 1
+
     if args.mode == "daily-report":
         report_text = build_daily_report_junqueiropolis(cfg, state)
-        res = tg.send_message(chat_id, report_text)
-        print(f"[daily-report] Enviado: ok={res.get('ok')}")
+        res = tg.send_message(chat_id, report_text, reply_markup=build_shortcut_menu_markup())
+        print(f"[daily-report] Enviado com botoes de atalho: ok={res.get('ok')}")
         return 0 if res.get("ok") else 1
 
     # 1) Sempre processa aprovações, recusas, edições, /fila e /relatorio primeiro
