@@ -18,6 +18,7 @@ from collectors import (
     simplificar_juridiques,
 )
 from tcesp import summarize_prefeitura_gastos
+from tce_historico import categories_section, person_section
 
 TZ_SP = timezone(timedelta(hours=-3))
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
@@ -129,14 +130,33 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
         tce = summarize_prefeitura_gastos("junqueiropolis", orgao_filter="PREFEITURA", fornecedor_query=forn_filter)
         if tce and (tce["total_pago"] > 0 or tce["total_empenhado"] > 0):
             lines.append(f"<b>💰 GASTOS OFICIAIS DA PREFEITURA (TCE-SP — {_esc(tce['mes_nome'])}/{tce['ano']})</b>")
+            if tce.get("periodo_pagamentos"):
+                lines.append(f"📅 Pagos em <b>{_esc(tce['mes_nome'])}/{tce['ano']}</b> — mês mais recente que o TCE-SP já publicou "
+                             f"(datas registradas entre {_esc(tce['periodo_pagamentos'])})")
             lines.append(
                 f"Total PAGO: <b>{_esc(tce['total_pago_fmt'])}</b> | "
                 f"Total EMPENHADO: <b>{_esc(tce['total_empenhado_fmt'])}</b>"
             )
-            for idx, (nm, vfmt) in enumerate(tce["top_fornecedores"][:5], 1):
-                lines.append(f"{idx}. <b>{_esc(nm)}</b>: <b>{_esc(vfmt)}</b>")
+            for idx, f in enumerate(tce.get("top_fornecedores_detalhe", [])[:5], 1):
+                quando = ""
+                if f.get("ultimo"):
+                    quando = (f"\n   📅 {f['qtd']} pagamento(s) — último registro em {_esc(f['ultimo'])}"
+                              if f["qtd"] > 1 else f"\n   📅 Registrado em {_esc(f['ultimo'])}")
+                lines.append(f"{idx}. <b>{_esc(f['nome'])}</b>: <b>{_esc(f['valor_fmt'])}</b>{quando}")
+            maiores = tce.get("maiores_pagamentos", [])[:3]
+            if maiores:
+                lines.append("<b>Maiores pagamentos individuais:</b>")
+                for mp in maiores:
+                    lines.append(f"• {_esc(mp.get('data_dias') or mp['data'])} — <b>{_esc(mp['valor_fmt'])}</b> "
+                                 f"para {_esc(mp['fornecedor'])} (empenho {_esc(mp['empenho'])})")
             lines.append(f"Conferir no TCE-SP: {_esc(tce['portal_url'])}")
             lines.append("")
+
+    # 1C) Histórico oficial TCE-SP desde jan/2025 (cache: resposta instantânea)
+    if prof:
+        lines.extend(person_section(state, prof.get("nome_destaque", "")))
+    if is_pref_query or norm_text(raw_query) in ("gastos", "gastos prefeito", "despesas"):
+        lines.extend(categories_section(state))
 
     # 2) Viagens e Gastos na Câmara (exceto se busca for só Dracena)
     if target["tipo"] != "cidade_dracena" and junq.get("relatorio_viagens_url"):
@@ -264,8 +284,7 @@ def build_dossier(cfg: Dict[str, Any], state: Dict[str, Any], raw_query: str) ->
     lines.append("<i>Sempre confira os links oficiais acima para evitar falso positivo. Nada publica sem sua aprovação.</i>")
 
     full_text = "\n".join(lines).strip()
-    if len(full_text) > 3950:
-        full_text = full_text[:3900] + "\n...\n<i>Dossiê resumido pelo limite do Telegram.</i>"
+    # Texto longo e dividido em varias mensagens no envio (telegram_api), sem cortar nada
     return full_text
 
 

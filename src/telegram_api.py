@@ -62,6 +62,38 @@ class TelegramClient:
         reply_to_message_id: Optional[int] = None,
         parse_mode: Optional[str] = "HTML",
     ) -> Dict[str, Any]:
+        # Mensagem maior que o limite do Telegram (4096): divide por linha em varias partes,
+        # sem cortar nada no meio; os botoes vao so na ultima parte.
+        if len(text) > 3900:
+            parts: List[str] = []
+            cur = ""
+            for line in text.split("\n"):
+                while len(line) > 3800:
+                    if cur:
+                        parts.append(cur)
+                        cur = ""
+                    parts.append(line[:3800])
+                    line = line[3800:]
+                if len(cur) + len(line) + 1 > 3800:
+                    parts.append(cur)
+                    cur = line
+                else:
+                    cur = f"{cur}\n{line}" if cur else line
+            if cur.strip():
+                parts.append(cur)
+            res: Dict[str, Any] = {"ok": False}
+            for i, part in enumerate(parts):
+                last = i == len(parts) - 1
+                res = self.send_message(
+                    chat_id,
+                    part if i == 0 else f"<i>(continuação {i + 1}/{len(parts)})</i>\n{part}",
+                    reply_markup=reply_markup if last else None,
+                    disable_web_page_preview=disable_web_page_preview,
+                    reply_to_message_id=reply_to_message_id if i == 0 else None,
+                    parse_mode=parse_mode,
+                )
+            return res
+
         payload: Dict[str, Any] = {
             "chat_id": str(chat_id).strip(),
             "text": text,

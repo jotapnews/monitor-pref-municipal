@@ -19,6 +19,22 @@ def _fmt_brl(val: float) -> str:
     return "R$ " + s.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
+def _parse_dt_br(s: str) -> Optional[datetime]:
+    try:
+        return datetime.strptime(str(s).strip(), "%d/%m/%Y").replace(tzinfo=TZ_SP)
+    except Exception:
+        return None
+
+
+def _fmt_data_dias(d: datetime) -> str:
+    """Ex.: 28/10/2026 (há 46 dias) — com aviso se caiu em sábado/domingo."""
+    dias = (datetime.now(TZ_SP).date() - d.date()).days
+    txt = f"{d:%d/%m/%Y} (há {dias} dia{'s' if dias != 1 else ''})" if dias > 0 else f"{d:%d/%m/%Y} (hoje)"
+    if d.weekday() >= 5:
+        txt += " ⚠️ FIM DE SEMANA"
+    return txt
+
+
 def fetch_latest_tcesp_despesas(municipio_slug: str = "junqueiropolis", max_months_back: int = 4) -> Optional[Dict[str, Any]]:
     """
     Consulta a API oficial e gratuita do Tribunal de Contas do Estado de São Paulo (TCE-SP)
@@ -74,6 +90,8 @@ def summarize_prefeitura_gastos(
     mes_nome = ""
 
     fq = fornecedor_query.strip().lower()
+    datas_by_forn: Dict[str, List[datetime]] = {}
+    todas_datas: List[datetime] = []
 
     for r in rows:
         orgao = str(r.get("orgao") or "").upper()
@@ -93,6 +111,10 @@ def summarize_prefeitura_gastos(
             total_pago += val
             pagos_by_forn[forn] = pagos_by_forn.get(forn, 0.0) + val
             pagamentos_lista.append((val, forn, dt, emp))
+            d_obj = _parse_dt_br(dt)
+            if d_obj:
+                datas_by_forn.setdefault(forn, []).append(d_obj)
+                todas_datas.append(d_obj)
         elif "empenh" in evento:
             total_empenhado += val
             emp_by_forn[forn] = emp_by_forn.get(forn, 0.0) + val
@@ -113,8 +135,22 @@ def summarize_prefeitura_gastos(
         "total_pago_fmt": _fmt_brl(total_pago),
         "total_empenhado_fmt": _fmt_brl(total_empenhado),
         "top_fornecedores": [(nm, _fmt_brl(v)) for nm, v in top_forn],
+        "top_fornecedores_detalhe": [
+            {
+                "nome": nm,
+                "valor_fmt": _fmt_brl(v),
+                "qtd": len(datas_by_forn.get(nm, [])),
+                "primeiro": _fmt_data_dias(min(datas_by_forn[nm])) if datas_by_forn.get(nm) else "",
+                "ultimo": _fmt_data_dias(max(datas_by_forn[nm])) if datas_by_forn.get(nm) else "",
+            }
+            for nm, v in top_forn
+        ],
+        "periodo_pagamentos": (
+            f"{min(todas_datas):%d/%m/%Y} a {max(todas_datas):%d/%m/%Y}" if todas_datas else ""
+        ),
         "maiores_pagamentos": [
-            {"valor_fmt": _fmt_brl(v), "fornecedor": f, "data": d, "empenho": e}
+            {"valor_fmt": _fmt_brl(v), "fornecedor": f, "data": d, "empenho": e,
+             "data_dias": _fmt_data_dias(_parse_dt_br(d)) if _parse_dt_br(d) else d}
             for v, f, d, e in pagamentos_lista[:4]
         ],
     }

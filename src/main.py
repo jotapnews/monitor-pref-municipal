@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from approval import build_shortcut_menu_markup, enqueue_and_notify, process_updates, send_shortcut_menu
 from collectors import collect_all
+from tce_historico import payments_to_items, refresh_history
 from report import build_daily_report_junqueiropolis
 from storage import load_json, load_state, save_json, trim_seen
 from telegram_api import TelegramClient
@@ -63,7 +64,12 @@ def main() -> int:
     if args.mode == "full":
         def _run_collectors() -> None:
             try:
-                collected["items"] = collect_all(cfg, state)
+                items = collect_all(cfg, state)
+                try:  # historico oficial TCE-SP + alerta de pagamento novo no nome de politico
+                    items += payments_to_items(refresh_history(cfg, state))
+                except Exception as e:
+                    print(f"[tce_hist] Erro: {e}")
+                collected["items"] = items
             except Exception as e:  # um coletor com erro nunca derruba o robo
                 print(f"[collectors] Erro geral: {e}")
                 collected["items"] = []
