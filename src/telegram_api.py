@@ -41,12 +41,15 @@ class TelegramClient:
         reply_markup: Optional[Dict[str, Any]] = None,
         disable_web_page_preview: bool = True,
         reply_to_message_id: Optional[int] = None,
+        parse_mode: Optional[str] = "HTML",
     ) -> Dict[str, Any]:
         payload: Dict[str, Any] = {
             "chat_id": str(chat_id).strip(),
             "text": text,
             "disable_web_page_preview": disable_web_page_preview,
         }
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
         if reply_markup is not None:
             payload["reply_markup"] = reply_markup
         if reply_to_message_id is not None:
@@ -62,6 +65,7 @@ class TelegramClient:
         text: str,
         reply_markup: Optional[Dict[str, Any]] = None,
         disable_web_page_preview: bool = True,
+        parse_mode: Optional[str] = "HTML",
     ) -> Dict[str, Any]:
         payload: Dict[str, Any] = {
             "chat_id": str(chat_id).strip(),
@@ -69,6 +73,8 @@ class TelegramClient:
             "text": text,
             "disable_web_page_preview": disable_web_page_preview,
         }
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
         if reply_markup is not None:
             payload["reply_markup"] = reply_markup
         return self._call("editMessageText", payload)
