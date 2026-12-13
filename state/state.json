@@ -12,14 +12,20 @@
     "lei_c6708d1032",
     "lei_d819ca7fa2",
     "via_33b3e9ab78",
-    "via_e45f4016ad"
+    "via_e45f4016ad",
+    "tce_7881995855",
+    "via_1b64301c9f",
+    "via_7a1e270f72"
   ],
   "content_hashes": [
     "9863aaa33f33",
     "184d7a5f77f0",
     "0ff71f6d6e67",
     "f97490ab7911",
-    "3e66761c7e5b"
+    "3e66761c7e5b",
+    "b87b123fc161",
+    "06cf296b1382",
+    "eaf04b6b75c3"
   ],
   "cooldowns": {},
   "covid_cache": {
@@ -213,6 +219,54 @@
       "status": "AGUARDANDO APROVAÇÃO",
       "created_at": "13/12/2026 15:23",
       "message_id": 22
+    },
+    "tce_7881995855": {
+      "id": "tce_7881995855",
+      "priority": 2,
+      "etiqueta": "GASTOS PREFEITO / PREFEITURA — JUNQUEIRÓPOLIS (TCE-SP)",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💰 GASTOS DO PREFEITO (TCE-SP — ONDE VAI CADA REAL)",
+      "titulo": "Despesas oficiais da Prefeitura de Junqueirópolis — Outubro/2026 (R$ 11.684.882,22)",
+      "resumo": "👤 Gestão: Neto Furini (Prefeitura Municipal de Junqueirópolis)\n📅 Mês oficial mais recente no TCE-SP: Outubro/2026\n💰 Total PAGO no mês: R$ 11.684.882,22\n📄 Total EMPENHADO no mês: R$ 9.237.805,22\n\n🏦 Para onde foi o dinheiro (Top 5 fornecedores pagos):\n1. FOLHA DE PAGAMENTO/ AUXÍLIO ALIMENTAÇÃO: R$ 4.992.170,51\n2. IRMANDADE STA CASA DE MISJUNQUEIROPOLIS: R$ 1.971.924,94\n3. I N S S: R$ 809.073,07\n4. ELEKTRO ELETRICIDADE E SERVICOS S/A: R$ 459.762,23\n5. JUIZO DE DIREITO DA COMARCA DE JUNQ/SP: R$ 271.035,28\n\n🔎 Maiores pagamentos individuais:\n• 29/10/2026 | FOLHA DE PAGAMENTO/ AUXÍLIO ALIMENTAÇÃO — R$ 569.779,59 (Empenho 9532-2026)\n• 06/10/2026 | IRMANDADE STA CASA DE MISJUNQUEIROPOLIS — R$ 339.973,82 (Empenho 13-2026)\n• 29/10/2026 | FOLHA DE PAGAMENTO/ AUXÍLIO ALIMENTAÇÃO — R$ 327.174,56 (Empenho 9695-2026)\n🔗 Conferir dados brutos no TCE-SP: https://transparencia.tce.sp.gov.br/api/json/despesas/junqueiropolis/2026/10",
+      "fonte": "Tribunal de Contas do Estado de São Paulo (TCE-SP — API Oficial)",
+      "link": "https://transparencia.tce.sp.gov.br/municipios/junqueiropolis",
+      "data_dado": "Outubro/2026",
+      "aviso": "Dados oficiais do TCE-SP (sempre verificar no link oficial para evitar falso positivo).",
+      "content_hash": "b87b123fc161",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:46",
+      "message_id": 24
+    },
+    "via_1b64301c9f": {
+      "id": "via_1b64301c9f",
+      "priority": 2,
+      "etiqueta": "VIAGENS / GASTOS — JUNQUEIRÓPOLIS (Bruno da Ambulância (Bruno Herreira), Elizeu Adriano)",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ✈️ VIAGEM E GASTO — 👤 Bruno da Ambulância (Bruno Herreira), Elizeu Adriano",
+      "titulo": "Viagem de Nº 10/2026 — ALESP – Assembleia Legislativa de São Paulo (R$ 1.796,61)",
+      "resumo": "👤 Vereador(es) em destaque: Bruno da Ambulância (Bruno Herreira), Elizeu Adriano\n📍 Onde foi: ALESP – Assembleia Legislativa de São Paulo\n💰 Quanto custou ao município: R$ 1.796,61\n📅 Data da viagem: 03/11/2026 - 09:30\n\n📊 Ranking parcial de gastos (viagens listadas no portal):\n1. Renato Vieira (Renato Vieira de Brito): R$ 3.163,21 (~R$ 135,43/mês | ~R$ 4,45/dia)\n2. Batata da Auto Elétrica (Reinaldo Codognato): R$ 2.457,72 (~R$ 105,22/mês | ~R$ 3,46/dia)\n3. Bruno da Ambulância (Bruno Herreira): R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n4. Elizeu Adriano: R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n5. Edvaldo Carvalho (Edvaldo Aparecido Carvalho): R$ 0,00 (~R$ 0,00/mês | ~R$ 0,00/dia)\n🔗 Portal completo de viagens: https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/33/eu-bruno-herreira-e-o-vereador-elizeu-adriano-realizamos-uma-viagem-de-tres-dias-a-trabalho-em/",
+      "data_dado": "03/11/2026 - 09:30",
+      "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+      "content_hash": "06cf296b1382",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:46",
+      "message_id": 25
+    },
+    "via_7a1e270f72": {
+      "id": "via_7a1e270f72",
+      "priority": 2,
+      "etiqueta": "VIAGENS / GASTOS — JUNQUEIRÓPOLIS (Renato Vieira (Renato Vieira de Brito))",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] ✈️ VIAGEM E GASTO — 👤 Renato Vieira (Renato Vieira de Brito)",
+      "titulo": "Viagem de Nº 11/2026 — ALESP – Assembleia Legislativa de São Paulo (R$ 3.163,21)",
+      "resumo": "👤 Vereador(es) em destaque: Renato Vieira (Renato Vieira de Brito)\n📍 Onde foi: ALESP – Assembleia Legislativa de São Paulo\n💰 Quanto custou ao município: R$ 3.163,21\n📅 Data da viagem: 09/11/2026 - 09:35\n\n📊 Ranking parcial de gastos (viagens listadas no portal):\n1. Renato Vieira (Renato Vieira de Brito): R$ 3.163,21 (~R$ 135,43/mês | ~R$ 4,45/dia)\n2. Batata da Auto Elétrica (Reinaldo Codognato): R$ 2.457,72 (~R$ 105,22/mês | ~R$ 3,46/dia)\n3. Bruno da Ambulância (Bruno Herreira): R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n4. Elizeu Adriano: R$ 898,30 (~R$ 38,46/mês | ~R$ 1,26/dia)\n5. Edvaldo Carvalho (Edvaldo Aparecido Carvalho): R$ 0,00 (~R$ 0,00/mês | ~R$ 0,00/dia)\n🔗 Portal completo de viagens: https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagens",
+      "fonte": "Câmara Municipal de Junqueirópolis — Relatório Oficial de Viagens",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/relatorio-viagem/34/eu-renato-vieira-de-brito-vereador-realizei-uma-viagem-de-dois-dias-a-trabalho-em-sao-paulo/",
+      "data_dado": "09/11/2026 - 09:35",
+      "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
+      "content_hash": "eaf04b6b75c3",
+      "status": "AGUARDANDO APROVAÇÃO",
+      "created_at": "13/12/2026 15:46",
+      "message_id": 26
     }
   }
 }
