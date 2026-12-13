@@ -1,0 +1,12 @@
+{
+  "last_update_id": 0,
+  "seen_ids": [],
+  "cooldowns": {},
+  "covid_cache": {
+    "last_modified": "",
+    "etag": "",
+    "last_date": "",
+    "last_totals": {}
+  },
+  "queue": {}
+}
