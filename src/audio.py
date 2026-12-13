@@ -127,8 +127,193 @@ _MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "
           "outubro", "novembro", "dezembro"]
 
 
+def _sem_numeros(t: str) -> str:
+    """Tira numero de edital/edicao/contrato/processo: o boletim conta o CONTEUDO, nao o numero."""
+    t = re.sub(r"\s*(?:,\s*)?(?:n[º°o]\.?|número)\s*[\d][\w\.\-/]*", "", t, flags=re.I)
+    t = re.sub(r"\b(?:Lei|Processo|Pregão Eletrônico|Edital|Edição|Contrato|Termo Aditivo)\s+(?=[,.;)]|$)", lambda m: m.group(0), t)
+    t = re.sub(r"\s{2,}", " ", t)
+    return t.strip(" ,;")
+
+
+def _linha(resumo: str, *rotulos: str) -> str:
+    for ln in resumo.splitlines():
+        limpo = _EMOJI.sub("", ln).strip()
+        for r in rotulos:
+            if limpo.lower().startswith(r.lower()):
+                return limpo[len(r):].strip(" :")
+    return ""
+
+
+def _normal(t: str) -> str:
+    """Texto em MAIUSCULAS vira frase normal (siglas curtas ficam)."""
+    letras = [c for c in t if c.isalpha()]
+    # trechos com 3+ palavras seguidas em MAIUSCULAS viram minusculas
+    t = re.sub(r"\b(?:[A-ZÀ-Ú]{2,}[\s,/()-]+){2,}[A-ZÀ-Ú]{2,}\b", lambda m: m.group(0).lower(), t)
+    if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:
+        t = t.lower()
+        for sig in ("ppais", "sus", "inss", "alesp", "tea", "inmet", "youtube", "facebook", "cras", "ubs"):
+            t = re.sub(rf"\b{sig}\b", sig.upper() if len(sig) <= 5 else sig.capitalize(), t)
+    return t
+
+
+def _primeira_frase(t: str, limite: int = 220) -> str:
+    t = re.sub(r"\s+", " ", t or "").strip()
+    m = re.search(r"^(.{30,}?[a-z0-9)])[.;](?:\s|$)", t)
+    t = m.group(1) if m else t
+    if len(t) > limite:
+        t = t[:limite].rsplit(" ", 1)[0].rstrip(" ,;-–") + "…"
+    return t
+
+
+def _verbo_ato(t: str) -> str:
+    """'Fica nomeado o Vereador X' -> 'nomeou o vereador X' (sem CPF/RG)."""
+    t = re.sub(r"^.*?(?=\b(Fica|Ficam|Dispõe|Este Ato|Autoriza|Nomeia|Designa|Concede|Abona)\b)", "", t, flags=re.S)
+    t = re.sub(r",?\s*portador[a]? d[oa] CPF[^,]*?(?:e d[oa] RG[^,]*)?(?:,|…|$)", ",", t)
+    t = re.sub(r",\s*$", "", t)
+    trocas = [(r"^Fica[m]? nomead[oa]s?", "nomeou"), (r"^Fica[m]? autorizad[oa]s? o deslocamento", "autorizou a viagem"),
+              (r"^Fica[m]? autorizad[oa]s?", "autorizou"), (r"^Fica[m]? designad[oa]s?", "designou"),
+              (r"^Fica[m]? abonad[oa]s?", "abonou"), (r"^Dispõe sobre", "tratou d"), (r"^Este Ato regulamenta", "regulamentou")]
+    for a, b in trocas:
+        if re.match(a, t):
+            t = re.sub(a, b, t, count=1)
+            break
+    t = re.sub(r"^tratou d\s+(a|o|as|os)\b", lambda m: "tratou d" + m.group(1), t)
+    return t
+
+
+def _data_iso(t: str) -> str:
+    return re.sub(r"(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})", lambda m: f"{m.group(3)}/{m.group(2)} às {int(m.group(4))}h{m.group(5)}", t)
+
+
+def _cidade(it: Dict[str, Any]) -> str:
+    blob = f"{it.get('etiqueta', '')} {it.get('tag_header', '')}".upper()
+    if "DRACENA" in blob and "JUNQ" not in blob:
+        return "Dracena"
+    return "Junqueirópolis"
+
+
+def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
+    """Uma ou mais frases contando O QUE o item diz (conteudo), com grupo e dados p/ 'em comum'."""
+    tipo = str(it.get("id", "")).split("_")[0]
+    res = str(it.get("resumo", ""))
+    tit = re.sub(r"\s+", " ", str(it.get("titulo", ""))).strip()
+    cid = _cidade(it)
+    out: Dict[str, Any] = {"grupo": f"Prefeitura de {cid}", "frases": [], "prorrogacoes": [], "viagem": None}
+
+    if tipo == "ac":
+        out["grupo"] = "Alertas oficiais"
+        riscos = _linha(res, "Riscos")
+        vig = _linha(res, "Vigência oficial")
+        f = f"O INMET emitiu alerta de {tit.split('(')[0].strip().lower()}"
+        if vig:
+            f += f", válido de {_data_iso(vig)}"
+        f += "."
+        if riscos:
+            f += " " + _primeira_frase(riscos, 200) + "."
+        out["frases"].append(f)
+
+    elif tipo == "do":
+        out["grupo"] = f"Prefeitura de {cid} — Diário Oficial"
+        linhas = res.splitlines()
+        valores = []
+        for k, ln in enumerate(linhas):
+            m = re.match(r"^\s*•\s*(R\$\s*[\d\.]+,\d{2})\s*—\s*para:\s*(.+)$", ln)
+            if m:
+                emp = ""
+                if k + 1 < len(linhas) and "🏢" in linhas[k + 1]:
+                    emp = re.sub(r"\s*\|.*$", "", linhas[k + 1].split("🏢", 1)[1]).strip()
+                valores.append((m.group(1), m.group(2).strip(), emp))
+        atos = []
+        for ln in linhas:
+            m = re.match(r"^\s*•\s*([^R$][^—]{3,90}?)\s*—\s*(.{8,})$", ln)
+            if m and "R$" not in ln:
+                atos.append(_sem_numeros(m.group(2)).rstrip(".").lower())
+        for valor, para, emp in valores[:4]:
+            f = f"{para[:1].upper() + para[1:]}" + (f", com a empresa {emp}" if emp else "") + f", no valor de {valor}."
+            out["frases"].append(_sem_numeros(f))
+            if "prorrog" in para.lower():
+                out["prorrogacoes"].append((valor, emp))
+        if len(valores) > 4:
+            out["frases"].append(f"E mais {len(valores) - 4} contratos com valores no Diário.")
+        for a in list(dict.fromkeys(atos))[:2]:
+            out["frases"].append(f"Também publicou: {a}.")
+        if not out["frases"]:
+            simples = _linha(res, "Em linguagem simples")
+            out["frases"].append(simples + "." if simples else
+                                 "Saiu edição nova do Diário Oficial; o resumo automático do PDF não ficou disponível, veja o PDF no grupo.")
+
+    elif tipo == "pncp":
+        out["grupo"] = f"Prefeitura de {cid} — Licitações"
+        obj = _linha(res, "Objeto") or _linha(res, "Em linguagem simples")
+        obj = re.sub(r"^(objetivando|visando|tendo por objeto)\s+(a|o)?\s*", "", obj, flags=re.I)
+        obj = re.split(r",?\s+(de acordo com|conforme|nos termos)", obj, flags=re.I)[0]
+        tipo_l = "licitação" if "EDITAL" in it.get("etiqueta", "").upper() else (
+            "ata de registro de preços" if "ATA" in it.get("etiqueta", "").upper() else "contrato")
+        o = _normal(_primeira_frase(obj, 320))
+        o = re.sub(r"\b(para|de|da|do|em) (A|O|As|Os)\b", lambda m: f"{m.group(1)} {m.group(2).lower()}", o)
+        f = f"Abriu {tipo_l} para {o[:1].lower() + o[1:]}"
+        valor = it.get("valor_fmt") or ""
+        f += f", no valor de {valor}." if valor else ". O valor não foi informado no portal."
+        out["frases"].append(_sem_numeros(f))
+        out["licitacao"] = True
+
+    elif tipo == "via":
+        out["grupo"] = "Câmara de Junqueirópolis — Viagens"
+        quem = _linha(res, "Quem foi (oficial)") or _linha(res, "Vereador(es) em destaque")
+        quem = re.sub(r"\s*\([^)]*\)", "", quem)
+        if not quem or "relatório" in quem.lower():
+            quem = "Um vereador (o nome está no relatório oficial)"
+        onde = _linha(res, "Onde foi")
+        periodo = _linha(res, "Período")
+        gasto = _linha(res, "Gastou") or _linha(res, "Quanto custou ao município")
+        plural = "," in quem or " e " in quem
+        f = f"{quem} {'viajaram' if plural else 'viajou'} para {onde}"
+        if periodo:
+            pm = re.search(r"(\d{2}/\d{2}/\d{4}).*?(\d{2}/\d{2}/\d{4}).*?=\s*(\d+ dias?)", periodo)
+            if pm:
+                f += f", de {pm.group(1)} a {pm.group(2)}, {pm.group(3)}"
+        f += "."
+        if gasto:
+            f += f" Custo: {gasto.replace('≈', 'cerca de')}." if gasto.startswith("R$") else f" Gastou {gasto}."
+        out["frases"].append(_sem_numeros(f))
+        vm = re.search(r"R\$\s*[\d\.]+,\d{2}", gasto or "")
+        out["viagem"] = vm.group(0) if vm else None
+
+    elif tipo == "lei":
+        out["grupo"] = "Câmara de Junqueirópolis — Atos"
+        oficial = _linha(res, "Resumo oficial") or _linha(res, "Texto oficial")
+        oficial = re.sub(r"^.*?Autoria:\s*\S+(?:\s*\([^)]*\))?\s*", "", oficial)
+        acao = _verbo_ato(_primeira_frase(oficial, 260))
+        out["frases"].append(_sem_numeros(f"A Câmara {acao[:1].lower() + acao[1:]}."))
+
+    elif tipo in ("tce", "tcep"):
+        out["grupo"] = f"Prefeitura de {cid} — Gastos (Tribunal de Contas)"
+        mes = re.search(r"—\s*([A-Za-zçÇ]+)/(\d{4})", tit)
+        total = re.search(r"Total PAGO no mês:\s*(R\$\s*[\d\.]+,\d{2})", res)
+        destinos = [re.sub(r"\s+", " ", d).strip().title() for d in re.findall(r"^\d\.\s*([^:]+):", res, re.M)][:3]
+        if mes and total:
+            f = f"Em {mes.group(1).lower()}, a Prefeitura pagou {total.group(1)}"
+            if destinos:
+                f += ". Os maiores destinos foram: " + ", ".join(destinos)
+            out["frases"].append(f + ".")
+        else:
+            out["frases"].append(_sem_numeros(tit) + ".")
+
+    else:  # noticias oficiais (pv), chuva, vento, covid e outros: manchete oficial
+        if "CÂMARA" in it.get("etiqueta", "").upper() or "VEREADOR" in it.get("etiqueta", "").upper():
+            out["grupo"] = "Câmara de Junqueirópolis — Notícias"
+        manchete = tit
+        meio = manchete[: len(manchete) // 2].strip()
+        if len(meio) > 30 and manchete.count(meio[:30]) > 1:
+            manchete = manchete[: manchete.find(meio[:30], 1)].strip()
+        simples = _linha(res, "Em linguagem simples")
+        out["frases"].append(_sem_numeros(_primeira_frase(manchete, 200).rstrip(".") + "." +
+                                          (f" {simples}" if simples and "consulte" not in simples.lower() else "")))
+    return out
+
+
 def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24) -> str:
-    """Texto do boletim falado: o que chegou na fila nas ultimas `horas` horas (so dados ja oficiais)."""
+    """Boletim INFORMATIVO: conta o que cada documento oficial diz, agrupado por quem fez, + o que se repetiu."""
     limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
     novos: List[Dict[str, Any]] = []
     for it in state.get("queue", {}).values():
@@ -140,28 +325,45 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24) -> s
             novos.append(it)
     novos.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
     data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
-    partes = [f"Boletim Monitoramento J P. {data_txt}."]
+    periodo_txt = "nas últimas 24 horas" if horas == 24 else f"nos últimos {max(1, horas // 24)} dias"
+    partes = [f"Boletim Monitoramento J P, {data_txt}. O que as prefeituras e a Câmara registraram {periodo_txt}."]
     if not novos:
-        partes.append(f"Nas últimas {horas} horas não chegou nenhum item novo das fontes oficiais.")
+        partes.append("Não houve nenhuma publicação nova nas fontes oficiais nesse período.")
     else:
-        partes.append(f"Nas últimas {horas} horas chegaram {len(novos)} itens novos das fontes oficiais.")
-        for it in novos[:8]:
-            etq = re.sub(r"\s*\|.*$", "", str(it.get("etiqueta", "")))
-            titulo = re.sub(r"\s+", " ", str(it.get("titulo", ""))).strip()
-            metade = titulo[: len(titulo) // 2].strip()
-            if len(metade) > 30 and titulo.count(metade[:30]) > 1:  # titulo repetido pelo portal
-                titulo = titulo[: titulo.find(metade[:30], 1)].strip()
-            linha = f"{etq}: {titulo[:140]}."
-            if it.get("valor_fmt"):
-                linha += f" Valor: {it['valor_fmt']}"
-                if it.get("valor_para"):
-                    linha += f", para {it['valor_para']}"
-                linha += "."
-            partes.append(linha)
-        if len(novos) > 8:
-            partes.append(f"E mais {len(novos) - 8} itens no grupo.")
+        grupos: Dict[str, List[str]] = {}
+        prorrog, viagens, licit = [], [], 0
+        for it in novos:
+            f = _frase_item(it)
+            licit += 1 if f.get("licitacao") else 0
+            grupos.setdefault(f["grupo"], []).extend(f["frases"])
+            prorrog.extend(f["prorrogacoes"])
+            if f["viagem"]:
+                viagens.append(f["viagem"])
+        ordem = sorted(grupos, key=lambda g: (0 if g.startswith("Alerta") else 1 if "Junqueirópolis" in g and
+                                               g.startswith("Prefeitura") else 2 if g.startswith("Câmara") else 3, g))
+        for g in ordem:
+            frases = list(dict.fromkeys(x for x in grupos[g] if x.strip(". ")))
+            if not frases:
+                continue
+            partes.append(f"\n{g}:")
+            partes.extend(frases[:6])
+        comum = []
+        if len(prorrog) >= 2:
+            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v, _ in prorrog)
+            comum.append(f"{len(prorrog)} contratos foram prorrogados, somando R$ "
+                         + f"{total:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
+        if len(viagens) >= 2:
+            total = sum(float(v.replace("R$", "").replace(".", "").replace(",", ".")) for v in viagens)
+            comum.append(f"{len(viagens)} viagens de vereadores, com custo total de R$ "
+                         + f"{total:,.2f}".replace(",", "X").replace(".", ",").replace("X", "."))
+        if licit >= 2:
+            comum.append(f"{licit} licitações abertas pela Prefeitura")
+        if comum:
+            partes.append("\nEm comum no período: " + "; ".join(comum) + ".")
     pend = sum(1 for it in state.get("queue", {}).values()
                if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"))
-    partes.append(f"Na fila de aprovação: {pend} itens aguardando você.")
-    partes.append("Todos os detalhes e links oficiais estão no grupo.")
-    return "\n".join(partes)
+    partes.append(f"\nNa fila de aprovação: {pend} itens aguardando você. Os links oficiais estão no grupo.")
+    texto = "\n".join(partes)
+    texto = re.sub(r"…\.", "…", texto)
+    texto = re.sub(r"\.\.+", ".", texto)
+    return texto

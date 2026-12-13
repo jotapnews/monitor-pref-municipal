@@ -63,12 +63,9 @@ def main() -> int:
         res = tg.send_message(chat_id, report_text, reply_markup=build_shortcut_menu_markup())
         print(f"[daily-report] Enviado com botoes de atalho: ok={res.get('ok')}")
         try:  # boletim em audio (voz Antonio) logo depois do relatorio
-            from approval import enviar_audio
-            from audio import montar_boletim
-            from collectors import now_sp
+            from approval import enviar_boletim
 
-            ok_audio = enviar_audio(tg, chat_id, montar_boletim(state, now_sp()),
-                                    legenda="🔊 <b>Boletim do dia em áudio</b> — Monitoramento JP")
+            ok_audio = enviar_boletim(tg, chat_id, state)
             print(f"[daily-report] Boletim em audio: ok={ok_audio}")
         except Exception as e:
             print(f"[daily-report] Audio falhou (relatorio ja foi enviado): {e}")

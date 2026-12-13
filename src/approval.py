@@ -78,6 +78,21 @@ def item_links(item: Optional[Dict[str, Any]]) -> Tuple[str, str]:
     return _clean(link), _clean(pdf)
 
 
+def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24) -> bool:
+    """Boletim informativo: primeiro POR ESCRITO, depois em AUDIO (voz Antonio) com o mesmo conteudo."""
+    from audio import montar_boletim
+    from collectors import now_sp
+
+    texto = montar_boletim(state, now_sp(), horas=horas)
+    linhas = texto.split("\n")
+    html_txt = "\n".join(
+        f"<b>{_esc(ln.strip())}</b>" if ln.strip().endswith(":") else _esc(ln) for ln in linhas
+    )
+    tg.send_message(chat_id, "📰 " + html_txt)
+    return enviar_audio(tg, chat_id, texto, legenda="🔊 <b>Boletim em áudio</b> — mesmo conteúdo do texto acima",
+                        markup=build_shortcut_menu_markup())
+
+
 def link_buttons_row(item: Optional[Dict[str, Any]]) -> List[Dict[str, str]]:
     link, pdf = item_links(item)
     row: List[Dict[str, str]] = []
@@ -402,13 +417,8 @@ def process_updates(
             if action == "menu":
                 key = item_id.strip().lower()
                 if key == "audio":
-                    from audio import montar_boletim
-                    from collectors import now_sp
-
-                    tg.answer_callback_query(cb_id, "🔊 Gerando o boletim em áudio...")
-                    enviar_audio(tg, msg_chat_id, montar_boletim(state, now_sp()),
-                                 legenda="🔊 <b>Boletim Monitoramento JP</b> — últimas 24 horas",
-                                 markup=build_shortcut_menu_markup())
+                    tg.answer_callback_query(cb_id, "📰 Montando o boletim (texto + áudio)...")
+                    enviar_boletim(tg, msg_chat_id, state)
                     processed += 1
                     continue
                 if key == "relatorio":
@@ -487,12 +497,8 @@ def process_updates(
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
             if text.startswith("/boletim"):
-                from audio import montar_boletim
-                from collectors import now_sp
-
-                enviar_audio(tg, msg_chat_id, montar_boletim(state, now_sp()),
-                             legenda="🔊 <b>Boletim Monitoramento JP</b> — últimas 24 horas",
-                             markup=build_shortcut_menu_markup())
+                dias_m = re.search(r"(\d+)", text)
+                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24)
                 processed += 1
 
             elif text.startswith("/menu"):
