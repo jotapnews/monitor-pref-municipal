@@ -3,6 +3,7 @@ import re
 from typing import Any, Dict, List, Optional
 
 from collectors import fmt_dt
+from dossier import build_dossier, extract_natural_query
 from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
 
@@ -265,6 +266,13 @@ def process_updates(
                     tg.send_message(msg_chat_id, updated_text, reply_markup=build_buttons(item_id))
                 tg.send_message(msg_chat_id, f"✏️ Item <code>{_esc(item_id)}</code> atualizado e pronto para Aprovar/Ignorar.")
                 processed += 1
+
+            else:
+                query = extract_natural_query(cfg or {}, text)
+                if query:
+                    dossier_text = build_dossier(cfg or {}, state, query)
+                    tg.send_message(msg_chat_id, dossier_text)
+                    processed += 1
 
     state["last_update_id"] = last_id
     return processed
