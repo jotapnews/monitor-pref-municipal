@@ -151,6 +151,9 @@ def _normal(t: str) -> str:
     t = re.sub(r"\b(?:[A-ZÀ-Ú]{2,}[\s,/()-]+){2,}[A-ZÀ-Ú]{2,}\b", lambda m: m.group(0).lower(), t)
     if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:
         t = t.lower()
+    for cid in ("Junqueirópolis", "Dracena", "Tupi Paulista", "Adamantina", "Irapuru", "Paulicéia", "Panorama",
+                "Pacaembu", "Ouro Verde", "São Paulo", "Brasília", "Alta Paulista", "Natal", "Papai Noel"):
+        t = re.sub(rf"\b{cid}\b", cid, t, flags=re.I)
         for sig in ("ppais", "sus", "inss", "alesp", "tea", "inmet", "youtube", "facebook", "cras", "ubs"):
             t = re.sub(rf"\b{sig}\b", sig.upper() if len(sig) <= 5 else sig.capitalize(), t)
     return t
@@ -312,8 +315,84 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
     return out
 
 
-def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24) -> str:
-    """Boletim INFORMATIVO: conta o que cada documento oficial diz, agrupado por quem fez, + o que se repetiu."""
+def _quando_data(d: str, agora: datetime) -> str:
+    try:
+        dt = datetime.strptime(d, "%d/%m/%Y")
+    except Exception:
+        return "data não informada pelo site"
+    dias = (agora.date() - dt.date()).days
+    return "hoje" if dias <= 0 else ("ontem" if dias == 1 else f"há {dias} dias")
+
+
+def _bloco_regiao(state: Dict[str, Any], agora: datetime, horas: int, so_cidade: str = "",
+                  por_cidade: int = 3) -> List[str]:
+    """Noticias OFICIAIS das prefeituras da regiao no periodo (data real da noticia)."""
+    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    por: Dict[str, List[Dict[str, Any]]] = {}
+    ultima: Dict[str, datetime] = {}
+    for n in state.get("regiao_news", []):
+        if so_cidade and n.get("cidade") != so_cidade:
+            continue
+        try:
+            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
+        except Exception:
+            continue
+        cid = n.get("cidade", "")
+        if cid not in ultima or dt > ultima[cid]:
+            ultima[cid] = dt
+        if dt.date() >= limite:
+            por.setdefault(cid, []).append(n)
+    linhas: List[str] = []
+    for cid in sorted(set(list(por) + list(ultima))):
+        itens = sorted(por.get(cid, []), key=lambda n: datetime.strptime(n["data"], "%d/%m/%Y"), reverse=True)
+        if not itens:
+            if cid in ultima and (agora.date() - ultima[cid].date()).days > 45:
+                linhas.append(f"{cid}: o site oficial não publica notícias desde {ultima[cid]:%d/%m/%Y}.")
+            continue
+        linhas.append(f"\n{cid} (site oficial da Prefeitura):")
+        for n in itens[:por_cidade]:
+            tit = _normal(n.get("titulo", "")).strip().rstrip(".")
+            tit = tit[:1].upper() + tit[1:]
+            res = _normal(n.get("resumo", "")).strip()
+            if res and not re.search(r"[.!?]\s*$", res.rstrip(".… ")) and (res.endswith("...") or res.endswith("…") or len(res) >= 150):
+                corte = max(res.rfind(", ", 0, 230), res.rfind(". ", 0, 230))
+                res = (res[:corte] if corte > 60 else res[:200].rsplit(" ", 1)[0]) + "…"
+            else:
+                res = _primeira_frase(res, 230)
+            frase = f"{tit} ({_quando_data(n['data'], agora)})."
+            if res and res.lower()[:30] != tit.lower()[:30]:
+                frase += f" {res}" if res.endswith("…") else f" {res.rstrip('.')}."
+            linhas.append(frase)
+    return linhas
+
+
+def _alvo_pessoa(cfg: Dict[str, Any], chave: str) -> Optional[Dict[str, Any]]:
+    try:
+        from dossier import _resolve_target
+        alvo = _resolve_target(cfg, chave)
+        return alvo if alvo.get("tipo") == "politico" else None
+    except Exception:
+        return None
+
+
+FILTROS_TITULO = {
+    "geral": "O que as prefeituras e a Câmara registraram",
+    "vereadores": "Atos, viagens e notícias dos vereadores de Junqueirópolis",
+    "dracena": "Resumo de Dracena",
+    "regiao": "Notícias oficiais das prefeituras da Alta Paulista",
+}
+
+
+def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filtro: str = "geral",
+                   cfg: Optional[Dict[str, Any]] = None) -> str:
+    """Boletim INFORMATIVO: conta o que cada documento oficial diz, agrupado por quem fez, + o que se repetiu.
+    filtro: geral | vereadores | dracena | regiao | <nome de politico> (ex.: anderson, neto)."""
+    filtro = (filtro or "geral").strip().lower()
+    alvo = None
+    if filtro not in FILTROS_TITULO:
+        alvo = _alvo_pessoa(cfg or {}, filtro)
+        if not alvo:
+            filtro = "geral"
     limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
     novos: List[Dict[str, Any]] = []
     for it in state.get("queue", {}).values():
@@ -321,14 +400,39 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24) -> s
             criado = datetime.strptime(str(it.get("created_at", ""))[:16], "%d/%m/%Y %H:%M")
         except Exception:
             continue
-        if criado >= limite:
-            novos.append(it)
+        if criado < limite:
+            continue
+        resumo_sem_ranking = re.split(r"Ranking parcial|Também aparecem no PDF", str(it.get("resumo", "")))[0]
+        blob = f"{it.get('tag_header', '')} {it.get('titulo', '')} {resumo_sem_ranking}"
+        if filtro == "vereadores" and not _frase_item(it)["grupo"].startswith("Câmara"):
+            continue
+        if filtro == "dracena" and _cidade(it) != "Dracena":
+            continue
+        if filtro == "regiao":
+            continue
+        if alvo:
+            import unicodedata
+
+            def _n(x: str) -> str:
+                return unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+            if not any(t and _n(t) in _n(blob) for t in alvo["search_terms"] if len(t) >= 4):
+                continue
+        novos.append(it)
     novos.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
     data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
     periodo_txt = "nas últimas 24 horas" if horas == 24 else f"nos últimos {max(1, horas // 24)} dias"
-    partes = [f"Boletim Monitoramento J P, {data_txt}. O que as prefeituras e a Câmara registraram {periodo_txt}."]
-    if not novos:
-        partes.append("Não houve nenhuma publicação nova nas fontes oficiais nesse período.")
+    if alvo:
+        nome = re.sub(r"\s*\(.*$", "", alvo["profile"].get("nome_destaque", filtro))
+        cabeca = f"Resumo sobre {nome} ({alvo.get('cargo', '').lower()}) {periodo_txt}"
+    else:
+        cabeca = f"{FILTROS_TITULO[filtro]} {periodo_txt}"
+    partes = [f"Boletim Monitoramento J P, {data_txt}. {cabeca}."]
+    if filtro == "regiao":
+        bloco = _bloco_regiao(state, agora, horas)
+        partes.extend(bloco or ["Nenhuma notícia nova nos sites oficiais das prefeituras da região nesse período."])
+    elif not novos:
+        partes.append("Não houve nenhuma publicação nova nas fontes oficiais nesse período"
+                      + (" sobre essa pessoa." if alvo else "."))
     else:
         grupos: Dict[str, List[str]] = {}
         prorrog, viagens, licit = [], [], 0
@@ -360,6 +464,26 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24) -> s
             comum.append(f"{licit} licitações abertas pela Prefeitura")
         if comum:
             partes.append("\nEm comum no período: " + "; ".join(comum) + ".")
+    if alvo:
+        try:
+            from tce_historico import _all_regs, _cache_range, fmt_brl
+            regs = [r for r in _all_regs(state, "pessoas", alvo["profile"].get("nome_destaque", "")) if r["vl"] > 0]
+            if regs:
+                total = sum(r["vl"] for r in regs)
+                ult = regs[0]
+                partes.append(f"\nNo Tribunal de Contas, de {_cache_range(state).split(';')[0]}, há {len(regs)} pagamentos "
+                              f"feitos no nome dessa pessoa, somando {fmt_brl(total)}. O último foi de {fmt_brl(ult['vl'])} "
+                              f"pela {ult['org']}, registrado em {ult['dt']}. O Tribunal não informa o motivo do pagamento.")
+            elif state.get("tce_hist"):
+                partes.append("\nNo Tribunal de Contas não há pagamento direto no nome dessa pessoa desde janeiro de 2025.")
+        except Exception as e:
+            print(f"[boletim] TCE pessoa: {e}")
+    if filtro in ("geral", "dracena"):
+        bloco = _bloco_regiao(state, agora, horas, so_cidade="Dracena" if filtro == "dracena" else "", por_cidade=2)
+        if bloco:
+            if filtro == "geral":
+                partes.append("\nNa região, pelos sites oficiais das prefeituras:")
+            partes.extend(bloco)
     pend = sum(1 for it in state.get("queue", {}).values()
                if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"))
     partes.append(f"\nNa fila de aprovação: {pend} itens aguardando você. Os links oficiais estão no grupo.")

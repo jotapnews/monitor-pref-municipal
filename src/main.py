@@ -65,14 +65,14 @@ def main() -> int:
         try:  # boletim em audio (voz Antonio) logo depois do relatorio
             from approval import enviar_boletim
 
-            ok_audio = enviar_boletim(tg, chat_id, state)
+            ok_audio = enviar_boletim(tg, chat_id, state, cfg=cfg)
             print(f"[daily-report] Boletim em audio: ok={ok_audio}")
         except Exception as e:
             print(f"[daily-report] Audio falhou (relatorio ja foi enviado): {e}")
         return 0 if res.get("ok") else 1
 
     # 0) Painel de atalhos novo (uma vez por versao): aparece sozinho e tenta fixar no topo
-    PAINEL_VERSAO = 2  # v2 = com "Boletim em audio"
+    PAINEL_VERSAO = 3  # v3 = com "Resumos por assunto"
     if args.mode in ("full", "callbacks") and int(state.get("painel_versao") or 0) < PAINEL_VERSAO:
         res_menu = send_shortcut_menu(tg, chat_id, try_pin=True)
         if res_menu.get("ok"):

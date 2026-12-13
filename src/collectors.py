@@ -1460,6 +1460,107 @@ def collect_pncp_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
     return items
 
 
+
+# ---------------------------------------------------------------------------
+# REGIAO (ALTA PAULISTA): noticias dos sites OFICIAIS das prefeituras da regiao.
+# Nao vira card na fila (evita enxurrada): alimenta os resumos "Regiao" e "Geral".
+# ---------------------------------------------------------------------------
+_MES_ABREV = {"JAN": 1, "FEV": 2, "MAR": 3, "ABR": 4, "MAI": 5, "JUN": 6, "JUL": 7, "AGO": 8, "SET": 9,
+              "OUT": 10, "NOV": 11, "DEZ": 12}
+
+
+def _data_noticia(texto: str, titulo: str = "") -> str:
+    """Data REAL da noticia (dd/mm/aaaa) ou '' — nunca inventa e nunca pega a data do rodape do site."""
+    m = re.search(r"\b(\d{1,2})\s+(?:de\s+)?(JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)[A-ZÇa-zç]*\.?\s+(?:de\s+)?(\d{4})\b",
+                  texto, re.I)
+    if m:
+        return f"{int(m.group(1)):02d}/{_MES_ABREV[m.group(2).upper()]:02d}/{m.group(3)}"
+    if titulo:  # dd/mm/aaaa so se estiver perto do titulo da noticia
+        i = texto.find(titulo[:25])
+        if i >= 0:
+            m = re.search(r"\b(\d{2})/(\d{2})/(20\d{2})\b", texto[max(0, i - 300):i + 600])
+            if m:
+                return f"{m.group(1)}/{m.group(2)}/{m.group(3)}"
+    return ""
+
+
+def _detalhe_noticia(link: str, latin1: bool = False) -> Dict[str, str]:
+    try:
+        if latin1:
+            pg = urllib.request.urlopen(urllib.request.Request(link, headers=HEADERS), timeout=12).read().decode("latin-1")
+        else:
+            pg = fetch_text(link, timeout=12)
+    except Exception as e:
+        print(f"[regiao] {link}: {e}")
+        return {}
+    texto = clean_html(pg)
+    titulo_m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', pg, re.I) or \
+        re.search(r"<h1[^>]*>(.*?)</h1>", pg, re.S | re.I)
+    titulo = clean_html(html.unescape(titulo_m.group(1))).strip() if titulo_m else ""
+    if not titulo or titulo.lower().startswith("prefeitura municipal"):
+        for h in re.findall(r"<h[12][^>]*>(.*?)</h[12]>", pg, re.S | re.I):
+            h = clean_html(html.unescape(h)).strip()
+            if len(h) > 15 and not h.lower().startswith("prefeitura municipal"):
+                titulo = h
+                break
+    og = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']{20,})',
+                   pg, re.I)
+    resumo = html.unescape(og.group(1)).strip() if og else ""
+    if (not resumo or "prefeitura municipal de" in resumo.lower()[:40]) and titulo:
+        i = texto.rfind(titulo[:25])  # 1o paragrafo depois da ULTIMA vez que o titulo aparece
+        resto = texto[i + len(titulo):] if i >= 0 else ""
+        resto = re.sub(r"^\W*\d{2}/\d{2}/\d{4}\s*(?:às\s*\d{1,2}:\d{2})?\s*(?:-\s*\d+)?\s*", "", resto)
+        resumo = resto[:400].strip()
+    resumo = re.sub(r"\?{2,}|\*", "", resumo).strip()
+    return {"data": _data_noticia(texto, titulo), "resumo": resumo[:400], "titulo": titulo}
+
+
+def _lista_pauliceia(url: str, max_items: int) -> List[Dict[str, str]]:
+    raw = urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=20).read().decode("latin-1")
+    out, vistos = [], set()
+    for m in re.finditer(r'href="([^"]*noticias_ver/(\d+))"', raw):
+        if m.group(2) in vistos:
+            continue
+        vistos.add(m.group(2))
+        alt = re.search(r'alt="([^"]{10,})"', raw[m.end():m.end() + 600])
+        out.append({"titulo": html.unescape(alt.group(1)).strip() if alt else "", "link": abs_url(url, m.group(1))})
+        if len(out) >= max_items:
+            break
+    return out
+
+
+def collect_regiao(cfg: Dict[str, Any], state: Dict[str, Any], por_cidade: int = 4) -> List[Dict[str, Any]]:
+    banco = state.setdefault("regiao_news", [])
+    conhecidos = {n["link"] for n in banco}
+    novos = 0
+    for cid in cfg.get("cidades_regiao", []):
+        try:
+            if cid.get("tipo") == "pauliceia":
+                lista = _lista_pauliceia(cid["url"], por_cidade)
+            else:
+                lista = _extract_portal_news(cid["url"], max_items=por_cidade)
+        except Exception as e:
+            print(f"[regiao:{cid['nome']}] Erro: {e}")
+            continue
+        for n in lista:
+            if n["link"] in conhecidos:
+                continue
+            det = _detalhe_noticia(n["link"], latin1=cid.get("tipo") == "pauliceia")
+            banco.append({
+                "cidade": cid["nome"],
+                "titulo": (det.get("titulo") or n.get("titulo") or "").strip(),
+                "resumo": det.get("resumo", ""),
+                "data": det.get("data", ""),  # vazio = o site nao informa a data
+                "link": n["link"],
+                "visto_em": fmt_dt(),
+            })
+            conhecidos.add(n["link"])
+            novos += 1
+    del banco[:-150]  # guarda as 150 mais recentes
+    if novos:
+        print(f"[regiao] {novos} noticia(s) oficial(is) nova(s) da regiao")
+    return []  # nao gera cards na fila
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -1472,6 +1573,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
     collected.extend(collect_chuva_e_vento(cfg, state))
     collected.extend(collect_covid_alta_paulista(cfg, state))
+    try:
+        collect_regiao(cfg, state)  # noticias oficiais da regiao (alimenta os resumos)
+    except Exception as e:
+        print(f"[regiao] Erro geral: {e}")
 
     # Deduplicação por conteúdo semelhante (evita duplicar mesma notícia em canais diferentes)
     known_hashes = set(state.get("content_hashes", []))

@@ -78,12 +78,35 @@ def item_links(item: Optional[Dict[str, Any]]) -> Tuple[str, str]:
     return _clean(link), _clean(pdf)
 
 
-def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24) -> bool:
+def build_resumos_markup() -> Dict[str, Any]:
+    """Menu de resumos por assunto (texto + audio)."""
+    pessoas = [("Neto (Prefeito)", "neto"), ("Daniel (Vice)", "daniel"), ("Batata", "batata"), ("Renato", "renato"),
+               ("Anderson", "anderson"), ("Bruno", "bruno"), ("Edvaldo", "edvaldo"), ("Elizeu", "elizeu"),
+               ("Samir", "samir"), ("Adriano", "adriano"), ("Teresinha", "teresinha")]
+    rows = [
+        [{"text": "📰 Geral 24h", "callback_data": "res:geral:24"}, {"text": "📰 Geral 7 dias", "callback_data": "res:geral:168"}],
+        [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores:168"},
+         {"text": "🔵 Dracena", "callback_data": "res:dracena:168"}],
+        [{"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao:168"}],
+    ]
+    linha: List[Dict[str, str]] = []
+    for rotulo, chave in pessoas:
+        linha.append({"text": f"👤 {rotulo}", "callback_data": f"res:{chave}:720"})
+        if len(linha) == 3:
+            rows.append(linha)
+            linha = []
+    if linha:
+        rows.append(linha)
+    return {"inline_keyboard": rows}
+
+
+def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24,
+                   filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None) -> bool:
     """Boletim informativo: primeiro POR ESCRITO, depois em AUDIO (voz Antonio) com o mesmo conteudo."""
     from audio import montar_boletim
     from collectors import now_sp
 
-    texto = montar_boletim(state, now_sp(), horas=horas)
+    texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg)
     linhas = texto.split("\n")
     html_txt = "\n".join(
         f"<b>{_esc(ln.strip())}</b>" if ln.strip().endswith(":") else _esc(ln) for ln in linhas
@@ -128,6 +151,7 @@ def build_shortcut_menu_markup() -> Dict[str, Any]:
             ],
             [
                 {"text": "🔊 Boletim em áudio", "callback_data": "menu:audio"},
+                {"text": "📰 Resumos por assunto", "callback_data": "menu:resumos"},
             ],
             [
                 {"text": "💰 Gastos Prefeito", "callback_data": "menu:gastos"},
@@ -173,7 +197,8 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
     # Registra também os comandos no menu "/" do Telegram
     tg.set_my_commands([
         {"command": "menu", "description": "Abrir painel de botões de atalho"},
-        {"command": "boletim", "description": "Boletim em áudio das últimas 24 horas"},
+        {"command": "boletim", "description": "Boletim (texto + áudio) das últimas 24 horas"},
+        {"command": "resumo", "description": "Resumo por assunto: /resumo anderson, /resumo regiao"},
         {"command": "relatorio", "description": "Relatório diário completo de Junqueirópolis"},
         {"command": "fila", "description": "Ver fila de aprovação (Alerta Civil no topo)"},
         {"command": "buscar", "description": "Capivara/dossiê de qualquer nome ou empresa"},
@@ -398,6 +423,14 @@ def process_updates(
 
             action, item_id = data.split(":", 1)
 
+            # 📰 Resumo por assunto (res:<filtro>:<horas>)
+            if action == "res":
+                filtro_r, _, horas_r = item_id.partition(":")
+                tg.answer_callback_query(cb_id, "📰 Montando o resumo (texto + áudio)...")
+                enviar_boletim(tg, msg_chat_id, state, horas=int(horas_r or 168), filtro=filtro_r, cfg=cfg)
+                processed += 1
+                continue
+
             # 🔊 Ouvir: card, resumo do lote ou boletim
             if action == "ouvir":
                 if item_id == "resumo":
@@ -416,9 +449,15 @@ def process_updates(
             # Atalhos do Painel Fixado (menu:...)
             if action == "menu":
                 key = item_id.strip().lower()
+                if key == "resumos":
+                    tg.answer_callback_query(cb_id, "Escolha o resumo")
+                    tg.send_message(msg_chat_id, "<b>📰 RESUMOS POR ASSUNTO</b>\nToque em um: chega por escrito e em áudio "
+                                    "(pessoas: últimos 30 dias; demais: 7 dias).", reply_markup=build_resumos_markup())
+                    processed += 1
+                    continue
                 if key == "audio":
                     tg.answer_callback_query(cb_id, "📰 Montando o boletim (texto + áudio)...")
-                    enviar_boletim(tg, msg_chat_id, state)
+                    enviar_boletim(tg, msg_chat_id, state, cfg=cfg)
                     processed += 1
                     continue
                 if key == "relatorio":
@@ -498,7 +537,22 @@ def process_updates(
 
             if text.startswith("/boletim"):
                 dias_m = re.search(r"(\d+)", text)
-                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24)
+                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24, cfg=cfg)
+                processed += 1
+
+            elif text.startswith("/resumo"):
+                # /resumo anderson 30 | /resumo vereadores | /resumo regiao 7 | /resumo (abre o menu)
+                partes_cmd = text.split()[1:]
+                if not partes_cmd:
+                    tg.send_message(msg_chat_id, "<b>📰 RESUMOS POR ASSUNTO</b>", reply_markup=build_resumos_markup())
+                else:
+                    dias_m = re.search(r"\b(\d{1,3})\b", text)
+                    alvo_txt = " ".join(p_ for p_ in partes_cmd if not p_.isdigit())
+                    alvo_txt = {"região": "regiao", "regional": "regiao", "geral": "geral"}.get(alvo_txt.lower(), alvo_txt)
+                    padrao = 30 if alvo_txt.lower() not in ("geral", "vereadores", "dracena", "regiao") else 7
+                    enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)) if dias_m else padrao, 60),
+                                   filtro=alvo_txt, cfg=cfg)
+                processed += 1
                 processed += 1
 
             elif text.startswith("/menu"):

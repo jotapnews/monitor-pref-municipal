@@ -271,5 +271,42 @@
     "max_itens_por_execucao": 8,
     "max_seen_ids": 2000,
     "max_content_hashes": 2000
+  },
+  "cidades_regiao": [
+    {
+      "nome": "Dracena",
+      "url": "https://www.dracena.sp.gov.br/portal/noticias",
+      "tipo": "instar"
+    },
+    {
+      "nome": "Junqueirópolis",
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/noticias",
+      "tipo": "instar"
+    },
+    {
+      "nome": "Tupi Paulista",
+      "url": "https://www.tupipaulista.sp.gov.br/portal/noticias",
+      "tipo": "instar"
+    },
+    {
+      "nome": "Irapuru",
+      "url": "https://www.irapuru.sp.gov.br/portal/noticias",
+      "tipo": "instar"
+    },
+    {
+      "nome": "Adamantina",
+      "url": "https://www.adamantina.sp.gov.br/portal/noticias",
+      "tipo": "instar"
+    },
+    {
+      "nome": "Paulicéia",
+      "url": "https://www.pauliceia.sp.gov.br/noticias",
+      "tipo": "pauliceia"
+    }
+  ],
+  "cidades_regiao_sem_leitura": {
+    "Panorama": "site sem lista de notícias legível",
+    "Ouro Verde": "site mostra notícias do G1, não da Prefeitura",
+    "Pacaembu": "site só com publicações oficiais (/publicacoes)"
   }
 }
