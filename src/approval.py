@@ -2,7 +2,7 @@ import html
 import re
 from typing import Any, Dict, List, Optional
 
-from collectors import fmt_dt
+from collectors import describe_event_date, fmt_dt
 from dossier import build_dossier, extract_natural_query
 from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
@@ -51,11 +51,22 @@ def build_buttons(item_id: str) -> Dict[str, Any]:
     }
 
 
+def _format_date_line(data_dado: str) -> str:
+    dinfo = describe_event_date(data_dado)
+    if dinfo.get("parsed"):
+        extra = f" ({dinfo['weekday']} — aconteceu {dinfo['ago']})"
+        if dinfo.get("is_weekend"):
+            extra += " ⚠️ FINAL DE SEMANA"
+        return f"{_esc(data_dado)}{_esc(extra)}"
+    return _esc(data_dado or fmt_dt())
+
+
 def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = None) -> str:
     status = status_override or item.get("status", "AGUARDANDO APROVAÇÃO")
     header = _esc(item.get("tag_header", item.get("etiqueta", "MONITORAMENTO JP")))
     titulo = _bold_names_and_values(item.get("titulo", ""))
     resumo = _bold_names_and_values(item.get("resumo", ""))
+    posted_at = item.get("created_at") or fmt_dt()
 
     lines = [
         f"<b>{header}</b>",
@@ -66,7 +77,8 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>Data do dado:</b> {_esc(item.get('data_dado', fmt_dt()))}",
+        f"<b>Data do ocorrido/dado:</b> {_format_date_line(item.get('data_dado', fmt_dt()))}",
+        f"<b>Postado no grupo em:</b> {_esc(posted_at)}",
     ]
     if item.get("link"):
         lines.append(f"<b>Link oficial:</b> {_esc(item['link'])}")
@@ -79,6 +91,7 @@ def format_approved_post(item: Dict[str, Any]) -> str:
     etiqueta = _esc(item.get("etiqueta", "MONITORAMENTO JP"))
     titulo = _bold_names_and_values(item.get("titulo", ""))
     resumo = _bold_names_and_values(item.get("resumo", ""))
+    posted_at = item.get("created_at") or fmt_dt()
 
     lines = [
         f"<b>✅ APROVADO — {etiqueta}</b>",
@@ -88,7 +101,8 @@ def format_approved_post(item: Dict[str, Any]) -> str:
         resumo,
         "",
         f"<b>Fonte:</b> {_esc(item.get('fonte', 'Não informada'))}",
-        f"<b>Data:</b> {_esc(item.get('data_dado', fmt_dt()))}",
+        f"<b>Data do ocorrido/dado:</b> {_format_date_line(item.get('data_dado', fmt_dt()))}",
+        f"<b>Postado em:</b> {_esc(posted_at)}",
     ]
     if item.get("link"):
         lines.append(f"<b>Link:</b> {_esc(item['link'])}")
