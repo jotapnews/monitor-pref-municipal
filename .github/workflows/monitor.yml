@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: monitor-jp
@@ -40,3 +41,11 @@ jobs:
           git config user.email "monitoramento-jp@users.noreply.github.com"
           git add state/state.json
           git diff --cached --quiet || (git commit -m "chore: atualizar estado do monitoramento" && (git push || (git pull --rebase -X theirs && git push)))
+
+      # Ciclo continuo: ao terminar, dispara a proxima execucao sozinho
+      # (nao depende do agendamento do GitHub, que pode atrasar ou nao disparar).
+      - name: Disparar proximo ciclo (bot sempre ligado)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run monitor.yml --ref main -R ${{ github.repository }}
