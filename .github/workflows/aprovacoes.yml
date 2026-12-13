@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Instalar voz dos audios (edge-tts) e leitor de PDF
+        run: pip install --quiet edge-tts pypdf
+
       - name: Processar botoes Aprovar / Ignorar / Editar
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

@@ -130,6 +130,50 @@ class TelegramClient:
             payload["reply_markup"] = reply_markup
         return self._call("editMessageText", payload)
 
+    def send_voice(
+        self,
+        chat_id: str,
+        audio_path: str,
+        caption: str = "",
+        reply_markup: Optional[Dict[str, Any]] = None,
+        reply_to_message_id: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """Manda um MP3 como mensagem de voz (toca direto no Telegram, com 1,5x/2x)."""
+        import uuid
+
+        boundary = "----JP" + uuid.uuid4().hex
+        campos: Dict[str, str] = {"chat_id": str(chat_id).strip()}
+        if caption:
+            campos["caption"] = caption[:1000]
+            campos["parse_mode"] = "HTML"
+        if reply_markup is not None:
+            campos["reply_markup"] = json.dumps(reply_markup, ensure_ascii=False)
+        if reply_to_message_id is not None:
+            campos["reply_to_message_id"] = str(reply_to_message_id)
+        corpo = b""
+        for k, v in campos.items():
+            corpo += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n").encode("utf-8")
+        with open(audio_path, "rb") as fh:
+            dados = fh.read()
+        corpo += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"voice\"; filename=\"boletim.mp3\"\r\n"
+                  f"Content-Type: audio/mpeg\r\n\r\n").encode("utf-8") + dados + f"\r\n--{boundary}--\r\n".encode()
+        req = urllib.request.Request(
+            f"{self.base_url}/sendVoice", data=corpo, method="POST",
+            headers={"Content-Type": f"multipart/form-data; boundary={boundary}", "User-Agent": "MonitoramentoJP/1.0"},
+        )
+        for tentativa in range(1, 4):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except urllib.error.HTTPError as e:
+                corpo_erro = e.read().decode("utf-8", errors="ignore")
+                print(f"[telegram] HTTP {e.code} em sendVoice: {corpo_erro}")
+                return {"ok": False, "description": corpo_erro}
+            except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
+                print(f"[telegram] sendVoice tentativa {tentativa}/3: {e}")
+                time.sleep(1.5 * tentativa)
+        return {"ok": False, "description": "falha de rede ao enviar audio"}
+
     def answer_callback_query(self, callback_query_id: str, text: str = "", show_alert: bool = False) -> Dict[str, Any]:
         payload = {
             "callback_query_id": callback_query_id,

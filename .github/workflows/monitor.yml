@@ -25,8 +25,8 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Instalar leitor de PDF gratuito (pypdf)
-        run: pip install --quiet pypdf
+      - name: Instalar leitor de PDF (pypdf) e voz dos audios (edge-tts)
+        run: pip install --quiet pypdf edge-tts
 
       - name: Executar Monitoramento JP + Modo Resposta Rapida (escuta ao vivo ~7 min)
         env:

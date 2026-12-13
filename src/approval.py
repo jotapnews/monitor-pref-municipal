@@ -7,6 +7,27 @@ from dossier import build_dossier, extract_natural_query
 from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
 
+
+def enviar_audio(tg: TelegramClient, chat_id: str, texto_html: str, legenda: str = "",
+                 reply_to: Optional[int] = None, markup: Optional[Dict[str, Any]] = None) -> bool:
+    """Gera a voz (Antonio) do texto e manda como mensagem de voz. Avisa se nao conseguir."""
+    from audio import gerar_audio
+
+    caminho = gerar_audio(texto_html)
+    if not caminho:
+        tg.send_message(chat_id, "🔇 Não consegui gerar o áudio agora. Tente de novo em alguns minutos.",
+                        reply_to_message_id=reply_to)
+        return False
+    try:
+        res = tg.send_voice(chat_id, caminho, caption=legenda, reply_to_message_id=reply_to, reply_markup=markup)
+    finally:
+        try:
+            import os
+            os.remove(caminho)
+        except Exception:
+            pass
+    return bool(res.get("ok"))
+
 BRL_RE = re.compile(r"(~?R\$\s*[\d\.]+,\d{2}(?:/(?:mês|dia))?)")
 HIGHLIGHT_LABEL_RE = re.compile(
     r"(👤\s*(?:Vereador\(es\) em destaque|Em destaque na notícia|Nomes citados no PDF):\s*)(.+)"
@@ -73,7 +94,8 @@ def build_buttons(item_id: str, item: Optional[Dict[str, Any]] = None) -> Dict[s
             {"text": "✅ Aprovar", "callback_data": f"approve:{item_id}"},
             {"text": "❌ Ignorar", "callback_data": f"ignore:{item_id}"},
             {"text": "✏️ Editar", "callback_data": f"edit:{item_id}"},
-        ]
+        ],
+        [{"text": "🔊 Ouvir", "callback_data": f"ouvir:{item_id}"}],
     ]
     links = link_buttons_row(item)
     if links:
@@ -88,6 +110,9 @@ def build_shortcut_menu_markup() -> Dict[str, Any]:
             [
                 {"text": "📊 Relatório Hoje", "callback_data": "menu:relatorio"},
                 {"text": "📋 Ver Fila", "callback_data": "menu:fila"},
+            ],
+            [
+                {"text": "🔊 Boletim em áudio", "callback_data": "menu:audio"},
             ],
             [
                 {"text": "💰 Gastos Prefeito", "callback_data": "menu:gastos"},
@@ -301,10 +326,13 @@ def enqueue_and_notify(
             if pdf:
                 url_btns.append({"text": f"📥 PDF {idx}", "url": pdf})
         url_rows = [url_btns[i:i + 3] for i in range(0, min(len(url_btns), 12), 3)]
+        resumo_txt = format_batch_summary(sent_items)
+        state["ultimo_resumo"] = resumo_txt  # para o botao "Ouvir resumo"
+        ouvir_row = [[{"text": "🔊 Ouvir este resumo", "callback_data": "ouvir:resumo"}]]
         tg.send_message(
             chat_id,
-            format_batch_summary(sent_items),
-            reply_markup={"inline_keyboard": url_rows + menu["inline_keyboard"]},
+            resumo_txt,
+            reply_markup={"inline_keyboard": ouvir_row + url_rows + menu["inline_keyboard"]},
         )
 
     return sent
@@ -353,9 +381,34 @@ def process_updates(
 
             action, item_id = data.split(":", 1)
 
+            # 🔊 Ouvir: card, resumo do lote ou boletim
+            if action == "ouvir":
+                if item_id == "resumo":
+                    texto = state.get("ultimo_resumo", "")
+                else:
+                    it_ouvir = queue.get(item_id)
+                    texto = format_queue_message(it_ouvir) if it_ouvir else ""
+                if not texto:
+                    tg.answer_callback_query(cb_id, "Não encontrei esse texto para ler.")
+                    continue
+                tg.answer_callback_query(cb_id, "🔊 Gerando o áudio (uns segundos)...")
+                enviar_audio(tg, msg_chat_id, texto, legenda="🔊 Áudio do card", reply_to=msg_id)
+                processed += 1
+                continue
+
             # Atalhos do Painel Fixado (menu:...)
             if action == "menu":
                 key = item_id.strip().lower()
+                if key == "audio":
+                    from audio import montar_boletim
+                    from collectors import now_sp
+
+                    tg.answer_callback_query(cb_id, "🔊 Gerando o boletim em áudio...")
+                    enviar_audio(tg, msg_chat_id, montar_boletim(state, now_sp()),
+                                 legenda="🔊 <b>Boletim Monitoramento JP</b> — últimas 24 horas",
+                                 markup=build_shortcut_menu_markup())
+                    processed += 1
+                    continue
                 if key == "relatorio":
                     tg.answer_callback_query(cb_id, "Gerando relatório diário...")
                     tg.send_message(
