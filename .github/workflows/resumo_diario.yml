@@ -1,0 +1,29 @@
+name: Relatorio Diario Junqueiropolis
+on:
+  workflow_dispatch:
+  schedule:
+    # 20:00 no horário de Brasília (UTC-3) = 23:00 UTC
+    - cron: '0 23 * * *'
+
+concurrency:
+  group: monitor-jp
+  cancel-in-progress: false
+
+jobs:
+  relatorio_diario:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Enviar Relatorio Diario de Junqueiropolis
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+        run: |
+          python src/main.py --mode daily-report
