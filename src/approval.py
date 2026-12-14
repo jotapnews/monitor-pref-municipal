@@ -461,7 +461,7 @@ def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str,
             tg.delete_message(chat_id, int(antigo))
         except Exception:
             pass
-    res = tg.send_message(chat_id, txt)
+    res = tg.send_message(chat_id, txt, reply_markup=build_shortcut_menu_markup())  # painel sempre embaixo
     if res.get("ok"):
         state["aviso_varredura_id"] = res["result"]["message_id"]
 
