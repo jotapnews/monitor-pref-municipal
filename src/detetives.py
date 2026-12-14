@@ -119,16 +119,30 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     mud = re.search(r"((?:suprimid|acrescid)[ao]s? (?:a |as |o |os )?quantidades? de [^;]{5,120})", bloco, re.I)
     if mud:
         out["mudanca"] = re.sub(r"\s+", " ", mud.group(1)).strip(" ,.")
-    itens = re.findall(r"Item\s*\d+\s*[–-]\s*([A-ZÀ-Ú][A-ZÀ-Ú ]{3,40})", bloco)  # "Item 01–ARAME RECOZIDO..."
+    itens = []
+    for m_it in re.finditer(r"Item\s*\d+\s*[–-]\s*([A-ZÀ-Ú][^–]{3,140}?)\s*-?\s*[–-]?\s*Valor", bloco):
+        nome_it = re.split(r",|;|\s-\s|\s\d", m_it.group(1).strip())
+        desc = nome_it[0].strip()
+        extra = m_it.group(1).split(",")[1].strip() if "," in m_it.group(1) and len(desc) < 22 else ""
+        itens.append((desc + (f" {extra}" if extra and len(extra) < 25 else "")).strip())
+    UN = {"L": "litros", "LT": "litros", "LTS": "litros", "KG": "kg", "UN": "unidades", "UND": "unidades",
+          "UNID": "unidades", "TON": "toneladas", "T": "toneladas", "CX": "caixas", "PCT": "pacotes", "SC": "sacos",
+          "RM": "resmas", "HORA": "horas", "HORAS": "horas", "H": "horas", "MES": "meses", "MÊS": "meses",
+          "SV": "serviços", "SERV": "serviços", "M2": "m²", "M²": "m²", "M3": "m³", "M³": "m³", "M": "metros",
+          "PÇ": "peças", "PC": "peças", "FR": "frascos", "GL": "galões", "DZ": "dúzias", "KIT": "kits", "CJ": "conjuntos"}
     det = []
-    for m in re.finditer(r"\b\d{1,3}\s+([\d\.]+)\s+(UN|UND|UNID|L|LT|LTS|KG|TON|T|M3|M³|M2|M²|M|CX|PCT|SC|FR|GL|DZ|PÇ|PC|SV|SERV)\s+"
-                         r"([A-ZÀ-Ú][^,(]{3,70}?)(?:,|\(|\s{2})(.{0,500}?)\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})", bloco):
+    for m in re.finditer(r"\b\d{1,3}\s+([\d\.]+)\s+([A-ZÊ²³]{1,5})\s+([A-ZÀ-Ú][^;,(]{3,90}?)(?=\s-\s|,|;|\(|-\d|\.\s|\s{2}|$)"
+                         r"(.{0,700}?)\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})", bloco):
         qtd, un, prod, resto, p_ant, p_novo, tot = m.groups()
+        if un not in UN:
+            continue
         marca = re.findall(r"\b([A-ZÀ-Ú][A-ZÀ-Ú\-]{3,})\s*$", resto.strip())
-        det.append({"qtd": qtd, "un": {"L": "litros", "LT": "litros", "LTS": "litros", "KG": "kg", "UN": "unidades",
-                                         "UND": "unidades", "UNID": "unidades", "TON": "toneladas", "T": "toneladas",
-                                         "CX": "caixas", "PCT": "pacotes", "SC": "sacos"}.get(un, un),
-                    "produto": prod.strip().lower(), "marca": marca[-1].title() if marca else "",
+        prod = re.sub(r"\s+", " ", prod).strip(" -.").lower()
+        det.append({"qtd": qtd, "un": UN[un], "produto": prod,
+                    "marca": (marca[-1].title() if marca and marca[-1].lower() not in prod and marca[-1] not in
+                              ("LEITE", "CAFE", "CAFÉ", "ACUCAR", "AÇÚCAR", "ARROZ", "FEIJAO", "FEIJÃO", "CARNE", "PAPEL",
+                               "AGUA", "ÁGUA", "UNIDADE", "PACOTE", "CAIXA", "LITRO", "QUILO", "GRAMAS", "MINIMO", "MÍNIMO")
+                              else ""),
                     "preco_antes": p_ant, "preco_novo": p_novo})
     if det:
         out["itens_det"] = det[:6]
@@ -136,7 +150,15 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     if not itens:
         itens = re.findall(r"\b\d[\d\.]*\s+(?:UN|UND|KG|L|TON|TONELADAS?|M3|M³|M2|M²|LITROS?|CX|PCT|SC|SACOS?)\s+"
                            r"([A-ZÀ-Ú][A-ZÀ-Ú ]{4,45})", bloco)
-    itens = [re.sub(r"\s+", " ", i).strip() for i in itens if len(re.findall(r"[A-ZÀ-Úa-zà-ú]{3,}", i)) >= 1 and len(i.strip()) >= 5]
+    limpos = []
+    for i in itens:
+        i = re.sub(r"\s*\([^)]*$", "", re.sub(r"\s+", " ", i)).strip(" -,.")  # tira parentese que nao fecha
+        if len(i) > 45:
+            i = i[:45].rsplit(" ", 1)[0]  # corta na palavra inteira
+        i = re.sub(r"\s+(de|da|do|das|dos|pelo|pela|com|e|em|para|sistema)$", "", i, flags=re.I)
+        if len(re.findall(r"[A-ZÀ-Úa-zà-ú]{3,}", i)) >= 1 and len(i) >= 5:
+            limpos.append(i)
+    itens = limpos
     if itens:
         nomes = list(dict.fromkeys(i.lower() for i in itens))
         out["itens"] = ", ".join(nomes[:4]) + (f" e mais {len(nomes) - 4} itens" if len(nomes) > 4 else "")
@@ -146,8 +168,11 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     return out
 
 
+CACHE_VERSAO = 3  # sobe quando a leitura do PDF melhora: o que foi lido antes e refeito
+
+
 def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:
-    if url in cache:
+    if url in cache and cache[url].get("v") == CACHE_VERSAO:
         return cache[url]
     pg = fetch_text(url, timeout=20)
     data_m = re.search(r"((?:0[1-9]|[12]\d|3[01])/(?:0[1-9]|1[0-2])/20\d{2})", pg)
@@ -175,7 +200,7 @@ def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:
             nm = [m for m in meses.split("|") if m != "marco"].index(dm.group(2).lower().replace("marco", "março")) + 1
             data_pdf = f"{int(dm.group(1)):02d}/{nm:02d}/{dm.group(3)}"
     info = {"url": url, "pdf": pdf, "data": (DATAS.get(url, "")[:10] or data_pdf), "edicao": ed_m.group(1) if ed_m else "",
-            "valores": valores, "resumo": resumo}
+            "valores": valores, "resumo": resumo, "v": CACHE_VERSAO}
     cache[url] = info
     for k in list(cache)[:-40]:
         cache.pop(k, None)
@@ -194,6 +219,12 @@ def pistas_da_edicao(slug: str, ed: Dict[str, Any]) -> List[Dict[str, Any]]:
             grupos["sem_empresa:" + v["valor"]].append(v)
     out = []
     for base, itens in grupos.items():
+        por_contrato: Dict[str, Dict[str, Any]] = {}
+        for i in itens:  # mesmo contrato = itens + total do aditivo: fica so o maior (o total)
+            k = (re.search(r"contrato n[º°o]?\s*([\d/\.]+)", i.get("para", ""), re.I) or [None, i["valor"]])[1]
+            if k not in por_contrato or i["valor_num"] > por_contrato[k]["valor_num"]:
+                por_contrato[k] = i
+        itens = sorted(por_contrato.values(), key=lambda x: -x["valor_num"])
         total = sum(i["valor_num"] for i in itens)
         motivos = []
         if total >= LIMITE_ALTO:
@@ -318,7 +349,9 @@ def quem_e(p: Dict[str, Any]) -> str:
         forn = "; ".join(f"{d['qtd']} {d['un']} de {d['produto']}" + (f" (marca {d['marca']})" if d.get("marca") else "")
                          + f" — de R$ {d['preco_antes']} para R$ {d['preco_novo']} por "
                          + {"litros": "litro", "toneladas": "tonelada", "kg": "kg", "caixas": "caixa", "pacotes": "pacote",
-                            "sacos": "saco"}.get(d["un"], "unidade") for d in ex["itens_det"][:3])
+                            "sacos": "saco", "resmas": "resma", "horas": "hora", "meses": "mês", "serviços": "serviço",
+                            "metros": "metro", "peças": "peça", "frascos": "frasco"}.get(d["un"], "unidade")
+                         for d in ex["itens_det"][:3])
         partes.append(f"📦 <b>O que fornece:</b> {_esc(forn)}")
     elif ex.get("itens"):
         partes.append(f"📦 <b>O que fornece:</b> {_esc(ex['itens'])}")
@@ -425,7 +458,7 @@ def fala_fofoqueiro(p: Dict[str, Any], w: Dict[str, Any]) -> str:
     emp_txt = _esc(nome_empresa(p["empresa"]).title()) if "não identificada" not in p["empresa"] else "uma empresa (nome não identificado)"
     renov = any("prorrogar" in i["para"] for i in p["itens"])
     frases = [f"a <b>Prefeitura de {nome_cidade(p['cidade'])}</b> "
-              + ("renovou por mais" + (f" {d['prazo']} meses" if d.get("prazo") else "") if renov else "fechou")
+              + ((f"renovou por mais {d['prazo']} meses" if d.get("prazo") else "renovou") if renov else "fechou")
               + f" o contrato" + (f" de {_esc(o_que)}" if o_que else "") + f" com {emp_txt}"
               + (f" (empresa de {_esc(cid_emp)})" if cid_emp else "") + f", até {_brl(p['total'])}."]
     if ex.get("licitacao"):
