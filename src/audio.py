@@ -203,6 +203,17 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
     cid = _cidade(it)
     out: Dict[str, Any] = {"grupo": f"Prefeitura de {cid}", "frases": [], "prorrogacoes": [], "viagem": None}
 
+    # tipos novos: cada um no grupo certo (nunca jogar chuva ou jornal debaixo de "Prefeitura")
+    grupo_novo = {"tempo": f"Alertas — Tempo ({cid})", "chuva6h": f"Alertas — Tempo ({cid})",
+                  "covnot": f"Imprensa — Saúde ({cid})", "srag": f"Alertas — Saúde (SUS, {cid})",
+                  "saude": f"Prefeitura de {cid} — Saúde", "conc": f"Prefeitura de {cid} — Concursos",
+                  "fed": f"Outros órgãos — Governo Federal ({cid})", "cv": f"Outros órgãos — Governo Federal ({cid})"}.get(tipo)
+    if grupo_novo:
+        out["grupo"] = grupo_novo
+        fonte = str(it.get("fonte", "")).split(" (")[0]
+        out["frases"].append((f"Segundo {fonte}: " if tipo == "covnot" and fonte else "") + tit.rstrip(".") + ".")
+        return out
+
     if tipo == "ac":
         out["grupo"] = "Alertas oficiais"
         riscos = _linha(res, "Riscos")
@@ -649,6 +660,14 @@ def _secao(titulo: str, grupos: Dict[str, List[str]], ordem_prefixos: List[str])
             sub = "Para investigar, não é acusação"
         elif g.startswith("Outros órgãos"):
             sub = "Outros órgãos públicos (não é a Prefeitura)"
+        elif g.startswith("Alertas — Tempo"):
+            sub = "Tempo"
+        elif g.startswith("Alertas — Saúde"):
+            sub = "Saúde, dados do SUS"
+        elif g.startswith("Imprensa"):
+            sub = "Na imprensa"
+        elif g.startswith("Outros órgãos — Governo Federal"):
+            sub = "Dinheiro federal"
         elif g.startswith("Alertas"):
             sub = "Alerta oficial"
         else:
