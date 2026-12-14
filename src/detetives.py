@@ -212,10 +212,24 @@ def pistas_da_edicao(slug: str, ed: Dict[str, Any]) -> List[Dict[str, Any]]:
     return out
 
 
+def cidade_empresa(emp: str) -> str:
+    m = re.search(r"\(([^()/]+)/([A-Z]{2})\)", emp or "")
+    return f"{m.group(1).strip()}/{m.group(2)}" if m else ""
+
+
+def nome_empresa(emp: str) -> str:
+    return re.sub(r"\s*\([^()]*/[A-Z]{2}\)\s*$", "", emp or "").strip()
+
+
 def fala_sherlock(p: Dict[str, Any]) -> str:
     ed = p["ed"]
-    linhas = [f"{SHERLOCK}: Pista no Diário Oficial de {nome_cidade(p['cidade'])}"
-              + (f", edição de {ed['data']}" if ed["data"] else "") + "."]
+    cid_emp = cidade_empresa(p["empresa"])
+    renov = any("prorrogar" in i["para"] for i in p["itens"])
+    acao = "renovou contrato com" if renov else "publicou pagamento/contrato com"
+    linhas = [f"{SHERLOCK}: A <b>Prefeitura de {nome_cidade(p['cidade'])}</b> {acao} a empresa "
+              f"<b>{_esc(nome_empresa(p['empresa']))}</b>"
+              + (f", que fica em <b>{_esc(cid_emp)}</b>" if cid_emp else "")
+              + (f" (Diário Oficial de {nome_cidade(p['cidade'])}, edição de {ed['data']})" if ed["data"] else "") + "."]
     for i in p["itens"][:4]:
         linhas.append(f"• {i['valor']} — {_esc(i['para'][:140])}" + (f" ({_esc(i['ato'])})" if i.get("ato") else ""))
     ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
@@ -227,7 +241,7 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
         linhas.append(f"📈 Reajuste: {_esc(ex['reajuste'])}")
     if ex.get("mudanca"):
         linhas.append(f"✂️ Mudança: {_esc(ex['mudanca'])}")
-    linhas.append(f"🏢 {_esc(p['empresa'])}")
+    linhas.append(f"🏢 Empresa: {_esc(nome_empresa(p['empresa']))}" + (f" — sede em {_esc(cid_emp)}" if cid_emp else ""))
     linhas.append("❓ Chamou atenção: " + "; ".join(p["motivos"]) + ".")
     if ed["pdf"]:
         linhas.append(f'📄 <a href="{_esc(ed["pdf"])}">PDF oficial</a> · 🔗 <a href="{_esc(ed["url"])}">página da edição</a>')
@@ -297,8 +311,9 @@ def _objeto(p: Dict[str, Any]) -> str:
 def quem_e(p: Dict[str, Any]) -> str:
     """🏢 Quem é a empresa e o que ela fornece/faz para a Prefeitura (tirado do extrato no PDF oficial)."""
     ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
-    emp = _esc(p["empresa"])
-    partes = [f"🏢 <b>Quem é:</b> {emp}"]
+    cid = cidade_empresa(p["empresa"])
+    partes = [f"🏢 <b>Quem é:</b> {_esc(nome_empresa(p['empresa']))}" + (f", empresa de <b>{_esc(cid)}</b>" if cid else "")
+              + f" — fornece para a <b>Prefeitura de {nome_cidade(p['cidade'])}</b>"]
     if ex.get("itens_det"):
         forn = "; ".join(f"{d['qtd']} {d['un']} de {d['produto']}" + (f" (marca {d['marca']})" if d.get("marca") else "")
                          + f" — de R$ {d['preco_antes']} para R$ {d['preco_novo']} por "
@@ -406,9 +421,13 @@ def fala_fofoqueiro(p: Dict[str, Any], w: Dict[str, Any]) -> str:
     ex = d.get("extrato") or {}
     emp = re.sub(r"\s*(?:\(| – | - ).*$", "", p["empresa"]).title() if "não identificada" not in p["empresa"] else "Uma empresa sem nome no texto"
     o_que = ex.get("itens") or d.get("objeto") or ""
-    frases = [f"{emp}" + (f" ({_esc(o_que)})" if o_que else "")
-              + (" teve o contrato renovado" if any("prorrogar" in i["para"] for i in p["itens"]) else " aparece no Diário")
-              + f", até {_brl(p['total'])}" + (f" por {d['prazo']} meses" if d.get("prazo") else "") + "."]
+    cid_emp = cidade_empresa(p["empresa"])
+    emp_txt = _esc(nome_empresa(p["empresa"]).title()) if "não identificada" not in p["empresa"] else "uma empresa (nome não identificado)"
+    renov = any("prorrogar" in i["para"] for i in p["itens"])
+    frases = [f"a <b>Prefeitura de {nome_cidade(p['cidade'])}</b> "
+              + ("renovou por mais" + (f" {d['prazo']} meses" if d.get("prazo") else "") if renov else "fechou")
+              + f" o contrato" + (f" de {_esc(o_que)}" if o_que else "") + f" com {emp_txt}"
+              + (f" (empresa de {_esc(cid_emp)})" if cid_emp else "") + f", até {_brl(p['total'])}."]
     if ex.get("licitacao"):
         frases.append(f"Veio de licitação ({_esc(ex['licitacao'])}).")
     if ex.get("reajuste"):
