@@ -321,6 +321,98 @@ def sig_pagina(url: str) -> str:
     return hashlib.sha1(re.sub(r"\s+", " ", clean_html(fetch_text(url, timeout=20))).encode("utf-8")).hexdigest()
 
 
+def eh_materia(titulo: str, url: str) -> bool:
+    """So materia/documento de verdade (tem numero no endereco ou e PDF), nunca botao de menu ('Ver mais')."""
+    if re.search(r"ver mais|clique para|saiba mais|leia mais|acessar$", titulo, re.I):
+        return False
+    if re.search(r"/turismo/|/galeria|/fotos|/banner", url, re.I):
+        return False  # rodizio de atrativos/banners do site
+    if re.search(r"\.pdf($|\?)", url, re.I):
+        return True
+    tipo = re.search(r"noticia|diario|licita|edital|concurso|publica|decreto|portaria|lei|comunicado|aviso|processo", url, re.I)
+    return bool(re.search(r"/\d{3,}/", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)))
+
+
+def partes_titulo(t: str) -> Tuple[str, str, str]:
+    """'TITULO 14/12/2026 Cultura A Prefeitura...' -> ('Titulo', '14/12/2026', 'Cultura')."""
+    t = re.sub(r"\s+\d+ visualiza[çc][õo]es.*$", "", t).strip()
+    m = re.search(r"\s(\d{2}/\d{2}/\d{4})\s*(.*)$", t)
+    titulo = t[:m.start()].strip() if m else t
+    if titulo.isupper():
+        titulo = titulo.capitalize()
+        titulo = re.sub(r"\b(dracena|junqueirópolis|junqueiropolis|são paulo|tupi paulista|adamantina|irapuru|"
+                        r"panorama|pacaembu|natal|sp|undime|tce|sus|covid-19|covid)\b",
+                        lambda m: m.group(1).upper() if len(m.group(1)) <= 5 and m.group(1) not in ("natal",) else m.group(1).title(),
+                        titulo)
+    return titulo[:160], (m.group(1) if m else ""), (m.group(2).split(" ")[0] if m else "")
+
+
+_MESES_ABR = {"JAN": 1, "FEV": 2, "MAR": 3, "ABR": 4, "MAI": 5, "JUN": 6, "JUL": 7, "AGO": 8, "SET": 9, "OUT": 10,
+              "NOV": 11, "DEZ": 12}
+_LISTA_CACHE: Dict[str, str] = {}
+
+
+def hora_publicacao(url: str) -> str:
+    """'14/12/2026 às 15h20' pela lista de noticias do site (o bloco da PROPRIA materia, nunca o vizinho)."""
+    m = re.search(r"(https?://[^/]+)/portal/noticias/\d+/\d+/(\d+)/", url)
+    if not m:
+        return ""
+    base, nid = m.groups()
+    if base not in _LISTA_CACHE:
+        try:
+            _LISTA_CACHE[base] = fetch_text(base + "/portal/noticias", timeout=20)
+        except Exception:
+            _LISTA_CACHE[base] = ""
+    h = _LISTA_CACHE[base]
+    i = h.find(f"/{nid}/")
+    if i < 0:
+        return ""
+    prox = [x.start() for x in re.finditer(r"/portal/noticias/\d+/\d+/(\d+)/", h[i + 10:]) if x.group(1) != nid]
+    seg = h[i:i + 10 + (prox[0] if prox else 3000)]
+    d = re.search(r"(\d{2}) ([A-Z]{3}) (\d{4})(?: - (\d{1,2})h(\d{2}))?", seg)
+    if not d or d.group(2) not in _MESES_ABR:
+        return ""
+    txt = f"{d.group(1)}/{_MESES_ABR[d.group(2)]:02d}/{d.group(3)}"
+    return txt + (f" às {d.group(4)}h{d.group(5)}" if d.group(4) else "")
+
+
+def resumo_materia(url: str, limite: int = 420) -> Tuple[str, str]:
+    """(o que a materia diz, data e hora). Explica com as primeiras frases do texto da propria materia."""
+    try:
+        h = fetch_text(url, timeout=15)
+    except Exception:
+        return "", ""
+    h = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", h, flags=re.S | re.I)
+    partes = []
+    corpo = re.search(r'class="ntc_cont_descricao_noticia[^"]*"[^>]*>(.*?)</div>\s*</div>', h, re.S)
+    if corpo:
+        partes.append(clean_html(re.sub(r"<br\s*/?>", " ", corpo.group(1))))
+    if not partes:
+        for p in re.findall(r"<p[^>]*>(.*?)</p>", h, re.S | re.I):
+            p = re.sub(r"\s+", " ", clean_html(p)).strip()
+            if len(p) >= 80:
+                partes.append(p)
+                break
+    if not partes:
+        m = re.search(r'<meta[^>]+(?:name|property)="(?:og:)?description"[^>]+content="([^"]{60,})"', h, re.I)
+        if m:
+            partes.append(m.group(1))
+    txt = re.sub(r"\s+", " ", " ".join(partes)).strip()
+    if len(txt) > limite:
+        corte = txt[:limite]
+        fim = max(corte.rfind(". "), corte.rfind("! "))
+        txt = corte[:fim + 1] if fim > 150 else corte.rsplit(" ", 1)[0] + "…"
+    quando = hora_publicacao(url)
+    if not quando:
+        d = re.search(r'ntc_data_noticia[^>]*>\s*(\d{2}) ([A-Z]{3}) (\d{4})', h)
+        if d and d.group(2) in _MESES_ABR:
+            quando = f"{d.group(1)}/{_MESES_ABR[d.group(2)]:02d}/{d.group(3)}"
+    return txt, quando
+
+
+_CONCURSO = re.compile(r"concurso|processo seletivo|seletivo|edital|vagas?\b|inscri[çc]|chamamento|est[aá]gio", re.I)
+
+
 def foto_pagina(url: str) -> Dict[str, Any]:
     """O que a pagina mostra: links com titulo (noticias, editais, avisos) + frases do texto. Para dizer O QUE mudou."""
     html = fetch_text(url, timeout=20)
@@ -344,18 +436,24 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
             try:
                 if v["termo"].startswith("http"):
                     foto = foto_pagina(v["termo"])
+                    migrando = "ja_vistos" not in v  # vigia antigo: so registra, sem despejar tudo
                     ja = set(v.get("ja_vistos") or []) | set((v.get("links") or {}).keys())
-                    relevante = re.compile(r"noticia|diario|licita|edital|concurso|aviso|publica|decreto|portaria|"
-                                           r"processo-seletivo|comunicado|nota|covid|saude", re.I)
-                    novos_l = [(t, u) for t, u in foto["links"].items() if t not in ja
-                               and (relevante.search(u) or relevante.search(t) or re.search(r"\d{2}/\d{2}/\d{4}", t))]
-                    if v.get("sig") and novos_l:  # so avisa o que e NOVO de verdade (nunca visto) e relevante
-                        linhas = [f"🔥 <b>NOVIDADE</b> na página que você vigia ({now_sp().strftime('%d/%m %H:%M')}):",
-                                  esc(v["termo"]), ""]
-                        for t, u in novos_l[:8]:
-                            t = re.sub(r"\s+\d+ visualiza[çc][õo]es.*$", "", t)  # tira contador de visitas
-                            linhas.append(f'🆕 <a href="{esc(u)}">{esc(t[:150])}</a>')
-                        tg.send_message(chat_id, "\n".join(linhas))
+                    novos_l = [(t, u) for t, u in foto["links"].items() if t not in ja and eh_materia(t, u)]
+                    if v.get("sig") and novos_l and not migrando:
+                        blocos = [f"🔥 <b>NOVIDADE</b> em {esc(urllib.parse.urlsplit(v['termo']).netloc.replace('www.', ''))} "
+                                  f"({now_sp().strftime('%d/%m %H:%M')})"]
+                        _LISTA_CACHE.clear()
+                        novos_l.sort(key=lambda x: (not _CONCURSO.search(x[0]),))  # concurso/edital primeiro
+                        for t, u in novos_l[:5]:
+                            titulo, data_m, _cat = partes_titulo(t)
+                            res, quando = resumo_materia(u)
+                            icone = "📢⚠️ <b>CONCURSO / EDITAL</b>\n" if _CONCURSO.search(t) else ""
+                            blocos.append(f'{icone}🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>'
+                                          + (f"\n🕒 Publicado em {quando or data_m}" if (quando or data_m) else "")
+                                          + (f"\n{esc(res)}" if res else ""))
+                        if len(novos_l) > 5:
+                            blocos.append(f"<i>+{len(novos_l) - 5} outras novidades na página.</i>")
+                        tg.send_message(chat_id, "\n\n".join(blocos))
                         enviados += 1
                     v["ja_vistos"] = list((ja | set(foto["links"].keys())))[-1500:]
                     v["sig"], v["links"] = foto["sig"], {}

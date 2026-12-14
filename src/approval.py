@@ -63,6 +63,8 @@ def cor_do_item(item: Dict[str, Any]) -> str:
     """🔴 perigo · 🟠 alerta/investigar · 🟡 atencao · 🟢 noticia boa · ⚪ informativo (+ icone de tempo)."""
     iid = str(item.get("id", ""))
     txt = f"{item.get('etiqueta', '')} {item.get('titulo', '')}".lower()
+    if iid.startswith("conc_") or "concurso" in txt or "edital" in txt and "pncp" not in iid:
+        return "📢⚠️"
     if iid.startswith("ac_") or re.search(r"óbito|obito|morre|morte|tempestade|granizo|vendaval", txt):
         return "🔴⛈️" if re.search(r"tempestade|granizo|chuva|vendaval", txt) else "🔴"
     if re.search(r"chuva|tempo —|vento", txt):

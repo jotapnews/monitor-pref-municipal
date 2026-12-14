@@ -2146,6 +2146,43 @@ def collect_chuva_proximas_horas(cfg: Dict[str, Any], state: Dict[str, Any]) -> 
     return items
 
 
+_CONCURSO_RE = re.compile(r"concurso|processo seletivo|seletivo|edital|vagas?\b|inscri[çc]|chamamento|est[aá]gio", re.I)
+
+
+def collect_concursos(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """📢 Concurso / processo seletivo / edital publicado pelas Prefeituras de Junqueiropolis (prioridade) e Dracena.
+    Formato padrao: titulo, quando saiu, o que diz, link. 1a vez: so os ultimos 7 dias."""
+    vistos = state.setdefault("concursos_vistos", [])
+    primeira = not state.get("concursos_iniciado")
+    state["concursos_iniciado"] = True
+    items: List[Dict[str, Any]] = []
+    for n in state.get("regiao_news", []):
+        cid = n.get("cidade")
+        if cid not in ("Junqueirópolis", "Dracena") or n.get("link") in vistos:
+            continue
+        if not _CONCURSO_RE.search(f"{n.get('titulo', '')} {n.get('resumo', '')}"):
+            continue
+        vistos.append(n.get("link"))
+        info = describe_event_date(n.get("data", ""))
+        if info.get("parsed") and info.get("days_ago", 0) > 7:
+            continue
+        junq = cid == "Junqueirópolis"
+        items.append({
+            "id": make_id("conc", n.get("link", "")),
+            "priority": 1 if junq else 2,
+            "etiqueta": f"📢⚠️ CONCURSO / EDITAL — {cid.upper()}",
+            "tag_header": f"CONCURSO / EDITAL — {'🟢 JUNQUEIRÓPOLIS' if junq else '🔵 DRACENA'}",
+            "titulo": n.get("titulo", ""),
+            "resumo": f"📝 {n.get('resumo', '')}\n👉 Abra o link para ver vagas, requisitos e prazo de inscrição.",
+            "fonte": f"Site oficial da Prefeitura de {cid}",
+            "link": n.get("link", ""),
+            "data_dado": n.get("data", ""),
+        })
+    state["concursos_vistos"] = vistos[-500:]
+    items.sort(key=lambda x: x["priority"])  # Junqueiropolis primeiro
+    return items
+
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -2177,6 +2214,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
         collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)
     except Exception as e:
         print(f"[regiao] Erro geral: {e}")
+    try:  # 📢 concursos e editais das prefeituras (Junqueiropolis primeiro)
+        collected.extend(collect_concursos(cfg, state))
+    except Exception as e:
+        print(f"[concursos] {e}")
     try:  # 🦠 numeros de COVID / sindrome respiratoria grave por cidade (base SRAG do SUS, semanal)
         from srag import coletar as coletar_srag, noticias_covid
         collected.extend(coletar_srag(state, now_sp()))
