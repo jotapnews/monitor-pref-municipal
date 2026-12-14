@@ -197,7 +197,7 @@ def noticias_ao_vivo(termo: str, horas: int = 48) -> List[Dict[str, str]]:
     return out
 
 
-def juntar(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo: bool = True) -> List[Dict[str, str]]:
+def _juntar_bruto(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo: bool = True) -> List[Dict[str, str]]:
     pal = palavras(frase)
     agora = now_sp().replace(tzinfo=None)
     lim = agora - timedelta(hours=horas)
@@ -214,6 +214,38 @@ def juntar(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo: bool =
         achados += [n for n in noticias_ao_vivo(frase, horas) if n["link"] not in vistos]
     achados.sort(key=lambda f: f["dt"], reverse=True)  # mais recentes primeiro
     return achados
+
+
+def _nome_completo(p: Dict[str, Any]) -> str:
+    nd = p.get("nome_destaque", "")
+    curto = re.sub(r"\s*\(.*$", "", nd)
+    if len(palavras(curto)) >= 2:
+        return curto
+    m = re.search(r"\((.*?)\)", nd)
+    return m.group(1) if m else curto
+
+
+def juntar(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo: bool = True) -> List[Dict[str, str]]:
+    """Se o assunto e um politico de Junqueiropolis: so entra o que e COMPROVADAMENTE sobre ele
+    (documento oficial de Junqueiropolis que cita o nome, ou texto com nome completo + Junqueiropolis)."""
+    p = politico_do_termo(frase)
+    if not p:
+        return _juntar_bruto(frase, fontes, horas, ao_vivo)
+    nome = _nome_completo(p)
+    apelidos = [norm(a).strip() for a in [nome] + list(p.get("aliases") or [])
+                if len(palavras(a)) >= 2]
+    brutos = _juntar_bruto(nome, fontes, horas, ao_vivo=False)
+    if ao_vivo:
+        vistos = {b["link"] for b in brutos}
+        brutos += [n for n in noticias_ao_vivo(nome + " Junqueirópolis", horas) if n["link"] not in vistos]
+    ok = []
+    for f in brutos:
+        cita_nome = any(a and a in f["texto"] for a in apelidos)
+        de_junq = "junqueiropolis" in f["texto"] or "junqueiropolis" in norm(f.get("fonte", "") + " " + f.get("link", ""))
+        if cita_nome and de_junq:
+            ok.append(f)
+    ok.sort(key=lambda f: f["dt"], reverse=True)
+    return ok
 
 
 # ---------------------------------------------------------------- verificar
@@ -239,8 +271,10 @@ def verificar(frase: str, fontes: List[Dict[str, str]], horas: int = 48) -> str:
     janela = "24 horas" if horas <= 24 else "48 horas" if horas <= 48 else f"{horas // 24} dias"
     cab = f"<b>🔎 {agora} — {'últimas' if horas <= 48 else 'últimos'} {janela}:</b> <i>{esc(frase)}</i>\n\n"
     if not achados:
-        return (cab + f"❌ <b>Nada nas últimas {janela}</b> (Diário, prefeituras, Câmara, PNCP, INMET e notícias).\n"
-                "Isso <b>não prova que é mentira</b>. Tente 7 dias ou toque em 👀 Vigiar para eu avisar quando sair.")
+        return (cab + f"❌ <b>Nada {'nas últimas' if horas <= 48 else 'nos últimos'} {janela}</b> "
+                "(Diário, prefeituras, Câmara, PNCP, INMET e notícias).\n"
+                "Isso <b>não prova que é mentira</b>. " + ("Tente ⏱ 7 dias ou t" if horas <= 48 else "T")
+                + "oque em 👀 Vigiar para eu avisar quando sair.")
     if oficiais:
         nota = f"✅ <b>{len(achados)} resultado(s), com fonte oficial.</b>"
     elif len(fontes_dist) >= 2:
@@ -344,7 +378,33 @@ def politico_do_termo(termo: str) -> Optional[Dict[str, Any]]:
                 nomes.append(h.group(1))
             if any(len(norm(n).strip()) >= 5 and norm(n).strip() in t for n in nomes if norm(n).strip() not in ("prefeito", "vereador")):
                 return p
-    return None
+    # so o primeiro nome / apelido ("Bruno", "Batata"): vale se for UM politico so
+    termo_pal = set(norm(termo).split()) - {"vereador", "vereadora", "prefeito", "vice", "junqueiropolis"}
+    if not termo_pal:
+        return None
+    cands = []
+    for grupo in ("executivo", "vereadores"):
+        for p in (CFG.get("politicos_junqueiropolis") or {}).get(grupo, []):
+            tokens = set(norm(" ".join([p.get("nome_destaque", "")] + list(p.get("aliases") or []))).split())
+            if termo_pal <= tokens:
+                cands.append(p)
+    return cands[0] if len(cands) == 1 else None
+
+
+def ambiguo(termo: str) -> List[str]:
+    """Nomes de politicos que batem com o termo quando ha mais de um (ex.: 'Adriano')."""
+    if politico_do_termo(termo):
+        return []
+    termo_pal = set(norm(termo).split()) - {"vereador", "vereadora", "prefeito", "vice", "junqueiropolis"}
+    if not termo_pal:
+        return []
+    nomes = []
+    for grupo in ("executivo", "vereadores"):
+        for p in (CFG.get("politicos_junqueiropolis") or {}).get(grupo, []):
+            tokens = set(norm(" ".join([p.get("nome_destaque", "")] + list(p.get("aliases") or []))).split())
+            if termo_pal <= tokens:
+                nomes.append(re.sub(r"\s*\(.*$", "", p.get("nome_destaque", "")))
+    return nomes if len(nomes) > 1 else []
 
 
 def ultimos_ig(p: Dict[str, Any], n: int = 3) -> List[str]:
@@ -390,12 +450,8 @@ def ultimos_sobre(termo: str, fontes: List[Dict[str, str]]) -> str:
     if p:
         partes.append(f"<b>Instagram de {esc(p.get('nome_destaque', ''))}</b> (últimos posts; stories a Meta não libera):")
         partes += ultimos_ig(p)
-    busca = termo
-    if p:  # politico: busca pelo NOME COMPLETO (evita confundir com outra pessoa de mesmo primeiro nome)
-        busca = re.sub(r"\s*\(.*$", "", p.get("nome_destaque", termo))
-        if len(palavras(busca)) < 2:
-            busca = (re.search(r"\((.*?)\)", p.get("nome_destaque", "")) or [None, busca + " junqueiropolis"])[1]
-    achados = juntar(busca, fontes, 168)[:4]
+    busca = f"{_nome_completo(p)} (Junqueirópolis)" if p else termo
+    achados = juntar(termo, fontes, 168)[:4]
     if achados:
         partes.append(f"<b>Documentos e notícias sobre {esc(busca)} (7 dias):</b>")
         for f in achados:
@@ -521,6 +577,15 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
         else:
             tg.send_message(chat_id, f"Não achei o Diário Oficial de {esc(m_inv.group(2))} no site da prefeitura "
                                      f"(www.{slug}.sp.gov.br). Confira o nome da cidade.")
+        return
+    alvo_txt = resto if cmd in ("/verificar", "/vigiar", "/ultimos", "/recentes") else (texto if acao else "")
+    amb = ambiguo(alvo_txt) if alvo_txt.strip() else []
+    if amb:
+        if acao:
+            ch["aguardando"][str(uid)] = acao  # continua esperando a resposta certa
+        tg.send_message(chat_id, f"🤔 Tem mais de um político com esse nome em Junqueirópolis: <b>{esc(' ou '.join(amb))}</b>?\n"
+                                 "Mande o nome completo, por exemplo: " + (f"<code>{cmd} {esc(amb[0])}</code>"
+                                 if cmd.startswith("/") else f"<code>{esc(amb[0])}</code>"))
         return
     if cmd in ("/start", "/menu", "/ajuda"):
         tg.send_message(chat_id, "<b>Vigia JP</b>\n🔍 <b>Verificar</b>: pergunto nas fontes oficiais se algo é verdade.\n"
