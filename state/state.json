@@ -925,6 +925,14 @@
       "data": "14/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113827/secretaria-de-educacao-participa-de-formacao-da-undime-sobre-orientacoes-do-tribunal-de-contas/",
       "visto_em": "14/12/2026 11:40"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Projeto ASA",
+      "resumo": "Prefeitura de Adamantina, por meio da Secretaria de Assistência Social, realiza Festa das Famílias...",
+      "data": "14/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7495/projeto-asa/",
+      "visto_em": "14/12/2026 11:53"
     }
   ],
   "imprensa_news": [
@@ -6274,7 +6282,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 247,
+  "aviso_varredura_id": 248,
   "audios_enviados": [
     {
       "id": 159,
@@ -6312,5 +6320,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 11:45"
+  "ultima_varredura": "2026-12-14 11:52"
 }
