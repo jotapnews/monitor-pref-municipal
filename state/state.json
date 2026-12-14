@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799377,
+  "last_update_id": 972799378,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -1978,7 +1978,8 @@
     "https://altapaulistanews.com.br/policia/policia-militar-forma-491-profissionais-em-curso-superior-de-tecnologo-de-policia/",
     "https://altapaulistanews.com.br/brasil/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas/",
     "https://altapaulistanews.com.br/policia/pm-captura-procurado-e-apreende-mais-de-108-quilos-de-drogas-em-ribeirao-grande/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/semob-divulga-lista-atualizada-de-pontos-de-venda-da-zona-azul-em-presidente-prudente.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/semob-divulga-lista-atualizada-de-pontos-de-venda-da-zona-azul-em-presidente-prudente.ghtml",
+    "https://altapaulistanews.com.br/policia/policia-militar-ambiental-detem-dois-homens-por-caca-e-porte-ilegal-de-arma-em-area-de-preservacao-em-cubatao/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6593,13 +6594,50 @@
     }
   },
   "proposicoes_pedidos": [],
-  "contratos_prorrogados": {},
+  "contratos_prorrogados": {
+    "066/2026": [
+      {
+        "edicao": "do_c53422f5e7",
+        "valor": "R$ 395.016,56",
+        "empresa": "VILMA RALO BICALHO EPP (Marília/SP)",
+        "data": "14/12/2026",
+        "link": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202658141734c8406a226ba92e41ab450251d2c6120b.pdf"
+      }
+    ],
+    "196/2026": [
+      {
+        "edicao": "do_c53422f5e7",
+        "valor": "R$ 82.992,00",
+        "empresa": "KLINGER AZEVEDO OTTOBONI (Ipiguá/SP)",
+        "data": "14/12/2026",
+        "link": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202658141734c8406a226ba92e41ab450251d2c6120b.pdf"
+      }
+    ],
+    "193/2026": [
+      {
+        "edicao": "do_c53422f5e7",
+        "valor": "R$ 76.647,80",
+        "empresa": "COMERCIAL 3 ALBE LTDA (São Paulo/SP)",
+        "data": "14/12/2026",
+        "link": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202658141734c8406a226ba92e41ab450251d2c6120b.pdf"
+      }
+    ],
+    "009/2026": [
+      {
+        "edicao": "do_c53422f5e7",
+        "valor": "R$ 39.603,70",
+        "empresa": "GAMA EXTRAÇÃO DE AREIA E PEDREGULHO LTDA (Pauliceia/SP)",
+        "data": "14/12/2026",
+        "link": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202658141734c8406a226ba92e41ab450251d2c6120b.pdf"
+      }
+    ]
+  },
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:45 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   📅 Publicado: 02/12/2026 15:35 (quarta-feira — aconteceu há 12 dias)\n   📝 📰 Segundo Siga Mais: Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnZyaDlpcDh5Y2Q5Ty00ZFNURTBuSzVGSHg3bVNBbVBRdm15R3pQOU5FMVVIUmpNOTBLdXZFeC00SWVnd1VUNkpNVm8xMDFlSE53bkZYTGx5TUNHMndVcEM1ekVKMlZnVjNuYjZRcGJPN2dwYXJjcGxnejdqaHdFZWtDa1liZEJoYURjRWJTeDAtVHlVT1EzNkh5OWN3bEpuamEyUEhpSE1IUHdzX3N4X0gzTQ?oc=5\">Abrir no site oficial</a>\n2. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   📅 Publicado: 03/12/2026 05:00 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5\">Abrir no site oficial</a>\n3. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   📅 Publicado: 03/12/2026 13:32 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaWg1X055SGtmajZEVlhFd0NSSkNkTmhCck5reGVYUVgydDBFMS02OTFZZGRBX3I1ZkotN0FxMVkzWFpVZDFtRDZmQkZKOVlkR1U3WnJCWmVpbHlpRWR5Z29qN3RheEhDVUlMWkRZeDBRSWg1MF9lNE1oQ0t6QXZOckZKUjJqVlFVaUJxZHltT0V3ZUZlNk0tcWJWaHVHbUhDNVlLVnhEMURFdWdESmFPS2Fjd1ZrbzRiQ0VpTDlOU2R6elZfV24yRDdIV2plTW5ET2tzZnVvVEJJTUJ1eV8yZHo0OExyRkdCQ1BydmFwYmtEd2fSAYICQVVfeXFMT1pWdWFtcDI0Rk5xbEY3MUJzMzNCdWVTNG5zZmFydGI3UUczVlNYZjlxbzhGYXk4YXRJdFVJU3BQSXlIcEc2SGpLOHNicDI0WHRLa0xKXzYtTkpRVEhHVG1tcWpQV3ZHZGJUS1gyRzlVRVJSNDUwQTZGWFBocnVGaDE3YVBpV1U4LVd3Y0tYSWktTXQzUEs1TXFpQU5rSTMxcjJDTHNOQVJ1QjNoZnVqSkVQTXFCYjh3NEthaS1QeVJtYUNrQUJOY3IzdXIzRk1BYW5iamlqck1pVjY5WnU3Q2dSdEtoMzFsYlJDamRLWV9acGdWaWN4dmg5T0ViZ3Fqelhn?oc=5\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 386,
+  "aviso_varredura_id": 387,
   "audios_enviados": [
     {
       "id": 159,
@@ -6650,9 +6688,14 @@
       "id": 355,
       "chat": "-1005740504197",
       "em": "2026-12-14 15:54"
+    },
+    {
+      "id": 388,
+      "chat": "-1005740504197",
+      "em": "2026-12-14 17:50"
     }
   ],
-  "ultima_varredura": "2026-12-14 17:41",
+  "ultima_varredura": "2026-12-14 17:48",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6927,5 +6970,8 @@
   ],
   "covid_noticias_iniciado": true,
   "concursos_vistos": [],
-  "concursos_iniciado": true
+  "concursos_iniciado": true,
+  "menu_ids": {
+    "-1005740504197": 389
+  }
 }
