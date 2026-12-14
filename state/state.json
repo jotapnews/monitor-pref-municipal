@@ -804,6 +804,14 @@
       "data": "07/12/2026",
       "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1698",
       "visto_em": "13/12/2026 18:46"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Atenção",
+      "resumo": "Junta de Serviço Militar de Adamantina orienta reservistas sobre o Exercício de Apresentação da...",
+      "data": "14/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7492/atencao/",
+      "visto_em": "14/12/2026 08:23"
     }
   ],
   "imprensa_news": [
@@ -1395,6 +1403,17 @@
         "Lucélia"
       ],
       "visto_em": "13/12/2026 19:22"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "PACAEMBU: Vereadores cobram esclarecimentos sobre acidente com ambulância da Prefeitura",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/pacaembu-vereadores-cobram-esclarecimentos-sobre-acidente-com-ambulancia-da-prefeitura/",
+      "cidades": [
+        "Pacaembu"
+      ],
+      "visto_em": "14/12/2026 08:23"
     }
   ],
   "imprensa_descartados": [
@@ -6080,7 +6099,7 @@
   "contratos_prorrogados": {},
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 08:16 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — JUNQUEIRÓPOLIS]</b> Previsão de chuva em cerca de 40 min em Junqueirópolis\n   📅 Publicado: 14/12/2026 08:15 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Junqueirópolis (volume estimado de 0.7 mm/15min por volta de 14/12/2026 09:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {},
-  "aviso_varredura_id": 206,
+  "aviso_varredura_id": 207,
   "audios_enviados": [
     {
       "id": 159,
@@ -6113,5 +6132,5 @@
       "em": "2026-12-14 02:43"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:15"
+  "ultima_varredura": "2026-12-14 08:22"
 }
