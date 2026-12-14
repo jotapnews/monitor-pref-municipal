@@ -893,6 +893,14 @@
       "data": "23/12/2026",
       "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1701",
       "visto_em": "14/12/2026 10:48"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Boletim Dengue",
+      "resumo": "Adamantina registra 19 dias sem novos casos confirmados de dengue e mantém monitoramento por...",
+      "data": "14/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7493/boletim-dengue/",
+      "visto_em": "14/12/2026 11:03"
     }
   ],
   "imprensa_news": [
@@ -6237,7 +6245,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 240,
+  "aviso_varredura_id": 241,
   "audios_enviados": [
     {
       "id": 159,
@@ -6275,5 +6283,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 10:54"
+  "ultima_varredura": "2026-12-14 11:01"
 }
