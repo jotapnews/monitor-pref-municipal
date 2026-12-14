@@ -1,9 +1,15 @@
 {
-  "last_update_id": 416236509,
+  "last_update_id": 416236516,
   "chats": {
     "-5550199099": {
       "autorizado": true,
-      "vigias": [],
+      "vigias": [
+        {
+          "termo": "Neto furini",
+          "criado": "14/12 14:16",
+          "vistos": []
+        }
+      ],
       "aguardando": {},
       "detetives": {
         "ligado": true,
@@ -18,7 +24,8 @@
         "ultimo": "2026-12-14T14:01:44.119446-03:00"
       },
       "ultimos": {
-        "2f61cc3e": "/ultimos Neto Furini"
+        "2f61cc3e": "/ultimos Neto Furini",
+        "c13a720a": "Neto furini"
       }
     },
     "-1005740504197": {
