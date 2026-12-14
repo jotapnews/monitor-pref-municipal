@@ -1414,6 +1414,35 @@
         "Pacaembu"
       ],
       "visto_em": "14/12/2026 08:23"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Ciclista morre atropelado por caminhonete em Presidente Prudente",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/policia/ciclista-morre-atropelado-por-caminhonete-em-presidente-prudente/",
+      "cidades": [],
+      "visto_em": "14/12/2026 08:31"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "FLÓRIDA: Prefeitura busca ajuda da Defesa Civil do Estado após estragos causados pelas chuvas",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/florida-prefeitura-busca-ajuda-da-defesa-civil-do-estado-apos-estragos-causados-pelas-chuvas/",
+      "cidades": [],
+      "visto_em": "14/12/2026 08:31"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "LUCÉLIA: Cratera aberta ao lado do Ginásio de Esportes interdita o Campo do América",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/lucelia-cratera-aberta-ao-lado-do-ginasio-de-esportes-interdita-o-campo-do-america/",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "14/12/2026 08:31"
     }
   ],
   "imprensa_descartados": [
@@ -6099,7 +6128,7 @@
   "contratos_prorrogados": {},
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 08:16 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — JUNQUEIRÓPOLIS]</b> Previsão de chuva em cerca de 40 min em Junqueirópolis\n   📅 Publicado: 14/12/2026 08:15 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Junqueirópolis (volume estimado de 0.7 mm/15min por volta de 14/12/2026 09:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {},
-  "aviso_varredura_id": 207,
+  "aviso_varredura_id": 208,
   "audios_enviados": [
     {
       "id": 159,
@@ -6132,5 +6161,5 @@
       "em": "2026-12-14 02:43"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:22"
+  "ultima_varredura": "2026-12-14 08:29"
 }
