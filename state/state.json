@@ -1605,7 +1605,8 @@
     "https://altapaulistanews.com.br/policia/491-policiais-militares-se-formam-como-3o-sargentos-em-sao-paulo/",
     "https://altapaulistanews.com.br/brasil/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/vitima-de-tentativa-de-feminicidio-em-presidente-prudente-recebe-alta-apos-duas-semanas-internada.ghtml",
-    "https://altapaulistanews.com.br/esportes/evani-soares-e-maciel-santos-atletas-do-time-sao-paulo-sao-campeoes-brasileiros-de-bocha-paralimpica/"
+    "https://altapaulistanews.com.br/esportes/evani-soares-e-maciel-santos-atletas-do-time-sao-paulo-sao-campeoes-brasileiros-de-bocha-paralimpica/",
+    "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-violencia-domestica-na-zona-sul-de-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -1680,7 +1681,7 @@
     },
     "DVS:7/2026:da39a3ee": {
       "situacao": "Em tramitação",
-      "atualizado": "2026-12-07 14:12:53",
+      "atualizado": "2026-12-14 10:27:47",
       "autor": ""
     },
     "REQ:83/2026:67d03a7b": {
@@ -1861,7 +1862,7 @@
     "MOC:15/2026:0c5b6d73": {
       "situacao": "Aprovado",
       "atualizado": "2026-11-17 08:52:32",
-      "autor": ""
+      "autor": "Adriano de Marcos Lopes"
     },
     "IND:162/2026:8c334d3c": {
       "situacao": "Encaminhado",
@@ -6225,7 +6226,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 236,
+  "aviso_varredura_id": 237,
   "audios_enviados": [
     {
       "id": 159,
@@ -6263,5 +6264,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 10:25"
+  "ultima_varredura": "2026-12-14 10:32"
 }
