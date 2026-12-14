@@ -321,6 +321,12 @@ def sig_pagina(url: str) -> str:
     return hashlib.sha1(re.sub(r"\s+", " ", clean_html(fetch_text(url, timeout=20))).encode("utf-8")).hexdigest()
 
 
+def _chave_url(u: str) -> str:
+    """A mesma materia tem o mesmo numero no endereco, mesmo que o titulo mude."""
+    m = re.search(r"/(\d{3,})/", u)
+    return (urllib.parse.urlsplit(u).netloc + ":" + m.group(1)) if m else u.split("#")[0].rstrip("/")
+
+
 def eh_materia(titulo: str, url: str) -> bool:
     """So materia/documento de verdade (tem numero no endereco ou e PDF), nunca botao de menu ('Ver mais')."""
     if re.search(r"ver mais|clique para|saiba mais|leia mais|acessar$", titulo, re.I):
@@ -438,7 +444,18 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     foto = foto_pagina(v["termo"])
                     migrando = "ja_vistos" not in v  # vigia antigo: so registra, sem despejar tudo
                     ja = set(v.get("ja_vistos") or []) | set((v.get("links") or {}).keys())
-                    novos_l = [(t, u) for t, u in foto["links"].items() if t not in ja and eh_materia(t, u)]
+                    ja_urls = set(v.get("urls_vistas") or [])
+                    enviados_chat = set(ch.get("materias_enviadas") or [])  # nao repete nem entre vigias do grupo
+                    if "urls_vistas" not in v:  # 1a vez com a regra nova: tudo o que ja existe conta como visto
+                        ja_urls |= {_chave_url(u) for u in foto["links"].values()}
+                        migrando = True
+                    novos_l, vistos_agora = [], set()
+                    for t, u in foto["links"].items():
+                        k = _chave_url(u)
+                        if k in ja_urls or k in enviados_chat or k in vistos_agora or not eh_materia(t, u):
+                            continue
+                        vistos_agora.add(k)
+                        novos_l.append((t, u))
                     if v.get("sig") and novos_l and not migrando:
                         blocos = [f"🔥 <b>NOVIDADE</b> em {esc(urllib.parse.urlsplit(v['termo']).netloc.replace('www.', ''))} "
                                   f"({now_sp().strftime('%d/%m %H:%M')})"]
@@ -455,7 +472,9 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                             blocos.append(f"<i>+{len(novos_l) - 5} outras novidades na página.</i>")
                         tg.send_message(chat_id, "\n\n".join(blocos))
                         enviados += 1
-                    v["ja_vistos"] = list((ja | set(foto["links"].keys())))[-1500:]
+                    v["urls_vistas"] = list(ja_urls | {_chave_url(u) for u in foto["links"].values()})[-2000:]
+                    ch["materias_enviadas"] = list(enviados_chat | {_chave_url(u) for _t, u in novos_l})[-2000:]
+                    v["ja_vistos"] = []
                     v["sig"], v["links"] = foto["sig"], {}
                     v.pop("frases", None)
                     continue
