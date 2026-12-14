@@ -32,7 +32,8 @@
     "alr_aab848aec230",
     "prop_3df5c21c1b",
     "prop_6eb8937419",
-    "ch_aecb8dbdc1"
+    "ch_aecb8dbdc1",
+    "ch_f2603d68af"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -56,10 +57,12 @@
     "bf3028a6b7b6",
     "52ddb1a75420",
     "9ac94a94a6e4",
-    "f0333176ccb5"
+    "f0333176ccb5",
+    "9db9acb00a85"
   ],
   "cooldowns": {
-    "chuva:junqueiropolis": "2026-12-14T08:15:33.921315-03:00"
+    "chuva:junqueiropolis": "2026-12-14T08:15:33.921315-03:00",
+    "chuva:dracena": "2026-12-14T09:20:50.182666-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -545,6 +548,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 08:16",
       "message_id": 204
+    },
+    "ch_f2603d68af": {
+      "id": "ch_f2603d68af",
+      "priority": 2,
+      "etiqueta": "CHUVA CHEGANDO — DRACENA",
+      "tag_header": "🔵 [DRACENA] 🌧️ CHUVA CHEGANDO",
+      "titulo": "Previsão de chuva em cerca de 40 min em Dracena",
+      "resumo": "Há previsão de chuva em cerca de 40 min para Dracena (volume estimado de 2.6 mm/15min por volta de 14/12/2026 10:15).",
+      "fonte": "Open-Meteo (Modelo Meteorológico Oficial)",
+      "link": "https://open-meteo.com/",
+      "data_dado": "14/12/2026 09:20",
+      "aviso": "Previsão meteorológica — pode errar ou mudar.",
+      "content_hash": "9db9acb00a85",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 09:22",
+      "message_id": 218
     }
   },
   "viagens_cache": {
@@ -6143,11 +6162,11 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 08:16 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — JUNQUEIRÓPOLIS]</b> Previsão de chuva em cerca de 40 min em Junqueirópolis\n   📅 Publicado: 14/12/2026 08:15 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Junqueirópolis (volume estimado de 0.7 mm/15min por volta de 14/12/2026 09:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 09:22 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — DRACENA]</b> Previsão de chuva em cerca de 40 min em Dracena\n   📅 Publicado: 14/12/2026 09:20 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Dracena (volume estimado de 2.6 mm/15min por volta de 14/12/2026 10:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 217,
+  "aviso_varredura_id": 220,
   "audios_enviados": [
     {
       "id": 159,
@@ -6185,5 +6204,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 09:13"
+  "ultima_varredura": "2026-12-14 09:20"
 }
