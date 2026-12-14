@@ -1927,8 +1927,7 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
                 "etiqueta": f"📸 INSTAGRAM — {nome}",
                 "tag_header": f"{badge} 📸 POST NOVO NO INSTAGRAM — 👤 {nome}",
                 "titulo": f"{nome} publicou {tipo_post} no Instagram (@{handle})",
-                "resumo": (f"📝 O que ele(a) escreveu: {simples or '(post sem legenda)'}\n"
-                           f"ℹ️ Rede social do político: é a versão dele(a), não é fonte oficial da Prefeitura/Câmara."),
+                "resumo": f"📝 O que ele(a) escreveu: {simples or '(post sem legenda)'}",
                 "fonte": f"Instagram @{handle} (perfil público, lido pela API oficial da Meta)",
                 "link": m.get("permalink", f"https://www.instagram.com/{handle}/"),
                 "data_dado": data_txt,

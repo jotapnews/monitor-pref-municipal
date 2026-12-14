@@ -350,11 +350,50 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
 
 def _quando_data(d: str, agora: datetime) -> str:
     try:
-        dt = datetime.strptime(d, "%d/%m/%Y")
+        dt = datetime.strptime(d[:10], "%d/%m/%Y")
     except Exception:
         return "data não informada pelo site"
     dias = (agora.date() - dt.date()).days
     return "hoje" if dias <= 0 else ("ontem" if dias == 1 else f"há {dias} dias")
+
+
+def _dia_falado(d: str, agora: datetime) -> str:
+    """'Hoje, dia 13' / 'Ontem, dia 12' / 'Dia 10' / 'Dia 10/11' (mais de uma semana)."""
+    try:
+        dt = datetime.strptime(d[:10], "%d/%m/%Y")
+    except Exception:
+        return "Sem data"
+    dias = (agora.date() - dt.date()).days
+    if dias <= 0:
+        return f"Hoje, dia {dt.day}"
+    if dias == 1:
+        return f"Ontem, dia {dt.day}"
+    return f"Dia {dt.day}" if dias <= 7 else f"Dia {dt:%d/%m}"
+
+
+def _na_janela(n: Dict[str, Any], agora: datetime, horas: int) -> Optional[datetime]:
+    """Menos de 24 h: o que CHEGOU nesse tempo (hora em que o bot viu). 24 h ou mais: pela data de publicacao."""
+    try:
+        pub = datetime.strptime(str(n.get("data", ""))[:10], "%d/%m/%Y")
+    except Exception:
+        return None
+    if horas < 24:
+        try:
+            visto = datetime.strptime(str(n.get("visto_em", ""))[:16], "%d/%m/%Y %H:%M")
+        except Exception:
+            return None
+        return pub if visto >= agora.replace(tzinfo=None) - timedelta(hours=horas) else None
+    return pub if pub.date() >= (agora.replace(tzinfo=None) - timedelta(hours=horas)).date() else None
+
+
+_ARTIGO_FONTE = {"Folha Regional": "a Folha Regional", "Alta Paulista News": "o Alta Paulista News",
+                 "Alta Paulista JÁ": "o Alta Paulista JÁ", "Panorama da Notícia": "o Panorama da Notícia"}
+
+
+def _fonte_falada(fonte: str) -> str:
+    if fonte.startswith("G1"):
+        return "o G1"
+    return _ARTIGO_FONTE.get(fonte, fonte)
 
 
 def _bloco_regiao(state: Dict[str, Any], agora: datetime, horas: int, so_cidade: str = "",
@@ -476,45 +515,38 @@ def _n_ascii(x: str) -> str:
 
 
 def _noticias_oficiais(state: Dict[str, Any], agora: datetime, horas: int, incluir: Optional[List[str]] = None,
-                       excluir: Optional[List[str]] = None, por_cidade: int = 2) -> List[str]:
-    """Noticias dos SITES OFICIAIS das prefeituras (data real), frase curta por noticia."""
-    limite = agora.date() - timedelta(days=max(1, horas // 24))
+                       excluir: Optional[List[str]] = None, por_cidade: int = 3) -> List[str]:
+    """Noticias dos SITES DAS PREFEITURAS: 'Site da Prefeitura de X:' e depois cada noticia."""
     por: Dict[str, List[Any]] = {}
     for n in state.get("regiao_news", []):
         cid = n.get("cidade", "")
         if (incluir and cid not in incluir) or (excluir and cid in excluir):
             continue
-        try:
-            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
-        except Exception:
-            continue
-        if dt.date() >= limite:
+        dt = _na_janela(n, agora, horas)
+        if dt:
             por.setdefault(cid, []).append((dt, n))
-    frases: List[str] = []
+    linhas: List[str] = []
     for cid in sorted(por):
+        linhas.append(f"Site da Prefeitura de {cid}:")
         for dt, n in sorted(por[cid], key=lambda x: x[0], reverse=True)[:por_cidade]:
             tit = _normal(n.get("titulo", "")).strip().rstrip(".!")
             tit = tit[:1].upper() + tit[1:]
             res = _resumo_curto(n.get("resumo", ""), 180)
-            prefixo = f"Em {cid}, " if not incluir or len(incluir) > 1 else ""
-            frase = f"{prefixo}{tit[:1].lower() + tit[1:] if prefixo else tit} ({_quando_data(n['data'], agora)})."
+            frase = f"{_dia_falado(n['data'], agora)}: {tit}."
             if res and _n_ascii(res)[:30] != _n_ascii(tit)[:30]:
                 frase += f" {res}"
-            frases.append(frase)
-    return frases
+            linhas.append(frase)
+    return linhas
 
 
 def _imprensa(state: Dict[str, Any], agora: datetime, horas: int, cidade: str = "", excluir: Optional[List[str]] = None,
               termos: Optional[List[str]] = None, maximo: int = 4) -> List[str]:
-    """Imprensa regional (NAO oficial): cada frase ja diz a fonte e que nao e oficial."""
-    limite = agora.date() - timedelta(days=max(1, horas // 24))
-    itens, vistos = [], set()
+    """Imprensa: 'Segundo a Folha Regional:' UMA vez e depois todas as noticias dela; depois a proxima fonte."""
+    por_fonte: Dict[str, List[Any]] = {}
+    vistos = set()
     for n in state.get("imprensa_news", []):
-        try:
-            dt = datetime.strptime(n.get("data", ""), "%d/%m/%Y")
-        except Exception:
-            continue
-        if dt.date() < limite:
+        dt = _na_janela(n, agora, horas)
+        if not dt:
             continue
         blob = _n_ascii(f"{n.get('titulo', '')} {n.get('resumo', '')} {n.get('fonte', '')}")
         if cidade and _n_ascii(cidade) not in blob:
@@ -527,23 +559,29 @@ def _imprensa(state: Dict[str, Any], agora: datetime, horas: int, cidade: str = 
         if chave in vistos:
             continue
         vistos.add(chave)
-        itens.append((dt, n))
-    frases = []
-    for dt, n in sorted(itens, key=lambda x: x[0], reverse=True)[:maximo]:
-        tit = _normal(n.get("titulo", "")).strip().rstrip(".")
-        tit = re.sub(r"^[A-ZÀ-Ú ]{3,20}:\s*", "", tit)  # tira "FLÓRIDA:" do comeco
-        res = _resumo_curto(n.get("resumo", ""), 170)
-        frase = f"Segundo {n.get('fonte', 'a imprensa')}, imprensa não oficial, {_quando_data(n['data'], agora)}: {tit}."
-        if res and _n_ascii(res)[:30] != _n_ascii(tit)[:30]:
-            frase += f" {res}"
-        frases.append(frase)
-    return frases
+        por_fonte.setdefault(_fonte_falada(n.get("fonte", "")), []).append((dt, n))
+    linhas: List[str] = []
+    total = 0
+    for fonte, lst in sorted(por_fonte.items(), key=lambda kv: -len(kv[1])):
+        if total >= maximo:
+            break
+        linhas.append(f"Segundo {fonte}:")
+        for dt, n in sorted(lst, key=lambda x: x[0], reverse=True)[:max(1, maximo - total)]:
+            tit = _normal(n.get("titulo", "")).strip().rstrip(".")
+            tit = re.sub(r"^[A-ZÀ-Ú ]{3,20}:\s*", "", tit)  # tira "FLÓRIDA:" do comeco
+            res = _resumo_curto(n.get("resumo", ""), 170)
+            frase = f"{_dia_falado(n['data'], agora)}: {tit}."
+            if res and _n_ascii(res)[:30] != _n_ascii(tit)[:30]:
+                frase += f" {res}"
+            linhas.append(frase)
+            total += 1
+    return linhas
 
 
 def _pedidos_vereadores(state: Dict[str, Any], agora: datetime, horas: int, termos: Optional[List[str]] = None,
                         maximo_por_autor: int = 2) -> List[str]:
     """Indicacoes/requerimentos/mocoes (dados abertos da Camara): quem pediu o que."""
-    limite = agora.date() - timedelta(days=max(1, horas // 24))
+    limite = (agora.replace(tzinfo=None) - timedelta(hours=max(24, horas))).date()
     por: Dict[str, List[Dict[str, Any]]] = {}
     for p in state.get("proposicoes_pedidos", []):
         try:
@@ -606,7 +644,7 @@ def _secao(titulo: str, grupos: Dict[str, List[str]], ordem_prefixos: List[str])
         if not frases:
             continue
         if g.startswith("Redes sociais"):
-            sub = "Nas redes sociais dos políticos (versão deles, não é fonte oficial)"
+            sub = "Nas redes sociais dos políticos"
         elif g.startswith("Para investigar"):
             sub = "Para investigar, não é acusação"
         elif g.startswith("Outros órgãos"):
@@ -635,7 +673,8 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
             filtro = "geral"
     nome = ouvinte or "pessoal"
     dias = max(1, horas // 24)
-    periodo = "últimas 24 horas" if horas <= 24 else f"últimos {dias} dias"
+    periodo = ("última hora" if horas <= 1 else f"últimas {horas} horas" if horas < 24 else
+               "últimas 24 horas" if horas == 24 else f"últimos {dias} dias")
     data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
     limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
     itens = _coletar_itens(state, limite)
@@ -693,32 +732,32 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
                 ofi = _noticias_oficiais(state, agora, horas, incluir=["Junqueirópolis"])
                 imp = _imprensa(state, agora, horas, cidade="Junqueirópolis")
                 if ofi:
-                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ["Notícias da Prefeitura:"] + ofi
+                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ofi
                 if imp:
-                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + ["Na imprensa:"] + imp
+                    sec = (sec or ["\nJUNQUEIRÓPOLIS"]) + imp
             partes.extend(sec or ["\nJUNQUEIRÓPOLIS", "Nada novo no período."])
         if mostrar_drac:
             sec = _secao("DRACENA", g_drac, ordem)
             ofi = _noticias_oficiais(state, agora, horas, incluir=["Dracena"])
             imp = _imprensa(state, agora, horas, cidade="Dracena")
             if ofi:
-                sec = (sec or ["\nDRACENA"]) + ["Notícias da Prefeitura:"] + ofi
+                sec = (sec or ["\nDRACENA"]) + ofi
             if imp:
-                sec = (sec or ["\nDRACENA"]) + ["Na imprensa:"] + imp
+                sec = (sec or ["\nDRACENA"]) + imp
             partes.extend(sec or ["\nDRACENA", "Nada novo no período."])
         if mostrar_reg:
             sec: List[str] = []
             if filtro != "imprensa":
                 ofi = _noticias_oficiais(state, agora, horas, excluir=["Junqueirópolis", "Dracena"])
                 if ofi:
-                    sec += ["Sites oficiais das prefeituras:"] + ofi
+                    sec += ofi
                 parados = []
                 for n in state.get("regiao_news", []):
                     pass
             imp = _imprensa(state, agora, horas, excluir=["Junqueirópolis", "Dracena"] if filtro != "imprensa" else None,
                             maximo=10 if filtro in ("imprensa", "regiao") else 4)
             if imp:
-                sec += ["Na imprensa:"] + imp
+                sec += imp
             partes.extend(["\nREGIÃO"] + (sec or ["Nada novo no período."]))
         comum = []
         if len(g["prorrog"]) >= 2 and filtro in ("geral", "junqueiropolis", "dracena"):

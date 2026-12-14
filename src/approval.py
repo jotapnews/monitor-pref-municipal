@@ -79,27 +79,47 @@ def item_links(item: Optional[Dict[str, Any]]) -> Tuple[str, str]:
 
 
 def build_resumos_markup() -> Dict[str, Any]:
-    """Menu de resumos por assunto (texto + audio)."""
+    """Menu de resumos: escolhe o ASSUNTO; depois o bot pergunta o PERIODO."""
     pessoas = [("Neto (Prefeito)", "neto"), ("Daniel (Vice)", "daniel"), ("Batata", "batata"), ("Renato", "renato"),
                ("Anderson", "anderson"), ("Bruno", "bruno"), ("Edvaldo", "edvaldo"), ("Elizeu", "elizeu"),
                ("Samir", "samir"), ("Adriano", "adriano"), ("Teresinha", "teresinha")]
     rows = [
-        [{"text": "📰 Geral 24h", "callback_data": "res:geral:24"}, {"text": "📰 Geral 7 dias", "callback_data": "res:geral:168"}],
-        [{"text": "🟢 Só Junqueirópolis", "callback_data": "res:junqueiropolis:72"},
-         {"text": "🔵 Só Dracena", "callback_data": "res:dracena:168"}],
-        [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores:168"}],
-        [{"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao:168"},
-         {"text": "🗞️ Imprensa regional", "callback_data": "res:imprensa:72"}],
+        [{"text": "📰 Geral", "callback_data": "res:geral"}, {"text": "🗺️ Região (Alta Paulista)", "callback_data": "res:regiao"}],
+        [{"text": "🟢 Só Junqueirópolis", "callback_data": "res:junqueiropolis"},
+         {"text": "🔵 Só Dracena", "callback_data": "res:dracena"}],
+        [{"text": "🏛️ Vereadores (atos/viagens)", "callback_data": "res:vereadores"},
+         {"text": "🗞️ Imprensa regional", "callback_data": "res:imprensa"}],
     ]
     linha: List[Dict[str, str]] = []
     for rotulo, chave in pessoas:
-        linha.append({"text": f"👤 {rotulo}", "callback_data": f"res:{chave}:720"})
+        linha.append({"text": f"👤 {rotulo}", "callback_data": f"res:{chave}"})
         if len(linha) == 3:
             rows.append(linha)
             linha = []
     if linha:
         rows.append(linha)
     return {"inline_keyboard": rows}
+
+
+def build_periodo_markup(filtro: str) -> Dict[str, Any]:
+    return {"inline_keyboard": [
+        [{"text": "⏱️ Última 1 hora", "callback_data": f"res:{filtro}:1"},
+         {"text": "🕐 Últimas 24 horas", "callback_data": f"res:{filtro}:24"}],
+        [{"text": "📅 Últimos 7 dias", "callback_data": f"res:{filtro}:168"},
+         {"text": "🗓️ Últimos 30 dias", "callback_data": f"res:{filtro}:720"}],
+    ]}
+
+
+def _horas_do_texto(texto: str, padrao_dias: int) -> int:
+    """'1h' '3 horas' '24h' '7d' '7 dias' '30' -> horas."""
+    t = texto.lower()
+    m = re.search(r"(\d{1,3})\s*(h|hora|horas)\b", t)
+    if m:
+        return max(1, min(int(m.group(1)), 72))
+    m = re.search(r"(\d{1,3})\s*(d|dia|dias)?\b", t)
+    if m:
+        return 24 * max(1, min(int(m.group(1)), 60))
+    return 24 * padrao_dias
 
 
 def nome_ouvinte(cfg: Optional[Dict[str, Any]], user_id: int) -> str:
@@ -212,7 +232,7 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
     tg.set_my_commands([
         {"command": "menu", "description": "Abrir painel de botões de atalho"},
         {"command": "boletim", "description": "Boletim (texto + áudio) das últimas 24 horas"},
-        {"command": "resumo", "description": "Resumo por assunto: /resumo anderson, /resumo regiao"},
+        {"command": "resumo", "description": "Resumo: /resumo regiao 1h | 24h | 7d | 30d, /resumo anderson 30d"},
         {"command": "relatorio", "description": "Relatório diário completo de Junqueirópolis"},
         {"command": "fila", "description": "Ver fila de aprovação (Alerta Civil no topo)"},
         {"command": "buscar", "description": "Capivara/dossiê de qualquer nome ou empresa"},
@@ -551,8 +571,17 @@ def process_updates(
             # 📰 Resumo por assunto (res:<filtro>:<horas>)
             if action == "res":
                 filtro_r, _, horas_r = item_id.partition(":")
+                if not horas_r:  # escolheu o assunto: pergunta o periodo
+                    tg.answer_callback_query(cb_id, "Escolha o período")
+                    rotulo = {"geral": "Geral", "regiao": "Região (Alta Paulista)", "junqueiropolis": "Junqueirópolis",
+                              "dracena": "Dracena", "vereadores": "Vereadores", "imprensa": "Imprensa regional"}.get(
+                        filtro_r, filtro_r.capitalize())
+                    tg.send_message(msg_chat_id, f"⏱️ <b>Resumo — {_esc(rotulo)}</b>: de quanto tempo?",
+                                    reply_markup=build_periodo_markup(filtro_r))
+                    processed += 1
+                    continue
                 tg.answer_callback_query(cb_id, "📰 Montando o resumo (texto + áudio)...")
-                enviar_boletim(tg, msg_chat_id, state, horas=int(horas_r or 168), filtro=filtro_r, cfg=cfg, ouvinte=quem)
+                enviar_boletim(tg, msg_chat_id, state, horas=int(horas_r), filtro=filtro_r, cfg=cfg, ouvinte=quem)
                 processed += 1
                 continue
 
@@ -576,8 +605,9 @@ def process_updates(
                 key = item_id.strip().lower()
                 if key == "resumos":
                     tg.answer_callback_query(cb_id, "Escolha o resumo")
-                    tg.send_message(msg_chat_id, "<b>📰 RESUMOS POR ASSUNTO</b>\nToque em um: chega por escrito e em áudio "
-                                    "(pessoas: últimos 30 dias; demais: 7 dias).", reply_markup=build_resumos_markup())
+                    tg.send_message(msg_chat_id, "<b>📰 RESUMOS POR ASSUNTO</b>\nToque no assunto e depois escolha o período "
+                                    "(1 hora, 24 horas, 7 dias ou 30 dias). Chega por escrito e em áudio.",
+                                    reply_markup=build_resumos_markup())
                     processed += 1
                     continue
                 if key == "audio":
@@ -665,8 +695,8 @@ def process_updates(
             msg_chat_id = str(message.get("chat", {}).get("id", chat_id))
 
             if text.startswith("/boletim"):
-                dias_m = re.search(r"(\d+)", text)
-                enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)), 15) if dias_m else 24, cfg=cfg,
+                resto = text[len("/boletim"):].strip()
+                enviar_boletim(tg, msg_chat_id, state, horas=_horas_do_texto(resto, 1) if resto else 24, cfg=cfg,
                                ouvinte=quem)
                 processed += 1
 
@@ -676,13 +706,13 @@ def process_updates(
                 if not partes_cmd:
                     tg.send_message(msg_chat_id, "<b>📰 RESUMOS POR ASSUNTO</b>", reply_markup=build_resumos_markup())
                 else:
-                    dias_m = re.search(r"\b(\d{1,3})\b", text)
-                    alvo_txt = " ".join(p_ for p_ in partes_cmd if not p_.isdigit())
+                    alvo_txt = " ".join(p_ for p_ in partes_cmd if not re.fullmatch(r"\d+\s*[a-z]*", p_.lower()))
                     alvo_txt = {"região": "regiao", "regional": "regiao", "geral": "geral", "junq": "junqueiropolis",
                                 "junqueirópolis": "junqueiropolis"}.get(alvo_txt.lower(), alvo_txt)
                     padrao = 30 if alvo_txt.lower() not in ("geral", "vereadores", "dracena", "regiao", "imprensa",
                                                             "junqueiropolis") else 7
-                    enviar_boletim(tg, msg_chat_id, state, horas=24 * min(int(dias_m.group(1)) if dias_m else padrao, 60),
+                    resto = " ".join(p_ for p_ in partes_cmd if re.fullmatch(r"\d+\s*[a-z]*", p_.lower()))
+                    enviar_boletim(tg, msg_chat_id, state, horas=_horas_do_texto(resto, padrao) if resto else 24 * padrao,
                                    filtro=alvo_txt, cfg=cfg, ouvinte=quem)
                 processed += 1
                 processed += 1
