@@ -518,9 +518,10 @@ def ultimos_sobre(termo: str, fontes: List[Dict[str, str]], periodo: str = "") -
     desde, horas, rotulo = _periodo(periodo)
     partes = [f"<b>📌 {esc(termo)} — {rotulo}:</b>"]
     p = politico_do_termo(termo)
-    if p:
+    if p and (CFG.get("instagram_monitor") or {}).get("ativo", True):
         partes.append(f"<b>Instagram de {esc(p.get('nome_destaque', ''))}</b> (posts e reels; stories a Meta não libera):")
         partes.append("\n".join(ultimos_ig(p, desde=desde)))
+    if p:
         tce = tce_do_politico(p, desde)
         if tce:
             partes.append("\n".join(tce))

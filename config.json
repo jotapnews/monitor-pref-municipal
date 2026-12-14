@@ -402,7 +402,8 @@
     "sem_acesso": {
       "elizeuadriano_": "conta pessoal (a Meta só deixa ler contas profissionais)",
       "teresinharegodanso": "conta pessoal (a Meta só deixa ler contas profissionais)"
-    }
+    },
+    "ativo": false
   },
   "modo_aprovacao": false,
   "aviso_varredura": true,

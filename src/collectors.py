@@ -1934,8 +1934,8 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
     import os
     token = (os.environ.get("META_TOKEN") or "").strip()
     conf = cfg.get("instagram_monitor", {})
-    if not token or not conf.get("ig_user_id"):
-        return []  # desligado ate o token ser guardado no GitHub
+    if not conf.get("ativo", True) or not token or not conf.get("ig_user_id"):
+        return []  # desligado (config instagram_monitor.ativo = false) ou sem token
     agora = now_sp()
     ig_state = state.setdefault("instagram", {"vistos": [], "ultimo": "", "erro_avisado": ""})
     try:
