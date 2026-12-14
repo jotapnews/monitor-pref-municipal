@@ -6131,8 +6131,10 @@
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 08:16 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — JUNQUEIRÓPOLIS]</b> Previsão de chuva em cerca de 40 min em Junqueirópolis\n   📅 Publicado: 14/12/2026 08:15 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Junqueirópolis (volume estimado de 0.7 mm/15min por volta de 14/12/2026 09:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
-  "resumos_enviados": {},
-  "aviso_varredura_id": 209,
+  "resumos_enviados": {
+    "manha": "2026-12-14"
+  },
+  "aviso_varredura_id": 213,
   "audios_enviados": [
     {
       "id": 159,
@@ -6163,7 +6165,12 @@
       "id": 184,
       "chat": "-1005740504197",
       "em": "2026-12-14 02:43"
+    },
+    {
+      "id": 212,
+      "chat": "-1005740504197",
+      "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:37"
+  "ultima_varredura": "2026-12-14 08:44"
 }
