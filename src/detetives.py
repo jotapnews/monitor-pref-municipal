@@ -120,13 +120,29 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     if mud:
         out["mudanca"] = re.sub(r"\s+", " ", mud.group(1)).strip(" ,.")
     itens = re.findall(r"Item\s*\d+\s*[–-]\s*([A-ZÀ-Ú][A-ZÀ-Ú ]{3,40})", bloco)  # "Item 01–ARAME RECOZIDO..."
+    det = []
+    for m in re.finditer(r"\b\d{1,3}\s+([\d\.]+)\s+(UN|UND|UNID|L|LT|LTS|KG|TON|T|M3|M³|M2|M²|M|CX|PCT|SC|FR|GL|DZ|PÇ|PC|SV|SERV)\s+"
+                         r"([A-ZÀ-Ú][^,(]{3,70}?)(?:,|\(|\s{2})(.{0,500}?)\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})\s([\d\.]+,\d{2})", bloco):
+        qtd, un, prod, resto, p_ant, p_novo, tot = m.groups()
+        marca = re.findall(r"\b([A-ZÀ-Ú][A-ZÀ-Ú\-]{3,})\s*$", resto.strip())
+        det.append({"qtd": qtd, "un": {"L": "litros", "LT": "litros", "LTS": "litros", "KG": "kg", "UN": "unidades",
+                                         "UND": "unidades", "UNID": "unidades", "TON": "toneladas", "T": "toneladas",
+                                         "CX": "caixas", "PCT": "pacotes", "SC": "sacos"}.get(un, un),
+                    "produto": prod.strip().lower(), "marca": marca[-1].title() if marca else "",
+                    "preco_antes": p_ant, "preco_novo": p_novo})
+    if det:
+        out["itens_det"] = det[:6]
+        itens = itens or [d["produto"] for d in det]
     if not itens:
-        itens = re.findall(r"\b\d[\d\.]*\s+(?:UN|UND|KG|TON|TONELADAS?|M3|M³|M2|M²|LITROS?|CX|PCT|SC|SACOS?)\s+"
+        itens = re.findall(r"\b\d[\d\.]*\s+(?:UN|UND|KG|L|TON|TONELADAS?|M3|M³|M2|M²|LITROS?|CX|PCT|SC|SACOS?)\s+"
                            r"([A-ZÀ-Ú][A-ZÀ-Ú ]{4,45})", bloco)
-    itens = [re.sub(r"\s+", " ", i).strip() for i in itens if len(re.findall(r"[A-ZÀ-Ú]{3,}", i)) >= 1 and len(i.strip()) >= 5]
+    itens = [re.sub(r"\s+", " ", i).strip() for i in itens if len(re.findall(r"[A-ZÀ-Úa-zà-ú]{3,}", i)) >= 1 and len(i.strip()) >= 5]
     if itens:
         nomes = list(dict.fromkeys(i.lower() for i in itens))
         out["itens"] = ", ".join(nomes[:4]) + (f" e mais {len(nomes) - 4} itens" if len(nomes) > 4 else "")
+    ass = re.search(r"Assinatura:\s*[\d/]+\.\s*([A-ZÀ-Ú][A-ZÀ-Ú\s]+?)\s*[-–]\s*([^.]{5,90})\.", bloco)
+    if ass:
+        out["setor"] = re.sub(r"\s+", " ", ass.group(2)).strip()
     return out
 
 
@@ -278,6 +294,27 @@ def _objeto(p: Dict[str, Any]) -> str:
     return ""
 
 
+def quem_e(p: Dict[str, Any]) -> str:
+    """🏢 Quem é a empresa e o que ela fornece/faz para a Prefeitura (tirado do extrato no PDF oficial)."""
+    ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
+    emp = _esc(p["empresa"])
+    partes = [f"🏢 <b>Quem é:</b> {emp}"]
+    if ex.get("itens_det"):
+        forn = "; ".join(f"{d['qtd']} {d['un']} de {d['produto']}" + (f" (marca {d['marca']})" if d.get("marca") else "")
+                         + f" — de R$ {d['preco_antes']} para R$ {d['preco_novo']} por "
+                         + {"litros": "litro", "toneladas": "tonelada", "kg": "kg", "caixas": "caixa", "pacotes": "pacote",
+                            "sacos": "saco"}.get(d["un"], "unidade") for d in ex["itens_det"][:3])
+        partes.append(f"📦 <b>O que fornece:</b> {_esc(forn)}")
+    elif ex.get("itens"):
+        partes.append(f"📦 <b>O que fornece:</b> {_esc(ex['itens'])}")
+    else:
+        obj = _objeto(p)
+        partes.append(f"📦 <b>Para quê:</b> {_esc(obj)}" if obj else "📦 O extrato não detalha o produto: veja o PDF.")
+    if ex.get("setor"):
+        partes.append(f"🏛️ <b>Para qual setor:</b> {_esc(ex['setor'])}")
+    return "\n".join(partes)
+
+
 def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -> Dict[str, Any]:
     """Confere e EXPLICA com numeros (nao basta dizer 'achei explicacao')."""
     h = _tce_empresa(tce, p["base"])
@@ -350,7 +387,7 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
     sem_dados = not reais and not explicacoes
     veredito = ("<b>Não consigo confirmar nem contestar</b> com os dados que tenho." if sem_dados else
                 "<b>Confere: vale olhar de perto.</b>" if radar else "<b>Contesto: não vejo nada estranho nos dados.</b>")
-    linhas = [f"{WATSON}: Conferi. {veredito}"]
+    linhas = [f"{WATSON}: Conferi. {veredito}", quem_e(p)]
     if explicacoes:
         linhas.append("✅ <b>O que explica:</b>")
         linhas += [f"• {e[:1].upper() + e[1:]}." for e in explicacoes]
