@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799356,
+  "last_update_id": 972799357,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -1566,7 +1566,9 @@
     "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo",
     "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro",
     "https://altapaulistanews.com.br/geral/parques-estaduais-de-sp-terao-programacao-gratuita-sobre-mudancas-climaticas/",
-    "https://altapaulistanews.com.br/policia/491-policiais-militares-se-formam-como-3o-sargentos-em-sao-paulo/"
+    "https://altapaulistanews.com.br/policia/491-policiais-militares-se-formam-como-3o-sargentos-em-sao-paulo/",
+    "https://altapaulistanews.com.br/brasil/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/vitima-de-tentativa-de-feminicidio-em-presidente-prudente-recebe-alta-apos-duas-semanas-internada.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6186,7 +6188,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 224,
+  "aviso_varredura_id": 225,
   "audios_enviados": [
     {
       "id": 159,
@@ -6224,5 +6226,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 09:34"
+  "ultima_varredura": "2026-12-14 09:42"
 }
