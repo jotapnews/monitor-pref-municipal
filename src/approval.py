@@ -53,10 +53,33 @@ def _esc(text: str) -> str:
     return html.escape(str(text or ""), quote=False)
 
 
+def _limpa(text: str) -> str:
+    """Tira marcacoes (<b>, <i>, <a ...>) de textos que vieram prontos: nada de '<b>' aparecendo no grupo."""
+    t = re.sub(r"</?(?:b|i|u|s|code|pre|strong|em)>", "", str(text or ""))
+    return re.sub(r'<a\s+href="[^"]*">(.*?)</a>', r"\1", t)
+
+
+def cor_do_item(item: Dict[str, Any]) -> str:
+    """🔴 perigo · 🟠 alerta/investigar · 🟡 atencao · 🟢 noticia boa · ⚪ informativo (+ icone de tempo)."""
+    iid = str(item.get("id", ""))
+    txt = f"{item.get('etiqueta', '')} {item.get('titulo', '')}".lower()
+    if iid.startswith("ac_") or re.search(r"óbito|obito|morre|morte|tempestade|granizo|vendaval", txt):
+        return "🔴⛈️" if re.search(r"tempestade|granizo|chuva|vendaval", txt) else "🔴"
+    if re.search(r"chuva|tempo —|vento", txt):
+        return "🔴⛈️" if str(item.get("priority")) == "1" else "🟡🌦️"
+    if iid.startswith("alr_") or "investigar" in txt or "punida" in txt:
+        return "🟠"
+    if re.search(r"vacina", txt) or iid.startswith(("fed_", "cv_")):
+        return "🟢"
+    if re.search(r"covid|saúde|saude|surto|dengue|aviso do bot", txt):
+        return "🟡"
+    return "⚪"
+
+
 def _bold_names_and_values(raw_text: str) -> str:
     """Escapa HTML com segurança e coloca nomes em destaque e valores em R$ em negrito."""
     out_lines: List[str] = []
-    for line in str(raw_text or "").splitlines():
+    for line in _limpa(raw_text).splitlines():
         esc_line = _esc(line)
         # 1) Linha de ranking: "1. Nome do Vereador: R$ ..." -> nome em negrito
         rm = RANK_LINE_RE.match(esc_line)
@@ -319,16 +342,14 @@ def _format_date_line(data_dado: str) -> str:
 
 def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = None) -> str:
     status = status_override or item.get("status", "AGUARDANDO APROVAÇÃO")
-    header = _esc(item.get("tag_header", item.get("etiqueta", "MONITORAMENTO JP")))
+    header = _esc(_limpa(item.get("tag_header", item.get("etiqueta", "MONITORAMENTO JP"))))
     titulo = _bold_names_and_values(item.get("titulo", ""))
     resumo = _bold_names_and_values(item.get("resumo", ""))
     posted_at = item.get("created_at") or fmt_dt()
 
     lines = [
-        f"<b>{header}</b>",
-        (f"ID: <code>{_esc(item['id'])}</code> | Status: <b>{_esc(status)}</b>" if MODO_APROVACAO
-         else f"<i>ID: {_esc(item['id'])}</i>"),
-        "",
+        f"{cor_do_item(item)} <b>{header}</b>",
+        *([f"ID: <code>{_esc(item['id'])}</code> | Status: <b>{_esc(status)}</b>", ""] if MODO_APROVACAO else [""]),
         f"<b>{titulo}</b>" if "<b>" not in titulo else titulo,
         "",
         resumo,
@@ -527,9 +548,9 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
         "",
     ]
     for idx, it in enumerate(sent_items, 1):
-        etq = _esc(it.get("etiqueta", "MONITORAMENTO JP"))
+        etq = _esc(_limpa(it.get("etiqueta", "MONITORAMENTO JP")))
         titulo = _bold_names_and_values(it.get("titulo", "")[:110])
-        resumo_raw = str(it.get("resumo", ""))
+        resumo_raw = _limpa(it.get("resumo", ""))
 
         # Extrai valores R$ encontrados no item
         vals = list(dict.fromkeys(re.findall(r"R\$\s*[\d\.]+,\d{2}", f"{it.get('titulo', '')} {resumo_raw}")))
@@ -556,9 +577,11 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
         if pdf:
             link_txt += f'\n   📥 <a href="{_esc(pdf)}">Baixar PDF</a>'
         lines.append(
-            f"{idx}. <b>[{etq}]</b> {titulo}{vals_str}\n"
+            f"{cor_do_item(it)} <b>{etq}</b>: {titulo}{vals_str}\n"
             f"   📅 Publicado: {quando}\n"
-            f"   📝 {_bold_names_and_values(explicacao)}{link_txt}"
+            f""
+            + (f"   📝 {_bold_names_and_values(explicacao)}" if explicacao.strip() else "").rstrip()
+            + link_txt
         )
 
     lines.append("")

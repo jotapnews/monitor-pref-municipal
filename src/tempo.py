@@ -313,8 +313,11 @@ def rodar(tg: Any, chat_id: str, cfg: Dict[str, Any], state: Dict[str, Any], ago
         banco["previsoes"].append({"id": pid, "cidade": nome, "inicio": a["horas"][0], "fim": fim.replace(tzinfo=None).isoformat(),
                                    "hora": a["hora"], "votos": a["votos"], "nivel": a["nivel"], "conferida": False})
         banco["previsoes"] = banco["previsoes"][-60:]
-        bola = "🟢" if nome == "Junqueirópolis" else "🔵"
-        forte = " ⚠️ pode ser FORTE" if a["max_mm"] >= 7.6 and a["nivel"] == "provável" else ""
+        forte_ = a["max_mm"] >= 7.6 and a["nivel"] == "provável"
+        trovoada = any(re.search(r"trovo|tempest", t, re.I) for t in a["detalhe"].values())
+        bola = ("🔴⛈️" if forte_ else "🟠⛈️" if a["nivel"] == "provável" and trovoada else
+                "🟠🌧️" if a["nivel"] == "provável" else "🟡🌦️")
+        forte = " (pode ser FORTE)" if forte_ else ""
         quando = ("a qualquer momento" if a["hora"] and int(a["hora"][:2]) <= agora.hour else
                   f"a partir das {a['hora']}" if a["hora"] else "")
         linhas.append(f"{bola} <b>{nome}</b>: chuva <b>{a['nivel']}</b>" + (f" {quando}" if quando else "")
