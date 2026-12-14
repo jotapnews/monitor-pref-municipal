@@ -15,6 +15,9 @@ MODELOS = {"ecmwf_ifs025": "Europeu (ECMWF)", "gfs_seamless": "Americano (NOAA)"
            "gem_seamless": "Canadense (GEM)", "meteofrance_seamless": "Francês (Météo-France)",
            "ukmo_seamless": "Britânico (Met Office)"}
 INMET = "INMET (oficial)"
+MSN = "MSN Clima (Microsoft)"
+MSN_URL = {"Junqueirópolis": "https://www.msn.com/pt-br/clima/forecast/in-Junqueir%C3%B3polis,S%C3%A3o-Paulo",
+           "Dracena": "https://www.msn.com/pt-br/clima/forecast/in-Dracena,S%C3%A3o-Paulo"}
 CIDADES = {"Junqueirópolis": {"ibge": "3526001", "cptec": "2844"}, "Dracena": {"ibge": "3514403", "cptec": "1848"}}
 CHUVA_RE = re.compile(r"chuv|pancad|trovo|garoa|tempestade|chuvisc", re.I)
 CPTEC_SEM_CHUVA = {"ps", "e", "n", "cl", "nv", "g", "ne", "nd", "pn", "vn"}
@@ -54,8 +57,48 @@ def cptec_amanha(cid: str) -> str:
     return m.group(1) if m else ""
 
 
+def msn(nome: str, horas: List[str]) -> List[Tuple[str, float, int, str]]:
+    """Le a pagina publica do MSN Clima (hora a hora: chance %, mm, condicao). Horario vem em UTC: -3h."""
+    h = _get(MSN_URL[nome], timeout=30)
+    out = []
+    for m in re.finditer(r'\{"cap":"([^"]*)".{0,1500}?"time":\{"dataType":"Date","dataValue":"([^"]+)"\}', h):
+        bloco = m.group(0)
+        ra = re.search(r'"rainAmount":"?([\d\.]+)', bloco)
+        pr = re.search(r'"precipitation":"(\d+)"', bloco)
+        hora_local = (datetime.strptime(m.group(2)[:13], "%Y-%m-%dT%H") - timedelta(hours=3)).strftime("%H") + "h"
+        if hora_local in horas:
+            out.append((hora_local, float(ra.group(1)) if ra else 0.0, int(pr.group(1)) if pr else 0, m.group(1)))
+    return out
+
+
 def _periodo(hora: int) -> str:
     return "manha" if hora < 12 else "tarde" if hora < 18 else "noite"
+
+
+PLACAR_REF: Dict[str, Any] = {}  # preenchido com state["tempo"]["placar"] antes de analisar
+
+
+def _peso(fonte: str) -> float:
+    """Credito: depois de 10 conferencias, a fonte pesa pelo quanto acerta (0,2 a 1,5)."""
+    ac, tot = (PLACAR_REF.get(fonte) or [0, 0])
+    if tot < 10:
+        return 1.0
+    return max(0.2, min(1.5, 1.5 * ac / tot))
+
+
+def campea(state: Dict[str, Any]) -> str:
+    """Quem mais acerta. Depois de 2 meses e 20 conferencias, vira a fonte PRINCIPAL."""
+    banco = state.get("tempo") or {}
+    pl = banco.get("placar") or {}
+    validos = {f: v for f, v in pl.items() if v[1] >= 5}
+    if not validos:
+        return ""
+    f, (ac, tot) = max(validos.items(), key=lambda kv: (kv[1][0] / kv[1][1], kv[1][1]))
+    ini = banco.get("inicio")
+    dias = (datetime.now() - datetime.fromisoformat(ini)).days if ini else 0
+    if dias >= 60 and tot >= 20:
+        return f"⭐ <b>Fonte principal</b> (a que mais acertou em 2 meses): {f}, {round(100 * ac / tot)}% de acerto."
+    return f"🏆 Quem mais acerta até agora: {f} ({ac}/{tot})."
 
 
 def analisar(nome: str, lat: float, lon: float, agora: datetime) -> Dict[str, Any]:
@@ -84,6 +127,18 @@ def analisar(nome: str, lat: float, lon: float, agora: datetime) -> Dict[str, An
     except Exception as e:
         print(f"[tempo] INMET {nome}: {e}")
     try:
+        pts = msn(nome, horas)
+        if pts:
+            chove_msn = [p for p in pts if p[1] >= MM or (p[2] >= 70 and CHUVA_RE.search(p[3] + " tempestade" if "Tempest" in p[3] else p[3]))]
+            votos[MSN] = bool(chove_msn)
+            topo = max(pts, key=lambda p: (p[2], p[1]))
+            detalhe[MSN] = (f"{topo[2]}% às {topo[0]}, {_v1(topo[1])} mm ({topo[3].lower()})" if chove_msn
+                            else f"sem chuva (máx. {topo[2]}% às {topo[0]})")
+            if chove_msn:
+                primeiras.append(horas.index(chove_msn[0][0]))
+    except Exception as e:
+        print(f"[tempo] MSN {nome}: {e}")
+    try:
         sig = cptec_amanha(info["cptec"])
         amanha = CPTEC_TXT.get(sig, sig)
     except Exception as e:
@@ -91,7 +146,9 @@ def analisar(nome: str, lat: float, lon: float, agora: datetime) -> Dict[str, An
         amanha = ""
     sim = sum(votos.values())
     total = len(votos)
-    nivel = "provável" if total and sim / total >= 0.5 else "possível" if sim >= 2 else "improvável"
+    pesos = {f: _peso(f) for f in votos}
+    frac = sum(pesos[f] for f, v in votos.items() if v) / max(0.01, sum(pesos.values()))
+    nivel = "provável" if total and frac >= 0.5 else "possível" if sim >= 2 or frac >= 0.25 else "improvável"
     hora_ini = horas[sorted(primeiras)[len(primeiras) // 2]] if primeiras else ""
     maximo = max((max(s) for s in mods.values() if s), default=0.0)
     return {"cidade": nome, "horas": horas, "votos": votos, "detalhe": detalhe, "sim": sim, "total": total,
@@ -114,8 +171,8 @@ def noticia(a: Dict[str, Any], agora: datetime) -> str:
         linhas.append(f"{'🌧️' if ok else '🌤️'} {f}: {a['detalhe'].get(f, '')}")
     if a["amanha"]:
         linhas.append(f"📅 Amanhã, segundo o CPTEC/INPE (oficial): {a['amanha']}.")
-    linhas.append("<i>IPMet e Google Tempo não têm acesso aberto e não entram na conta. Passado o horário, eu pergunto "
-                  "se choveu para ver quem acertou.</i>")
+    linhas.append("<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso "
+                  "aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>")
     return "\n".join(linhas)
 
 
@@ -181,9 +238,8 @@ def verificar(tg: Any, chat_id: str, state: Dict[str, Any], agora: datetime) -> 
         fim_h = datetime.fromisoformat(p["fim"]).strftime("%Hh")
         botoes = [[{"text": t, "callback_data": f"tempo:{p['id']}:{k}"} for k, t in list(RESPOSTAS.items())[:2]],
                   [{"text": t, "callback_data": f"tempo:{p['id']}:{k}"} for k, t in list(RESPOSTAS.items())[2:]]]
-        txt = (f"🗞️ <b>CONFERÊNCIA — {p['cidade'].upper()}</b>\nA previsão era chuva <b>{p['nivel']}</b>"
-               + (f" a partir das {p['hora']}" if p.get("hora") else "") + f", até as {fim_h}. O horário passou.\n"
-               f"<b>E aí, choveu em {p['cidade']}?</b> Sua resposta monta o placar de quem acerta mais.")
+        txt = (f"⏰ <b>{p['cidade']}</b>: a previsão dizia chuva <b>{p['nivel']}</b> até as {fim_h}. Passou a hora. "
+               f"<b>Choveu ou não?</b>")
         tg.send_message(chat_id, txt, reply_markup={"inline_keyboard": botoes})
         feitos += 1
     return feitos
@@ -225,6 +281,9 @@ def agora_txt(cfg: Dict[str, Any], agora: datetime) -> str:
 def rodar(tg: Any, chat_id: str, cfg: Dict[str, Any], state: Dict[str, Any], agora: datetime) -> bool:
     """A cada 15 min analisa as duas cidades; se vier chuva, manda UMA mensagem curta com botao '📊 Ver detalhes'."""
     banco = state.setdefault("tempo", {"previsoes": [], "placar": {}, "ultimo": {}})
+    banco.setdefault("inicio", agora.replace(tzinfo=None).isoformat(timespec="minutes"))
+    PLACAR_REF.clear()
+    PLACAR_REF.update(banco.get("placar") or {})
     ult_an = banco.get("ultima_analise")
     if ult_an and (agora.replace(tzinfo=None) - datetime.fromisoformat(ult_an)).total_seconds() < 15 * 60:
         return False
@@ -267,7 +326,9 @@ def rodar(tg: Any, chat_id: str, cfg: Dict[str, Any], state: Dict[str, Any], ago
     for k in list(banco["detalhes"])[:-6]:
         banco["detalhes"].pop(k, None)
     txt = (f"🌦️ <b>TEMPO — {agora.strftime('%Hh%M')}</b>\n" + "\n".join(linhas)
-           + "\n<i>Conferi INMET e CPTEC (oficiais) + 6 modelos (europeu, americano, alemão, canadense, francês e britânico).</i>"
+           + "\n<i>Conferi INMET e CPTEC (oficiais), MSN Clima e 6 modelos (europeu, americano, alemão, canadense, "
+             "francês e britânico; o Windy usa estes mesmos modelos).</i>"
+           + (f"\n{campea(state)}" if campea(state) else "")
            + (f"\n📅 Amanhã (CPTEC): {amanha}." if amanha else ""))
     tg.send_message(chat_id, txt, reply_markup={"inline_keyboard": [[{"text": "📊 Ver detalhes", "callback_data": f"tempo:det:{did}"}]]})
     return True
