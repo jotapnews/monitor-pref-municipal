@@ -167,6 +167,43 @@ def nome_ouvinte(cfg: Optional[Dict[str, Any]], user_id: int) -> str:
     return (cfg.get("usuarios", {}) or {}).get(str(user_id)) or cfg.get("nome_outros_usuarios", "Maíra")
 
 
+_ALERTA_RE = re.compile(r"morte|morre|óbito|obito|alerta|tempestade|granizo|chuva forte|vendaval|surto|epidemia|"
+                        r"concurso|processo seletivo|edital|vagas?\b|inscri[çc]|oportunidade|investigar|punida", re.I)
+_NUM_RE = re.compile(r"(R\$\s*[\d\.]+(?:,\d{2})?(?:\s*(?:mil|milh[õo]es))?|\b\d+(?:[\.,]\d+)*\s*(?:mm|%|casos?|"
+                     r"óbitos?|mortes?|vagas?|dias|leitos?|pessoas|fam[íi]lias)\b)")
+
+
+def formatar_boletim(linhas: List[str]) -> str:
+    """Boletim escrito: cabecalhos em negrito, noticias numeradas (1, 2, 3...) com espaco entre elas,
+    alertas/oportunidades inteiros em negrito e numeros/valores em negrito."""
+    out: List[str] = []
+    n = 0
+    for i, ln in enumerate(linhas):
+        t = _limpa(ln).strip()
+        if not t:
+            continue
+        ultima = i == len(linhas) - 1
+        if i == 0 or ultima or t.startswith(("Fala,", "Até mais", "Resumindo")):
+            out.append(("\n" if ultima else "") + f"<b>{_esc(t)}</b>" if i == 0 else ("\n" if ultima else "") + _esc(t))
+            continue
+        if t.isupper() and len(t) < 40:  # cidade: JUNQUEIRÓPOLIS / DRACENA / REGIÃO
+            out.append(f"\n🏙️ <b>{_esc(t)}</b>")
+            n = 0
+            continue
+        if t.endswith(":"):  # grupo: "Prefeitura, Diário Oficial:"
+            out.append(f"\n<b>{_esc(t)}</b>")
+            continue
+        if t.startswith("Nada novo"):
+            out.append(_esc(t))
+            continue
+        n += 1
+        corpo = _NUM_RE.sub(lambda m: f"<b>{m.group(1)}</b>" if re.search(r"\d", m.group(1)) else m.group(1), _esc(t))
+        if _ALERTA_RE.search(t):
+            corpo = "⚠️ <b>" + re.sub(r"</?b>", "", corpo) + "</b>"
+        out.append(f"{n}. {corpo}\n")
+    return "\n".join(out).replace("\n\n\n", "\n\n").strip()
+
+
 def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24,
                    filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "") -> bool:
     """Boletim informativo: primeiro POR ESCRITO, depois em AUDIO (voz Antonio) com o mesmo conteudo."""
@@ -176,9 +213,7 @@ def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], hora
     texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg,
                            ouvinte=ouvinte or (cfg or {}).get("ouvintes_boletim_automatico", "Jeff e Maíra"))
     linhas = texto.split("\n")
-    html_txt = "\n".join(
-        f"<b>{_esc(ln.strip())}</b>" if ln.strip().endswith(":") else _esc(ln) for ln in linhas
-    )
+    html_txt = formatar_boletim(linhas)
     corpo = [ln.strip() for ln in linhas[1:-1] if ln.strip()]
     vazio = all(ln.startswith("Nada novo") or ln in ("JUNQUEIRÓPOLIS", "DRACENA", "REGIÃO") for ln in corpo)
     if vazio:  # nada para contar: so o texto, sem audio
