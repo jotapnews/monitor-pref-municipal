@@ -405,5 +405,26 @@
     }
   },
   "modo_aprovacao": false,
-  "aviso_varredura": true
+  "aviso_varredura": true,
+  "resumos_automaticos": [
+    {
+      "nome": "manha",
+      "hora": "08:45",
+      "horas_janela": 13,
+      "titulo": "Resumo da manhã (o que saiu da noite até agora)"
+    },
+    {
+      "nome": "tarde",
+      "hora": "15:00",
+      "horas_janela": 6,
+      "titulo": "Resumo da tarde (desde as 9h)"
+    },
+    {
+      "nome": "noite",
+      "hora": "20:00",
+      "horas_janela": 24,
+      "titulo": "Resumo do dia",
+      "com_relatorio": true
+    }
+  ]
 }

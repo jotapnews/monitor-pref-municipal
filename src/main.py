@@ -155,7 +155,21 @@ def main() -> int:
     total = 0
     if args.listen > 0:
         print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
+    def _agenda() -> None:
+        try:  # resumos automaticos 08:45 / 15:00 / 20:00
+            from approval import enviar_resumos_agendados
+            feitos = enviar_resumos_agendados(tg, chat_id, state, cfg)
+            if feitos:
+                print(f"[agenda] Resumo(s) automatico(s) enviado(s): {feitos}")
+                _save()
+        except Exception as e:
+            print(f"[agenda] {e}")
+
+    if args.mode == "full":
+        _agenda()
     while args.listen > 0:
+        if args.mode == "full":
+            _agenda()
         if collector is not None:
             _deliver_collected()  # entrega o que ja ficou pronto, sem esperar o resto
         remaining = int(deadline - time.monotonic())

@@ -1,4 +1,5 @@
 import html
+from datetime import timedelta
 import re
 from typing import Tuple, Any, Dict, List, Optional
 
@@ -143,6 +144,38 @@ def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], hora
     tg.send_message(chat_id, "📰 " + html_txt)
     return enviar_audio(tg, chat_id, texto, legenda="🔊 <b>Boletim em áudio</b> — mesmo conteúdo do texto acima",
                         markup=build_shortcut_menu_markup())
+
+
+def enviar_resumos_agendados(tg: TelegramClient, chat_id: str, state: Dict[str, Any],
+                             cfg: Optional[Dict[str, Any]] = None, agora: Optional[Any] = None) -> List[str]:
+    """Resumos automaticos (sem pedir): 08:45, 15:00 e 20:00 (config resumos_automaticos).
+    Envia uma vez por dia em cada horario; se o bot estava parado, manda ate 3 h depois do horario."""
+    from collectors import now_sp
+
+    cfg = cfg or {}
+    agora = agora or now_sp()
+    hoje = agora.strftime("%Y-%m-%d")
+    feitos = state.setdefault("resumos_enviados", {})
+    enviados: List[str] = []
+    for slot in cfg.get("resumos_automaticos", []):
+        hh, mm = (int(x) for x in slot.get("hora", "20:00").split(":"))
+        alvo = agora.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if not (alvo <= agora <= alvo + timedelta(hours=3)):
+            continue
+        if feitos.get(slot["nome"]) == hoje:
+            continue
+        feitos[slot["nome"]] = hoje  # marca antes de enviar: nunca duplica se algo falhar no meio
+        try:
+            if slot.get("com_relatorio"):
+                tg.send_message(chat_id, build_daily_report_junqueiropolis(cfg, state),
+                                reply_markup=build_shortcut_menu_markup())
+            tg.send_message(chat_id, f"🗞️ <b>{_esc(slot.get('titulo', 'Resumo'))}</b> — {agora:%d/%m %H:%M}")
+            enviar_boletim(tg, chat_id, state, horas=int(slot.get("horas_janela", 24)), filtro="geral", cfg=cfg,
+                           ouvinte=cfg.get("ouvintes_boletim_automatico", "Jeff e Maíra"))
+            enviados.append(slot["nome"])
+        except Exception as e:
+            print(f"[agenda] Erro no resumo {slot['nome']}: {e}")
+    return enviados
 
 
 def link_buttons_row(item: Optional[Dict[str, Any]]) -> List[Dict[str, str]]:

@@ -1,9 +1,8 @@
 name: Relatorio Diario Junqueiropolis
+# Os resumos automaticos (08:45, 15:00, 20:00) agora sao enviados pelo proprio bot (monitor.yml).
+# Este workflow fica so para disparo manual.
 on:
   workflow_dispatch:
-  schedule:
-    # 20:00 no horário de Brasília (UTC-3) = 23:00 UTC
-    - cron: '0 23 * * *'
 
 # Fora do grupo monitor-jp: o relatorio so le o estado (nao salva nada),
 # assim ele nunca e cancelado enquanto o monitor esta escutando.
