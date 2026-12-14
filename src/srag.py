@@ -107,8 +107,8 @@ def montar_card(dados: Dict[str, Any], arquivo: str, agora: datetime) -> Dict[st
         "titulo": f"Casos graves de COVID e síndrome respiratória — base do SUS de {data_txt}",
         "resumo": ("\n\n".join(linhas)
                    + "\n\nℹ️ São só os casos GRAVES (internação) registrados no SUS, pela cidade onde a pessoa mora. "
-                     "O total de casos (leves + graves) quem divulga é a Prefeitura: em Junqueirópolis, a Diretoria de "
-                     "Saúde informou no Instagram 34 casos de jan a nov e 80 casos de 1 a 10 de dezembro. "
+                     "O total de casos (leves + graves) quem divulga é a Prefeitura, no Instagram "
+                     "(@saudejunqueiropolis e @prefeitura_dracena). "
                      "O mês atual e as últimas 2 semanas ainda estão incompletos na base do SUS."
                    + "\n🩺 Com sintomas (febre, tosse, falta de ar): procure a unidade de saúde; use máscara perto de "
                      "outras pessoas; mantenha a vacina em dia. Falta de ar = procure atendimento na hora."),
