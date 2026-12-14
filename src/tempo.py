@@ -219,3 +219,59 @@ def agora_txt(cfg: Dict[str, Any], agora: datetime) -> str:
             except Exception as e:
                 partes.append(f"{cidade['nome']}: não consegui consultar agora ({e}).")
     return "\n\n".join(partes)
+
+
+# ---------------------------------------------------------------- versao enxuta: 1 mensagem so (+ botao de detalhes)
+def rodar(tg: Any, chat_id: str, cfg: Dict[str, Any], state: Dict[str, Any], agora: datetime) -> bool:
+    """A cada 15 min analisa as duas cidades; se vier chuva, manda UMA mensagem curta com botao '📊 Ver detalhes'."""
+    banco = state.setdefault("tempo", {"previsoes": [], "placar": {}, "ultimo": {}})
+    ult_an = banco.get("ultima_analise")
+    if ult_an and (agora.replace(tzinfo=None) - datetime.fromisoformat(ult_an)).total_seconds() < 15 * 60:
+        return False
+    banco["ultima_analise"] = agora.replace(tzinfo=None).isoformat(timespec="minutes")
+    ordem = ["improvável", "possível", "provável"]
+    linhas, detalhes, amanha = [], [], ""
+    for _k, cidade in (cfg.get("cidades") or {}).items():
+        nome = cidade.get("nome", "")
+        if nome not in CIDADES:
+            continue
+        try:
+            a = analisar(nome, cidade["lat"], cidade["lon"], agora)
+        except Exception as e:
+            print(f"[tempo] {nome}: {e}")
+            continue
+        amanha = amanha or a["amanha"]
+        detalhes.append(noticia(a, agora))
+        if a["nivel"] == "improvável" or (a["nivel"] == "possível" and a["max_mm"] < 1.0):
+            continue
+        ult = banco["ultimo"].get(nome) or {}
+        recente = ult.get("em") and (agora.replace(tzinfo=None) - datetime.fromisoformat(ult["em"])).total_seconds() < 3 * 3600
+        if recente and ordem.index(a["nivel"]) <= ordem.index(ult.get("nivel", "improvável")):
+            continue
+        banco["ultimo"][nome] = {"nivel": a["nivel"], "em": agora.replace(tzinfo=None).isoformat(timespec="minutes")}
+        pid = f"{nome[:4].lower()}{agora.strftime('%m%d%H%M')}"
+        fim = agora.replace(minute=0, second=0, microsecond=0) + timedelta(hours=len(a["horas"]))
+        banco["previsoes"].append({"id": pid, "cidade": nome, "inicio": a["horas"][0], "fim": fim.replace(tzinfo=None).isoformat(),
+                                   "hora": a["hora"], "votos": a["votos"], "nivel": a["nivel"], "conferida": False})
+        banco["previsoes"] = banco["previsoes"][-60:]
+        bola = "🟢" if nome == "Junqueirópolis" else "🔵"
+        forte = " ⚠️ pode ser FORTE" if a["max_mm"] >= 7.6 and a["nivel"] == "provável" else ""
+        quando = ("a qualquer momento" if a["hora"] and int(a["hora"][:2]) <= agora.hour else
+                  f"a partir das {a['hora']}" if a["hora"] else "")
+        linhas.append(f"{bola} <b>{nome}</b>: chuva <b>{a['nivel']}</b>" + (f" {quando}" if quando else "")
+                      + f" ({a['sim']} de {a['total']} fontes){forte}")
+    if not linhas:
+        return False
+    did = agora.strftime("%m%d%H%M")
+    banco.setdefault("detalhes", {})[did] = "\n\n".join(detalhes)
+    for k in list(banco["detalhes"])[:-6]:
+        banco["detalhes"].pop(k, None)
+    txt = (f"🌦️ <b>TEMPO — {agora.strftime('%Hh%M')}</b>\n" + "\n".join(linhas)
+           + "\n<i>Conferi INMET e CPTEC (oficiais) + 6 modelos (europeu, americano, alemão, canadense, francês e britânico).</i>"
+           + (f"\n📅 Amanhã (CPTEC): {amanha}." if amanha else ""))
+    tg.send_message(chat_id, txt, reply_markup={"inline_keyboard": [[{"text": "📊 Ver detalhes", "callback_data": f"tempo:det:{did}"}]]})
+    return True
+
+
+def detalhes_txt(state: Dict[str, Any], did: str) -> str:
+    return ((state.get("tempo") or {}).get("detalhes") or {}).get(did) or "Esses detalhes já saíram da memória: mande /tempo."

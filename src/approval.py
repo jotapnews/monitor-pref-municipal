@@ -714,8 +714,13 @@ def process_updates(
 
             # 📰 Resumo por assunto (res:<filtro>:<horas>)
             if action == "tempo":  # resposta da conferencia "choveu?" -> placar
-                from tempo import responder
+                from tempo import responder, detalhes_txt
                 pid, _, resp = item_id.partition(":")
+                if pid == "det":  # botao 📊 Ver detalhes
+                    tg.answer_callback_query(cb_id, "Detalhes")
+                    tg.send_message(msg_chat_id, detalhes_txt(state, resp))
+                    processed += 1
+                    continue
                 txt = responder(state, pid, resp)
                 tg.answer_callback_query(cb_id, "Registrado!")
                 if msg_id:

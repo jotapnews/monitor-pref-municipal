@@ -215,8 +215,11 @@ def main() -> int:
         print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
     def _agenda() -> None:
         try:  # 🌦️ passou o horario da previsao de chuva: pergunta "choveu?" (placar de quem acerta)
-            from tempo import verificar as verificar_tempo
-            if verificar_tempo(tg, chat_id, state, now_sp()):
+            from tempo import verificar as verificar_tempo, rodar as rodar_tempo
+            mudou = verificar_tempo(tg, chat_id, state, now_sp())
+            if args.mode == "full" and 6 <= now_sp().hour < 22:  # tempo: todo dia, das 6h as 22h
+                mudou = rodar_tempo(tg, chat_id, cfg, state, now_sp()) or mudou
+            if mudou:
                 _save()
         except Exception as e:
             print(f"[tempo] conferencia: {e}")
