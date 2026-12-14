@@ -1848,6 +1848,83 @@ def _ig_handle(url: str) -> str:
     return m.group(1).strip("/") if m else ""
 
 
+_IG_STOP = set("""a o as os um uma de do da dos das em no na nos nas por para pra com sem sobre ao aos que e ou se foi vai
+ser ter tem mais muito tambem isso esse essa este esta nosso nossa nossos nossas voce voces gente hoje ontem amanha dia
+obrigado obrigada todos todas cada como quando onde porque pois mas ja nao sim aqui ali junto juntos sempre muito""".split())
+_IG_GATILHOS = re.compile(r"(r\$|emenda|recurso|verba|inaugur|obra|licita|contrat|conv[eê]nio|asfalt|pavimen|reforma|"
+                          r"constru|investi|ve[ií]culo|ambul[aâ]ncia|equipament|repasse|milh[aã]o|mil reais|projeto de lei|"
+                          r"requerimento|indica[çc][ãa]o|aprovad|vota[çc][ãa]o|sess[ãa]o)", re.I)
+
+
+_IG_GENERICAS = set("""camara junqueiropolis dracena projeto projetos vereador vereadora vereadores prefeitura prefeito
+prefeita municipal municipio cidade sessao sessoes votacao votando votamos aprovado aprovada estivemos estamos fizemos
+publico publica trabalho trabalhando populacao familia bairro bairros secretaria governo estado federal deputado
+ordinaria extraordinaria oficial importante grande parceria""".split())
+
+
+def _ig_palavras(t: str) -> List[str]:
+    import unicodedata
+    n = unicodedata.normalize("NFKD", t.lower()).encode("ascii", "ignore").decode()
+    return [w for w in re.findall(r"[a-z0-9]{5,}", n) if w not in _IG_STOP and w not in _IG_GENERICAS]
+
+
+def resumo_post(legenda: str) -> str:
+    """Resumo SEM inventar: 1a frase + o que o post cita (valores, datas, lugares/@, #)."""
+    if not legenda:
+        return "Post sem legenda (só imagem/vídeo): abra o link para ver."
+    frase = re.split(r"(?<=[.!?])\s", legenda.strip(), 1)[0][:220]
+    cita = []
+    v = re.findall(r"R\$\s*[\d\.]+(?:,\d{2})?(?:\s*(?:mil|milh[õo]es|milh[ãa]o))?", legenda, re.I)
+    if v:
+        cita.append("valores " + ", ".join(dict.fromkeys(v))[:120])
+    d = re.findall(r"\b\d{1,2}/\d{1,2}(?:/\d{2,4})?\b|\b\d{1,2} de (?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b", legenda, re.I)
+    if d:
+        cita.append("datas " + ", ".join(dict.fromkeys(d))[:80])
+    m = re.findall(r"@[\w\.]{3,}", legenda)
+    if m:
+        cita.append("marca " + ", ".join(dict.fromkeys(m))[:120])
+    h = re.findall(r"#\w{3,}", legenda)
+    if h:
+        cita.append(" ".join(dict.fromkeys(h))[:80])
+    return frase + (" | Cita: " + "; ".join(cita) if cita else "")
+
+
+def pente_fino_post(legenda: str, state: Dict[str, Any], handle: str) -> List[str]:
+    """Confere o que o politico disse com os documentos oficiais que o bot ja tem. Nunca acusa."""
+    out: List[str] = []
+    if not legenda or not _IG_GATILHOS.search(legenda):
+        return ["Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial."]
+    valores = re.findall(r"R\$\s*[\d\.]+(?:,\d{2})?", legenda)
+    chave = set(_ig_palavras(legenda))
+    achados = []
+    for it in (state.get("queue") or {}).values():
+        if str(it.get("id", "")).startswith(("ig", "alr", "igerro")):
+            continue
+        txt = f"{it.get('titulo', '')} {it.get('resumo', '')} {it.get('prop_assunto', '')}"
+        bate_valor = any(re.sub(r"\s", "", v) in re.sub(r"\s", "", txt) for v in valores)
+        comuns = chave & set(_ig_palavras(txt))
+        if bate_valor or len(comuns) >= 2:
+            achados.append((bate_valor, len(comuns), it, sorted(comuns)[:4]))
+    achados.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    unicos, vistos_t = [], set()
+    for a in achados:
+        if a[2].get("titulo") not in vistos_t:
+            vistos_t.add(a[2].get("titulo"))
+            unicos.append(a)
+    achados = unicos
+    if achados:
+        for bate, _n, it, comuns in achados[:2]:
+            motivo = "mesmo valor" if bate else "mesmo assunto (" + ", ".join(comuns) + ")"
+            out.append(f"✅ Bate com documento oficial — {motivo}: {it.get('titulo', '')[:110]} ({it.get('fonte', '')}) {it.get('link', '')}")
+    else:
+        out.append("🔎 O post anuncia algo oficial (dinheiro/obra/contrato/votação), mas não achei documento oficial "
+                   "sobre isso no Diário, PNCP, Câmara ou TCE que o bot acompanha. Pode ser que ainda não saiu: vale apurar.")
+    if valores and not any(a[0] for a in achados):
+        out.append(f"💰 Valor citado no post ({', '.join(dict.fromkeys(valores))[:80]}) não aparece nos documentos oficiais que tenho.")
+    out.append("⚠️ Não é acusação: é a conferência do que foi dito com o que está publicado oficialmente.")
+    return out
+
+
 def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     import os
     token = (os.environ.get("META_TOKEN") or "").strip()
@@ -1877,7 +1954,7 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
     versao = conf.get("versao_api", "v27.0")
     for handle, perfil in perfis:
         campos = (f"business_discovery.username({handle})"
-                  "{username,name,media.limit(4){id,caption,timestamp,permalink,media_type}}")
+                  "{username,name,media.limit(8){id,caption,timestamp,permalink,media_type}}")
         url = (f"https://graph.facebook.com/{versao}/{conf['ig_user_id']}?fields="
                + urllib.parse.quote(campos, safe="(){},.") + "&access_token=" + urllib.parse.quote(token))
         try:
@@ -1916,8 +1993,8 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
                 data_txt = dt.strftime("%d/%m/%Y %H:%M")
             except Exception:
                 data_txt = ""
-            legenda = re.sub(r"\s+", " ", str(m.get("caption") or "")).strip()
-            simples = legenda[:500] + ("…" if len(legenda) > 500 else "")
+            legenda = str(m.get("caption") or "").strip()
+            simples = re.sub(r"\s+", " ", legenda)
             nome = perfil.get("nome_destaque", handle)
             tipo_post = {"VIDEO": "vídeo/reel", "CAROUSEL_ALBUM": "carrossel de fotos", "IMAGE": "foto"}.get(
                 str(m.get("media_type", "")), "post")
@@ -1927,7 +2004,9 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
                 "etiqueta": f"📸 INSTAGRAM — {nome}",
                 "tag_header": f"{badge} 📸 POST NOVO NO INSTAGRAM — 👤 {nome}",
                 "titulo": f"{nome} publicou {tipo_post} no Instagram (@{handle})",
-                "resumo": f"📝 O que ele(a) escreveu: {simples or '(post sem legenda)'}",
+                "resumo": (f"📝 Texto completo do post:\n{legenda or '(post sem legenda)'}\n\n"
+                           f"🧾 Resumo: {resumo_post(simples)}\n\n🔍 Pente fino:\n"
+                           + "\n".join(f"• {x}" for x in pente_fino_post(simples, state, handle))),
                 "fonte": f"Instagram @{handle} (perfil público, lido pela API oficial da Meta)",
                 "link": m.get("permalink", f"https://www.instagram.com/{handle}/"),
                 "data_dado": data_txt,
@@ -1938,7 +2017,7 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
     ig_state["vistos"] = list(vistos)[-800:]
     if primeira_vez:
         print(f"[instagram] foto inicial: {len(vistos)} posts guardados (sem cards)")
-    return items[:6]
+    return items  # todos os posts novos (nada se perde)
 
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
