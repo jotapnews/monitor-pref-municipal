@@ -109,6 +109,24 @@ class TelegramClient:
         time.sleep(0.8)
         return res
 
+    def send_photo(
+        self,
+        chat_id: str,
+        photo_url: str,
+        caption: str = "",
+        reply_markup: Optional[Dict[str, Any]] = None,
+        parse_mode: Optional[str] = "HTML",
+    ) -> Dict[str, Any]:
+        """Manda a foto pelo link (o Telegram baixa). Legenda ate 1024 caracteres."""
+        payload: Dict[str, Any] = {"chat_id": str(chat_id).strip(), "photo": photo_url, "caption": caption[:1024]}
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
+        if reply_markup is not None:
+            payload["reply_markup"] = reply_markup
+        res = self._call("sendPhoto", payload)
+        time.sleep(0.8)
+        return res
+
     def edit_message_text(
         self,
         chat_id: str,

@@ -323,6 +323,9 @@ def sig_pagina(url: str) -> str:
 
 def _chave_url(u: str) -> str:
     """A mesma materia tem o mesmo numero no endereco, mesmo que o titulo mude."""
+    sp = urllib.parse.urlsplit(u)
+    if re.search(r"/20\d{2}/\d{2}/", sp.path):  # post de blog: o numero e o ANO, nao identifica a materia
+        return sp.netloc + sp.path.rstrip("/")
     m = re.search(r"/(\d{3,})/", u)
     return (urllib.parse.urlsplit(u).netloc + ":" + m.group(1)) if m else u.split("#")[0].rstrip("/")
 
@@ -334,6 +337,9 @@ def eh_materia(titulo: str, url: str) -> bool:
     if re.search(r"/turismo/|/galeria|/fotos|/banner", url, re.I):
         return False  # rodizio de atrativos/banners do site
     if re.search(r"\.pdf($|\?)", url, re.I):
+        return True
+    # post de blog (Blogger: /2026/12/titulo.html · WordPress: /2026/12/14/titulo/)
+    if re.search(r"/20\d{2}/\d{2}/(\d{2}/)?[\w%-]{6,}(\.html?|/)?$", urllib.parse.urlsplit(url).path, re.I):
         return True
     tipo = re.search(r"noticia|diario|licita|edital|concurso|publica|decreto|portaria|lei|comunicado|aviso|processo", url, re.I)
     return bool(re.search(r"/\d{3,}/", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)))
@@ -393,6 +399,13 @@ def resumo_materia(url: str, limite: int = 420) -> Tuple[str, str]:
     corpo = re.search(r'class="ntc_cont_descricao_noticia[^"]*"[^>]*>(.*?)</div>\s*</div>', h, re.S)
     if corpo:
         partes.append(clean_html(re.sub(r"<br\s*/?>", " ", corpo.group(1))))
+    if not partes and re.search(r"/20\d{2}/\d{2}/", url):  # post de blog: comeco do texto do proprio post
+        m = re.search(r'class=["\'][^"\']*\b(?:post-body|entry-content|post-content|article-body)\b[^"\']*["\'][^>]*>(.*)',
+                      h, re.S | re.I)
+        if m:
+            corpo_post = re.sub(r"\s+", " ", clean_html(re.sub(r"<br\s*/?>", " ", m.group(1)[:20000]))).strip()
+            if len(corpo_post) >= 40:
+                partes.append(corpo_post)
     if not partes:
         for p in re.findall(r"<p[^>]*>(.*?)</p>", h, re.S | re.I):
             p = re.sub(r"\s+", " ", clean_html(p)).strip()
@@ -416,14 +429,91 @@ def resumo_materia(url: str, limite: int = 420) -> Tuple[str, str]:
     return txt, quando
 
 
+_IMG_CACHE: Dict[str, str] = {}
+
+
+def imagem_materia(url: str) -> str:
+    """Foto de capa da materia (a mesma que aparece no card do site): og:image, twitter:image ou 1a foto grande."""
+    if url in _IMG_CACHE:
+        return _IMG_CACHE[url]
+    img = ""
+    try:
+        h = fetch_text(url, timeout=15)
+        for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:image(?::secure_url)?|twitter:image(?::src)?)["\'][^>]+content=["\']([^"\']+)',
+                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+                    r'<link[^>]+rel=["\']image_src["\'][^>]+href=["\']([^"\']+)'):
+            m = re.search(pat, h, re.I)
+            if m:
+                img = m.group(1)
+                break
+        if not img:  # sem capa declarada: primeira foto do texto que nao seja icone/logo
+            for src in re.findall(r'<img[^>]+src=["\']([^"\']+)', h, re.I):
+                if not re.search(r"logo|icon|avatar|sprite|pixel|blank|emoji|\.svg|\.gif", src, re.I):
+                    img = src
+                    break
+        img = urllib.parse.urljoin(url, img.replace("&amp;", "&").strip()) if img else ""
+        if img and not img.startswith("http"):
+            img = ""
+    except Exception:
+        img = ""
+    _IMG_CACHE[url] = img
+    return img
+
+
+def enviar_com_foto(tg: TelegramClient, chat_id: str, texto: str, link: str) -> bool:
+    """Se a materia tem foto, manda FOTO + legenda (igual ao card do site). Senao, ou se o Telegram
+    recusar a imagem, manda so o texto. Devolve True se foi com foto."""
+    img = imagem_materia(link) if link else ""
+    if img and len(texto) <= 1024:
+        r = tg.send_photo(chat_id, img, texto)
+        if r.get("ok"):
+            return True
+        print(f"[vigia] foto recusada ({img}): {r.get('description', '')[:120]}")
+    tg.send_message(chat_id, texto, disable_web_page_preview=False)
+    return False
+
+
 _CONCURSO = re.compile(r"concurso|processo seletivo|seletivo|edital|vagas?\b|inscri[çc]|chamamento|est[aá]gio", re.I)
+
+
+def _feed_da_pagina(url: str, html: str) -> str:
+    """Blog (Blogger/WordPress) monta a lista de posts por JavaScript: o feed tem os posts de verdade."""
+    sp = urllib.parse.urlsplit(url)
+    base = f"{sp.scheme}://{sp.netloc}"
+    m = re.match(r"/search/label/([^/?#]+)", sp.path)
+    if m and "blogger" in html.lower():
+        return f"{base}/feeds/posts/default/-/{m.group(1)}?alt=rss&max-results=25"
+    if "wp-content" in html and sp.path.strip("/"):
+        return url.split("?")[0].rstrip("/") + "/feed/"
+    if not sp.path.strip("/"):  # pagina inicial: feed do site todo
+        f = re.search(r'<link[^>]+type=["\']application/rss\+xml["\'][^>]+href=["\']([^"\']+)', html, re.I)
+        if f:
+            return urllib.parse.urljoin(url, f.group(1))
+    return ""
+
+
+def _links_do_feed(feed: str) -> Dict[str, str]:
+    out: Dict[str, str] = {}
+    try:
+        x = fetch_text(feed, timeout=20)
+    except Exception:
+        return out
+    for it in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", x, re.S | re.I):
+        t = re.search(r"<title[^>]*>(.*?)</title>", it, re.S | re.I)
+        lk = re.search(r"<link>([^<]+)</link>", it) or re.search(r"<link[^>]+rel=['\"]alternate['\"][^>]+href=['\"]([^'\"]+)", it)
+        if t and lk:
+            tt = re.sub(r"\s+", " ", clean_html(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1)))).strip()
+            if tt:
+                out[tt[:160]] = lk.group(1).strip()
+    return out
 
 
 def foto_pagina(url: str) -> Dict[str, Any]:
     """O que a pagina mostra: links com titulo (noticias, editais, avisos) + frases do texto. Para dizer O QUE mudou."""
     html = fetch_text(url, timeout=20)
+    feed = _feed_da_pagina(url, html)
     html = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", html, flags=re.S | re.I)
-    links: Dict[str, str] = {}
+    links: Dict[str, str] = _links_do_feed(feed) if feed else {}
     for href, txt in re.findall(r'<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', html, re.S | re.I):
         t = re.sub(r"\s+", " ", clean_html(txt)).strip()
         if len(t) >= 18 and not re.search(r"^(leia mais|saiba mais|ver mais|acessar|clique aqui)", t, re.I):
@@ -446,9 +536,11 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     ja = set(v.get("ja_vistos") or []) | set((v.get("links") or {}).keys())
                     ja_urls = set(v.get("urls_vistas") or [])
                     enviados_chat = set(ch.get("materias_enviadas") or [])  # nao repete nem entre vigias do grupo
-                    if "urls_vistas" not in v:  # 1a vez com a regra nova: tudo o que ja existe conta como visto
+                    if "urls_vistas" not in v or v.get("chave_v") != 2:
+                        # 1a vez com a regra nova (inclui posts de blog pelo feed): o que ja existe conta como visto
                         ja_urls |= {_chave_url(u) for u in foto["links"].values()}
                         migrando = True
+                        v["chave_v"] = 2
                     novos_l, vistos_agora = [], set()
                     for t, u in foto["links"].items():
                         k = _chave_url(u)
@@ -470,7 +562,18 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                                           + (f"\n{esc(res)}" if res else ""))
                         if len(novos_l) > 5:
                             blocos.append(f"<i>+{len(novos_l) - 5} outras novidades na página.</i>")
-                        tg.send_message(chat_id, "\n\n".join(blocos))
+                        # cada novidade com foto vai como FOTO + legenda; as sem foto vao juntas em texto
+                        sem_foto = [blocos[0]]
+                        for (t, u), bloco in zip(novos_l[:5], blocos[1:6]):
+                            if imagem_materia(u) and len(blocos[0] + bloco) < 1000:
+                                if enviar_com_foto(tg, chat_id, blocos[0] + "\n\n" + bloco, u):
+                                    continue
+                                enviados += 1
+                                continue
+                            sem_foto.append(bloco)
+                        sem_foto += blocos[6:]
+                        if len(sem_foto) > 1:
+                            tg.send_message(chat_id, "\n\n".join(sem_foto))
                         enviados += 1
                     v["urls_vistas"] = list(ja_urls | {_chave_url(u) for u in foto["links"].values()})[-2000:]
                     ch["materias_enviadas"] = list(enviados_chat | {_chave_url(u) for _t, u in novos_l})[-2000:]
@@ -484,9 +587,9 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     v["vistos"].append(f["id"] or f["link"])
                     marca = "✅ Fonte oficial" if f["oficial"] else "📰 Imprensa (ainda sem fonte oficial)"
                     d = idade_txt(datetime.fromisoformat(f["dt"]))
-                    tg.send_message(chat_id, f"🔥 <b>SAIU:</b> <i>{esc(v['termo'])}</i>\n{marca} — {esc(f['fonte'])}"
-                                             f"{(' · ' + d) if d else ''}\n{esc(f['titulo'][:200])}\n"
-                                             f"{_ln(f['link'])}")
+                    enviar_com_foto(tg, chat_id, f"🔥 <b>SAIU:</b> <i>{esc(v['termo'])}</i>\n{marca} — {esc(f['fonte'])}"
+                                                 f"{(' · ' + d) if d else ''}\n{esc(f['titulo'][:200])}\n"
+                                                 f"{_ln(f['link'])}", f["link"])
                     enviados += 1
                 for f in novos[3:]:
                     v["vistos"].append(f["id"] or f["link"])
