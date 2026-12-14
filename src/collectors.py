@@ -378,7 +378,8 @@ def _diario_valores(texto: str, max_itens: int = 6) -> List[Dict[str, str]]:
         if chave in vistos:
             continue
         vistos.add(chave)
-        achados.append({"valor": valor, "valor_num": parse_brl(valor), "para": para, "empresa": empresa[:90], "ato": ato[:70]})
+        achados.append({"valor": valor, "valor_num": parse_brl(valor), "para": para, "empresa": empresa[:90], "ato": ato[:70],
+                        "objeto": re.sub(r"\s+", " ", objeto)[:300]})
     achados.sort(key=lambda x: x["valor_num"], reverse=True)
     return achados[:max_itens]
 

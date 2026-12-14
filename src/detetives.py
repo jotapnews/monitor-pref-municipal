@@ -91,6 +91,45 @@ def resumir_texto(texto: str) -> Dict[str, List[str]]:
     return {"atos": atos, "valores": valores}
 
 
+def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
+    """Do bloco do extrato no PDF: licitacao de origem, reajuste, o que foi cortado/acrescido e itens."""
+    flat = re.sub(r"\s+", " ", texto or "")
+    num = re.search(r"N[º°o]?\s*([\d\.]+/\d{4})", ato or "")
+    if not num:
+        return {}
+    tipo = re.sub(r"\s*N[º°o].*$", "", re.sub(r"^Extrato D[oa]\s+", "", ato, flags=re.I)).strip()
+    m = None
+    for m in re.finditer(rf"{re.escape(tipo.upper())}\s*N[º°o]?\s*{re.escape(num.group(1))}", flat.upper()):
+        pass
+    if not m:
+        return {}
+    bloco = flat[m.start():m.start() + 2500]
+    prox = re.search(r"EXTRATO D[OA] ", bloco[30:])
+    if prox:
+        bloco = bloco[:30 + prox.start()]
+    out: Dict[str, str] = {}
+    lic = re.search(r"(PREG[ÃA]O (?:ELETR[ÔO]NICO |PRESENCIAL )?N[º°o]?\s*[\d\./]+|CONCORR[ÊE]NCIA[^.]{0,30}?N[º°o]?\s*[\d\./]+|"
+                    r"DISPENSA[^.]{0,40}?N[º°o]?\s*[\d\./]+|INEXIGIBILIDADE[^.]{0,40}?N[º°o]?\s*[\d\./]+|ATA DE REGISTRO DE PRE[ÇC]OS N[º°o]?\s*[\d\./]+)",
+                    bloco, re.I)
+    if lic:
+        out["licitacao"] = re.sub(r"\s+", " ", lic.group(1)).strip().title().replace("Nº", "nº")
+    rj = re.search(r"reajuste.{0,160}?(IPCA|IGP-?M|INPC)[^%]{0,40}?([\d]+,\d+\s*%)", bloco, re.I)
+    if rj:
+        out["reajuste"] = f"{rj.group(2).replace(' ', '')} pelo {rj.group(1).upper()} (inflação)"
+    mud = re.search(r"((?:suprimid|acrescid)[ao]s? (?:a |as |o |os )?quantidades? de [^;]{5,120})", bloco, re.I)
+    if mud:
+        out["mudanca"] = re.sub(r"\s+", " ", mud.group(1)).strip(" ,.")
+    itens = re.findall(r"Item\s*\d+\s*[–-]\s*([A-ZÀ-Ú][A-ZÀ-Ú ]{3,40})", bloco)  # "Item 01–ARAME RECOZIDO..."
+    if not itens:
+        itens = re.findall(r"\b\d[\d\.]*\s+(?:UN|UND|KG|TON|TONELADAS?|M3|M³|M2|M²|LITROS?|CX|PCT|SC|SACOS?)\s+"
+                           r"([A-ZÀ-Ú][A-ZÀ-Ú ]{4,45})", bloco)
+    itens = [re.sub(r"\s+", " ", i).strip() for i in itens if len(re.findall(r"[A-ZÀ-Ú]{3,}", i)) >= 1 and len(i.strip()) >= 5]
+    if itens:
+        nomes = list(dict.fromkeys(i.lower() for i in itens))
+        out["itens"] = ", ".join(nomes[:4]) + (f" e mais {len(nomes) - 4} itens" if len(nomes) > 4 else "")
+    return out
+
+
 def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:
     if url in cache:
         return cache[url]
@@ -108,6 +147,11 @@ def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:
         pdf = abs_url(dl_url, m.group(1)) if m else dl_url
         texto = _ler_pdf_texto(pdf, max_paginas=14)
         valores = _diario_valores(texto, max_itens=15)
+        for v in valores:
+            try:
+                v["extrato"] = detalhes_extrato(texto, v.get("ato", ""))
+            except Exception:
+                v["extrato"] = {}
         resumo = resumir_texto(texto)
         meses = "janeiro|fevereiro|março|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro"
         dm = re.search(rf"Edi[çc][ãa]o[^\n]{{0,80}}?(\d{{1,2}}) de ({meses}) de (20\d{{2}})", texto[:3000], re.I)
@@ -158,6 +202,15 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
               + (f", edição de {ed['data']}" if ed["data"] else "") + "."]
     for i in p["itens"][:4]:
         linhas.append(f"• {i['valor']} — {_esc(i['para'][:140])}" + (f" ({_esc(i['ato'])})" if i.get("ato") else ""))
+    ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
+    if ex.get("itens"):
+        linhas.append(f"📦 O que é: {_esc(ex['itens'])}")
+    if ex.get("licitacao"):
+        linhas.append(f"📋 Licitação de origem: {_esc(ex['licitacao'])}")
+    if ex.get("reajuste"):
+        linhas.append(f"📈 Reajuste: {_esc(ex['reajuste'])}")
+    if ex.get("mudanca"):
+        linhas.append(f"✂️ Mudança: {_esc(ex['mudanca'])}")
     linhas.append(f"🏢 {_esc(p['empresa'])}")
     linhas.append("❓ Chamou atenção: " + "; ".join(p["motivos"]) + ".")
     if ed["pdf"]:
@@ -200,24 +253,68 @@ def _tce_empresa(tce: Dict[str, Any], base: str) -> Dict[str, Any]:
     return {"meses": meses, "total": total}
 
 
+_MESES_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
+             "novembro", "dezembro"]
+
+
+def _meses_ate(para: str, data_ed: str) -> Optional[int]:
+    """Prazo do aditivo em meses: da data da edicao ate a data 'até 31 de dezembro de 2027'."""
+    m = re.search(r"até (\d{1,2}) de ([a-zç]+) de (\d{4})", para or "", re.I)
+    d = re.search(r"(\d{2})/(\d{2})/(\d{4})", data_ed or "")
+    if not m or not d or m.group(2).lower() not in _MESES_PT:
+        return None
+    fim = int(m.group(3)) * 12 + _MESES_PT.index(m.group(2).lower())
+    ini = int(d.group(3)) * 12 + int(d.group(2)) - 1
+    return max(1, fim - ini)
+
+
+def _objeto(p: Dict[str, Any]) -> str:
+    for i in p["itens"]:
+        o = re.sub(r"^.*?(?:contrata[çc][ãa]o de|aquisi[çc][ãa]o de|fornecimento de|presta[çc][ãa]o de)\s+", "",
+                   i.get("objeto") or "", flags=re.I)
+        o = re.split(r",?\s*(?:fica|ficam|prorrogad|suprimid|acrescid)", o, 1, flags=re.I)[0].strip(" ,.;")
+        if len(o) > 12:
+            return o[:160]
+    return ""
+
+
 def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -> Dict[str, Any]:
+    """Confere e EXPLICA com numeros (nao basta dizer 'achei explicacao')."""
     h = _tce_empresa(tce, p["base"])
-    explicacoes, reforcos = [], []
+    explicacoes, reforcos, conferir = [], [], []
     meses_tce = sorted(tce or {})
     periodo = f"{meses_tce[0][5:]}/{meses_tce[0][:4]} a {meses_tce[-1][5:]}/{meses_tce[-1][:4]}" if meses_tce else ""
+    detalhes: Dict[str, Any] = {"objeto": _objeto(p)}
+    aditivo = all("prorrogar" in i["para"] for i in p["itens"])
+    if aditivo:
+        nums = sorted({re.search(r"nº ([\d/\.]+)", i["para"]).group(1) for i in p["itens"] if re.search(r"nº ([\d/\.]+)", i["para"])})
+        explicacoes.append(f"não é contrato novo: é renovação (aditivo) do{'s' if len(nums) > 1 else ''} contrato{'s' if len(nums) > 1 else ''} "
+                           f"nº {', '.join(nums)}, que já existia{'m' if len(nums) > 1 else ''}")
+        if any("reduzir" in i["para"] for i in p["itens"]):
+            explicacoes.append("o aditivo ainda REDUZ quantidades em relação ao contrato original")
+    prazo = _meses_ate(p["itens"][0]["para"], p["ed"].get("data", "")) if aditivo else None
     if p["cidade"] == "junqueiropolis" and meses_tce:
-        if len(h["meses"]) >= 3:
-            explicacoes.append(f"no TCE ela é fornecedora recorrente: recebeu R$ 20 mil ou mais em {len(h['meses'])} meses "
-                               f"({periodo}), somando {_brl(h['total'])}")
-        elif h["meses"]:
-            reforcos.append(f"no TCE só aparece com R$ 20 mil+ em {len(h['meses'])} mês(es) ({', '.join(m[5:] + '/' + m[:4] for m in h['meses'])})")
+        if h["meses"]:
+            media = h["total"] / len(h["meses"])
+            detalhes.update(meses=len(h["meses"]), total=h["total"], media=media)
+            ult = h["meses"][-1]
+            txt_hist = (f"no TCE ela já recebeu da Prefeitura {_brl(h['total'])} em {len(h['meses'])} meses ({periodo}), "
+                        f"média de {_brl(media)} nesses meses; o último foi {ult[5:]}/{ult[:4]}")
+            if prazo:
+                por_mes = p["total"] / prazo
+                detalhes.update(prazo=prazo, por_mes=por_mes)
+                ritmo = por_mes / media if media else 99
+                comp = (f"o aditivo dá cerca de {_brl(por_mes)} por mês em {prazo} meses, "
+                        + ("parecido com o que ela já recebe" if 0.5 <= ritmo <= 1.5 else
+                           f"{ritmo:.1f} vezes o que ela costuma receber por mês" if ritmo > 1.5 else
+                           "abaixo do que ela costuma receber por mês"))
+                (explicacoes if ritmo <= 1.5 else reforcos).append(comp)
+            (explicacoes if len(h["meses"]) >= 3 else reforcos).append(txt_hist)
         else:
-            reforcos.append(f"no TCE não aparece entre quem recebeu R$ 20 mil+ em nenhum mês de {periodo}")
+            reforcos.append(f"no TCE ela NÃO aparece entre quem recebeu R$ 20 mil+ em nenhum mês de {periodo}: "
+                            "valor alto para quem não tinha histórico grande")
     else:
         reforcos.append("ainda não tenho o histórico do TCE dessa cidade para comparar")
-    if all("prorrogar" in i["para"] for i in p["itens"]):
-        explicacoes.append("são prorrogações de contratos que já existiam (aditivo), não contrato novo")
-    # o que o Sherlock esqueceu: a mesma empresa em OUTRAS edicoes ja lidas
     outras = []
     for url, ed in cache.items():
         if url == p["ed"]["url"]:
@@ -227,26 +324,66 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
                 outras.append(f"{v['valor']} na edição de {ed.get('data') or 'outra data'}")
     esqueceu = f"\n👀 O Sherlock não citou: essa empresa também aparece em outra edição — {'; '.join(outras[:3])}." if outras else ""
     if outras:
-        reforcos.append("aparece em mais de uma edição")
+        reforcos.append("aparece em mais de uma edição do Diário")
+    ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
+    detalhes["extrato"] = ex
+    if ex.get("licitacao"):
+        explicacoes.insert(0, f"o contrato saiu de licitação: {ex['licitacao']}")
+    else:
+        conferir.append("se houve licitação no começo (o extrato não cita o número)")
+    if ex.get("reajuste"):
+        explicacoes.append(f"o aumento de preço é só o reajuste da inflação: {ex['reajuste']}")
+    if aditivo:
+        conferir.append("se os preços do aditivo são os mesmos do contrato original (está no PDF)")
     reais = [r for r in reforcos if "ainda não tenho" not in r]
     radar = bool(reais) or not explicacoes
     sem_dados = not reais and not explicacoes
     veredito = ("<b>Não consigo confirmar nem contestar</b> com os dados que tenho." if sem_dados else
                 "<b>Confere: vale olhar de perto.</b>" if radar else "<b>Contesto: não vejo nada estranho nos dados.</b>")
-    txt = (f"{WATSON}: Conferi. " + veredito + "\n"
-           + "".join(f"• {e[:1].upper() + e[1:]}.\n" for e in explicacoes + reforcos) + esqueceu).rstrip()
-    return {"texto": txt, "radar": radar, "sem_dados": sem_dados, "explicacoes": explicacoes, "reforcos": reforcos}
+    linhas = [f"{WATSON}: Conferi. {veredito}"]
+    if explicacoes:
+        linhas.append("✅ <b>O que explica:</b>")
+        linhas += [f"• {e[:1].upper() + e[1:]}." for e in explicacoes]
+    if reais:
+        linhas.append("⚠️ <b>O que chama atenção:</b>")
+        linhas += [f"• {r[:1].upper() + r[1:]}." for r in reais]
+    elif reforcos:
+        linhas += [f"• {r[:1].upper() + r[1:]}." for r in reforcos]
+    txt = "\n".join(linhas) + esqueceu
+    return {"texto": txt, "radar": radar, "sem_dados": sem_dados, "explicacoes": explicacoes, "reforcos": reais,
+            "conferir": conferir, "detalhes": detalhes}
 
 
 def fala_fofoqueiro(p: Dict[str, Any], w: Dict[str, Any]) -> str:
-    emp = re.sub(r"\s*\(.*$", "", p["empresa"])
-    quem = f"a {_esc(emp)}" if "não identificada" not in emp else "um pagamento (empresa não identificada)"
-    base = f"{FOFO}: Resumindo: {quem} aparece com {_brl(p['total'])} no Diário de {nome_cidade(p['cidade'])}."
+    d = w.get("detalhes", {}) or {}
+    ex = d.get("extrato") or {}
+    emp = re.sub(r"\s*(?:\(| – | - ).*$", "", p["empresa"]).title() if "não identificada" not in p["empresa"] else "Uma empresa sem nome no texto"
+    o_que = ex.get("itens") or d.get("objeto") or ""
+    frases = [f"{emp}" + (f" ({_esc(o_que)})" if o_que else "")
+              + (" teve o contrato renovado" if any("prorrogar" in i["para"] for i in p["itens"]) else " aparece no Diário")
+              + f", até {_brl(p['total'])}" + (f" por {d['prazo']} meses" if d.get("prazo") else "") + "."]
+    if ex.get("licitacao"):
+        frases.append(f"Veio de licitação ({_esc(ex['licitacao'])}).")
+    if ex.get("reajuste"):
+        frases.append(f"Subiu só a inflação ({_esc(ex['reajuste'].split(' (')[0])}).")
+    if ex.get("mudanca"):
+        frases.append(f"E ainda foi {_esc(ex['mudanca'][:90])}.")
+    if d.get("media") and d.get("por_mes"):
+        frases.append(f"Por mês dá {_brl(d['por_mes'])}; ela costuma receber {_brl(d['media'])} nos meses de pagamento grande.")
     if w.get("sem_dados"):
-        return base + " O Sherlock levantou, mas o Watson ainda não tem como conferir. <b>Pista em aberto</b>: vale abrir o PDF. (Não é acusação.)"
-    if w["radar"]:
-        return base + " O Sherlock estranhou e o Watson confirmou que vale olhar. <b>Fica no radar.</b> (Não é acusação.)"
-    return base + " O Sherlock levantou, mas o Watson achou explicação nos dados. <b>Pode arquivar.</b>"
+        fecho = "<b>Pista em aberto</b>: ainda não dá para conferir com dados."
+    elif w["radar"]:
+        fecho = "<b>Fica no radar</b>: " + "; ".join(w["reforcos"] or ["não achei explicação nos dados"]) + "."
+    else:
+        fecho = "<b>Pode arquivar.</b>"
+    linhas = [f"{FOFO}: Resumindo: " + " ".join(frases), fecho]
+    if d.get("meses"):
+        linhas.append(f"💡 Curiosidade: nos dados do TCE, ela teve {d['meses']} meses com pagamento de R$ 20 mil+, "
+                      f"somando {_brl(d['total'])}.")
+    if w.get("conferir"):
+        linhas.append("🔎 Para ir além: " + " e ".join(w["conferir"]) + ".")
+    linhas.append("<i>Não é acusação: é o que os dados oficiais mostram.</i>")
+    return "\n".join(linhas)
 
 
 # ---------------------------------------------------------------- ciclo
