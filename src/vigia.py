@@ -34,7 +34,10 @@ def acoes_resultado(ch: Dict[str, Any], frase: str) -> Dict[str, Any]:
     ult[h] = frase[:200]
     for k in list(ult)[:-20]:
         ult.pop(k, None)
-    return {"inline_keyboard": [[{"text": "👀 Vigiar esse assunto", "callback_data": f"v:vg:{h}"},
+    return {"inline_keyboard": [[{"text": "⏱ 24h", "callback_data": f"v:jn:{h}:24"},
+                                 {"text": "⏱ 48h", "callback_data": f"v:jn:{h}:48"},
+                                 {"text": "⏱ 7 dias", "callback_data": f"v:jn:{h}:168"}],
+                                [{"text": "👀 Vigiar esse assunto", "callback_data": f"v:vg:{h}"},
                                  {"text": "🔍 Verificar outra", "callback_data": "v:verificar"}],
                                 [{"text": "📋 Meus vigias", "callback_data": "v:lista"}]]}
 
@@ -122,39 +125,126 @@ def _data_txt(data: str) -> str:
     return f"{data.split(' ')[0]} (hoje)" if n <= 0 else f"{data.split(' ')[0]} (há {n} dia{'s' if n != 1 else ''})"
 
 
+# ---------------------------------------------------------------- busca ao vivo + recencia
+def _dt(data: str) -> Optional[datetime]:
+    m = re.search(r"(\d{2})/(\d{2})/(\d{4})(?:\D+(\d{1,2})h?(\d{2})?)?", data or "")
+    if m:
+        d, mo, y, h, mi = m.groups()
+        return datetime(int(y), int(mo), int(d), int(h or 12), int(mi or 0))
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})(?:\D+(\d{2}):(\d{2}))?", data or "")
+    if m:
+        y, mo, d, h, mi = m.groups()
+        return datetime(int(y), int(mo), int(d), int(h or 12), int(mi or 0))
+    return None
+
+
+def idade_txt(dt: Optional[datetime]) -> str:
+    if not dt:
+        return ""
+    seg = (now_sp().replace(tzinfo=None) - dt).total_seconds()
+    if seg < 0:
+        return dt.strftime("%d/%m %Hh%M")
+    if seg < 3600:
+        return f"há {max(1, int(seg // 60))} min"
+    if seg < 86400:
+        return f"há {int(seg // 3600)} h"
+    return f"há {int(seg // 86400)} dia(s) ({dt.strftime('%d/%m')})"
+
+
+def noticias_ao_vivo(termo: str, horas: int = 48) -> List[Dict[str, str]]:
+    """Busca de noticias NA HORA (Google Noticias, so como buscador: mostra o jornal de origem e o horario)."""
+    from email.utils import parsedate_to_datetime
+    pal = palavras(termo)
+    if not pal:
+        return []
+    dias = max(1, -(-horas // 24))
+    q = urllib.parse.quote_plus(f"{' '.join(pal)} when:{dias}d")
+    url = f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    out: List[Dict[str, str]] = []
+    try:
+        xml_txt = fetch_text(url, timeout=20)
+    except Exception as e:
+        print(f"[vigia] busca ao vivo falhou: {e}")
+        return out
+    agora = now_sp().replace(tzinfo=None)
+    nucleo = [w for w in pal if w not in GENERICAS] or pal
+    for bloco in re.findall(r"<item>.*?</item>", xml_txt, re.S)[:40]:
+        def tag(n: str) -> str:
+            m = re.search(rf"<{n}[^>]*>(.*?)</{n}>", bloco, re.S)
+            return re.sub(r"^<!\[CDATA\[|\]\]>$", "", m.group(1).strip()) if m else ""
+        try:
+            dt = parsedate_to_datetime(tag("pubDate")).astimezone(now_sp().tzinfo).replace(tzinfo=None)
+        except Exception:
+            continue
+        if (agora - dt).total_seconds() > horas * 3600:
+            continue
+        titulo = re.sub(r"\s+", " ", clean_html(tag("title"))).strip()
+        fonte = (re.search(r"<source[^>]*>(.*?)</source>", bloco, re.S) or [None, "Imprensa"])[1]
+        titulo = re.sub(rf"\s+-\s+{re.escape(fonte)}$", "", titulo)
+        if not all(re.search(rf"\b{re.escape(w)}", norm(titulo)) for w in nucleo):
+            continue  # so o que realmente fala do assunto
+        link = tag("link")
+        out.append({"id": link, "titulo": titulo, "link": link, "fonte": fonte, "oficial": "",
+                    "data": dt.strftime("%d/%m/%Y %Hh%M"), "texto": norm(titulo), "dt": dt.isoformat()})
+    return out
+
+
+def juntar(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo: bool = True) -> List[Dict[str, str]]:
+    pal = palavras(frase)
+    agora = now_sp().replace(tzinfo=None)
+    lim = agora - timedelta(hours=horas)
+    achados = []
+    for f in fontes:
+        if not casa(pal, f["texto"]):
+            continue
+        dt = _dt(f["data"])
+        if dt is None or dt < lim - timedelta(hours=12) or dt > agora + timedelta(days=2):
+            continue  # data de dia inteiro: folga de meio dia; futuro so alerta vigente
+        achados.append(dict(f, dt=dt.isoformat()))
+    if ao_vivo:
+        vistos = {a["link"] for a in achados}
+        achados += [n for n in noticias_ao_vivo(frase, horas) if n["link"] not in vistos]
+    achados.sort(key=lambda f: f["dt"], reverse=True)  # mais recentes primeiro
+    return achados
+
+
 # ---------------------------------------------------------------- verificar
-def verificar(frase: str, fontes: List[Dict[str, str]]) -> str:
+def _ln(link: str) -> str:
+    """Link curto e clicavel: noticia de busca vira 'Abrir notícia'; site oficial mostra o endereco."""
+    l = limpar_link(link)
+    if "news.google.com" in l:
+        return f'<a href="{esc(l)}">Abrir notícia</a>'
+    return esc(l)
+
+
+def verificar(frase: str, fontes: List[Dict[str, str]], horas: int = 48) -> str:
     frase = frase.strip()
     if re.match(r"https?://", frase):
         return verificar_link(frase)
     pal = palavras(frase)
     if not pal:
         return "Não entendi o que verificar. Escreva uma frase, por exemplo: <i>concurso na prefeitura de Dracena</i>."
-    achados = [f for f in fontes if casa(pal, f["texto"])]
+    achados = juntar(frase, fontes, horas)
     oficiais = [f for f in achados if f["oficial"]]
-    imprensa = [f for f in achados if not f["oficial"]]
     fontes_dist = {f["fonte"] for f in achados}
     agora = now_sp().strftime("%d/%m às %Hh%M")
-    cab = f"<b>Verifiquei agora, {agora}:</b> <i>{esc(frase)}</i>\n\n"
+    janela = "24 horas" if horas <= 24 else "48 horas" if horas <= 48 else f"{horas // 24} dias"
+    cab = f"<b>🔎 {agora} — {'últimas' if horas <= 48 else 'últimos'} {janela}:</b> <i>{esc(frase)}</i>\n\n"
+    if not achados:
+        return (cab + f"❌ <b>Nada nas últimas {janela}</b> (Diário, prefeituras, Câmara, PNCP, INMET e notícias).\n"
+                "Isso <b>não prova que é mentira</b>. Tente 7 dias ou toque em 👀 Vigiar para eu avisar quando sair.")
     if oficiais:
-        nota = "✅ <b>CONFIRMADO em fonte oficial.</b>"
+        nota = f"✅ <b>{len(achados)} resultado(s), com fonte oficial.</b>"
     elif len(fontes_dist) >= 2:
-        nota = "🟡 <b>Dois ou mais portais falam disso, mas não achei fonte oficial.</b> Confie com cuidado."
-    elif imprensa:
-        nota = "🟠 <b>Só uma página falou.</b> Não dá para confirmar."
+        nota = f"🟡 <b>{len(achados)} resultado(s) em {len(fontes_dist)} veículos, sem fonte oficial.</b> Confie com cuidado."
     else:
-        return (cab + "❌ <b>Não achei nada nas fontes que eu acompanho</b> (Diário, prefeituras, Câmara, PNCP, INMET e "
-                "imprensa regional).\nIsso <b>não prova que é mentira</b>: pode só não ter saído ainda nessas fontes.\n"
-                "Quer que eu <b>vigie</b> esse assunto e avise quando sair? Toque em 👀 Vigiar.")
-    achados.sort(key=lambda f: (not f["oficial"], _dias(f["data"]) if _dias(f["data"]) is not None else 9999))
+        nota = "🟠 <b>Só um veículo falou.</b> Não dá para confirmar."
     linhas = []
-    for f in achados[:5]:
-        d = _data_txt(f["data"])
-        velho = " ⚠️ <i>notícia antiga</i>" if (_dias(f["data"]) or 0) > 30 else ""
-        marca = "🏛️ Oficial" if f["oficial"] else "📰 Imprensa"
-        linhas.append(f"• {marca} — {esc(f['fonte'])}{(' — ' + d) if d else ''}{velho}\n  {esc(f['titulo'][:160])}"
-                      + (f"\n  {esc(limpar_link(f['link']))}" if f["link"] else ""))
-    return cab + nota + "\n\n" + "\n".join(linhas)
+    for f in achados[:8]:
+        marca = "🏛️" if f["oficial"] else "📰"
+        ida = idade_txt(datetime.fromisoformat(f["dt"]))
+        linhas.append(f"{marca} <b>{esc(f['fonte'])}</b> · {ida}\n{esc(f['titulo'][:170])}\n{_ln(f['link'])}")
+    return cab + nota + "\n\n" + "\n\n".join(linhas) + (f"\n\n<i>+{len(achados) - 8} mais antigos.</i>" if len(achados) > 8 else "")
 
 
 def verificar_link(url: str) -> str:
@@ -197,14 +287,14 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     v["sig"] = sig
                     continue
                 pal = palavras(v["termo"])
-                novos = [f for f in fontes if casa(pal, f["texto"]) and (f["id"] or f["link"]) not in v["vistos"]]
+                novos = [f for f in juntar(v["termo"], fontes, 48) if (f["id"] or f["link"]) not in v["vistos"]]
                 for f in novos[:3]:
                     v["vistos"].append(f["id"] or f["link"])
                     marca = "✅ Fonte oficial" if f["oficial"] else "📰 Imprensa (ainda sem fonte oficial)"
-                    d = _data_txt(f["data"])
+                    d = idade_txt(datetime.fromisoformat(f["dt"]))
                     tg.send_message(chat_id, f"🔥 <b>SAIU:</b> <i>{esc(v['termo'])}</i>\n{marca} — {esc(f['fonte'])}"
-                                             f"{(' — ' + d) if d else ''}\n{esc(f['titulo'][:200])}\n"
-                                             f"{esc(limpar_link(f['link']))}")
+                                             f"{(' · ' + d) if d else ''}\n{esc(f['titulo'][:200])}\n"
+                                             f"{_ln(f['link'])}")
                     enviados += 1
                 for f in novos[3:]:
                     v["vistos"].append(f["id"] or f["link"])
@@ -223,8 +313,8 @@ def novo_vigia(termo: str, fontes: List[Dict[str, str]]) -> Dict[str, Any]:
         except Exception:
             v["sig"] = ""
     else:
-        pal = palavras(termo)
-        v["vistos"] = [f["id"] or f["link"] for f in fontes if casa(pal, f["texto"])][-300:]
+        v["vistos"] = [f["id"] or f["link"] for f in juntar(termo, fontes, 24 * 30, ao_vivo=False)][-300:]
+        v["vistos"] += [n["link"] for n in noticias_ao_vivo(termo, 48)]
     return v
 
 
@@ -266,7 +356,13 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
         return  # grupo nao autorizado: fica quieto
 
     if cb:
-        if data.startswith("v:vg:"):
+        if data.startswith("v:jn:"):
+            _, _, h, hs = data.split(":")
+            frase = (ch.get("ultimos") or {}).get(h)
+            tg.answer_callback_query(cb["id"], "Buscando...")
+            if frase:
+                tg.send_message(chat_id, verificar(frase, fontes, horas=int(hs)), reply_markup=acoes_resultado(ch, frase))
+        elif data.startswith("v:vg:"):
             frase = (ch.get("ultimos") or {}).get(data[5:])
             if not frase:
                 tg.answer_callback_query(cb["id"], "Esse assunto saiu da memória, mande de novo.")
