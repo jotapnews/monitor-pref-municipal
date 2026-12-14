@@ -516,6 +516,12 @@ def collect_diario_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[D
             titulo = (ed_m.group(1).strip() if ed_m else text[:120]).strip(" -|")
 
             pdf_summary = _summarize_diario_pdf(dl_url, cfg)
+            if not pdf_summary:  # nao manda card vazio: tenta ler o PDF de novo nas proximas varreduras
+                tent = state.setdefault("diario_tentativas", {})
+                tent[item_id] = tent.get(item_id, 0) + 1
+                if tent[item_id] < 6:
+                    print(f"[diario] PDF de {cidade['nome']} nao leu agora (tentativa {tent[item_id]}); tento de novo")
+                    continue
             resumo = pdf_summary if pdf_summary else f"Nova edição publicada no Diário Oficial Eletrônico de {cidade['nome']}."
 
             items.append({

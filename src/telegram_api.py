@@ -61,6 +61,7 @@ class TelegramClient:
         disable_web_page_preview: bool = True,
         reply_to_message_id: Optional[int] = None,
         parse_mode: Optional[str] = "HTML",
+        preview_url: Optional[str] = None,
     ) -> Dict[str, Any]:
         # Mensagem maior que o limite do Telegram (4096): divide por linha em varias partes,
         # sem cortar nada no meio; os botoes vao so na ultima parte.
@@ -99,6 +100,9 @@ class TelegramClient:
             "text": text,
             "disable_web_page_preview": disable_web_page_preview,
         }
+        if preview_url:  # card com a previa GRANDE da pagina (foto do site) em cima do texto
+            payload.pop("disable_web_page_preview", None)
+            payload["link_preview_options"] = {"url": preview_url, "prefer_large_media": True, "show_above_text": True}
         if parse_mode:
             payload["parse_mode"] = parse_mode
         if reply_markup is not None:

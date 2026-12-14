@@ -405,6 +405,66 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
     return "\n".join(lines).strip()
 
 
+_TECNICAS = re.compile(r"^(ℹ️|⚠️ Não é|⚠️ Isso NÃO|Observação|Fonte:|Link oficial|📥|🤖|ID:)", re.I)
+
+
+def _quando_curto(data_dado: str) -> str:
+    from collectors import describe_event_date
+    info = describe_event_date(str(data_dado or "")[:10])
+    if not info.get("parsed"):
+        return str(data_dado or "")[:16]
+    hora = re.search(r"(\d{1,2})[h:](\d{2})", str(data_dado)[10:])
+    h = f" às {int(hora.group(1))}h{hora.group(2)}" if hora else ""
+    d = info.get("days_ago", 99)
+    dia = "Hoje" if d == 0 else "Ontem" if d == 1 else ("Amanhã" if d == -1 else info["date_fmt"][:5])
+    return dia + h
+
+
+def format_card_pro(item: Dict[str, Any]) -> str:
+    """Card no padrao 'canal de noticias': cor + categoria/cidade, TITULO forte, 2-4 linhas do que importa,
+    rodape curto (quando + fonte). Sem rodape tecnico."""
+    etq = _limpa(item.get("etiqueta", "")).strip()
+    etq = re.sub(r"^[^\wÀ-ú]+", "", etq)  # tira emojis do inicio
+    onde = " ".join(str(item.get(k, "")) for k in ("tag_header", "etiqueta", "fonte", "titulo")).upper()
+    cidade = "Junqueirópolis" if "JUNQ" in onde else ("Dracena" if "DRACENA" in onde else "")
+    cat = re.sub(r"\s*[—-]?\s*\b(JUNQUEIRÓPOLIS|JUNQUEIROPOLIS|JUNQ|DRACENA)\b.*$", "", etq, flags=re.I).strip(" —-")
+    topo = f"{cor_do_item(item)} <b>{_esc(cat.upper()[:40])}</b>" + (f" · {cidade}" if cidade else "")
+    linhas = []
+    for ln in _limpa(item.get("resumo", "")).splitlines():
+        t = ln.strip()
+        if not t or _TECNICAS.match(t):
+            continue
+        linhas.append(t)
+    if str(item.get("id", "")).startswith("do_") and any(t.startswith("• R$") for t in linhas):
+        # Diario: o DINHEIRO primeiro (3 maiores: valor, para que, empresa) e depois o resto em uma linha
+        din, outros = [], 0
+        for k, t in enumerate(linhas):
+            if t.startswith("• R$") and len(din) < 3:
+                emp = linhas[k + 1].replace("🏢", "").split("|")[0].strip() if k + 1 < len(linhas) and "🏢" in linhas[k + 1] else ""
+                din.append(f"💰 {t[2:]}" + (f"\n   🏢 {emp}" if emp else ""))
+            elif t.startswith("• R$"):
+                outros += 1
+        atos = sum(1 for t in linhas if t.startswith("• ") and not t.startswith("• R$"))
+        linhas = din + ([f"➕ e mais {outros} valor(es) e {atos} ato(s) no PDF"] if outros or atos else [])
+    corpo = []
+    total = 0
+    for t in linhas:
+        if total + len(t) > 700 or len(corpo) >= 6:
+            break
+        corpo.append(_bold_names_and_values(t))
+        total += len(t)
+    fonte = re.sub(r"\s*\(.*?\)\s*", " ", _limpa(item.get("fonte", ""))).strip()
+    rodape = " · ".join(x for x in (f"🕒 {_quando_curto(item.get('data_dado', ''))}" if item.get("data_dado") else "",
+                                    f"🏛️ {_esc(fonte[:50])}" if fonte else "") if x)
+    titulo = _bold_names_and_values(item.get("titulo", ""))
+    partes = [topo, f"<b>{titulo}</b>" if "<b>" not in titulo else titulo]
+    if corpo:
+        partes += ["", "\n".join(corpo)]
+    if rodape:
+        partes += ["", f"<i>{rodape}</i>"]
+    return "\n".join(partes)
+
+
 def format_approved_post(item: Dict[str, Any]) -> str:
     etiqueta = _esc(item.get("etiqueta", "MONITORAMENTO JP"))
     titulo = _bold_names_and_values(item.get("titulo", ""))
@@ -651,8 +711,10 @@ def enqueue_and_notify(
         item["status"] = "AGUARDANDO APROVAÇÃO" if MODO_APROVACAO else "AUTOMÁTICO"
         item["created_at"] = fmt_dt()
 
-        text = format_queue_message(item)
-        res = tg.send_message(chat_id, text, reply_markup=build_buttons(item_id, item))
+        text = format_queue_message(item) if MODO_APROVACAO else format_card_pro(item)
+        _lk, _pdf = item_links(item)
+        prev = _lk if _lk and not re.search(r"\.pdf($|\?)|/download/", _lk or "", re.I) else None
+        res = tg.send_message(chat_id, text, reply_markup=build_buttons(item_id, item), preview_url=prev)
         if res.get("ok"):
             msg_id = res["result"]["message_id"]
             item["message_id"] = msg_id
@@ -665,8 +727,8 @@ def enqueue_and_notify(
         else:
             print(f"[telegram] Falha ao enviar {item_id}: {res}")
 
-    # Sempre envia um resumo explicativo consolidado do lote encontrado nesta atualização
-    if sent_items:
+    # Resumo do lote so quando chegam 3+ novidades juntas (menos poluicao)
+    if len(sent_items) >= 3:
         menu = build_shortcut_menu_markup()
         url_btns: List[Dict[str, str]] = []
         for idx, it in enumerate(sent_items, 1):
