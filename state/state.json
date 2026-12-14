@@ -44,7 +44,8 @@
     "ig_45e7616c8d",
     "ig_4d64214bc2",
     "ig_4f7e58f19d",
-    "ig_6a3fe890c0"
+    "ig_6a3fe890c0",
+    "saude_9093645a12"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -80,7 +81,8 @@
     "337a0a01caed",
     "093488806bef",
     "8e7949ff28af",
-    "8cb0f90088c2"
+    "8cb0f90088c2",
+    "eafada762996"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
@@ -90,7 +92,8 @@
     "last_modified": "",
     "etag": "",
     "last_date": "",
-    "last_totals": {}
+    "last_totals": {},
+    "tentou_em": "2026-12-14"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -635,149 +638,20 @@
       "created_at": "14/12/2026 10:27",
       "message_id": 234
     },
-    "ig_02282ce965": {
-      "id": "ig_02282ce965",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Batata da Auto Elétrica (Reinaldo Codognato)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Batata da Auto Elétrica (Reinaldo Codognato)",
-      "titulo": "Batata da Auto Elétrica (Reinaldo Codognato) publicou foto no Instagram (@reinaldocodognato)",
-      "resumo": "📝 Texto completo do post:\nExistem gestos e imagens que valem mais que mil palavras!!!!\n\nRecepção Acampa Crisma 2026.\n\n🧾 Resumo: Existem gestos e imagens que valem mais que mil palavras!!!!\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @reinaldocodognato (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/p/DgIPOPcOSK2/",
-      "data_dado": "24/11/2026 12:06",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "reinaldocodognato",
-      "ig_legenda": "Existem gestos e imagens que valem mais que mil palavras!!!! Recepção Acampa Crisma 2026.",
-      "content_hash": "83239b40bb0c",
+    "saude_9093645a12": {
+      "id": "saude_9093645a12",
+      "priority": 2,
+      "etiqueta": "🦠 SAÚDE — OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 🦠 SAÚDE / COVID — NOTÍCIA OFICIAL DA PREFEITURA",
+      "titulo": "PREFEITURA REALIZA AÇÃO DE VACINAÇÃO NO BAIRRO IANDARA NESTE DOMINGO",
+      "resumo": "📝 A Prefeitura de Dracena, por meio da Secretaria de Saúde e Higiene Pública, realizará uma ação de...\n\n🩺 Cuidados: Com sintomas (febre, tosse, dor de garganta): fique em casa e procure a unidade de saúde; use máscara perto de outras pessoas; lave as mãos; mantenha a vacinação em dia (orientações gerais do Ministério da Saúde).\n📊 Números de casos por cidade: o painel oficial do SEADE só vai até 11/2025; quando a Prefeitura publicar boletim com números, ele aparece aqui.",
+      "fonte": "Site oficial da Prefeitura de Dracena",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113821/prefeitura-realiza-acao-de-vacinacao-no-bairro-iandara-neste-domingo/",
+      "data_dado": "10/12/2026",
+      "content_hash": "eafada762996",
       "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:57",
-      "message_id": 279
-    },
-    "ig_0d198ffdb5": {
-      "id": "ig_0d198ffdb5",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Osmar Pinatto",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Osmar Pinatto",
-      "titulo": "Osmar Pinatto publicou carrossel de fotos no Instagram (@osmar_pinatto)",
-      "resumo": "📝 Texto completo do post:\nUm grande parceiro, um grande amigo! Obrigado por todo o apoio e pela parceria de sempre. Tenho você no meu coração. Mais uma vez, muito obrigado! Vamos juntos, na luta!\n\n🧾 Resumo: Um grande parceiro, um grande amigo!\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @osmar_pinatto (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/p/Dd87PvQkbww/",
-      "data_dado": "01/10/2026 09:37",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "osmar_pinatto",
-      "ig_legenda": "Um grande parceiro, um grande amigo! Obrigado por todo o apoio e pela parceria de sempre. Tenho você no meu coração. Mais uma vez, muito obrigado! Vamos juntos, na luta!",
-      "content_hash": "453afd27b0bf",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:57",
-      "message_id": 280
-    },
-    "ig_0fcfb8388c": {
-      "id": "ig_0fcfb8388c",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Osmar Pinatto",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Osmar Pinatto",
-      "titulo": "Osmar Pinatto publicou foto no Instagram (@osmar_pinatto)",
-      "resumo": "📝 Texto completo do post:\nPessoal, compartilhem esses vídeos nos seus status do WhatsApp ou no Instagram!\n\nCurtam, comentem e compartilhem para ajudar a divulgar ainda mais!\n\n🧾 Resumo: Pessoal, compartilhem esses vídeos nos seus status do WhatsApp ou no Instagram!\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @osmar_pinatto (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/p/Dd_cHCLRTIg/",
-      "data_dado": "02/10/2026 09:03",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "osmar_pinatto",
-      "ig_legenda": "Pessoal, compartilhem esses vídeos nos seus status do WhatsApp ou no Instagram! Curtam, comentem e compartilhem para ajudar a divulgar ainda mais!",
-      "content_hash": "08f7f8a8cb12",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:57",
-      "message_id": 281
-    },
-    "ig_2ec21984b0": {
-      "id": "ig_2ec21984b0",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Samir Tino (Samir Edson Tino)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Samir Tino (Samir Edson Tino)",
-      "titulo": "Samir Tino (Samir Edson Tino) publicou vídeo/reel no Instagram (@samirtino22)",
-      "resumo": "📝 Texto completo do post:\n🎉🇧🇷 O senador Marcos Pontes envia suas calorosas felicitações ao vereador eleito Samir Tino de Junqueirópolis! Com uma trajetória marcada pelo compromisso e dedicação à comunidade, Samir está pronto para representar e lutar pelos interesses de sua cidade. Que este novo capítulo seja repleto de conquistas e realizações. Parabéns, Samir! 👏🌟\n\n#ParabénsSamirTino #Junquerópolis #MarcosPontes #senadofederal #marcospontes\n\n🧾 Resumo: 🎉🇧🇷 O senador Marcos Pontes envia suas calorosas felicitações ao vereador eleito Samir Tino de Junqueirópolis! | Cita: #ParabénsSamirTino #Junquerópolis #MarcosPontes #senadofederal #marcospontes\n\n🔍 Pente fino:\n• 🔎 O post anuncia algo oficial (dinheiro/obra/contrato/votação), mas não achei documento oficial sobre isso no Diário, PNCP, Câmara ou TCE que o bot acompanha. Pode ser que ainda não saiu: vale apurar.\n• ⚠️ Não é acusação: é a conferência do que foi dito com o que está publicado oficialmente.",
-      "fonte": "Instagram @samirtino22 (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/reel/DBea_zox4n7/",
-      "data_dado": "23/10/2024 14:44",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "samirtino22",
-      "ig_legenda": "🎉🇧🇷 O senador Marcos Pontes envia suas calorosas felicitações ao vereador eleito Samir Tino de Junqueirópolis! Com uma trajetória marcada pelo compromisso e dedicação à comunidade, Samir está pronto para representar e lutar pelos interesses de sua cidade. Que este novo capítulo seja repleto de conquistas e realizações. Parabéns, Samir! 👏🌟 #ParabénsSamirTino #Junquerópolis #MarcosPontes #senadofederal #marcospontes",
-      "content_hash": "d2bb347b8629",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:58",
-      "message_id": 282
-    },
-    "ig_45e7616c8d": {
-      "id": "ig_45e7616c8d",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Bruno da Ambulância (Bruno Herreira)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Bruno da Ambulância (Bruno Herreira)",
-      "titulo": "Bruno da Ambulância (Bruno Herreira) publicou vídeo/reel no Instagram (@vereadorbrunodaambulancia)",
-      "resumo": "📝 Texto completo do post:\nUma tarde especial ao lado dos meus filhos, aproveitando momentos simples e especiais na Fazenda Acolhedora. ❤️\n\n🧾 Resumo: Uma tarde especial ao lado dos meus filhos, aproveitando momentos simples e especiais na Fazenda Acolhedora.\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @vereadorbrunodaambulancia (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/reel/DgDko6vNNvG/",
-      "data_dado": "22/11/2026 16:37",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "vereadorbrunodaambulancia",
-      "ig_legenda": "Uma tarde especial ao lado dos meus filhos, aproveitando momentos simples e especiais na Fazenda Acolhedora. ❤️",
-      "content_hash": "337a0a01caed",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:58",
-      "message_id": 283
-    },
-    "ig_4d64214bc2": {
-      "id": "ig_4d64214bc2",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Dr. Adriano Lopes (Adriano de Marcos Lopes)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Dr. Adriano Lopes (Adriano de Marcos Lopes)",
-      "titulo": "Dr. Adriano Lopes (Adriano de Marcos Lopes) publicou vídeo/reel no Instagram (@dr.adriano.lopes)",
-      "resumo": "📝 Texto completo do post:\n🍷😂 O EFEITO DO VINHO NA VOVÓ!\n\nA vida é engraçada! 😂\n\nA vovó vivia pedindo para eu tirar a barba, que estava na hora de fazer a barba, erc… Agora que, por um erro, tive que tirar, depois de uma dose de vinho, ela mudou completamente de opinião e já quer que eu deixe a barba crescer novamente! 🤣\n\nPelo jeito, não mudou a minha barba… o que mudou foi a opinião da vovó! 🍷😂❤️\n\nVovó é assim: a gente ama até quando ela não sabe o que quer! ❤️\n\n🧾 Resumo: 🍷😂 O EFEITO DO VINHO NA VOVÓ!\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @dr.adriano.lopes (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/reel/DglccyBA0sk/",
-      "data_dado": "05/12/2026 20:22",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "dr.adriano.lopes",
-      "ig_legenda": "🍷😂 O EFEITO DO VINHO NA VOVÓ! A vida é engraçada! 😂 A vovó vivia pedindo para eu tirar a barba, que estava na hora de fazer a barba, erc… Agora que, por um erro, tive que tirar, depois de uma dose de vinho, ela mudou completamente de opinião e já quer que eu deixe a barba crescer novamente! 🤣 Pelo jeito, não mudou a minha barba… o que mudou foi a opinião da vovó! 🍷😂❤️ Vovó é assim: a gente ama até quando ela não sabe o que quer! ❤️",
-      "content_hash": "093488806bef",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:58",
-      "message_id": 284
-    },
-    "ig_4f7e58f19d": {
-      "id": "ig_4f7e58f19d",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Samir Tino (Samir Edson Tino)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Samir Tino (Samir Edson Tino)",
-      "titulo": "Samir Tino (Samir Edson Tino) publicou vídeo/reel no Instagram (@samirtino22)",
-      "resumo": "📝 Texto completo do post:\n🏛️✨ 1º de Janeiro: Posse em Junqueirópolis! ✨🏛️\nUm marco democrático! Neste dia, os vereadores e o prefeito eleitos assumem seus cargos, prontos para trabalhar pelo futuro da cidade e pela melhoria da qualidade de vida da população.\n\n🔥💡 SEGUE E COMPARTILHE 💡🔥\n\n#Posse2025 #Junqueirópolis #Democracia #PolíticaLocal\n\n🧾 Resumo: 🏛️✨ 1º de Janeiro: Posse em Junqueirópolis! | Cita: #Posse2025 #Junqueirópolis #Democracia #PolíticaLocal\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @samirtino22 (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/reel/DEoBAw4xTS_/",
-      "data_dado": "09/01/2025 21:39",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "samirtino22",
-      "ig_legenda": "🏛️✨ 1º de Janeiro: Posse em Junqueirópolis! ✨🏛️ Um marco democrático! Neste dia, os vereadores e o prefeito eleitos assumem seus cargos, prontos para trabalhar pelo futuro da cidade e pela melhoria da qualidade de vida da população. 🔥💡 SEGUE E COMPARTILHE 💡🔥 #Posse2025 #Junqueirópolis #Democracia #PolíticaLocal",
-      "content_hash": "8e7949ff28af",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:58",
-      "message_id": 285
-    },
-    "ig_6a3fe890c0": {
-      "id": "ig_6a3fe890c0",
-      "priority": 3,
-      "etiqueta": "📸 INSTAGRAM — Daniel Marques (Daniel da Silva Marques)",
-      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📸 POST NOVO NO INSTAGRAM — 👤 Daniel Marques (Daniel da Silva Marques)",
-      "titulo": "Daniel Marques (Daniel da Silva Marques) publicou foto no Instagram (@danielmarquesadv)",
-      "resumo": "📝 Texto completo do post:\nToda honra, toda glória seja dada a Ti, Senhor. Gratidão por Tuas bênçãos imensuráveis! Que a Tua luz e misericórdia cubram nossa cidade, trazendo paz, prosperidade e união a todos os seus habitantes. Amém.\n\n🧾 Resumo: Toda honra, toda glória seja dada a Ti, Senhor.\n\n🔍 Pente fino:\n• Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.",
-      "fonte": "Instagram @danielmarquesadv (perfil público, lido pela API oficial da Meta)",
-      "link": "https://www.instagram.com/p/DEU_lATRZ0v/",
-      "data_dado": "02/01/2025 12:20",
-      "aviso": "Confira o post antes de publicar. Declaração do político não é documento oficial.",
-      "ig_handle": "danielmarquesadv",
-      "ig_legenda": "Toda honra, toda glória seja dada a Ti, Senhor. Gratidão por Tuas bênçãos imensuráveis! Que a Tua luz e misericórdia cubram nossa cidade, trazendo paz, prosperidade e união a todos os seus habitantes. Amém.",
-      "content_hash": "8cb0f90088c2",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 13:58",
-      "message_id": 286
+      "created_at": "14/12/2026 14:04",
+      "message_id": 289
     }
   },
   "viagens_cache": {
@@ -6460,11 +6334,11 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (8 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 13:58 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[📸 INSTAGRAM — Batata da Auto Elétrica (Reinaldo Codognato)]</b> Batata da Auto Elétrica (Reinaldo Codognato) publicou foto no Instagram (@reinaldocodognato)\n   📅 Publicado: 24/11/2026 12:06 (terça-feira — aconteceu há 20 dias)\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/p/DgIPOPcOSK2/\">Abrir no site oficial</a>\n2. <b>[📸 INSTAGRAM — Osmar Pinatto]</b> Osmar Pinatto publicou carrossel de fotos no Instagram (@osmar_pinatto)\n   📅 Publicado: 01/10/2026 09:37 (quinta-feira — aconteceu há 74 dias)\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/p/Dd87PvQkbww/\">Abrir no site oficial</a>\n3. <b>[📸 INSTAGRAM — Osmar Pinatto]</b> Osmar Pinatto publicou foto no Instagram (@osmar_pinatto)\n   📅 Publicado: 02/10/2026 09:03 (sexta-feira — aconteceu há 73 dias)\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/p/Dd_cHCLRTIg/\">Abrir no site oficial</a>\n4. <b>[📸 INSTAGRAM — Samir Tino (Samir Edson Tino)]</b> Samir Tino (Samir Edson Tino) publicou vídeo/reel no Instagram (@samirtino22)\n   📅 Publicado: 23/10/2024 14:44 (quarta-feira — aconteceu há 782 dias)\n   📝 • 🔎 O post anuncia algo oficial (dinheiro/obra/contrato/votação), mas não achei documento oficial sobre isso no Diário, PNCP, Câmara ou TCE \n   🔗 <a href=\"https://www.instagram.com/reel/DBea_zox4n7/\">Abrir no site oficial</a>\n5. <b>[📸 INSTAGRAM — Bruno da Ambulância (Bruno Herreira)]</b> Bruno da Ambulância (Bruno Herreira) publicou vídeo/reel no Instagram (@vereadorbrunodaambulancia)\n   📅 Publicado: 22/11/2026 16:37 (domingo — aconteceu há 22 dias) ⚠️ FINAL DE SEMANA\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/reel/DgDko6vNNvG/\">Abrir no site oficial</a>\n6. <b>[📸 INSTAGRAM — Dr. Adriano Lopes (Adriano de Marcos Lopes)]</b> Dr. Adriano Lopes (Adriano de Marcos Lopes) publicou vídeo/reel no Instagram (@dr.adriano.lopes)\n   📅 Publicado: 05/12/2026 20:22 (sábado — aconteceu há 9 dias) ⚠️ FINAL DE SEMANA\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/reel/DglccyBA0sk/\">Abrir no site oficial</a>\n7. <b>[📸 INSTAGRAM — Samir Tino (Samir Edson Tino)]</b> Samir Tino (Samir Edson Tino) publicou vídeo/reel no Instagram (@samirtino22)\n   📅 Publicado: 09/01/2025 21:39 (quinta-feira — aconteceu há 704 dias)\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/reel/DEoBAw4xTS_/\">Abrir no site oficial</a>\n8. <b>[📸 INSTAGRAM — Daniel Marques (Daniel da Silva Marques)]</b> Daniel Marques (Daniel da Silva Marques) publicou foto no Instagram (@danielmarquesadv)\n   📅 Publicado: 02/01/2025 12:20 (quinta-feira — aconteceu há 711 dias)\n   📝 • Sem anúncio de dinheiro, obra, contrato ou votação: nada para conferir em documento oficial.\n   🔗 <a href=\"https://www.instagram.com/p/DEU_lATRZ0v/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 14:04 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🦠 SAÚDE — OFICIAL — DRACENA]</b> PREFEITURA REALIZA AÇÃO DE VACINAÇÃO NO BAIRRO IANDARA NESTE DOMINGO\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 4 dias)\n   📝 📝 A Prefeitura de Dracena, por meio da Secretaria de Saúde e Higiene Pública, realizará uma ação de...\n   🔗 <a href=\"https://www.dracena.sp.gov.br/portal/noticias/0/3/113821/prefeitura-realiza-acao-de-vacinacao-no-bairro-iandara-neste-domingo/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 278,
+  "aviso_varredura_id": 291,
   "audios_enviados": [
     {
       "id": 159,
@@ -6502,7 +6376,7 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 13:48",
+  "ultima_varredura": "2026-12-14 14:03",
   "instagram": {
     "vistos": [
       "18644305441007935",
@@ -6588,5 +6462,9 @@
     ],
     "ultimo": "2026-12-14T13:57:09-03:00",
     "erro_avisado": ""
-  }
+  },
+  "saude_vistos": [
+    "https://www.dracena.sp.gov.br/portal/noticias/0/3/113821/prefeitura-realiza-acao-de-vacinacao-no-bairro-iandara-neste-domingo/"
+  ],
+  "saude_iniciado": true
 }
