@@ -331,6 +331,81 @@ def markup_lista(ch: Dict[str, Any]) -> Dict[str, Any]:
     return {"inline_keyboard": linhas[:10] + MENU["inline_keyboard"][:1]}
 
 
+CFG: Dict[str, Any] = {}
+
+
+def politico_do_termo(termo: str) -> Optional[Dict[str, Any]]:
+    t = norm(termo)
+    for grupo in ("executivo", "vereadores"):
+        for p in (CFG.get("politicos_junqueiropolis") or {}).get(grupo, []):
+            nomes = [p.get("nome_destaque", "")] + list(p.get("aliases") or [])
+            h = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", p.get("instagram", "") or "")
+            if h:
+                nomes.append(h.group(1))
+            if any(len(norm(n).strip()) >= 5 and norm(n).strip() in t for n in nomes if norm(n).strip() not in ("prefeito", "vereador")):
+                return p
+    return None
+
+
+def ultimos_ig(p: Dict[str, Any], n: int = 3) -> List[str]:
+    """Ultimos posts do perfil pela API oficial da Meta (precisa do secret META_TOKEN). Stories a Meta nao libera."""
+    import json as _json
+    import urllib.request as _ur
+    token = os.environ.get("META_TOKEN", "").strip()
+    conf = CFG.get("instagram_monitor") or {}
+    h = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", p.get("instagram", "") or "")
+    if not h:
+        return ["📸 Não tenho o Instagram dessa pessoa cadastrado."]
+    handle = h.group(1)
+    if handle in (conf.get("sem_acesso") or {}):
+        return [f"📸 @{handle} é conta pessoal: a Meta só deixa ler contas profissionais."]
+    if not token or not conf.get("ig_user_id"):
+        return ["📸 Instagram ainda desligado (falta o secret META_TOKEN no GitHub)."]
+    campos = f"business_discovery.username({handle}){{media.limit({n}){{caption,timestamp,permalink,media_type}}}}"
+    url = (f"https://graph.facebook.com/{conf.get('versao_api', 'v27.0')}/{conf['ig_user_id']}?fields="
+           + urllib.parse.quote(campos, safe="(){},.") + "&access_token=" + urllib.parse.quote(token))
+    try:
+        with _ur.urlopen(_ur.Request(url), timeout=20) as r:
+            dados = _json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        print(f"[vigia] instagram {handle}: {e}")
+        return [f"📸 Não consegui ler o Instagram de @{handle} agora (a Meta recusou ou o token venceu)."]
+    out = []
+    for m in ((dados.get("business_discovery") or {}).get("media") or {}).get("data", []):
+        try:
+            dtp = datetime.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S") - timedelta(hours=3)
+        except Exception:
+            dtp = None
+        tipo = {"VIDEO": "vídeo/reel", "CAROUSEL_ALBUM": "carrossel", "IMAGE": "foto"}.get(m.get("media_type", ""), "post")
+        leg = re.sub(r"\s+", " ", m.get("caption") or "(sem legenda)").strip()
+        out.append(f"📸 <b>{tipo}</b> · {idade_txt(dtp)}\n{esc(leg[:400])}{'…' if len(leg) > 400 else ''}\n"
+                   f'<a href="{esc(m.get("permalink", ""))}">Ver no Instagram</a>')
+    return out or [f"📸 @{handle} não tem posts visíveis."]
+
+
+def ultimos_sobre(termo: str, fontes: List[Dict[str, str]]) -> str:
+    """Ao comecar a vigiar: mostra JA o que tem de mais recente (posts + documentos + noticias dos ultimos 7 dias)."""
+    partes = [f"<b>📌 O mais recente sobre {esc(termo)}:</b>"]
+    p = politico_do_termo(termo)
+    if p:
+        partes.append(f"<b>Instagram de {esc(p.get('nome_destaque', ''))}</b> (últimos posts; stories a Meta não libera):")
+        partes += ultimos_ig(p)
+    busca = termo
+    if p:  # politico: busca pelo NOME COMPLETO (evita confundir com outra pessoa de mesmo primeiro nome)
+        busca = re.sub(r"\s*\(.*$", "", p.get("nome_destaque", termo))
+        if len(palavras(busca)) < 2:
+            busca = (re.search(r"\((.*?)\)", p.get("nome_destaque", "")) or [None, busca + " junqueiropolis"])[1]
+    achados = juntar(busca, fontes, 168)[:4]
+    if achados:
+        partes.append(f"<b>Documentos e notícias sobre {esc(busca)} (7 dias):</b>")
+        for f in achados:
+            partes.append(f"{'🏛️' if f['oficial'] else '📰'} <b>{esc(f['fonte'])}</b> · {idade_txt(datetime.fromisoformat(f['dt']))}\n"
+                          f"{esc(f['titulo'][:160])}\n{_ln(f['link'])}")
+    else:
+        partes.append(f"Nenhum documento ou notícia sobre {esc(busca)} nos últimos 7 dias. Aviso quando sair.")
+    return "\n\n".join(partes)
+
+
 def lista_vigias(ch: Dict[str, Any]) -> str:
     vs = ch.get("vigias", [])
     if not vs:
@@ -400,8 +475,9 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
             else:
                 ch["vigias"].append(novo_vigia(frase, fontes))
                 tg.answer_callback_query(cb["id"], "👀 Vigiando!")
-                tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(frase)}</b>\nSó aviso o que for <b>novo</b>, "
-                                         "com fonte e data.", reply_markup=MENU)
+                tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(frase)}</b>\nAviso o que for <b>novo</b>. "
+                                         "Agora, o mais recente:")
+                tg.send_message(chat_id, ultimos_sobre(frase, fontes), reply_markup=MENU)
         elif data.startswith("v:pp:"):
             try:
                 ch["vigias"].pop(int(data[5:]))
@@ -463,8 +539,12 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
             tg.send_message(chat_id, "Já são 30 vigias neste grupo. Pare algum com /parar.")
         else:
             ch["vigias"].append(novo_vigia(alvo, fontes))
-            tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(alvo)}</b>\nSó aviso o que for <b>novo</b> daqui para "
-                                     "frente, com a fonte e a data.", reply_markup=MENU)
+            tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(alvo)}</b>\nDaqui para frente aviso tudo o que for "
+                                     "<b>novo</b>, com a fonte e a data. Agora, o mais recente:")
+            tg.send_message(chat_id, ultimos_sobre(alvo, fontes), reply_markup=MENU)
+    elif cmd in ("/ultimos", "/recentes"):
+        tg.send_message(chat_id, ultimos_sobre(resto.strip(), fontes) if resto.strip() else
+                        "Mande: /ultimos Neto Furini", reply_markup=MENU)
     elif cmd in ("/vigias", "/lista"):
         tg.send_message(chat_id, lista_vigias(ch), reply_markup=markup_lista(ch))
     elif cmd == "/parar":
@@ -535,6 +615,7 @@ def main() -> int:
         return 0
     tg = TelegramClient(token)
     cfg = load_json(a.config, {}) or {}
+    CFG.update(cfg)
     vst = load_json(a.state, {}) or {}
     fontes = carregar_fontes(a.fontes, cfg)
     fim = time.monotonic() + a.listen

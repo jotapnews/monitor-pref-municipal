@@ -29,6 +29,7 @@ jobs:
       - name: Executar Vigia JP (escuta ao vivo ~14 min)
         env:
           VIGIA_TOKEN: ${{ secrets.VIGIA_TOKEN }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
         run: |
           cd src && python vigia.py --listen 840 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
 
