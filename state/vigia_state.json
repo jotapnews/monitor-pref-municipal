@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236503,
+  "last_update_id": 416236508,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -7,7 +7,162 @@
       "aguardando": {
         "551453458": "verificar"
       }
+    },
+    "-1005740504197": {
+      "autorizado": true,
+      "vigias": [
+        {
+          "termo": "Neto Furini",
+          "criado": "14/12 13:37",
+          "vistos": []
+        }
+      ],
+      "aguardando": {},
+      "detetives": {
+        "ligado": true,
+        "cidades": [
+          "junqueiropolis"
+        ],
+        "vistos": [
+          "fead39e280d4"
+        ],
+        "dia": "2026-12-14",
+        "n_dia": 1,
+        "ultimo": "2026-12-14T13:42:03.535097-03:00"
+      }
     }
   },
-  "diario_cache": {}
+  "diario_cache": {
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_20264411170503c42b1b2e516bb149ee61a91bd87aa3.pdf",
+      "data": "11/12/2026",
+      "edicao": "1702",
+      "valores": [
+        {
+          "valor": "R$ 436.362,50",
+          "valor_num": 436362.5,
+          "para": "reduzir quantidades e prorrogar o contrato nº 012/2026 até 31 de dezembro de 2027",
+          "empresa": "AUTOVIA PRÉ-MOLDADOS LTDA (Junqueirópolis/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 181/2026"
+        },
+        {
+          "valor": "R$ 295.232,41",
+          "valor_num": 295232.41,
+          "para": "prorrogar o contrato nº 022/2026 até 31 de dezembro de 2027",
+          "empresa": "C D SM MATERIAIS P/ CONSTRUÇÃO JUNQUEIRÓPOLIS LTDA (Junqueirópolis/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 226/2026"
+        },
+        {
+          "valor": "R$ 237.273,60",
+          "valor_num": 237273.6,
+          "para": "prorrogar o contrato nº 025/2026 até 31 de dezembro de 2027",
+          "empresa": "MARIA DE LOURDES ALVES PINTO DRACENA (Dracena/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 191/2026"
+        },
+        {
+          "valor": "R$ 154.334,00",
+          "valor_num": 154334.0,
+          "para": "prorrogar o contrato nº 020/2026 até 31 de dezembro de 2027",
+          "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA (Presidente Prudente/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 199/2026"
+        },
+        {
+          "valor": "R$ 120.847,65",
+          "valor_num": 120847.65,
+          "para": "prorrogar o contrato nº 019/2026 até 31 de dezembro de 2027",
+          "empresa": "VALDINEI VIEIRA DE SOUZA ME (Junqueirópolis/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 224/2026"
+        },
+        {
+          "valor": "R$ 60.300,00",
+          "valor_num": 60300.0,
+          "para": "prorrogar o contrato nº 015/2026 até 31 de dezembro de 2027",
+          "empresa": "FÁBRICA DE LADRILHOS E GRANILITES DRACENA LTDA (Dracena/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 215/2026"
+        },
+        {
+          "valor": "R$ 56.860,45",
+          "valor_num": 56860.45,
+          "para": "prorrogar o contrato nº 017/2026 até 31 de dezembro de 2027",
+          "empresa": "NUTRICIONALE COMÉRCIO DE ALIMENTOS LTDA (São José do Rio Preto/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 197/2026"
+        },
+        {
+          "valor": "R$ 31.875,20",
+          "valor_num": 31875.2,
+          "para": "prorrogar o contrato nº 346/2025 até 31 de dezembro de 2027",
+          "empresa": "P F DO NASCIMENTO SERVIÇOS DE ASSISTÊNCIA SOCIAL (Presidente Prudente/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 218/2026"
+        },
+        {
+          "valor": "R$ 29.819,55",
+          "valor_num": 29819.55,
+          "para": "prorrogar o contrato nº 019/2026 até 31 de dezembro de 2027",
+          "empresa": "VALDINEI VIEIRA DE SOUZA ME (Junqueirópolis/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 224/2026"
+        },
+        {
+          "valor": "R$ 24.064,90",
+          "valor_num": 24064.9,
+          "para": "prorrogar o contrato nº 019/2026 até 31 de dezembro de 2027",
+          "empresa": "VALDINEI VIEIRA DE SOUZA ME (Junqueirópolis/SP)",
+          "ato": "Contrato Nº 019/2026"
+        },
+        {
+          "valor": "R$ 21.767,40",
+          "valor_num": 21767.4,
+          "para": "prorrogar o contrato nº 067/2026 até 31 de dezembro de 2027",
+          "empresa": "CCF NUTRI LTDA (Cedral/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 202/2026"
+        },
+        {
+          "valor": "R$ 20.325,00",
+          "valor_num": 20325.0,
+          "para": "prorrogar o contrato nº 263/2025 até 31 de dezembro de 2027",
+          "empresa": "AML SERVIÇOS GRÁFICOS DIGITAIS LTDA (São José dos Campos/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 194/2026"
+        },
+        {
+          "valor": "R$ 18.293,10",
+          "valor_num": 18293.1,
+          "para": "prorrogar o contrato nº 022/2026 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Contrato Nº 022/2026"
+        },
+        {
+          "valor": "R$ 16.280,40",
+          "valor_num": 16280.4,
+          "para": "prorrogar o contrato nº 022/2026 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Contrato Nº 022/2026"
+        },
+        {
+          "valor": "R$ 13.200,00",
+          "valor_num": 13200.0,
+          "para": "prorrogar o contrato nº 022/2026 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Contrato Nº 022/2026"
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Edital De Chamamento Público Edital De Chamamento Público Nº 01/2026 Seleção De Projetos P: ÃO CULTURAL COM RECURSOS DA POLÍTICA NACIONAL ALDIR BLANC DE FOMENTO À CULTURA – PNAB (LEI Nº 14.399/2022) CONVOCAÇÃO DE SUPLENTE PARA ASSINATURA DO TERMO DE EXECUÇÃO CUL",
+          "Lei Nº 14.399/2022: ) CONVOCAÇÃO DE SUPLENTE PARA ASSINATURA DO TERMO DE EXECUÇÃO CULTURAL A Prefeitura Municipal de Junqueirópolis, por meio da Comissão de Seleção, no uso de suas atribuiçõ",
+          "Convocação De Suplente Para Assinatura Do Termo De Execução Cultural A: Prefeitura Municipal de Junqueirópolis, por meio da Comissão de Seleção, no uso de suas atribuições e em conformidade com o Edital de Chamamento Público nº 01/2026 e com ",
+          "Termo De Execução Cultural: proponente deverá comparecer à Secretaria Municipal de Cultura de Junqueirópolis para a assinatura do Termo de Execução Cultural, assim que for comunicado pela Secretaria",
+          "Contratos Extrato De Termo Aditivo Pregão Eletrônico Nº 148/2025: – PROCESSO Nº 205/2025 Prefeitura Municipal de Junqueirópolis/SP EXTRATO DO TERMO ADITIVO Nº 191/2026 PREGÃO ELETRÔNICO Nº 148/2025 – PROCESSO Nº 205/2025 Contratante: Pr",
+          "Extrato Do Termo Aditivo Nº 191/2026 Pregão Eletrônico Nº 148/2025: – PROCESSO Nº 205/2025 Contratante: Prefeitura Municipal de Junqueirópolis"
+        ],
+        "valores": [
+          "R$ 237.273,60 — Fica prorrogado o prazo de vigência do contrato nº 025/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o valor de",
+          "R$ 56.860,45 — Fica prorrogado o prazo de vigência do contrato nº 017/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o valor de",
+          "R$ 154.334,00 — Fica prorrogado o prazo de vigência do contrato nº 020/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o valor de",
+          "R$ 21.767,40 — Fica prorrogado o prazo de vigência do contrato nº 067/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o valor de",
+          "R$ 31.875,20 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 346/2025 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 295.232,41 — orrogado o prazo de vigência do contrato nº 022/2026, bem como os quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
+        ]
+      }
+    }
+  }
 }
