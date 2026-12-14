@@ -1722,7 +1722,8 @@
     "https://altapaulistanews.com.br/economia/dario-durigan-descarta-compra-do-brb-pela-caixa/",
     "https://altapaulistanews.com.br/brasil/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta/",
     "https://altapaulistanews.com.br/geral/presidente-prudente-r-202-mi-tabela-sus-paulista/",
-    "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/"
+    "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/",
+    "https://altapaulistanews.com.br/saopaulo/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6340,9 +6341,10 @@
   "contratos_prorrogados": {},
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 14:04 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🦠 SAÚDE — OFICIAL — DRACENA]</b> PREFEITURA REALIZA AÇÃO DE VACINAÇÃO NO BAIRRO IANDARA NESTE DOMINGO\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 4 dias)\n   📝 📝 A Prefeitura de Dracena, por meio da Secretaria de Saúde e Higiene Pública, realizará uma ação de...\n   🔗 <a href=\"https://www.dracena.sp.gov.br/portal/noticias/0/3/113821/prefeitura-realiza-acao-de-vacinacao-no-bairro-iandara-neste-domingo/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
-    "manha": "2026-12-14"
+    "manha": "2026-12-14",
+    "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 315,
+  "aviso_varredura_id": 316,
   "audios_enviados": [
     {
       "id": 159,
@@ -6383,9 +6385,14 @@
       "id": 308,
       "chat": "-1005740504197",
       "em": "2026-12-14 14:38"
+    },
+    {
+      "id": 319,
+      "chat": "-1005740504197",
+      "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 14:46",
+  "ultima_varredura": "2026-12-14 14:54",
   "instagram": {
     "vistos": [
       "18404794807167516",
