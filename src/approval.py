@@ -649,12 +649,10 @@ def process_updates(
                     processed += 1
                     continue
                 if key == "relatorio":
-                    tg.answer_callback_query(cb_id, "Gerando relatório diário...")
-                    tg.send_message(
-                        msg_chat_id,
-                        build_daily_report_junqueiropolis(cfg or {}, state),
-                        reply_markup=build_shortcut_menu_markup(),
-                    )
+                    tg.answer_callback_query(cb_id, "Gerando relatório diário (texto + áudio)...")
+                    rel = build_daily_report_junqueiropolis(cfg or {}, state)
+                    tg.send_message(msg_chat_id, rel, reply_markup=build_shortcut_menu_markup())
+                    enviar_audio(tg, msg_chat_id, f"Fala, {quem}! " + rel, legenda="🔊 Relatório em áudio")
                 elif key == "fila":
                     tg.answer_callback_query(cb_id, "Consultando fila...")
                     pending = [
@@ -674,7 +672,9 @@ def process_updates(
                         tg.send_message(msg_chat_id, "\n".join(lines), reply_markup=build_shortcut_menu_markup())
                 else:
                     tg.answer_callback_query(cb_id, f"Montando resumo de {key}...")
-                    tg.send_message(msg_chat_id, build_dossier(cfg or {}, state, key), reply_markup=build_shortcut_menu_markup())
+                    dos = build_dossier(cfg or {}, state, key)
+                    tg.send_message(msg_chat_id, dos, reply_markup=build_shortcut_menu_markup())
+                    enviar_audio(tg, msg_chat_id, f"Fala, {quem}! " + dos, legenda="🔊 Dossiê em áudio")
                 processed += 1
                 continue
 
@@ -757,6 +757,7 @@ def process_updates(
             elif text.startswith("/relatorio") or text.startswith("/resumo"):
                 report_text = build_daily_report_junqueiropolis(cfg or {}, state)
                 tg.send_message(msg_chat_id, report_text, reply_markup=build_shortcut_menu_markup())
+                enviar_audio(tg, msg_chat_id, f"Fala, {quem}! " + report_text, legenda="🔊 Relatório em áudio")
                 processed += 1
 
             elif text.startswith("/fila"):
@@ -807,6 +808,7 @@ def process_updates(
                 if query:
                     dossier_text = build_dossier(cfg or {}, state, query)
                     tg.send_message(msg_chat_id, dossier_text, reply_markup=build_shortcut_menu_markup())
+                    enviar_audio(tg, msg_chat_id, f"Fala, {quem}! " + dossier_text, legenda="🔊 Dossiê em áudio")
                     processed += 1
 
     state["last_update_id"] = last_id
