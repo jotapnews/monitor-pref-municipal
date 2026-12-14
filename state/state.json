@@ -1514,7 +1514,8 @@
     "https://altapaulistanews.com.br/brasil/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas/",
     "https://altapaulistanews.com.br/social/governo-de-sp-entrega-condominio-em-tatui-para-pessoas-idosas-em-situacao-de-vulnerabilidade-social/",
     "https://altapaulistanews.com.br/geral/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/",
-    "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente"
+    "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente",
+    "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6134,7 +6135,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 213,
+  "aviso_varredura_id": 214,
   "audios_enviados": [
     {
       "id": 159,
@@ -6172,5 +6173,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:44"
+  "ultima_varredura": "2026-12-14 08:51"
 }
