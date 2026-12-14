@@ -321,6 +321,20 @@ def sig_pagina(url: str) -> str:
     return hashlib.sha1(re.sub(r"\s+", " ", clean_html(fetch_text(url, timeout=20))).encode("utf-8")).hexdigest()
 
 
+def foto_pagina(url: str) -> Dict[str, Any]:
+    """O que a pagina mostra: links com titulo (noticias, editais, avisos) + frases do texto. Para dizer O QUE mudou."""
+    html = fetch_text(url, timeout=20)
+    html = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", html, flags=re.S | re.I)
+    links: Dict[str, str] = {}
+    for href, txt in re.findall(r'<a\b[^>]*href="([^"#]+)"[^>]*>(.*?)</a>', html, re.S | re.I):
+        t = re.sub(r"\s+", " ", clean_html(txt)).strip()
+        if len(t) >= 18 and not re.search(r"^(leia mais|saiba mais|ver mais|acessar|clique aqui)", t, re.I):
+            links[t[:160]] = urllib.parse.urljoin(url, href)
+    texto = re.sub(r"\s+", " ", clean_html(html))
+    frases = [f.strip() for f in re.split(r"(?<=[.!?])\s+", texto) if 30 <= len(f.strip()) <= 220]
+    return {"sig": hashlib.sha1(texto.encode("utf-8")).hexdigest(), "links": links, "frases": frases[:400]}
+
+
 def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str, str]]) -> int:
     enviados = 0
     for chat_id, ch in (vst.get("chats") or {}).items():
@@ -329,12 +343,23 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
         for v in ch.get("vigias", []):
             try:
                 if v["termo"].startswith("http"):
-                    sig = sig_pagina(v["termo"])
-                    if v.get("sig") and v["sig"] != sig:
-                        tg.send_message(chat_id, f"🔥 <b>MUDOU</b> a página que você vigia:\n{esc(v['termo'])}\n"
-                                                 f"<i>Visto em {now_sp().strftime('%d/%m %H:%M')}.</i>")
+                    foto = foto_pagina(v["termo"])
+                    ja = set(v.get("ja_vistos") or []) | set((v.get("links") or {}).keys())
+                    relevante = re.compile(r"noticia|diario|licita|edital|concurso|aviso|publica|decreto|portaria|"
+                                           r"processo-seletivo|comunicado|nota|covid|saude", re.I)
+                    novos_l = [(t, u) for t, u in foto["links"].items() if t not in ja
+                               and (relevante.search(u) or relevante.search(t) or re.search(r"\d{2}/\d{2}/\d{4}", t))]
+                    if v.get("sig") and novos_l:  # so avisa o que e NOVO de verdade (nunca visto) e relevante
+                        linhas = [f"🔥 <b>NOVIDADE</b> na página que você vigia ({now_sp().strftime('%d/%m %H:%M')}):",
+                                  esc(v["termo"]), ""]
+                        for t, u in novos_l[:8]:
+                            t = re.sub(r"\s+\d+ visualiza[çc][õo]es.*$", "", t)  # tira contador de visitas
+                            linhas.append(f'🆕 <a href="{esc(u)}">{esc(t[:150])}</a>')
+                        tg.send_message(chat_id, "\n".join(linhas))
                         enviados += 1
-                    v["sig"] = sig
+                    v["ja_vistos"] = list((ja | set(foto["links"].keys())))[-1500:]
+                    v["sig"], v["links"] = foto["sig"], {}
+                    v.pop("frases", None)
                     continue
                 pal = palavras(v["termo"])
                 novos = [f for f in juntar(v["termo"], fontes, 48) if (f["id"] or f["link"]) not in v["vistos"]]
@@ -359,7 +384,8 @@ def novo_vigia(termo: str, fontes: List[Dict[str, str]]) -> Dict[str, Any]:
     v: Dict[str, Any] = {"termo": termo.strip(), "criado": now_sp().strftime("%d/%m %H:%M"), "vistos": []}
     if termo.startswith("http"):
         try:
-            v["sig"] = sig_pagina(termo)
+            foto = foto_pagina(termo)
+            v["sig"], v["ja_vistos"] = foto["sig"], list(foto["links"].keys())[-1500:]
         except Exception:
             v["sig"] = ""
     else:
