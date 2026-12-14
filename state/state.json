@@ -1802,8 +1802,7 @@
     "https://altapaulistanews.com.br/geral/presidente-prudente-r-202-mi-tabela-sus-paulista/",
     "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/",
     "https://altapaulistanews.com.br/saopaulo/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/",
-    "https://altapaulistanews.com.br/policia/policia-militar-prende-tres-colombianos-por-furto-e-receptacao-na-regiao-central-de-sao-paulo/",
-    "https://altapaulistanews.com.br/economia/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife/"
+    "https://altapaulistanews.com.br/policia/policia-militar-prende-tres-colombianos-por-furto-e-receptacao-na-regiao-central-de-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6424,7 +6423,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 333,
+  "aviso_varredura_id": 330,
   "audios_enviados": [
     {
       "id": 159,
@@ -6472,7 +6471,7 @@
       "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 15:22",
+  "ultima_varredura": "2026-12-14 15:15",
   "instagram": {
     "vistos": [
       "18091356485703234",

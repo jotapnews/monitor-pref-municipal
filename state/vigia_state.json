@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "68dd7d67ad6801899e214247a3b40892859bc411"
+          "sig": "0dc3e0f5ee022460997fee798eebff9f01c87b9c"
         }
       ],
       "aguardando": {},
@@ -24,11 +24,12 @@
         ],
         "vistos": [
           "fead39e280d4",
-          "4af4fe84b897"
+          "4af4fe84b897",
+          "ff1fce929a03"
         ],
         "dia": "2026-12-14",
-        "n_dia": 2,
-        "ultimo": "2026-12-14T14:44:29.289694-03:00"
+        "n_dia": 3,
+        "ultimo": "2026-12-14T15:26:58.359017-03:00"
       },
       "ultimos": {
         "2f61cc3e": "/ultimos Neto Furini",
