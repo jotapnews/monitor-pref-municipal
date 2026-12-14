@@ -1510,7 +1510,11 @@
     "https://altapaulistanews.com.br/brasil/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/espaco-com-santos-gigantes-ganha-decoracao-de-natal-com-itens-de-ate-12-metros-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/brasil/doutor-cria-quer-ser-professor-e-ajudar-mais-pessoas-das-quebradas/",
-    "https://altapaulistanews.com.br/policia/corpo-de-bombeiros-de-sp-combate-incendio-na-regiao-da-25-de-marco/"
+    "https://altapaulistanews.com.br/policia/corpo-de-bombeiros-de-sp-combate-incendio-na-regiao-da-25-de-marco/",
+    "https://altapaulistanews.com.br/brasil/violencia-politica-mundial-aumenta-em-2026-e-afeta-14-bi-de-pessoas/",
+    "https://altapaulistanews.com.br/social/governo-de-sp-entrega-condominio-em-tatui-para-pessoas-idosas-em-situacao-de-vulnerabilidade-social/",
+    "https://altapaulistanews.com.br/geral/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/",
+    "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6128,7 +6132,7 @@
   "contratos_prorrogados": {},
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 08:16 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[CHUVA CHEGANDO — JUNQUEIRÓPOLIS]</b> Previsão de chuva em cerca de 40 min em Junqueirópolis\n   📅 Publicado: 14/12/2026 08:15 (segunda-feira — aconteceu hoje)\n   📝 Há previsão de chuva em cerca de 40 min para Junqueirópolis (volume estimado de 0.7 mm/15min por volta de 14/12/2026 09:15).\n   🔗 <a href=\"https://open-meteo.com/\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {},
-  "aviso_varredura_id": 208,
+  "aviso_varredura_id": 209,
   "audios_enviados": [
     {
       "id": 159,
@@ -6161,5 +6165,5 @@
       "em": "2026-12-14 02:43"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:29"
+  "ultima_varredura": "2026-12-14 08:37"
 }
