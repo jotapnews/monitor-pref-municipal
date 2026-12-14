@@ -492,7 +492,11 @@ def _feed_da_pagina(url: str, html: str) -> str:
     return ""
 
 
+_DATAS_FEED: Dict[str, datetime] = {}  # link do post -> data de publicacao (do feed)
+
+
 def _links_do_feed(feed: str) -> Dict[str, str]:
+    from email.utils import parsedate_to_datetime
     out: Dict[str, str] = {}
     try:
         x = fetch_text(feed, timeout=20)
@@ -505,6 +509,14 @@ def _links_do_feed(feed: str) -> Dict[str, str]:
             tt = re.sub(r"\s+", " ", clean_html(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1)))).strip()
             if tt:
                 out[tt[:160]] = lk.group(1).strip()
+                d = re.search(r"<(?:pubDate|published|updated)[^>]*>([^<]+)<", it)
+                if d:
+                    try:
+                        txt_d = d.group(1).strip()
+                        dt_p = (parsedate_to_datetime(txt_d) if "," in txt_d else datetime.fromisoformat(txt_d.replace("Z", "+00:00")))
+                        _DATAS_FEED[lk.group(1).strip()] = dt_p.astimezone(now_sp().tzinfo).replace(tzinfo=None)
+                    except Exception:
+                        pass
     return out
 
 
@@ -762,6 +774,8 @@ def _periodo(txt: str) -> Tuple[Optional[datetime], int, str]:
 def ultimos_sobre(termo: str, fontes: List[Dict[str, str]], periodo: str = "") -> str:
     """Posts + pagamentos TCE + documentos e noticias do periodo (mais recentes primeiro)."""
     desde, horas, rotulo = _periodo(periodo)
+    if termo.strip().startswith("http"):
+        return ultimos_do_link(termo.strip(), desde, rotulo)
     partes = [f"<b>📌 {esc(termo)} — {rotulo}:</b>"]
     p = politico_do_termo(termo)
     if p and (CFG.get("instagram_monitor") or {}).get("ativo", True):
@@ -783,6 +797,47 @@ def ultimos_sobre(termo: str, fontes: List[Dict[str, str]], periodo: str = "") -
     else:
         partes.append(f"Nenhum documento ou notícia sobre {esc(busca)} no período.")
     return "\n\n".join(partes)
+
+
+def ultimos_do_link(url: str, desde: datetime, rotulo: str) -> str:
+    """/ultimos de um LINK: le a pagina (ou o feed do blog) e lista as materias do periodo, mais novas primeiro."""
+    try:
+        foto = foto_pagina(url)
+    except Exception as e:
+        return f"Não consegui abrir {esc(url)} agora ({esc(str(e)[:80])})."
+    itens, sem_data = [], 0
+    vistos = set()
+    for t, u in foto["links"].items():
+        k = _chave_url(u)
+        if k in vistos or not eh_materia(t, u):
+            continue
+        vistos.add(k)
+        dt_i = _DATAS_FEED.get(u)
+        if not dt_i:
+            _tit, data_m, _c = partes_titulo(t)
+            m = re.search(r"(\d{2})/(\d{2})/(\d{4})", data_m or "")
+            dt_i = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else None
+        if not dt_i:
+            m = re.search(r"/(20\d{2})/(\d{2})/(?:(\d{2})/)?", urllib.parse.urlsplit(u).path)  # data no endereco do blog
+            dt_i = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3) or 1)) if m else None
+        if not dt_i:
+            sem_data += 1
+            continue
+        if dt_i >= desde:
+            itens.append((dt_i, t, u))
+    itens.sort(key=lambda x: x[0], reverse=True)
+    site = urllib.parse.urlsplit(url).netloc.replace("www.", "")
+    if not itens:
+        return (f"📌 <b>{esc(site)}</b> — {rotulo}: nenhuma publicação nova no período."
+                + (f"\n<i>{sem_data} item(ns) da página sem data visível.</i>" if sem_data else ""))
+    blocos = [f"📌 <b>{esc(site)}</b> — {rotulo}: {len(itens)} publicação(ões)"]
+    for dt_i, t, u in itens[:8]:
+        titulo, _d, _c = partes_titulo(t)
+        quando = dt_i.strftime("%d/%m/%Y") + (f" às {dt_i.strftime('%Hh%M')}" if dt_i.hour or dt_i.minute else "")
+        blocos.append(f'🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>\n🕒 {quando}')
+    if len(itens) > 8:
+        blocos.append(f"<i>+{len(itens) - 8} mais antigas no período.</i>")
+    return "\n\n".join(blocos)
 
 
 def botoes_periodo(ch: Dict[str, Any], termo: str) -> Dict[str, Any]:
