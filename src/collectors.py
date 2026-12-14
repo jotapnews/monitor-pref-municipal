@@ -1201,6 +1201,10 @@ def collect_covid_alta_paulista(cfg: Dict[str, Any], state: Dict[str, Any]) -> L
         return items
 
     cache = state.setdefault("covid_cache", {})
+    hoje = now_sp().strftime("%Y-%m-%d")
+    if cache.get("tentou_em") == hoje:
+        return items  # 1x por dia: o arquivo do SEADE e semanal e grande (38 MB)
+    cache["tentou_em"] = hoje
     try:
         head_req = urllib.request.Request(csv_url, headers=HEADERS, method="HEAD")
         with urllib.request.urlopen(head_req, timeout=15) as hr:
@@ -2020,6 +2024,49 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
         print(f"[instagram] foto inicial: {len(vistos)} posts guardados (sem cards)")
     return items  # todos os posts novos (nada se perde)
 
+_COVID_RE = re.compile(r"covid|coronav[ií]rus|sars-?cov|s[ií]ndrome gripal|\bsrag\b|influenza|\bgripe\b|"
+                       r"boletim epidemiol[oó]gico|surto|epidemia|dengue|chikungunya|vacina[çc][ãa]o", re.I)
+_DICAS_SAUDE = ("Com sintomas (febre, tosse, dor de garganta): fique em casa e procure a unidade de saúde; "
+                "use máscara perto de outras pessoas; lave as mãos; mantenha a vacinação em dia "
+                "(orientações gerais do Ministério da Saúde).")
+
+
+def collect_saude_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """COVID/saude: noticia OFICIAL das Prefeituras de Dracena e Junqueiropolis vira card na hora (sem pesquisar).
+    Na 1a vez manda so o que saiu nos ultimos 30 dias (no maximo 3)."""
+    vistos = state.setdefault("saude_vistos", [])
+    primeira = not vistos and not state.get("saude_iniciado")
+    state["saude_iniciado"] = True
+    items: List[Dict[str, Any]] = []
+    for n in state.get("regiao_news", []):
+        if n.get("cidade") not in ("Dracena", "Junqueirópolis"):
+            continue
+        texto = f"{n.get('titulo', '')} {n.get('resumo', '')}"
+        if not _COVID_RE.search(texto) or n.get("link") in vistos:
+            continue
+        vistos.append(n.get("link"))
+        info = describe_event_date(n.get("data", ""))
+        if primeira and (not info.get("parsed") or info.get("days_ago", 99) > 30):
+            continue
+        cidade = n["cidade"]
+        badge = "🟢 [JUNQUEIRÓPOLIS]" if cidade == "Junqueirópolis" else "🔵 [DRACENA]"
+        items.append({
+            "id": make_id("saude", n.get("link", "")),
+            "priority": 2,
+            "etiqueta": f"🦠 SAÚDE — OFICIAL — {cidade.upper()}",
+            "tag_header": f"{badge} 🦠 SAÚDE / COVID — NOTÍCIA OFICIAL DA PREFEITURA",
+            "titulo": n.get("titulo", ""),
+            "resumo": (f"📝 {n.get('resumo', '')}\n\n🩺 Cuidados: {_DICAS_SAUDE}\n"
+                       "📊 Números de casos por cidade: o painel oficial do SEADE só vai até 11/2025; "
+                       "quando a Prefeitura publicar boletim com números, ele aparece aqui."),
+            "fonte": f"Site oficial da Prefeitura de {cidade}",
+            "link": n.get("link", ""),
+            "data_dado": n.get("data", ""),
+        })
+    state["saude_vistos"] = vistos[-500:]
+    return items[:3] if primeira else items
+
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -2050,6 +2097,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
         collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)
     except Exception as e:
         print(f"[regiao] Erro geral: {e}")
+    try:  # 🦠 saude/covid: noticia oficial de Dracena e Junqueiropolis vai na hora
+        collected.extend(collect_saude_oficial(cfg, state))
+    except Exception as e:
+        print(f"[saude] Erro geral: {e}")
 
     # Deduplicação por conteúdo semelhante (evita duplicar mesma notícia em canais diferentes)
     known_hashes = set(state.get("content_hashes", []))
