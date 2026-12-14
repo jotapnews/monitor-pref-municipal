@@ -211,6 +211,12 @@ def main() -> int:
     if args.listen > 0:
         print(f"[listen] Escutando o Telegram ao vivo por {args.listen}s...")
     def _agenda() -> None:
+        try:  # 🌦️ passou o horario da previsao de chuva: pergunta "choveu?" (placar de quem acerta)
+            from tempo import verificar as verificar_tempo
+            if verificar_tempo(tg, chat_id, state, now_sp()):
+                _save()
+        except Exception as e:
+            print(f"[tempo] conferencia: {e}")
         try:  # resumos automaticos 08:45 / 15:00 / 20:00
             from approval import enviar_resumos_agendados
             feitos = enviar_resumos_agendados(tg, chat_id, state, cfg)

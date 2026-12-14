@@ -2157,10 +2157,11 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     collected.extend(collect_viagens_junqueiropolis(cfg, state))
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
     collected.extend(collect_chuva_e_vento(cfg, state))
-    try:  # 🌧️ previsao hora a hora das proximas 6 horas
-        collected.extend(collect_chuva_proximas_horas(cfg, state))
+    try:  # 🌦️ tempo cruzado: INMET + CPTEC + 6 modelos -> veredito em forma de noticia (substitui o de 1 fonte so)
+        from tempo import coletar as coletar_tempo
+        collected.extend(coletar_tempo(cfg, state, now_sp()))
     except Exception as e:
-        print(f"[chuva6h] Erro geral: {e}")
+        print(f"[tempo] Erro geral: {e}")
     collected.extend(collect_covid_alta_paulista(cfg, state))
     try:
         collected.extend(collect_proposicoes(cfg, state))

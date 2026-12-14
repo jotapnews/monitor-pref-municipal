@@ -713,6 +713,16 @@ def process_updates(
                 continue
 
             # 📰 Resumo por assunto (res:<filtro>:<horas>)
+            if action == "tempo":  # resposta da conferencia "choveu?" -> placar
+                from tempo import responder
+                pid, _, resp = item_id.partition(":")
+                txt = responder(state, pid, resp)
+                tg.answer_callback_query(cb_id, "Registrado!")
+                if msg_id:
+                    tg.edit_message_text(msg_chat_id, msg_id, txt, reply_markup={"inline_keyboard": []})
+                processed += 1
+                continue
+
             if action == "res":
                 filtro_r, _, horas_r = item_id.partition(":")
                 if not horas_r:  # escolheu o assunto: pergunta o periodo
@@ -892,6 +902,13 @@ def process_updates(
             elif text.startswith("/atualizar"):
                 state["varredura_forcada"] = True
                 tg.send_message(msg_chat_id, f"🔄 {quem} pediu: procurando agora nas fontes oficiais. Já aviso o resultado.")
+                processed += 1
+
+            elif text.startswith("/tempo") or text.startswith("/placar"):
+                from tempo import agora_txt, placar_txt
+                from collectors import now_sp as _now
+                tg.send_message(msg_chat_id, (agora_txt(cfg or {}, _now()) + "\n\n" if text.startswith("/tempo") else "")
+                                + placar_txt(state), reply_markup=build_shortcut_menu_markup())
                 processed += 1
 
             elif text.startswith("/menu"):
