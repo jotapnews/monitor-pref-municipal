@@ -106,8 +106,10 @@ def montar_card(dados: Dict[str, Any], arquivo: str, agora: datetime) -> Dict[st
         "tag_header": "🦠 COVID E SÍNDROME RESPIRATÓRIA GRAVE — JUNQUEIRÓPOLIS E DRACENA (SUS)",
         "titulo": f"Casos graves de COVID e síndrome respiratória — base do SUS de {data_txt}",
         "resumo": ("\n\n".join(linhas)
-                   + "\n\nℹ️ São casos GRAVES notificados (internação), pela cidade onde a pessoa mora. Casos leves "
-                     "não entram nesta base. O mês atual e as últimas 2 semanas ainda estão incompletos."
+                   + "\n\nℹ️ São só os casos GRAVES (internação) registrados no SUS, pela cidade onde a pessoa mora. "
+                     "O total de casos (leves + graves) quem divulga é a Prefeitura: em Junqueirópolis, a Diretoria de "
+                     "Saúde informou no Instagram 34 casos de jan a nov e 80 casos de 1 a 10 de dezembro. "
+                     "O mês atual e as últimas 2 semanas ainda estão incompletos na base do SUS."
                    + "\n🩺 Com sintomas (febre, tosse, falta de ar): procure a unidade de saúde; use máscara perto de "
                      "outras pessoas; mantenha a vacina em dia. Falta de ar = procure atendimento na hora."),
         "fonte": "Portal de Dados Abertos do SUS — SRAG 2019 a 2026 (SIVEP-Gripe)",
@@ -133,3 +135,62 @@ def coletar(state: Dict[str, Any], agora: datetime) -> List[Dict[str, Any]]:
     cache["dados"] = dados
     print(f"[srag] base nova: {url.rsplit('/', 1)[-1]}")
     return [montar_card(dados, url, agora)]
+
+
+# ---------------------------------------------------------------- noticias de COVID das duas cidades (imprensa)
+BUSCAS_COVID = ["covid Dracena", "covid Junqueirópolis", "covid-19 Dracena", "covid-19 Junqueirópolis"]
+
+
+def noticias_covid(state: Dict[str, Any], agora: datetime) -> List[Dict[str, Any]]:
+    """Notícia de COVID que cita Dracena ou Junqueirópolis no título (G1, jornais da região...). Na 1ª vez manda o
+    que saiu nos últimos 30 dias; depois, só o que for novo. Cada card mostra o jornal de origem."""
+    import html as _html
+    from email.utils import parsedate_to_datetime
+    vistos = state.setdefault("covid_noticias_vistas", [])
+    primeira = not state.get("covid_noticias_iniciado")
+    state["covid_noticias_iniciado"] = True
+    dias = 30 if primeira else 3
+    items: List[Dict[str, Any]] = []
+    for q in BUSCAS_COVID:
+        url = ("https://news.google.com/rss/search?q=" + urllib.request.quote(f"{q} when:{dias}d")
+               + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+        try:
+            xml = urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=25).read().decode("utf-8", "ignore")
+        except Exception as e:
+            print(f"[covid-noticias] {e}")
+            continue
+        for bloco in re.findall(r"<item>.*?</item>", xml, re.S):
+            def tag(n: str) -> str:
+                m = re.search(rf"<{n}[^>]*>(.*?)</{n}>", bloco, re.S)
+                return _html.unescape(re.sub(r"^<!\[CDATA\[|\]\]>$", "", m.group(1).strip())) if m else ""
+            fonte = tag("source") or "Imprensa"
+            titulo = re.sub(rf"\s+-\s+{re.escape(fonte)}$", "", tag("title"))
+            cidade = next((c for c in ("Dracena", "Junqueirópolis", "Junqueiropolis") if c.lower() in titulo.lower()), "")
+            if not cidade or not re.search(r"covid|coronav", titulo, re.I):
+                continue  # so o que fala de COVID E da cidade no titulo
+            chave = re.sub(r"\W+", "", titulo.lower())[:80]
+            if chave in vistos:
+                continue
+            vistos.append(chave)
+            try:
+                dt = parsedate_to_datetime(tag("pubDate")).astimezone(agora.tzinfo)
+            except Exception:
+                continue
+            if (agora - dt).days > dias:
+                continue
+            cidade = "Junqueirópolis" if cidade.startswith("Junq") else cidade
+            badge = "🟢 [JUNQUEIRÓPOLIS]" if cidade == "Junqueirópolis" else "🔵 [DRACENA]"
+            items.append({
+                "id": "covnot_" + chave[:40],
+                "priority": 2,
+                "etiqueta": f"🦠 COVID — {cidade.upper()} — NA IMPRENSA",
+                "tag_header": f"{badge} 🦠 COVID — NOTÍCIA ({fonte})",
+                "titulo": titulo,
+                "resumo": (f"📰 Segundo {fonte}: {titulo}\n🩺 Com sintomas: máscara perto de outras pessoas, procure a "
+                           "unidade de saúde e mantenha a vacina em dia."),
+                "fonte": f"{fonte} (imprensa)",
+                "link": tag("link"),
+                "data_dado": dt.strftime("%d/%m/%Y %H:%M"),
+            })
+    state["covid_noticias_vistas"] = vistos[-400:]
+    return items[:6]

@@ -180,6 +180,9 @@ def main() -> int:
         max_dias = int(cfg.get("max_dias_item", 7))
         ok = []
         for it in itens:
+            if str(it.get("id", "")).startswith("covnot_"):  # COVID na imprensa: tem o proprio limite (30 dias na 1a vez)
+                ok.append(it)
+                continue
             info = describe_event_date(str(it.get("data_dado", ""))[:10])
             if info.get("parsed") and info.get("days_ago", 0) > max_dias:
                 print(f"[recentes] descartado (antigo, {info.get('days_ago')} dias): {str(it.get('titulo', ''))[:70]}")
