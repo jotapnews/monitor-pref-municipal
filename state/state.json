@@ -1575,6 +1575,17 @@
         "Flórida Paulista"
       ],
       "visto_em": "14/12/2026 09:00"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Carro capota em grave colisão em semáforo no centro de Junqueirópolis",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/carro-capota-em-grave-colisao-em-semaforo-no-centro-de-junqueiropolis/",
+      "cidades": [
+        "Junqueirópolis"
+      ],
+      "visto_em": "14/12/2026 13:50"
     }
   ],
   "imprensa_descartados": [
@@ -1671,7 +1682,9 @@
     "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-importunacao-sexual-dentro-de-onibus-na-marechal-rondon/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/nova-lei-muda-regras-para-criacao-e-apreensao-de-animais-em-presidente-prudente-entenda.ghtml",
     "https://altapaulistanews.com.br/geral/grande-sp-r-4-bi-tabela-sus-paulista/",
-    "https://altapaulistanews.com.br/policia/drones-e-helicopteros-reforcam-a-seguranca-no-litoral-durante-a-operacao-verao-integrada/"
+    "https://altapaulistanews.com.br/policia/drones-e-helicopteros-reforcam-a-seguranca-no-litoral-durante-a-operacao-verao-integrada/",
+    "https://altapaulistanews.com.br/saopaulo/tabela-sus-paulista-investe-r-3267-milhoes-em-57-hospitais-da-baixada-santista-e-registro/",
+    "https://altapaulistanews.com.br/brasil/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6291,7 +6304,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 263,
+  "aviso_varredura_id": 278,
   "audios_enviados": [
     {
       "id": 159,
@@ -6329,7 +6342,7 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 13:34",
+  "ultima_varredura": "2026-12-14 13:48",
   "instagram": {
     "vistos": [
       "18657744082040627",
