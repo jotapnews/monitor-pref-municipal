@@ -628,6 +628,10 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
             tg.send_message(chat_id, "Use o número da lista: /parar 2")
     elif re.search(r"o que (voce|você) est[aá] vigiando", texto.lower()):
         tg.send_message(chat_id, lista_vigias(ch), reply_markup=MENU)
+    elif cmd.startswith("/") and cmd not in ("/start", "/menu", "/ajuda"):
+        tg.send_message(chat_id, f"Não conheço o comando {esc(cmd)}. Os que eu entendo:\n"
+                                 "<code>/verificar frase</code> · <code>/vigiar tema</code> · <code>/ultimos nome</code> · "
+                                 "<code>/vigias</code> · <code>/parar 2</code> · <code>investigar cidade</code>", reply_markup=MENU)
 
 
 def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, automatico: bool) -> None:
