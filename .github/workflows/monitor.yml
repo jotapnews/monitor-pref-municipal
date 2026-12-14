@@ -41,8 +41,15 @@ jobs:
         run: |
           git config user.name "Monitoramento JP Bot"
           git config user.email "monitoramento-jp@users.noreply.github.com"
-          for f in state/state.json state/tce_hist.json state/emendas.json; do [ -f "$f" ] && git add "$f"; done
-          git diff --cached --quiet || (git commit -m "chore: atualizar estado do monitoramento" && (git push || (git pull --rebase -X theirs && git push)))
+          mkdir -p /tmp/salvar
+          for f in state/state.json state/tce_hist.json state/emendas.json; do [ -f "$f" ] && cp "$f" /tmp/salvar/; done
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -f -B main origin/main
+            for f in state/state.json state/tce_hist.json state/emendas.json; do [ -f "/tmp/salvar/$(basename $f)" ] && cp "/tmp/salvar/$(basename $f)" "$f" && git add "$f"; done
+            git diff --cached --quiet && break
+            git commit -q -m "chore: atualizar estado do monitoramento" && git push -q origin main && break
+            sleep 4
+          done
 
       # Ciclo continuo: ao terminar, dispara a proxima execucao sozinho
       # (nao depende do agendamento do GitHub, que pode atrasar ou nao disparar).
