@@ -1171,6 +1171,14 @@
       "data": "14/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7497/atencao/",
       "visto_em": "14/12/2026 16:21"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Atenção",
+      "resumo": "PAT de Adamantina anuncia vagas de emprego para atendente e estagiário\r\n \r\n \r\nO Posto de...",
+      "data": "14/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7498/atencao/",
+      "visto_em": "14/12/2026 16:36"
     }
   ],
   "imprensa_news": [
@@ -6566,7 +6574,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 368,
+  "aviso_varredura_id": 372,
   "audios_enviados": [
     {
       "id": 159,
@@ -6619,7 +6627,7 @@
       "em": "2026-12-14 15:54"
     }
   ],
-  "ultima_varredura": "2026-12-14 16:28",
+  "ultima_varredura": "2026-12-14 16:35",
   "instagram": {
     "vistos": [
       "18091356485703234",
