@@ -374,6 +374,7 @@ def markup_lista(ch: Dict[str, Any]) -> Dict[str, Any]:
 
 
 CFG: Dict[str, Any] = {}
+FONTES_PATH: List[str] = []
 
 
 def politico_do_termo(termo: str) -> Optional[Dict[str, Any]]:
@@ -415,8 +416,9 @@ def ambiguo(termo: str) -> List[str]:
     return nomes if len(nomes) > 1 else []
 
 
-def ultimos_ig(p: Dict[str, Any], n: int = 3) -> List[str]:
-    """Ultimos posts do perfil pela API oficial da Meta (precisa do secret META_TOKEN). Stories a Meta nao libera."""
+def ultimos_ig(p: Dict[str, Any], desde: Optional[datetime] = None, n: int = 3) -> List[str]:
+    """Posts do perfil pela API oficial da Meta (secret META_TOKEN). Com 'desde': todos os posts do periodo.
+    Stories a Meta nao libera."""
     import json as _json
     import urllib.request as _ur
     token = os.environ.get("META_TOKEN", "").strip()
@@ -429,45 +431,121 @@ def ultimos_ig(p: Dict[str, Any], n: int = 3) -> List[str]:
         return [f"📸 @{handle} é conta pessoal: a Meta só deixa ler contas profissionais."]
     if not token or not conf.get("ig_user_id"):
         return ["📸 Instagram ainda desligado (falta o secret META_TOKEN no GitHub)."]
-    campos = f"business_discovery.username({handle}){{media.limit({n}){{caption,timestamp,permalink,media_type}}}}"
+    limite = 50 if desde else n
+    campos = f"business_discovery.username({handle}){{media.limit({limite}){{caption,timestamp,permalink,media_type}}}}"
     url = (f"https://graph.facebook.com/{conf.get('versao_api', 'v27.0')}/{conf['ig_user_id']}?fields="
            + urllib.parse.quote(campos, safe="(){},.") + "&access_token=" + urllib.parse.quote(token))
     try:
-        with _ur.urlopen(_ur.Request(url), timeout=20) as r:
+        with _ur.urlopen(_ur.Request(url), timeout=25) as r:
             dados = _json.loads(r.read().decode("utf-8"))
     except Exception as e:
         print(f"[vigia] instagram {handle}: {e}")
         return [f"📸 Não consegui ler o Instagram de @{handle} agora (a Meta recusou ou o token venceu)."]
-    out = []
+    posts = []
     for m in ((dados.get("business_discovery") or {}).get("media") or {}).get("data", []):
         try:
             dtp = datetime.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S") - timedelta(hours=3)
         except Exception:
-            dtp = None
-        tipo = {"VIDEO": "vídeo/reel", "CAROUSEL_ALBUM": "carrossel", "IMAGE": "foto"}.get(m.get("media_type", ""), "post")
+            continue
+        if desde and dtp < desde:
+            continue
+        posts.append((dtp, m))
+    if not posts:
+        return [f"📸 Nenhum post de @{handle} no período."]
+    out = []
+    detalhado = len(posts) <= 4
+    for dtp, m in posts[:15]:
+        tipo = {"VIDEO": "reel", "CAROUSEL_ALBUM": "carrossel", "IMAGE": "foto"}.get(m.get("media_type", ""), "post")
         leg = re.sub(r"\s+", " ", m.get("caption") or "(sem legenda)").strip()
-        out.append(f"📸 <b>{tipo}</b> · {idade_txt(dtp)}\n{esc(leg[:400])}{'…' if len(leg) > 400 else ''}\n"
-                   f'<a href="{esc(m.get("permalink", ""))}">Ver no Instagram</a>')
-    return out or [f"📸 @{handle} não tem posts visíveis."]
+        corte = 400 if detalhado else 140
+        out.append(f"📸 <b>{dtp.strftime('%d/%m')}</b> {tipo} · {esc(leg[:corte])}{'…' if len(leg) > corte else ''} "
+                   f'<a href="{esc(m.get("permalink", ""))}">ver</a>')
+    if len(posts) > 15:
+        out.append(f"<i>+{len(posts) - 15} posts mais antigos no período.</i>")
+    if desde and len(posts) >= limite:
+        out.append("<i>(a Meta devolve no máximo 50 posts por consulta)</i>")
+    return [f"<b>{len(posts)} post(s) no período</b>"] + out
 
 
-def ultimos_sobre(termo: str, fontes: List[Dict[str, str]]) -> str:
-    """Ao comecar a vigiar: mostra JA o que tem de mais recente (posts + documentos + noticias dos ultimos 7 dias)."""
-    partes = [f"<b>📌 O mais recente sobre {esc(termo)}:</b>"]
+def tce_do_politico(p: Dict[str, Any], desde: datetime) -> List[str]:
+    """Pagamentos da Prefeitura no nome do politico (TCE-SP, historico do Monitoramento)."""
+    tce = (load_json(FONTES_PATH[0].replace("state.json", "tce_hist.json"), {}) or {}).get("tce_hist", {}) if FONTES_PATH else {}
+    nome = p.get("nome_destaque", "")
+    regs = []
+    for mes, d in tce.items():
+        for r in (d.get("pessoas") or {}).get(nome, []):
+            try:
+                dt_r = datetime.strptime(r["dt"], "%d/%m/%Y")
+            except Exception:
+                continue
+            if dt_r >= desde and r.get("vl", 0) > 0:
+                regs.append((dt_r, r))
+    if not regs:
+        return []
+    regs.sort(key=lambda x: x[0], reverse=True)
+    total = sum(r["vl"] for _, r in regs)
+    linhas = [f"<b>💰 TCE: {len(regs)} pagamento(s) da Prefeitura no nome dele, total R$ "
+              + f"{total:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + "</b> (o TCE não informa o motivo)"]
+    for d_, r in regs[:5]:
+        linhas.append(f"• {d_.strftime('%d/%m/%Y')}: R$ " + f"{r['vl']:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+                      + f" (empenho {esc(r.get('emp', ''))})")
+    linhas.append('<a href="https://transparencia.tce.sp.gov.br/municipio/junqueiropolis">Portal do TCE-SP</a>')
+    return linhas
+
+
+def _periodo(txt: str) -> Tuple[Optional[datetime], int, str]:
+    """'mes' -> desde dia 1; '3 meses' -> 90 dias; '7 dias'; padrao 30 dias. Retorna (desde, horas, rotulo)."""
+    agora = now_sp().replace(tzinfo=None)
+    t = norm(txt)
+    if re.search(r"\bmes( atual)?\b|\bmes$|este mes", t) and not re.search(r"\d+\s*mes", t):
+        desde = agora.replace(day=1, hour=0, minute=0)
+        return desde, max(24, int((agora - desde).total_seconds() // 3600) + 1), "mês atual"
+    m = re.search(r"(\d+)\s*(mes|meses|dia|dias|ano|anos)", t)
+    if m:
+        n = int(m.group(1))
+        dias = n * (30 if m.group(2).startswith("mes") else 365 if m.group(2).startswith("ano") else 1)
+        dias = min(dias, 365)
+        un = {"mes": "mês", "meses": "meses", "dia": "dia", "dias": "dias", "ano": "ano", "anos": "anos"}[m.group(2)]
+        if n > 1 and un in ("mês", "dia", "ano"):
+            un = {"mês": "meses", "dia": "dias", "ano": "anos"}[un]
+        return agora - timedelta(days=dias), dias * 24, f"últimos {n} {un}"
+    desde = agora.replace(day=1, hour=0, minute=0)  # padrao: SO o mes atual (nada antigo)
+    return desde, max(24, int((agora - desde).total_seconds() // 3600) + 1), "mês atual"
+
+
+def ultimos_sobre(termo: str, fontes: List[Dict[str, str]], periodo: str = "") -> str:
+    """Posts + pagamentos TCE + documentos e noticias do periodo (mais recentes primeiro)."""
+    desde, horas, rotulo = _periodo(periodo)
+    partes = [f"<b>📌 {esc(termo)} — {rotulo}:</b>"]
     p = politico_do_termo(termo)
     if p:
-        partes.append(f"<b>Instagram de {esc(p.get('nome_destaque', ''))}</b> (últimos posts; stories a Meta não libera):")
-        partes += ultimos_ig(p)
+        partes.append(f"<b>Instagram de {esc(p.get('nome_destaque', ''))}</b> (posts e reels; stories a Meta não libera):")
+        partes.append("\n".join(ultimos_ig(p, desde=desde)))
+        tce = tce_do_politico(p, desde)
+        if tce:
+            partes.append("\n".join(tce))
     busca = f"{_nome_completo(p)} (Junqueirópolis)" if p else termo
-    achados = juntar(termo, fontes, 168)[:4]
+    achados = juntar(termo, fontes, horas)
     if achados:
-        partes.append(f"<b>Documentos e notícias sobre {esc(busca)} (7 dias):</b>")
-        for f in achados:
+        partes.append(f"<b>Documentos e notícias sobre {esc(busca)}:</b>")
+        for f in achados[:8]:
             partes.append(f"{'🏛️' if f['oficial'] else '📰'} <b>{esc(f['fonte'])}</b> · {idade_txt(datetime.fromisoformat(f['dt']))}\n"
                           f"{esc(f['titulo'][:160])}\n{_ln(f['link'])}")
+        if len(achados) > 8:
+            partes.append(f"<i>+{len(achados) - 8} mais antigos.</i>")
     else:
-        partes.append(f"Nenhum documento ou notícia sobre {esc(busca)} nos últimos 7 dias. Aviso quando sair.")
+        partes.append(f"Nenhum documento ou notícia sobre {esc(busca)} no período.")
     return "\n\n".join(partes)
+
+
+def botoes_periodo(ch: Dict[str, Any], termo: str) -> Dict[str, Any]:
+    h = hashlib.sha1(termo.encode("utf-8")).hexdigest()[:8]
+    ch.setdefault("ultimos", {})[h] = termo[:200]
+    return {"inline_keyboard": [[{"text": "📅 Hoje e ontem", "callback_data": f"v:ul:{h}:2 dias"},
+                                 {"text": "7 dias", "callback_data": f"v:ul:{h}:7 dias"}],
+                                [{"text": "3 meses", "callback_data": f"v:ul:{h}:3 meses"},
+                                 {"text": "6 meses", "callback_data": f"v:ul:{h}:6 meses"}],
+                                [{"text": "👀 Vigiar", "callback_data": f"v:vg:{h}"}]]}
 
 
 def lista_vigias(ch: Dict[str, Any]) -> str:
@@ -524,7 +602,13 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
                             else "⏸️ Detetives pausados. Ainda dá para tocar em 🕵️ Investigar agora.", reply_markup=DET_MENU)
         return
     if cb:
-        if data.startswith("v:jn:"):
+        if data.startswith("v:ul:"):
+            _, _, h, per = data.split(":", 3)
+            termo = (ch.get("ultimos") or {}).get(h)
+            tg.answer_callback_query(cb["id"], "Buscando...")
+            if termo:
+                tg.send_message(chat_id, ultimos_sobre(termo, fontes, per), reply_markup=botoes_periodo(ch, termo))
+        elif data.startswith("v:jn:"):
             _, _, h, hs = data.split(":")
             frase = (ch.get("ultimos") or {}).get(h)
             tg.answer_callback_query(cb["id"], "Buscando...")
@@ -541,7 +625,7 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
                 tg.answer_callback_query(cb["id"], "👀 Vigiando!")
                 tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(frase)}</b>\nAviso o que for <b>novo</b>. "
                                          "Agora, o mais recente:")
-                tg.send_message(chat_id, ultimos_sobre(frase, fontes), reply_markup=MENU)
+                tg.send_message(chat_id, ultimos_sobre(frase, fontes), reply_markup=botoes_periodo(ch, frase))
         elif data.startswith("v:pp:"):
             try:
                 ch["vigias"].pop(int(data[5:]))
@@ -614,10 +698,15 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
             ch["vigias"].append(novo_vigia(alvo, fontes))
             tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(alvo)}</b>\nDaqui para frente aviso tudo o que for "
                                      "<b>novo</b>, com a fonte e a data. Agora, o mais recente:")
-            tg.send_message(chat_id, ultimos_sobre(alvo, fontes), reply_markup=MENU)
+            tg.send_message(chat_id, ultimos_sobre(alvo, fontes), reply_markup=botoes_periodo(ch, alvo))
     elif cmd in ("/ultimos", "/recentes"):
-        tg.send_message(chat_id, ultimos_sobre(resto.strip(), fontes) if resto.strip() else
-                        "Mande: /ultimos Neto Furini", reply_markup=MENU)
+        m_p = re.search(r"\s*(m[eê]s( atual)?|\d+\s*(?:m[eê]s|meses|dias?|anos?))\s*$", resto.strip(), re.I)
+        termo = resto.strip()[:m_p.start()].strip() if m_p else resto.strip()
+        if not termo:
+            tg.send_message(chat_id, "Mande: /ultimos Neto Furini (ou /ultimos Neto Furini 6 meses)", reply_markup=MENU)
+        else:
+            tg.send_message(chat_id, ultimos_sobre(termo, fontes, m_p.group(1) if m_p else ""),
+                            reply_markup=botoes_periodo(ch, termo))
     elif cmd in ("/vigias", "/lista"):
         tg.send_message(chat_id, lista_vigias(ch), reply_markup=markup_lista(ch))
     elif cmd == "/parar":
@@ -693,6 +782,7 @@ def main() -> int:
     tg = TelegramClient(token)
     cfg = load_json(a.config, {}) or {}
     CFG.update(cfg)
+    FONTES_PATH.append(a.fontes)
     vst = load_json(a.state, {}) or {}
     fontes = carregar_fontes(a.fontes, cfg)
     fim = time.monotonic() + a.listen
