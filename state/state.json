@@ -35,7 +35,8 @@
     "ch_aecb8dbdc1",
     "ch_f2603d68af",
     "ac_68bf7afeba",
-    "ac_69156609f7"
+    "ac_69156609f7",
+    "ac_e6cbf73290"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -62,7 +63,8 @@
     "f0333176ccb5",
     "9db9acb00a85",
     "65668c152b6d",
-    "377a86ad75db"
+    "377a86ad75db",
+    "3eb9dd2e31f3"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T10:18:47.292520-03:00",
@@ -600,6 +602,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 10:20",
       "message_id": 231
+    },
+    "ac_e6cbf73290": {
+      "id": "ac_e6cbf73290",
+      "priority": 1,
+      "etiqueta": "ALERTA CIVIL — JUNQUEIRÓPOLIS",
+      "tag_header": "🚨🚨 [ALERTA CIVIL — TOPO DA FILA] (JUNQUEIRÓPOLIS)",
+      "titulo": "Chuvas Intensas (Junqueirópolis)",
+      "resumo": "Chuvas Intensas (Perigo Potencial) para Junqueirópolis.\nVigência oficial: 2026-12-17 00:00 até 2026-12-17 23:59\nRiscos: Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h). Baixo risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e de descargas elétricas.\nOrientação Defesa Civil/INMET: Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda).; Evite usar aparelhos eletrônicos ligados à tomada.",
+      "fonte": "INMET / Defesa Civil (Alerta Oficial)",
+      "link": "https://alertas2.inmet.gov.br/28892",
+      "data_dado": "2026-12-17 00:00",
+      "aviso": "Alerta oficial de órgão competente. Sempre verificar atualização antes de publicar.",
+      "content_hash": "3eb9dd2e31f3",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 10:27",
+      "message_id": 234
     }
   },
   "viagens_cache": {
@@ -6203,11 +6221,11 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 10:20 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[ALERTA CIVIL — JUNQUEIRÓPOLIS E DRACENA]</b> Tempestade (Junqueirópolis e Dracena)\n   📅 Publicado: 2026-12-15 00:00 (terça-feira — aconteceu amanhã)\n   📝 Tempestade (Perigo) para Junqueirópolis e Dracena.\n   🔗 <a href=\"https://alertas2.inmet.gov.br/28890\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 10:27 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[ALERTA CIVIL — JUNQUEIRÓPOLIS]</b> Chuvas Intensas (Junqueirópolis)\n   📅 Publicado: 2026-12-17 00:00 (quinta-feira — aconteceu em 3 dias)\n   📝 Chuvas Intensas (Perigo Potencial) para Junqueirópolis.\n   🔗 <a href=\"https://alertas2.inmet.gov.br/28892\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 233,
+  "aviso_varredura_id": 236,
   "audios_enviados": [
     {
       "id": 159,
@@ -6245,5 +6263,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 10:18"
+  "ultima_varredura": "2026-12-14 10:25"
 }
