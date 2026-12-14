@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799375,
+  "last_update_id": 972799377,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -1163,6 +1163,14 @@
       "data": "14/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113829/natal-em-familia-dracena-tera-programacao-especial-com-atracoes-culturais-ate-23-de-dezembro/",
       "visto_em": "14/12/2026 15:45"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Atenção",
+      "resumo": "Prefeitura de Adamantina reforça orientação aos produtores rurais sobre a Campanha de Vacinação...",
+      "data": "14/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7497/atencao/",
+      "visto_em": "14/12/2026 16:21"
     }
   ],
   "imprensa_news": [
@@ -1936,7 +1944,8 @@
     "https://altapaulistanews.com.br/policia/tres-armas-de-fogo-silenciador-e-228-municoes-sao-apreendidos-pela-policia-militar-em-areiopolis/",
     "https://altapaulistanews.com.br/saopaulo/natal-santos-vale-ribeira/",
     "https://altapaulistanews.com.br/brasil/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002/",
-    "https://altapaulistanews.com.br/geral/policia-civil-e-mp-realizam-operacao-contra-grupo-investigado-por-sequestro-de-empresas-em-sp/"
+    "https://altapaulistanews.com.br/geral/policia-civil-e-mp-realizam-operacao-contra-grupo-investigado-por-sequestro-de-empresas-em-sp/",
+    "https://altapaulistanews.com.br/policia/placa-clonada-leva-pm-a-recuperacao-de-carro-furtado-em-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6557,7 +6566,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 358,
+  "aviso_varredura_id": 362,
   "audios_enviados": [
     {
       "id": 159,
@@ -6610,7 +6619,7 @@
       "em": "2026-12-14 15:54"
     }
   ],
-  "ultima_varredura": "2026-12-14 16:13",
+  "ultima_varredura": "2026-12-14 16:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
