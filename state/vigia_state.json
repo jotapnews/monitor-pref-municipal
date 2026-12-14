@@ -1,11 +1,24 @@
 {
-  "last_update_id": 416236508,
+  "last_update_id": 416236509,
   "chats": {
     "-5550199099": {
       "autorizado": true,
       "vigias": [],
-      "aguardando": {
-        "551453458": "verificar"
+      "aguardando": {},
+      "detetives": {
+        "ligado": true,
+        "cidades": [
+          "junqueiropolis"
+        ],
+        "vistos": [
+          "fead39e280d4"
+        ],
+        "dia": "2026-12-14",
+        "n_dia": 1,
+        "ultimo": "2026-12-14T14:01:44.119446-03:00"
+      },
+      "ultimos": {
+        "2f61cc3e": "/ultimos Neto Furini"
       }
     },
     "-1005740504197": {
