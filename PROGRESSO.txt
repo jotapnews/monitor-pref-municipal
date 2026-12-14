@@ -1,0 +1,2 @@
+
+[14/12/2026] VIGIA: novidade com FOTO de capa (og:image) + legenda igual ao card do site; sem foto vai texto. Blogs (Blogger/WordPress) lidos pelo FEED (pesmodding label achava 0 posts antes). _chave_url de post de blog = endereço (antes o "número" era o ano 2026). Resumo do post pelo texto do post. chave_v=2: 1ª rodada só registra (sem enxurrada). Commit 79ed3b5 em main.
