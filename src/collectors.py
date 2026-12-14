@@ -2180,6 +2180,11 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
         collect_imprensa_regional(cfg, state)  # imprensa regional (NAO oficial, rotulada)
     except Exception as e:
         print(f"[regiao] Erro geral: {e}")
+    try:  # 🦠 numeros de COVID / sindrome respiratoria grave por cidade (base SRAG do SUS, semanal)
+        from srag import coletar as coletar_srag
+        collected.extend(coletar_srag(state, now_sp()))
+    except Exception as e:
+        print(f"[srag] Erro: {e}")
     try:  # 🦠 saude/covid: noticia oficial de Dracena e Junqueiropolis vai na hora
         collected.extend(collect_saude_oficial(cfg, state))
     except Exception as e:
