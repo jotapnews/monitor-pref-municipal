@@ -216,6 +216,11 @@ def _juntar_bruto(frase: str, fontes: List[Dict[str, str]], horas: int, ao_vivo:
     return achados
 
 
+def eh_junq(frase: str) -> bool:
+    t = norm(frase)
+    return bool(politico_do_termo(frase)) or any(w in t for w in ("junqueiropolis", "camara", "vereador", "emenda"))
+
+
 def _nome_completo(p: Dict[str, Any]) -> str:
     nd = p.get("nome_destaque", "")
     curto = re.sub(r"\s*\(.*$", "", nd)
@@ -265,6 +270,9 @@ def verificar(frase: str, fontes: List[Dict[str, str]], horas: int = 48) -> str:
     if not pal:
         return "Não entendi o que verificar. Escreva uma frase, por exemplo: <i>concurso na prefeitura de Dracena</i>."
     achados = juntar(frase, fontes, horas)
+    if eh_junq(frase):  # Junqueiropolis / politicos: oficial primeiro; imprensa so se cita Junqueiropolis
+        achados = ([f for f in achados if f["oficial"]] +
+                   [f for f in achados if not f["oficial"] and "junqueiropolis" in f["texto"]])
     oficiais = [f for f in achados if f["oficial"]]
     fontes_dist = {f["fonte"] for f in achados}
     agora = now_sp().strftime("%d/%m às %Hh%M")
