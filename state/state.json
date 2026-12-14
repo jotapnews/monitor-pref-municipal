@@ -1564,7 +1564,9 @@
     "https://altapaulistanews.com.br/geral/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/",
     "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente",
     "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo",
-    "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro"
+    "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro",
+    "https://altapaulistanews.com.br/geral/parques-estaduais-de-sp-terao-programacao-gratuita-sobre-mudancas-climaticas/",
+    "https://altapaulistanews.com.br/policia/491-policiais-militares-se-formam-como-3o-sargentos-em-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6184,7 +6186,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 223,
+  "aviso_varredura_id": 224,
   "audios_enviados": [
     {
       "id": 159,
@@ -6222,5 +6224,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 09:27"
+  "ultima_varredura": "2026-12-14 09:34"
 }
