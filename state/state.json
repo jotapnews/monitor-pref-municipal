@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799378,
+  "last_update_id": 972799379,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -1984,7 +1984,9 @@
     "https://altapaulistanews.com.br/policia/pm-prende-mulher-com-cartoes-bancarios-furtados-em-itaquaquecetuba/",
     "https://altapaulistanews.com.br/economia/trabalhador-fica-so-com-15-do-valor-da-industria-de-superchip-de-ia/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-investe-r-7383-mil-na-implantacao-do-cras-piratininga-em-itaquaquecetuba/",
-    "https://altapaulistanews.com.br/policia/com-apenas-23-dias-de-vida-recem-nascida-e-salva-por-policiais-militares-em-carapicuiba/"
+    "https://altapaulistanews.com.br/policia/com-apenas-23-dias-de-vida-recem-nascida-e-salva-por-policiais-militares-em-carapicuiba/",
+    "https://altapaulistanews.com.br/saopaulo/transporte-sobre-trilhos-alcanca-a-marca-de-r-100-bilhoes-para-maior-expansao-e-modernizacao-da-historia-em-sao-paulo/",
+    "https://altapaulistanews.com.br/brasil/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6642,7 +6644,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 416,
+  "aviso_varredura_id": 418,
   "audios_enviados": [
     {
       "id": 159,
@@ -6700,7 +6702,7 @@
       "em": "2026-12-14 17:50"
     }
   ],
-  "ultima_varredura": "2026-12-14 18:53",
+  "ultima_varredura": "2026-12-14 19:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6997,6 +6999,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 417
+    "-1005740504197": 419
   }
 }
