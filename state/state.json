@@ -1443,6 +1443,17 @@
         "Lucélia"
       ],
       "visto_em": "14/12/2026 08:31"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Homem é preso em flagrante após agredir irmã adolescente em Flórida Paulista",
+      "resumo": "",
+      "data": "14/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/homem-preso-agredir-irma-adolescente-florida-paulista/",
+      "cidades": [
+        "Flórida Paulista"
+      ],
+      "visto_em": "14/12/2026 09:00"
     }
   ],
   "imprensa_descartados": [
@@ -1515,7 +1526,8 @@
     "https://altapaulistanews.com.br/social/governo-de-sp-entrega-condominio-em-tatui-para-pessoas-idosas-em-situacao-de-vulnerabilidade-social/",
     "https://altapaulistanews.com.br/geral/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/",
     "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente",
-    "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo"
+    "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo",
+    "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6135,7 +6147,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 214,
+  "aviso_varredura_id": 215,
   "audios_enviados": [
     {
       "id": 159,
@@ -6173,5 +6185,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 08:51"
+  "ultima_varredura": "2026-12-14 08:58"
 }
