@@ -48,7 +48,9 @@
     "saude_9093645a12",
     "igerro_27bddd05c4",
     "pncp_affa81a006",
-    "do_338b8ec810"
+    "do_338b8ec810",
+    "chuva6h_210b498994",
+    "chuva6h_f9f4011fc6"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -88,11 +90,15 @@
     "eafada762996",
     "da82166e2adb",
     "7c30777a610d",
-    "a1e03e088c53"
+    "a1e03e088c53",
+    "a2575059b136",
+    "b13475817024"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
-    "chuva:dracena": "2026-12-14T13:27:02.106234-03:00"
+    "chuva:dracena": "2026-12-14T13:27:02.106234-03:00",
+    "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
+    "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -711,6 +717,36 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 15:23",
       "message_id": 331
+    },
+    "chuva6h_210b498994": {
+      "id": "chuva6h_210b498994",
+      "priority": 2,
+      "etiqueta": "🌧️ CHUVA NAS PRÓXIMAS HORAS — DRACENA",
+      "tag_header": "🔵 [DRACENA] 🌧️ CHUVA NAS PRÓXIMAS HORAS",
+      "titulo": "Dracena: chuva fraca prevista, pico às 15h (1,2 mm em 1 hora)",
+      "resumo": "⏱️ Próximas 6 horas (atualizado às 15:30):\n🌧️ 15h: 71% de chance · 1,2 mm\n🌦️ 16h: 70% de chance · 0,3 mm\n🌦️ 17h: 65% de chance · 0,2 mm\n🌦️ 18h: 57% de chance · 0,3 mm\n🌦️ 19h: 43% de chance · 0,1 mm\n🌤️ 20h: 25% de chance · 0,0 mm\n💧 Total previsto: 2,1 mm\n🩺 Chuva fraca: leve guarda-chuva; atenção a pista escorregadia.\nℹ️ Previsão de modelo meteorológico (Open-Meteo). Alertas OFICIAIS vêm do INMET/Defesa Civil e chegam aqui separados.",
+      "fonte": "Open-Meteo (previsão hora a hora)",
+      "link": "https://open-meteo.com/en/docs#latitude=-21.4825&longitude=-51.5336",
+      "data_dado": "14/12/2026 15:30",
+      "content_hash": "a2575059b136",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:30",
+      "message_id": 334
+    },
+    "chuva6h_f9f4011fc6": {
+      "id": "chuva6h_f9f4011fc6",
+      "priority": 2,
+      "etiqueta": "🌧️ CHUVA NAS PRÓXIMAS HORAS — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🌧️ CHUVA NAS PRÓXIMAS HORAS",
+      "titulo": "Junqueirópolis: chuva fraca prevista, pico às 15h (1,1 mm em 1 hora)",
+      "resumo": "⏱️ Próximas 6 horas (atualizado às 15:30):\n🌧️ 15h: 71% de chance · 1,1 mm\n🌦️ 16h: 70% de chance · 0,6 mm\n☁️ 17h: 65% de chance · 0,0 mm\n☁️ 18h: 57% de chance · 0,0 mm\n🌦️ 19h: 43% de chance · 0,1 mm\n🌤️ 20h: 25% de chance · 0,0 mm\n💧 Total previsto: 1,8 mm\n🩺 Chuva fraca: leve guarda-chuva; atenção a pista escorregadia.\nℹ️ Previsão de modelo meteorológico (Open-Meteo). Alertas OFICIAIS vêm do INMET/Defesa Civil e chegam aqui separados.",
+      "fonte": "Open-Meteo (previsão hora a hora)",
+      "link": "https://open-meteo.com/en/docs#latitude=-21.5142&longitude=-51.4336",
+      "data_dado": "14/12/2026 15:30",
+      "content_hash": "b13475817024",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:30",
+      "message_id": 335
     }
   },
   "viagens_cache": {
@@ -6418,12 +6454,12 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:23 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[DIÁRIO OFICIAL — DRACENA]</b> Edição nº 1435 — Dracena\n   📅 Publicado: 14/12/2026 às 15h03 (segunda-feira — aconteceu hoje)\n   📝 • TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.204/2026.\n   🔗 <a href=\"https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1885\">Abrir no site oficial</a>\n   📥 <a href=\"https://www.dracena.sp.gov.br/uploads/diario_202625141503d5e40d8da5c0edd607a612cde822fb65.pdf\">Baixar PDF</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:30 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🌧️ CHUVA NAS PRÓXIMAS HORAS — DRACENA]</b> Dracena: chuva fraca prevista, pico às 15h (1,2 mm em 1 hora)\n   📅 Publicado: 14/12/2026 15:30 (segunda-feira — aconteceu hoje)\n   📝 ⏱️ Próximas 6 horas (atualizado às 15:30):\n   🔗 <a href=\"https://open-meteo.com/en/docs#latitude=-21.4825&amp;longitude=-51.5336\">Abrir no site oficial</a>\n2. <b>[🌧️ CHUVA NAS PRÓXIMAS HORAS — JUNQUEIRÓPOLIS]</b> Junqueirópolis: chuva fraca prevista, pico às 15h (1,1 mm em 1 hora)\n   📅 Publicado: 14/12/2026 15:30 (segunda-feira — aconteceu hoje)\n   📝 ⏱️ Próximas 6 horas (atualizado às 15:30):\n   🔗 <a href=\"https://open-meteo.com/en/docs#latitude=-21.5142&amp;longitude=-51.4336\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 330,
+  "aviso_varredura_id": 337,
   "audios_enviados": [
     {
       "id": 159,
@@ -6471,7 +6507,7 @@
       "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 15:15",
+  "ultima_varredura": "2026-12-14 15:30",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6650,5 +6686,15 @@
     "cv:376773240:2012-03-09:146250.0",
     "cv:376773304:2018-04-05:146250.0",
     "cv:378002540:2020-07-24:222857.14"
-  ]
+  ],
+  "chuva_horas": {
+    "junqueiropolis": {
+      "nivel": "fraca",
+      "ate": "2026-12-14T15:30-03:00"
+    },
+    "dracena": {
+      "nivel": "fraca",
+      "ate": "2026-12-14T15:30-03:00"
+    }
+  }
 }
