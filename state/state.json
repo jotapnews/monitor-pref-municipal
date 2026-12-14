@@ -47,8 +47,7 @@
     "ig_6a3fe890c0",
     "saude_9093645a12",
     "igerro_27bddd05c4",
-    "pncp_affa81a006",
-    "do_338b8ec810"
+    "pncp_affa81a006"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -87,8 +86,7 @@
     "8cb0f90088c2",
     "eafada762996",
     "da82166e2adb",
-    "7c30777a610d",
-    "a1e03e088c53"
+    "7c30777a610d"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
@@ -692,25 +690,6 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 15:02",
       "message_id": 321
-    },
-    "do_338b8ec810": {
-      "id": "do_338b8ec810",
-      "priority": 2,
-      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
-      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
-      "titulo": "Edição nº 1435 — Dracena",
-      "resumo": "Resumo automático do PDF (16 páginas — não precisa abrir para entender):\n• TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.204/2026.\n• INEXIGIBILIDADE DE CHAMAMENTO PÚBLICO E HOMOLOGAÇÃO, nos seguintes termos: — Trata-se de justificativa para inexigibilidade de chamamento público que tem por\n• Termo de Colaboração será precedida de processo de inexigibilidade de chamamento público, no que tange aos — requisitos da Lei Federal n° 13.019/2014.\n• inexigibilidade relacionada à existência de lei que autorize a transferência e identifique expressamente a entidade — beneficiária.\n• inexigibilidade, permanece necessária a demonstração de que a entidade indicada possui capacidade para executar — adequadamente o objeto da parceria.\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Repasse de verba pública para parceria com entidade/instituição.",
-      "fonte": "Diário Oficial de Dracena (Site Oficial)",
-      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1885",
-      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_202625141503d5e40d8da5c0edd607a612cde822fb65.pdf",
-      "valor_fmt": "",
-      "valor_para": "",
-      "data_dado": "14/12/2026 às 15h03",
-      "aviso": "",
-      "content_hash": "a1e03e088c53",
-      "status": "AUTOMÁTICO",
-      "created_at": "14/12/2026 15:09",
-      "message_id": 327
     }
   },
   "viagens_cache": {
@@ -6406,12 +6385,12 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:09 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[DIÁRIO OFICIAL — DRACENA]</b> Edição nº 1435 — Dracena\n   📅 Publicado: 14/12/2026 às 15h03 (segunda-feira — aconteceu hoje)\n   📝 • TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.204/2026.\n   🔗 <a href=\"https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1885\">Abrir no site oficial</a>\n   📥 <a href=\"https://www.dracena.sp.gov.br/uploads/diario_202625141503d5e40d8da5c0edd607a612cde822fb65.pdf\">Baixar PDF</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:02 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[⚠️ AVISO DO BOT — INSTAGRAM PAROU]</b> O monitor de posts do Instagram parou: o token da Meta venceu ou foi revogado\n   📅 Publicado: 14/12/2026 15:01 (segunda-feira — aconteceu hoje)\n   📝 Gere um token novo no Graph API Explorer (Página JPNews) e atualize o secret META_TOKEN no GitHub.\n   🔗 <a href=\"https://developers.facebook.com/tools/explorer/\">Abrir no site oficial</a>\n2. <b>[PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS]</b> Edital nº 16/2026\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu hoje)\n   📝 📌 Em linguagem simples: A Prefeitura abriu licitação para: concessão de uso do quiosque na praça do centenário visando à implantação de es-t\n   🔗 <a href=\"https://pncp.gov.br/app/editais/44881449000181/2026/168\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 329,
+  "aviso_varredura_id": 323,
   "audios_enviados": [
     {
       "id": 159,
@@ -6459,7 +6438,7 @@
       "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 15:08",
+  "ultima_varredura": "2026-12-14 15:01",
   "instagram": {
     "vistos": [
       "18108156212188676",
