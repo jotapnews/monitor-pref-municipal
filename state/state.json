@@ -68,7 +68,7 @@
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T10:18:47.292520-03:00",
-    "chuva:dracena": "2026-12-14T09:20:50.182666-03:00"
+    "chuva:dracena": "2026-12-14T11:23:40.303802-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -6254,7 +6254,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 243,
+  "aviso_varredura_id": 244,
   "audios_enviados": [
     {
       "id": 159,
@@ -6292,5 +6292,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 11:16"
+  "ultima_varredura": "2026-12-14 11:23"
 }
