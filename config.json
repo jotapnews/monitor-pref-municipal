@@ -426,5 +426,16 @@
       "titulo": "Resumo do dia",
       "com_relatorio": true
     }
-  ]
+  ],
+  "agenda_varredura": {
+    "dias_uteis_inicio": "06:00",
+    "dias_uteis_fim": "22:00",
+    "fim_de_semana": [
+      "08:00",
+      "11:00",
+      "14:00",
+      "17:00",
+      "20:00"
+    ]
+  }
 }

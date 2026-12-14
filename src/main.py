@@ -82,7 +82,7 @@ def main() -> int:
         return 0 if res.get("ok") else 1
 
     # 0) Painel de atalhos novo (uma vez por versao): aparece sozinho e tenta fixar no topo
-    PAINEL_VERSAO = 3  # v3 = com "Resumos por assunto"
+    PAINEL_VERSAO = 4  # v4 = com "🔄 Atualizar agora"
     if args.mode in ("full", "callbacks") and int(state.get("painel_versao") or 0) < PAINEL_VERSAO:
         res_menu = send_shortcut_menu(tg, chat_id, try_pin=True)
         if res_menu.get("ok"):
@@ -97,26 +97,45 @@ def main() -> int:
     # 2) Coletores oficiais rodam em segundo plano enquanto o bot ja escuta o Telegram
     collected: dict = {}
     collector = None
-    if args.mode == "full":
-        def _run_collectors() -> None:
-            try:
-                collected["items"] = collect_all(cfg, state)
-            except Exception as e:  # um coletor com erro nunca derruba o robo
-                print(f"[collectors] Erro geral: {e}")
-                collected["items"] = []
-            try:  # historico oficial TCE-SP (separado: se o TCE travar, os itens acima ja foram entregues)
-                # trabalha numa copia: o estado principal so e alterado pela linha principal
-                work = {k: state.get(k) for k in ("tce_hist", "tce_hist_pausa_ate") if k in state}
-                work["tce_hist"] = dict(work.get("tce_hist") or {})
-                tce_items = payments_to_items(refresh_history(cfg, work, max_fetch=8))
-                collected["tce_state"] = work
-                if tce_items:
-                    collected["tce_items"] = tce_items
-            except Exception as e:
-                print(f"[tce_hist] Erro: {e}")
+    def _run_collectors() -> None:
+        try:
+            collected["items"] = collect_all(cfg, state)
+        except Exception as e:  # um coletor com erro nunca derruba o robo
+            print(f"[collectors] Erro geral: {e}")
+            collected["items"] = []
+        try:  # historico oficial TCE-SP (separado: se o TCE travar, os itens acima ja foram entregues)
+            # trabalha numa copia: o estado principal so e alterado pela linha principal
+            work = {k: state.get(k) for k in ("tce_hist", "tce_hist_pausa_ate") if k in state}
+            work["tce_hist"] = dict(work.get("tce_hist") or {})
+            tce_items = payments_to_items(refresh_history(cfg, work, max_fetch=8))
+            collected["tce_state"] = work
+            if tce_items:
+                collected["tce_items"] = tce_items
+        except Exception as e:
+            print(f"[tce_hist] Erro: {e}")
 
-        collector = threading.Thread(target=_run_collectors, daemon=True)
-        collector.start()
+
+    from approval import varredura_liberada
+
+    def _talvez_varrer():
+        """Varre se estiver no horario (dia util 06-22h / fim de semana 5x) ou se alguem tocou em Atualizar agora."""
+        if args.mode != "full":
+            return collector
+        if collector is not None and collector.is_alive():
+            state.pop("varredura_forcada", None)  # ja esta procurando agora
+            return collector
+        if collector is not None and not state.get("varredura_forcada"):
+            return collector  # uma varredura por ciclo, a nao ser que peçam
+        forcada = bool(state.pop("varredura_forcada", False))
+        if not (forcada or (collector is None and varredura_liberada(cfg, state))):
+            return collector
+        if collector is not None:
+            _deliver_collected()
+        state["ultima_varredura"] = now_sp().strftime("%Y-%m-%d %H:%M")
+        print(f"[varredura] Iniciando ({'pedida no grupo' if forcada else 'horario normal'})")
+        t = threading.Thread(target=_run_collectors, daemon=True)
+        t.start()
+        return t
 
     def _save() -> None:
         for _ in range(5):  # a coleta em segundo plano pode estar mexendo no estado
@@ -148,7 +167,7 @@ def main() -> int:
         if key == "items" and cfg.get("aviso_varredura", True):
             try:  # aviso curto "nada novo / X novidades — proxima varredura em ~8 min"
                 from approval import atualizar_aviso_varredura
-                atualizar_aviso_varredura(tg, chat_id, state, sent_count)
+                atualizar_aviso_varredura(tg, chat_id, state, sent_count, cfg=cfg)
             except Exception as e:
                 print(f"[aviso] {e}")
         trim_seen(state, max_seen=max_seen)
@@ -171,9 +190,13 @@ def main() -> int:
 
     if args.mode == "full":
         _agenda()
+    collector = _talvez_varrer()
+    if args.mode == "full" and collector is None:
+        print("[varredura] Fora do horario de varredura: so escutando o grupo (🔄 Atualizar agora forca)")
     while args.listen > 0:
         if args.mode == "full":
             _agenda()
+            collector = _talvez_varrer()
         if collector is not None:
             _deliver_collected()  # entrega o que ja ficou pronto, sem esperar o resto
         remaining = int(deadline - time.monotonic())

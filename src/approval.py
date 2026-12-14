@@ -3,7 +3,7 @@ from datetime import timedelta
 import re
 from typing import Tuple, Any, Dict, List, Optional
 
-from collectors import describe_event_date, fmt_dt
+from collectors import describe_event_date, fmt_dt, now_sp
 from dossier import build_dossier, extract_natural_query
 from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
@@ -154,6 +154,11 @@ def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], hora
     html_txt = "\n".join(
         f"<b>{_esc(ln.strip())}</b>" if ln.strip().endswith(":") else _esc(ln) for ln in linhas
     )
+    corpo = [ln.strip() for ln in linhas[1:-1] if ln.strip()]
+    vazio = all(ln.startswith("Nada novo") or ln in ("JUNQUEIRÓPOLIS", "DRACENA", "REGIÃO") for ln in corpo)
+    if vazio:  # nada para contar: so o texto, sem audio
+        tg.send_message(chat_id, "📰 " + html_txt, reply_markup=build_shortcut_menu_markup())
+        return False
     tg.send_message(chat_id, "📰 " + html_txt)
     return enviar_audio(tg, chat_id, texto, legenda="🔊 <b>Boletim em áudio</b> — mesmo conteúdo do texto acima",
                         markup=build_shortcut_menu_markup())
@@ -247,6 +252,7 @@ def build_shortcut_menu_markup() -> Dict[str, Any]:
                 {"text": "📊 Relatório Hoje", "callback_data": "menu:relatorio"},
                 {"text": "📋 Ver Fila", "callback_data": "menu:fila"},
             ],
+            [{"text": "🔄 Atualizar agora", "callback_data": "menu:atualizar"}],
             [
                 {"text": "🔊 Boletim em áudio", "callback_data": "menu:audio"},
                 {"text": "📰 Resumos por assunto", "callback_data": "menu:resumos"},
@@ -391,14 +397,64 @@ def enviar_post_ou_pauta(tg: TelegramClient, chat_id: str, item: Dict[str, Any],
         print(f"[post] Erro ao montar post: {e}")
 
 
+_AGENDA_PADRAO = {"dias_uteis_inicio": "06:00", "dias_uteis_fim": "22:00",
+                  "fim_de_semana": ["08:00", "11:00", "14:00", "17:00", "20:00"]}
+_DIAS_SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+
+
+def _agenda_cfg(cfg: Dict[str, Any] | None) -> Dict[str, Any]:
+    ag = dict(_AGENDA_PADRAO)
+    ag.update((cfg or {}).get("agenda_varredura") or {})
+    return ag
+
+
+def _no_horario_util(ag: Dict[str, Any], quando) -> bool:
+    hm = quando.strftime("%H:%M")
+    return quando.weekday() < 5 and ag["dias_uteis_inicio"] <= hm < ag["dias_uteis_fim"]
+
+
+def varredura_liberada(cfg: Dict[str, Any] | None, state: Dict[str, Any], agora=None) -> bool:
+    """Dia útil: varre de 5 em 5 min entre 06:00 e 22:00. Fim de semana: só nos 5 horários fixos.
+    De noite (e fora dos horários do fim de semana) só varre se alguém tocar em 🔄 Atualizar agora."""
+    agora = agora or now_sp()
+    ag = _agenda_cfg(cfg)
+    if agora.weekday() < 5:
+        return _no_horario_util(ag, agora)
+    hm = agora.strftime("%H:%M")
+    passados = [h for h in sorted(ag["fim_de_semana"]) if h <= hm]
+    if not passados:
+        return False
+    slot = agora.strftime("%Y-%m-%d ") + passados[-1]
+    return str(state.get("ultima_varredura") or "") < slot
+
+
+def proxima_varredura_txt(cfg: Dict[str, Any] | None, agora=None) -> str:
+    """'em ~8 min' durante o horário útil; senão o próximo horário marcado (ex.: 'amanhã às 06:00')."""
+    from datetime import timedelta as _td
+    agora = agora or now_sp()
+    ag = _agenda_cfg(cfg)
+    if _no_horario_util(ag, agora + _td(minutes=8)):
+        return "Próxima em ~8 min."
+    for d in range(0, 8):
+        dia = (agora + _td(days=d)).date()
+        horas = [ag["dias_uteis_inicio"]] if dia.weekday() < 5 else sorted(ag["fim_de_semana"])
+        for h in horas:
+            if d == 0 and h <= agora.strftime("%H:%M"):
+                continue
+            quando = "hoje" if d == 0 else ("amanhã" if d == 1 else _DIAS_SEMANA[dia.weekday()])
+            return f"Próxima {quando} às {h}. Para procurar antes, toque em 🔄 Atualizar agora."
+    return "Próxima em breve."
+
+
 def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str, Any], novos: int,
-                              proxima_min: int = 8) -> None:
+                              cfg: Dict[str, Any] | None = None) -> None:
     """Aviso curto de que a varredura rodou. Apaga o aviso anterior e manda o novo (fica sempre no fim)."""
     agora = fmt_dt()[-5:]
+    prox = proxima_varredura_txt(cfg)
     if novos:
-        txt = f"✅ Varredura {agora}: <b>{novos} novidade(s)</b> (acima). Próxima em ~{proxima_min} min."
+        txt = f"✅ Varredura {agora}: <b>{novos} novidade(s)</b> (acima). {prox}"
     else:
-        txt = f"🔎 Varredura {agora}: nada novo nas fontes. Próxima em ~{proxima_min} min."
+        txt = f"🔎 Varredura {agora}: nada novo nas fontes. {prox}"
     antigo = state.get("aviso_varredura_id")
     if antigo:
         try:
@@ -702,6 +758,13 @@ def process_updates(
                                     reply_markup=build_resumos_markup())
                     processed += 1
                     continue
+                if key == "atualizar":
+                    state["varredura_forcada"] = True
+                    tg.answer_callback_query(cb_id, "🔄 Procurando agora nas fontes oficiais...")
+                    tg.send_message(msg_chat_id, f"🔄 {quem} pediu: procurando agora nas fontes oficiais. "
+                                                 "Já aviso o resultado.")
+                    processed += 1
+                    continue
                 if key == "audio":
                     tg.answer_callback_query(cb_id, "📰 Montando o boletim (texto + áudio)...")
                     enviar_boletim(tg, msg_chat_id, state, cfg=cfg, ouvinte=quem)
@@ -807,6 +870,11 @@ def process_updates(
                     enviar_boletim(tg, msg_chat_id, state, horas=_horas_do_texto(resto, padrao) if resto else 24 * padrao,
                                    filtro=alvo_txt, cfg=cfg, ouvinte=quem)
                 processed += 1
+                processed += 1
+
+            elif text.startswith("/atualizar"):
+                state["varredura_forcada"] = True
+                tg.send_message(msg_chat_id, f"🔄 {quem} pediu: procurando agora nas fontes oficiais. Já aviso o resultado.")
                 processed += 1
 
             elif text.startswith("/menu"):
