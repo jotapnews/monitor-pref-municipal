@@ -314,7 +314,7 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
 def _format_date_line(data_dado: str) -> str:
     dinfo = describe_event_date(data_dado)
     if dinfo.get("parsed"):
-        extra = f" ({dinfo['weekday']} — aconteceu {dinfo['ago']})"
+        extra = f" ({dinfo['weekday']} — {'vai acontecer' if dinfo.get('days_ago', 0) < 0 else 'aconteceu'} {dinfo['ago']})"
         if dinfo.get("is_weekend"):
             extra += " ⚠️ FINAL DE SEMANA"
         return f"{_esc(data_dado)}{_esc(extra)}"
@@ -566,7 +566,7 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
         )
 
     lines.append("")
-    lines.append("<i>Resumo automático do lote — nada publica sem sua aprovação.</i>")
+    lines.append("<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>")
     full = "\n".join(lines).strip()
     if len(full) > 3950:
         full = full[:3900] + "\n...\n<i>Resumo truncado pelo limite do Telegram.</i>"

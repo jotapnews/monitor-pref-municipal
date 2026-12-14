@@ -95,7 +95,7 @@ def describe_event_date(date_str: str) -> Dict[str, Any]:
     elif delta == -1:
         ago = "amanhã"
     else:
-        ago = f"em {abs(delta)} dias"
+        ago = f"daqui a {abs(delta)} dias"
 
     art = "num" if wd_idx in (5, 6) else "numa"
     summary = f"{d_fmt} ({wd_name}, {ago})"
@@ -841,7 +841,7 @@ def collect_viagens_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]) -
             f"👤 Vereador(es) em destaque: {destaque_v}",
             f"📍 Onde foi: {tr['local']}",
             f"💰 Quanto custou ao município: {tr['valor_str']}",
-            f"📅 Data da viagem: {tr['data']}" + (f" ({dinfo['weekday']} — aconteceu {dinfo['ago']})" if dinfo["parsed"] else ""),
+            f"📅 Data da viagem: {tr['data']}" + (f" ({dinfo['weekday']} — {'vai acontecer' if dinfo.get('days_ago', 0) < 0 else 'aconteceu'} {dinfo['ago']})" if dinfo["parsed"] else ""),
         ]
         if dinfo.get("is_weekend"):
             resumo_parts.append(
