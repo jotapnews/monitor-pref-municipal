@@ -1,4 +1,5 @@
 import argparse
+from datetime import timedelta
 import threading
 import time
 import os
@@ -8,7 +9,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from approval import build_shortcut_menu_markup, enqueue_and_notify, process_updates, send_shortcut_menu
-from collectors import collect_all
+from collectors import collect_all, now_sp
 from tce_historico import payments_to_items, refresh_history
 from report import build_daily_report_junqueiropolis
 from storage import load_json, load_state, save_json, trim_seen
@@ -54,6 +55,9 @@ def main() -> int:
     tg = TelegramClient(token)
     import approval as _ap
     _ap.MODO_APROVACAO = bool(cfg.get("modo_aprovacao", False))
+    _ap.STATE_REF = state  # para registrar os audios enviados (pergunta das 20h sobre apagar)
+    _ap.STATE_REF["audios_enviados"] = [a for a in state.get("audios_enviados", [])
+                                        if a.get("em", "") >= (now_sp() - timedelta(days=3)).strftime("%Y-%m-%d")]
     if not _ap.MODO_APROVACAO:  # sem aprovacao: o que estava "pendente" vira automatico (sai das contagens)
         for _it in state.get("queue", {}).values():
             if _it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"):

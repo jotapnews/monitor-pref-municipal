@@ -9,6 +9,18 @@ from report import build_daily_report_junqueiropolis
 from telegram_api import TelegramClient
 
 
+STATE_REF: Dict[str, Any] = {}  # estado do bot (main define): registra os audios enviados p/ apagar depois
+
+
+def _registrar_audio(res: Dict[str, Any], chat_id: str) -> None:
+    from collectors import now_sp
+    if not res.get("ok"):
+        return
+    lst = STATE_REF.setdefault("audios_enviados", []) if STATE_REF is not None else []
+    lst.append({"id": res["result"]["message_id"], "chat": str(chat_id), "em": now_sp().strftime("%Y-%m-%d %H:%M")})
+    del lst[:-400]
+
+
 def enviar_audio(tg: TelegramClient, chat_id: str, texto_html: str, legenda: str = "",
                  reply_to: Optional[int] = None, markup: Optional[Dict[str, Any]] = None) -> bool:
     """Gera a voz (Antonio) do texto e manda como mensagem de voz. Avisa se nao conseguir."""
@@ -21,6 +33,7 @@ def enviar_audio(tg: TelegramClient, chat_id: str, texto_html: str, legenda: str
         return False
     try:
         res = tg.send_voice(chat_id, caminho, caption=legenda, reply_to_message_id=reply_to, reply_markup=markup)
+        _registrar_audio(res, chat_id)
     finally:
         try:
             import os
@@ -146,6 +159,22 @@ def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], hora
                         markup=build_shortcut_menu_markup())
 
 
+def perguntar_apagar_audios(tg: TelegramClient, chat_id: str, state: Dict[str, Any], agora: Any) -> bool:
+    """20h: pergunta se apaga os audios de ONTEM (Telegram so deixa apagar ate 48 h)."""
+    ontem = (agora - timedelta(days=1)).strftime("%Y-%m-%d")
+    alvo = [a for a in state.get("audios_enviados", []) if a.get("em", "").startswith(ontem)]
+    if not alvo:
+        return False
+    dia = (agora - timedelta(days=1)).strftime("%d/%m")
+    tg.send_message(
+        chat_id,
+        f"🗑️ Apagar os <b>{len(alvo)} áudio(s) de ontem</b> (dia {dia})? Os textos continuam no grupo.\n"
+        "<i>Depois de 48 h o Telegram não deixa mais apagar.</i>",
+        reply_markup={"inline_keyboard": [[{"text": "🗑️ Sim, apagar", "callback_data": f"apagar:sim:{ontem}"},
+                                           {"text": "Não", "callback_data": f"apagar:nao:{ontem}"}]]})
+    return True
+
+
 def enviar_resumos_agendados(tg: TelegramClient, chat_id: str, state: Dict[str, Any],
                              cfg: Optional[Dict[str, Any]] = None, agora: Optional[Any] = None) -> List[str]:
     """Resumos automaticos (sem pedir): 08:45, 15:00 e 20:00 (config resumos_automaticos).
@@ -172,6 +201,8 @@ def enviar_resumos_agendados(tg: TelegramClient, chat_id: str, state: Dict[str, 
             tg.send_message(chat_id, f"🗞️ <b>{_esc(slot.get('titulo', 'Resumo'))}</b> — {agora:%d/%m %H:%M}")
             enviar_boletim(tg, chat_id, state, horas=int(slot.get("horas_janela", 24)), filtro="geral", cfg=cfg,
                            ouvinte=cfg.get("ouvintes_boletim_automatico", "Jeff e Maíra"))
+            if slot.get("com_relatorio"):
+                perguntar_apagar_audios(tg, chat_id, state, agora)
             enviados.append(slot["nome"])
         except Exception as e:
             print(f"[agenda] Erro no resumo {slot['nome']}: {e}")
@@ -579,9 +610,9 @@ def process_updates(
             msg_chat_id = str(msg.get("chat", {}).get("id", chat_id))
 
             quem = nome_ouvinte(cfg, from_id)
-            somente_dono = data.split(":", 1)[0] in ("approve", "ignore", "edit")
+            somente_dono = data.split(":", 1)[0] in ("approve", "ignore", "edit", "apagar")
             if from_id != owner_id and somente_dono:
-                tg.answer_callback_query(cb_id, "Apenas o administrador pode aprovar, ignorar ou editar.", show_alert=True)
+                tg.answer_callback_query(cb_id, "Só o Jeff pode fazer isso.", show_alert=True)
                 continue
 
             if ":" not in data:
@@ -589,6 +620,34 @@ def process_updates(
                 continue
 
             action, item_id = data.split(":", 1)
+
+            # 🗑️ Apagar audios de um dia (so o dono; so audios, nunca texto)
+            if action == "apagar":
+                escolha, _, dia_ref = item_id.partition(":")
+                if escolha != "sim":
+                    tg.answer_callback_query(cb_id, "Ok, os áudios ficam.")
+                    if msg_id:
+                        tg.edit_message_text(msg_chat_id, msg_id, "🗑️ Áudios mantidos.", reply_markup={"inline_keyboard": []})
+                    processed += 1
+                    continue
+                tg.answer_callback_query(cb_id, "Apagando os áudios...")
+                lst = state.setdefault("audios_enviados", [])
+                alvo = [a for a in lst if a.get("em", "").startswith(dia_ref)]
+                ok_n = falhou = 0
+                for a in alvo:
+                    r = tg.delete_message(a.get("chat") or msg_chat_id, int(a["id"]))
+                    if r.get("ok"):
+                        ok_n += 1
+                    else:
+                        falhou += 1
+                state["audios_enviados"] = [a for a in lst if a not in alvo]
+                txt = f"🗑️ Apaguei <b>{ok_n}</b> áudio(s) de {dia_ref[8:10]}/{dia_ref[5:7]}. Os textos continuam."
+                if falhou:
+                    txt += f" ({falhou} não deu: passou de 48 h ou já tinha sido apagado.)"
+                if msg_id:
+                    tg.edit_message_text(msg_chat_id, msg_id, txt, reply_markup={"inline_keyboard": []})
+                processed += 1
+                continue
 
             # 📲 Post pronto / 🗂️ pauta (sem precisar aprovar)
             if action == "post":
