@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 amostras_audio/
+
+# anotacoes pessoais: NUNCA no GitHub publico (ficam em myboots_PRIVADO_nao_vai_pro_github)
+PROGRESSO.txt
+HANDOFF.txt
+PLANO_MELHORIAS.md
+RESUMO_PARA_NOVA_CONVERSA.md
