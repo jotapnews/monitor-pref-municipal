@@ -75,7 +75,7 @@
       "link": "https://alertas2.inmet.gov.br/28884",
       "data_dado": "2026-12-15 00:01",
       "aviso": "Alerta oficial de órgão competente. Sempre verificar atualização antes de publicar.",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 11
     },
@@ -90,7 +90,7 @@
       "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807",
       "data_dado": "10/12/2026 às 17h30",
       "aviso": "",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 12
     },
@@ -105,7 +105,7 @@
       "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1884",
       "data_dado": "11/12/2026 às 16h28",
       "aviso": "",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 13
     },
@@ -120,7 +120,7 @@
       "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808",
       "data_dado": "11/12/2026 às 17h05",
       "aviso": "",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 14
     },
@@ -135,7 +135,7 @@
       "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1883",
       "data_dado": "11/12/2026 às 14h49",
       "aviso": "",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 15
     },
@@ -150,7 +150,7 @@
       "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/noticias/0/3/195/camara-municipal-de-junqueiropolis-define-membros-da-mesa-diretora-para-o-bienio-20272028/",
       "data_dado": "13/12/2026 15:08",
       "aviso": "Só publica após sua aprovação.",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 16
     },
@@ -165,7 +165,7 @@
       "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/noticias/0/3/194/camara-de-junqueiropolis-intensifica-fiscalizacao-em-obras-de-escolas-habitacao-e-contratos-de-eventos-na-76-sessao-ordinaria/",
       "data_dado": "13 OUT 2026 - 19h00",
       "aviso": "Só publica após sua aprovação.",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:09",
       "message_id": 17
     },
@@ -181,7 +181,7 @@
       "data_dado": "06/01/2025",
       "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
       "content_hash": "9863aaa33f33",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:23",
       "message_id": 18
     },
@@ -197,7 +197,7 @@
       "data_dado": "04/12/2026",
       "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
       "content_hash": "184d7a5f77f0",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:23",
       "message_id": 19
     },
@@ -213,7 +213,7 @@
       "data_dado": "26/11/2026",
       "aviso": "Resumo automático em linguagem simples — confira o link oficial antes de publicar.",
       "content_hash": "0ff71f6d6e67",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:23",
       "message_id": 20
     },
@@ -229,7 +229,7 @@
       "data_dado": "29/11/2026 - 13:20",
       "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
       "content_hash": "f97490ab7911",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:23",
       "message_id": 21
     },
@@ -245,7 +245,7 @@
       "data_dado": "30/11/2026 - 05:20",
       "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
       "content_hash": "3e66761c7e5b",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:23",
       "message_id": 22
     },
@@ -261,7 +261,7 @@
       "data_dado": "Outubro/2026",
       "aviso": "Dados oficiais do TCE-SP (sempre verificar no link oficial para evitar falso positivo).",
       "content_hash": "b87b123fc161",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:46",
       "message_id": 24
     },
@@ -277,7 +277,7 @@
       "data_dado": "03/11/2026 - 09:30",
       "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
       "content_hash": "06cf296b1382",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:46",
       "message_id": 25
     },
@@ -310,7 +310,7 @@
       "data_dado": "02/12/2026",
       "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
       "content_hash": "d4a8daa08338",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:52",
       "message_id": 27
     },
@@ -326,7 +326,7 @@
       "data_dado": "09/12/2026",
       "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
       "content_hash": "04e74aee491f",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:52",
       "message_id": 28
     },
@@ -342,7 +342,7 @@
       "data_dado": "10/12/2026",
       "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
       "content_hash": "e65bb68b6ea3",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:52",
       "message_id": 29
     },
@@ -358,7 +358,7 @@
       "data_dado": "30/06/2026 - 11:30",
       "aviso": "Sempre conferir o link oficial do relatório de viagens para evitar falso positivo.",
       "content_hash": "a6ebd71db9f5",
-      "status": "AGUARDANDO APROVAÇÃO",
+      "status": "AUTOMÁTICO",
       "created_at": "13/12/2026 15:52",
       "message_id": 30
     },
@@ -6053,5 +6053,7 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<b>Postado em:</b> 13/12/2026 19:15\n\n1. <b>[CÂMARA — DECISÃO: REJEITADO]</b> Projeto de Lei  nº 010/2024 — Rejeitado\n   📅 01/05/2026 (sexta-feira — aconteceu há 226 dias)\n   📝 📌 O que propõe (linguagem simples): Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e funç\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n2. <b>[CÂMARA — DECISÃO: APROVADO]</b> Projeto de Lei  nº 010/2024 — Aprovado\n   📅 05/05/2026 (terça-feira — aconteceu há 222 dias)\n   📝 📌 O que propõe (linguagem simples): Dispõe sobre o recebimento em doação de trecho de estradas rurais.\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>"
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<b>Postado em:</b> 13/12/2026 19:15\n\n1. <b>[CÂMARA — DECISÃO: REJEITADO]</b> Projeto de Lei  nº 010/2024 — Rejeitado\n   📅 01/05/2026 (sexta-feira — aconteceu há 226 dias)\n   📝 📌 O que propõe (linguagem simples): Proíbe a contratação e nomeação de aposentados sob qualquer regime para ocupar cargos em comissão e funç\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n2. <b>[CÂMARA — DECISÃO: APROVADO]</b> Projeto de Lei  nº 010/2024 — Aprovado\n   📅 05/05/2026 (terça-feira — aconteceu há 222 dias)\n   📝 📌 O que propõe (linguagem simples): Dispõe sobre o recebimento em doação de trecho de estradas rurais.\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
+  "resumos_enviados": {},
+  "aviso_varredura_id": 139
 }
