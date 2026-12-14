@@ -68,7 +68,7 @@
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
-    "chuva:dracena": "2026-12-14T11:23:40.303802-03:00"
+    "chuva:dracena": "2026-12-14T13:27:02.106234-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -1668,7 +1668,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/batida-carro-e-moto.ghtml",
     "https://altapaulistanews.com.br/policia/homem-procurado-por-roubo-na-paraiba-e-capturado-em-rodovia-de-avare/",
     "https://altapaulistanews.com.br/brasil/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje/",
-    "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-importunacao-sexual-dentro-de-onibus-na-marechal-rondon/"
+    "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-importunacao-sexual-dentro-de-onibus-na-marechal-rondon/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/nova-lei-muda-regras-para-criacao-e-apreensao-de-animais-em-presidente-prudente-entenda.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6288,7 +6289,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 260,
+  "aviso_varredura_id": 261,
   "audios_enviados": [
     {
       "id": 159,
@@ -6326,5 +6327,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 13:19"
+  "ultima_varredura": "2026-12-14 13:26"
 }
