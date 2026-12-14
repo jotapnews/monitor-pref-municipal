@@ -315,6 +315,16 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
                             "valor alto para quem não tinha histórico grande")
     else:
         reforcos.append("ainda não tenho o histórico do TCE dessa cidade para comparar")
+    if "não identificada" not in p["empresa"]:
+        try:  # listas oficiais de empresas punidas (CEIS / CNEP, Portal da Transparencia)
+            from emendas import empresa_punida
+            pun = empresa_punida(re.sub(r"\s*\(.*$", "", p["empresa"]))
+            if pun:
+                reforcos.insert(0, "🚨 a empresa CONSTA na lista oficial de punidas: " + "; ".join(pun[:2]))
+            elif pun == []:
+                explicacoes.append("não consta nas listas oficiais de empresas punidas (CEIS e CNEP)")
+        except Exception as e:
+            print(f"[detetives] ceis: {e}")
     outras = []
     for url, ed in cache.items():
         if url == p["ed"]["url"]:

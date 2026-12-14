@@ -113,7 +113,11 @@ def main() -> int:
             collected["items"] = []
         try:  # dinheiro federal (Portal da Transparencia) - fase 1: so registra em state/emendas.json
             from emendas import coletar as coletar_emendas
-            coletar_emendas(os.path.join(os.path.dirname(args.state), "emendas.json"), now_sp())
+            from emendas import gerar_cards as cards_federais
+            banco_fed = coletar_emendas(os.path.join(os.path.dirname(args.state), "emendas.json"), now_sp())
+            fed = cards_federais(banco_fed, state) if banco_fed else []
+            if fed:
+                collected["fed_items"] = fed
         except Exception as e:
             print(f"[emendas] Erro: {e}")
         try:  # historico oficial TCE-SP (separado: se o TCE travar, os itens acima ja foram entregues)
@@ -167,7 +171,7 @@ def main() -> int:
         if tce_state is not None:
             state.update(tce_state)
             _save()
-        for extra_key in ("items", "tce_items"):
+        for extra_key in ("items", "tce_items", "fed_items"):
             _deliver_key(extra_key)
 
     def _so_recentes(itens: list) -> list:
