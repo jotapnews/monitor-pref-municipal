@@ -1666,7 +1666,8 @@
     "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-roubada-e-apreende-mais-de-19-kg-de-drogas-na-zona-norte-de-sao-paulo/",
     "https://altapaulistanews.com.br/economia/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/batida-carro-e-moto.ghtml",
-    "https://altapaulistanews.com.br/policia/homem-procurado-por-roubo-na-paraiba-e-capturado-em-rodovia-de-avare/"
+    "https://altapaulistanews.com.br/policia/homem-procurado-por-roubo-na-paraiba-e-capturado-em-rodovia-de-avare/",
+    "https://altapaulistanews.com.br/brasil/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6286,7 +6287,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 254,
+  "aviso_varredura_id": 255,
   "audios_enviados": [
     {
       "id": 159,
@@ -6324,5 +6325,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 12:35"
+  "ultima_varredura": "2026-12-14 12:43"
 }
