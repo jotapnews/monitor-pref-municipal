@@ -58,6 +58,14 @@ def main() -> int:
     _ap.STATE_REF = state  # para registrar os audios enviados (pergunta das 20h sobre apagar)
     _ap.STATE_REF["audios_enviados"] = [a for a in state.get("audios_enviados", [])
                                         if a.get("em", "") >= (now_sp() - timedelta(days=3)).strftime("%Y-%m-%d")]
+    try:  # limpa da fila posts antigos do Instagram que entraram por engano (nada antigo nos resumos)
+        from collectors import describe_event_date as _ded
+        q = state.get("queue", {})
+        for _k in [k for k, it in q.items() if str(it.get("id", "")).startswith("ig_")
+                   and (_ded(str(it.get("data_dado", ""))[:10]).get("days_ago") or 0) > 7]:
+            q.pop(_k, None)
+    except Exception as e:
+        print(f"[limpeza] {e}")
     if not _ap.MODO_APROVACAO:  # sem aprovacao: o que estava "pendente" vira automatico (sai das contagens)
         for _it in state.get("queue", {}).values():
             if _it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"):
@@ -162,11 +170,26 @@ def main() -> int:
         for extra_key in ("items", "tce_items"):
             _deliver_key(extra_key)
 
+    def _so_recentes(itens: list) -> list:
+        """Nada antigo no grupo: item com data mais velha que N dias (padrao 7) e descartado."""
+        from collectors import describe_event_date
+        max_dias = int(cfg.get("max_dias_item", 7))
+        ok = []
+        for it in itens:
+            info = describe_event_date(str(it.get("data_dado", ""))[:10])
+            if info.get("parsed") and info.get("days_ago", 0) > max_dias:
+                print(f"[recentes] descartado (antigo, {info.get('days_ago')} dias): {str(it.get('titulo', ''))[:70]}")
+                state.setdefault("seen_ids", []).append(it.get("id"))
+                continue
+            ok.append(it)
+        return ok
+
     def _deliver_key(key: str) -> None:
         new_items = collected.pop(key, None)
         if new_items is None:
             return
         print(f"[collectors] Novos itens encontrados: {len(new_items)}")
+        new_items = _so_recentes(new_items)
         sent_count = enqueue_and_notify(tg, chat_id, state, new_items, max_per_run=max_per_run)
         print(f"[telegram] Itens enviados ao grupo: {sent_count}")
         if key == "items" and cfg.get("aviso_varredura", True):

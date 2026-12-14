@@ -1997,7 +1997,9 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
                 dt = datetime.strptime(m.get("timestamp", "")[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).astimezone(TZ_SP)
                 data_txt = dt.strftime("%d/%m/%Y %H:%M")
             except Exception:
-                data_txt = ""
+                continue  # sem data confiavel: nao manda
+            if (agora - dt).total_seconds() > 48 * 3600:
+                continue  # post antigo (ex.: fixado no perfil): so registra, nao manda
             legenda = str(m.get("caption") or "").strip()
             simples = re.sub(r"\s+", " ", legenda)
             nome = perfil.get("nome_destaque", handle)
