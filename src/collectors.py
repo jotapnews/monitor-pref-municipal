@@ -1968,6 +1968,9 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
         except urllib.error.HTTPError as e:
             corpo = e.read().decode("utf-8", errors="ignore")
             if '"code":190' in corpo or "Session has expired" in corpo or "access token" in corpo.lower():
+                msg_meta = (re.search(r'"message":"(.*?)"', corpo) or [None, corpo[:160]])[1]
+                print(f"[instagram] Meta recusou o token: {msg_meta[:200]}")  # a mensagem da Meta (sem o token)
+                ig_state["erro_meta"] = msg_meta[:200]
                 if ig_state.get("erro_avisado") != agora.strftime("%Y-%m-%d"):
                     ig_state["erro_avisado"] = agora.strftime("%Y-%m-%d")
                     items.append({
@@ -1975,7 +1978,8 @@ def collect_instagram(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[s
                         "etiqueta": "⚠️ AVISO DO BOT — INSTAGRAM PAROU",
                         "tag_header": "⚠️ AVISO DO BOT — token do Instagram vencido ou inválido",
                         "titulo": "O monitor de posts do Instagram parou: o token da Meta venceu ou foi revogado",
-                        "resumo": "Gere um token novo no Graph API Explorer (Página JPNews) e atualize o secret META_TOKEN no GitHub.",
+                        "resumo": ("Gere um token novo no Graph API Explorer (Página JPNews) e atualize o secret META_TOKEN no GitHub.\n"
+                                   f"Motivo informado pela Meta: {ig_state.get('erro_meta', '')}"),
                         "fonte": "Monitoramento JP", "link": "https://developers.facebook.com/tools/explorer/",
                         "data_dado": fmt_dt(), "aviso": "Só você vê este aviso.",
                     })
