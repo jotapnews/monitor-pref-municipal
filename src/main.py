@@ -90,7 +90,7 @@ def main() -> int:
         return 0 if res.get("ok") else 1
 
     # 0) Painel de atalhos novo (uma vez por versao): aparece sozinho e tenta fixar no topo
-    PAINEL_VERSAO = 4  # v4 = com "🔄 Atualizar agora"
+    PAINEL_VERSAO = 5  # v5 = nomes dentro de 👤 Vereadores
     if args.mode in ("full", "callbacks") and int(state.get("painel_versao") or 0) < PAINEL_VERSAO:
         res_menu = send_shortcut_menu(tg, chat_id, try_pin=True)
         if res_menu.get("ok"):

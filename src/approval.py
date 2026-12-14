@@ -265,23 +265,19 @@ def build_shortcut_menu_markup() -> Dict[str, Any]:
                 {"text": "👤 Vereadores", "callback_data": "menu:vereadores"},
                 {"text": "🔵 Dracena", "callback_data": "menu:dracena"},
             ],
-            [
-                {"text": "Batata", "callback_data": "menu:batata"},
-                {"text": "Renato", "callback_data": "menu:renato"},
-                {"text": "Anderson", "callback_data": "menu:anderson"},
-            ],
-            [
-                {"text": "Bruno", "callback_data": "menu:bruno"},
-                {"text": "Edvaldo", "callback_data": "menu:edvaldo"},
-                {"text": "Elizeu", "callback_data": "menu:elizeu"},
-            ],
-            [
-                {"text": "Samir", "callback_data": "menu:samir"},
-                {"text": "Adriano", "callback_data": "menu:adriano"},
-                {"text": "Teresinha", "callback_data": "menu:teresinha"},
-            ],
         ]
     }
+
+
+def build_vereadores_markup() -> Dict[str, Any]:
+    """Dentro de 👤 Vereadores: cada um, varredura de todos e o Sherlock investigando."""
+    nomes = [("Batata", "batata"), ("Renato", "renato"), ("Anderson", "anderson"), ("Bruno", "bruno"),
+             ("Edvaldo", "edvaldo"), ("Elizeu", "elizeu"), ("Samir", "samir"), ("Adriano", "adriano"),
+             ("Teresinha", "teresinha")]
+    linhas = [[{"text": n, "callback_data": f"menu:{k}"} for n, k in nomes[i:i + 3]] for i in range(0, len(nomes), 3)]
+    return {"inline_keyboard": [[{"text": "📋 Varredura de todos", "callback_data": "menu:todosvereadores"},
+                                 {"text": "🕵️ Sherlock investiga", "callback_data": "menu:sherlockver"}]]
+            + linhas + [[{"text": "⬅️ Voltar ao painel", "callback_data": "menu:painel"}]]}
 
 
 def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -> Dict[str, Any]:
@@ -758,6 +754,27 @@ def process_updates(
                                     reply_markup=build_resumos_markup())
                     processed += 1
                     continue
+                if key == "vereadores":
+                    tg.answer_callback_query(cb_id, "Vereadores")
+                    tg.send_message(msg_chat_id, "<b>👤 VEREADORES DE JUNQUEIRÓPOLIS</b>\nToque em um nome para o dossiê "
+                                    "individual, em <b>Varredura de todos</b> para o resumo da Câmara, ou chame o "
+                                    "<b>Sherlock</b> para investigar.", reply_markup=build_vereadores_markup())
+                    processed += 1
+                    continue
+                if key == "painel":
+                    tg.answer_callback_query(cb_id)
+                    tg.send_message(msg_chat_id, "<b>📌 Painel</b>", reply_markup=build_shortcut_menu_markup())
+                    processed += 1
+                    continue
+                if key == "sherlockver":
+                    tg.answer_callback_query(cb_id, "🕵️ Sherlock investigando os vereadores...")
+                    from sherlock_vereadores import investigar_vereadores
+                    investigar_vereadores(tg, msg_chat_id, cfg or {}, state)
+                    tg.send_message(msg_chat_id, "👤 Vereadores:", reply_markup=build_vereadores_markup())
+                    processed += 1
+                    continue
+                if key == "todosvereadores":
+                    key = "vereadores"  # dossie geral da Camara (o que o botao fazia antes)
                 if key == "atualizar":
                     state["varredura_forcada"] = True
                     tg.answer_callback_query(cb_id, "🔄 Procurando agora nas fontes oficiais...")
