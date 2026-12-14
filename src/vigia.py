@@ -19,6 +19,9 @@ from typing import Any, Dict, List, Optional, Tuple
 from collectors import clean_html, fetch_text, now_sp
 from storage import load_json, save_json
 from telegram_api import TelegramClient
+import detetives as dt
+
+DET_PEDIDOS: List[str] = []  # chats que tocaram em 'Investigar agora'
 
 OWNER_ID = 551453458
 STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para pra com sem sobre ao aos que e eh ou
@@ -44,7 +47,12 @@ def acoes_resultado(ch: Dict[str, Any], frase: str) -> Dict[str, Any]:
 
 MENU = {"inline_keyboard": [[{"text": "🔍 Verificar", "callback_data": "v:verificar"},
                              {"text": "👀 Vigiar", "callback_data": "v:vigiar"}],
-                            [{"text": "📋 O que estou vigiando", "callback_data": "v:lista"}]]}
+                            [{"text": "📋 O que estou vigiando", "callback_data": "v:lista"},
+                             {"text": "🕵️ Detetives", "callback_data": "v:dt:menu"}]]}
+
+DET_MENU = {"inline_keyboard": [[{"text": "🕵️ Investigar agora", "callback_data": "v:dt:agora"}],
+                                [{"text": "🏙️ Cidades investigadas", "callback_data": "v:dt:cid"},
+                                 {"text": "⏯️ Pausar / ligar", "callback_data": "v:dt:onoff"}]]}
 
 
 def norm(t: str) -> str:
@@ -355,6 +363,27 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
     if not ch["autorizado"]:
         return  # grupo nao autorizado: fica quieto
 
+    det = ch.setdefault("detetives", {"ligado": True, "cidades": ["junqueiropolis"], "vistos": []})
+    if cb and data.startswith("v:dt:"):
+        tg.answer_callback_query(cb["id"])
+        op = data[5:]
+        if op == "menu":
+            tg.send_message(chat_id, "<b>🕵️ Detetives</b>\nSherlock acha a pista no Diário Oficial, Watson confere no TCE e "
+                                     "o Fofoqueiro resume. Nunca é acusação: é o que vale apurar, com PDF oficial.\n"
+                                     f"Situação: <b>{'ligados' if det['ligado'] else 'pausados'}</b>. "
+                                     "Para incluir uma cidade, escreva: <code>investigar Dracena</code>", reply_markup=DET_MENU)
+        elif op == "agora":
+            DET_PEDIDOS.append(chat_id)
+            tg.send_message(chat_id, "🕵️ Sherlock está abrindo as últimas edições do Diário...")
+        elif op == "cid":
+            tg.send_message(chat_id, "🏙️ Investigando: " + ", ".join(dt.nome_cidade(c) for c in det["cidades"])
+                            + "\nPara incluir: <code>investigar Tupi Paulista</code> · Para tirar: <code>parar investigar Dracena</code>",
+                            reply_markup=DET_MENU)
+        elif op == "onoff":
+            det["ligado"] = not det["ligado"]
+            tg.send_message(chat_id, "▶️ Detetives ligados: investigam sozinhos de dia (dias úteis)." if det["ligado"]
+                            else "⏸️ Detetives pausados. Ainda dá para tocar em 🕵️ Investigar agora.", reply_markup=DET_MENU)
+        return
     if cb:
         if data.startswith("v:jn:"):
             _, _, h, hs = data.split(":")
@@ -399,6 +428,24 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
     cmd, _, resto = texto.partition(" ")
     cmd = cmd.split("@")[0].lower()
     acao = ch["aguardando"].pop(str(uid), None)
+    m_inv = re.match(r"^/?(parar\s+)?investigar\s+(.+)$", texto, re.I)
+    if m_inv:
+        slug = dt.slug_cidade(m_inv.group(2))
+        if m_inv.group(1):
+            if slug in det["cidades"]:
+                det["cidades"].remove(slug)
+            tg.send_message(chat_id, f"🛑 Parei de investigar {dt.nome_cidade(slug)}.", reply_markup=DET_MENU)
+        elif slug in det["cidades"]:
+            tg.send_message(chat_id, f"Já estou investigando {dt.nome_cidade(slug)}.", reply_markup=DET_MENU)
+        elif dt.cidades_ok(slug):
+            det["cidades"].append(slug)
+            tg.send_message(chat_id, f"🕵️ Combinado: {dt.nome_cidade(slug)} entrou na investigação. Leio o Diário Oficial "
+                                     "de lá; o TCE para comparar por enquanto só tenho de Junqueirópolis.", reply_markup=DET_MENU)
+            DET_PEDIDOS.append(chat_id)
+        else:
+            tg.send_message(chat_id, f"Não achei o Diário Oficial de {esc(m_inv.group(2))} no site da prefeitura "
+                                     f"(www.{slug}.sp.gov.br). Confira o nome da cidade.")
+        return
     if cmd in ("/start", "/menu", "/ajuda"):
         tg.send_message(chat_id, "<b>Vigia JP</b>\n🔍 <b>Verificar</b>: pergunto nas fontes oficiais se algo é verdade.\n"
                                  "👀 <b>Vigiar</b>: fico de olho e aviso quando sair coisa nova.", reply_markup=MENU)
@@ -430,11 +477,42 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
         tg.send_message(chat_id, lista_vigias(ch), reply_markup=MENU)
 
 
+def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, automatico: bool) -> None:
+    """Automatico: dias uteis 07-22h, uma pista a cada 40 min por grupo, no maximo 8 por dia. Pedido: na hora."""
+    tce = (load_json(path_state.replace("state.json", "tce_hist.json"), {}) or {}).get("tce_hist", {})
+    cache = vst.setdefault("diario_cache", {})
+    agora = now_sp()
+    pedidos = set(DET_PEDIDOS)
+    DET_PEDIDOS.clear()
+    for chat_id, ch in (vst.get("chats") or {}).items():
+        det = ch.get("detetives")
+        if not ch.get("autorizado") or not det:
+            continue
+        pedido = chat_id in pedidos
+        if not pedido:
+            if not automatico or not det.get("ligado") or agora.weekday() >= 5 or not (7 <= agora.hour < 22):
+                continue
+            dia = agora.strftime("%Y-%m-%d")
+            if det.get("dia") != dia:
+                det["dia"], det["n_dia"] = dia, 0
+            ult = det.get("ultimo", "")
+            if det["n_dia"] >= 8 or (ult and (agora - datetime.fromisoformat(ult)).total_seconds() < 40 * 60):
+                continue
+        try:
+            achou = dt.investigar(tg, chat_id, det, cache, tce, pedido=pedido)
+            if achou:
+                det["ultimo"] = agora.isoformat()
+                det["n_dia"] = det.get("n_dia", 0) + (0 if pedido else 1)
+        except Exception as e:
+            print(f"[detetives] {chat_id}: {e}")
+
+
 def atualizar_fontes(path_state: str) -> None:
     """Pega a versao mais nova do state.json que o Monitoramento JP publicou (sem mexer no que e nosso)."""
     try:
         subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60)
-        subprocess.run(["git", "checkout", "origin/main", "--", path_state], check=True, timeout=30)
+        subprocess.run(["git", "checkout", "origin/main", "--", path_state,
+                        path_state.replace("state.json", "tce_hist.json")], check=True, timeout=30)
     except Exception as e:
         print(f"[vigia] nao atualizei state.json: {e}")
 
@@ -464,6 +542,7 @@ def main() -> int:
             atualizar_fontes(a.fontes)
             fontes = carregar_fontes(a.fontes, cfg)
             n = checar_vigias(tg, vst, fontes)
+            rodar_detetives(tg, vst, a.fontes, automatico=True)
             if n:
                 print(f"[vigia] {n} aviso(s) enviados")
             save_json(a.state, vst)
@@ -476,6 +555,9 @@ def main() -> int:
                 tratar(tg, vst, u, fontes)
             except Exception as e:
                 print(f"[vigia] erro ao tratar update: {e}")
+        if DET_PEDIDOS:
+            rodar_detetives(tg, vst, a.fontes, automatico=False)
+            save_json(a.state, vst)
         if ups:
             save_json(a.state, vst)
     save_json(a.state, vst)

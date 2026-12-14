@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Instalar leitor de PDF
+        run: pip install --quiet pypdf
+
       - name: Executar Vigia JP (escuta ao vivo ~14 min)
         env:
           VIGIA_TOKEN: ${{ secrets.VIGIA_TOKEN }}
