@@ -1980,7 +1980,8 @@
     "https://altapaulistanews.com.br/policia/pm-captura-procurado-e-apreende-mais-de-108-quilos-de-drogas-em-ribeirao-grande/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/semob-divulga-lista-atualizada-de-pontos-de-venda-da-zona-azul-em-presidente-prudente.ghtml",
     "https://altapaulistanews.com.br/policia/policia-militar-ambiental-detem-dois-homens-por-caca-e-porte-ilegal-de-arma-em-area-de-preservacao-em-cubatao/",
-    "https://altapaulistanews.com.br/brasil/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana/"
+    "https://altapaulistanews.com.br/brasil/enem-2026-saiba-o-local-de-reaplicacao-das-provas-nesta-semana/",
+    "https://altapaulistanews.com.br/policia/pm-prende-mulher-com-cartoes-bancarios-furtados-em-itaquaquecetuba/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6638,7 +6639,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 398,
+  "aviso_varredura_id": 400,
   "audios_enviados": [
     {
       "id": 159,
@@ -6696,7 +6697,7 @@
       "em": "2026-12-14 17:50"
     }
   ],
-  "ultima_varredura": "2026-12-14 18:10",
+  "ultima_varredura": "2026-12-14 18:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6973,6 +6974,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 399
+    "-1005740504197": 401
   }
 }
