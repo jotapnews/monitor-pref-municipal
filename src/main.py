@@ -52,6 +52,12 @@ def main() -> int:
     max_seen = int(cfg.get("limites", {}).get("max_seen_ids", 2000))
 
     tg = TelegramClient(token)
+    import approval as _ap
+    _ap.MODO_APROVACAO = bool(cfg.get("modo_aprovacao", False))
+    if not _ap.MODO_APROVACAO:  # sem aprovacao: o que estava "pendente" vira automatico (sai das contagens)
+        for _it in state.get("queue", {}).values():
+            if _it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"):
+                _it["status"] = "AUTOMÁTICO"
 
     if args.mode == "menu":
         res = send_shortcut_menu(tg, chat_id, try_pin=True)
@@ -134,7 +140,13 @@ def main() -> int:
             return
         print(f"[collectors] Novos itens encontrados: {len(new_items)}")
         sent_count = enqueue_and_notify(tg, chat_id, state, new_items, max_per_run=max_per_run)
-        print(f"[telegram] Itens enviados para fila de aprovacao: {sent_count}")
+        print(f"[telegram] Itens enviados ao grupo: {sent_count}")
+        if key == "items" and cfg.get("aviso_varredura", True):
+            try:  # aviso curto "nada novo / X novidades — proxima varredura em ~8 min"
+                from approval import atualizar_aviso_varredura
+                atualizar_aviso_varredura(tg, chat_id, state, sent_count)
+            except Exception as e:
+                print(f"[aviso] {e}")
         trim_seen(state, max_seen=max_seen)
         _save()
 

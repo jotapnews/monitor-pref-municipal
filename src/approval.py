@@ -135,15 +135,20 @@ def link_buttons_row(item: Optional[Dict[str, Any]]) -> List[Dict[str, str]]:
     return row
 
 
+MODO_APROVACAO = False  # definido pelo config.json ("modo_aprovacao"); False = tudo automatico
+
+
 def build_buttons(item_id: str, item: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
-    rows: List[List[Dict[str, str]]] = [
-        [
+    rows: List[List[Dict[str, str]]] = []
+    if MODO_APROVACAO:
+        rows.append([
             {"text": "✅ Aprovar", "callback_data": f"approve:{item_id}"},
             {"text": "❌ Ignorar", "callback_data": f"ignore:{item_id}"},
             {"text": "✏️ Editar", "callback_data": f"edit:{item_id}"},
-        ],
-        [{"text": "🔊 Ouvir", "callback_data": f"ouvir:{item_id}"}],
-    ]
+        ])
+    eh_alerta = str(item_id).startswith("alr_")
+    rows.append([{"text": "🔊 Ouvir", "callback_data": f"ouvir:{item_id}"},
+                 {"text": "🗂️ Pauta p/ apurar" if eh_alerta else "📲 Post pronto", "callback_data": f"post:{item_id}"}])
     links = link_buttons_row(item)
     if links:
         rows.append(links)
@@ -235,7 +240,8 @@ def format_queue_message(item: Dict[str, Any], status_override: Optional[str] = 
 
     lines = [
         f"<b>{header}</b>",
-        f"ID: <code>{_esc(item['id'])}</code> | Status: <b>{_esc(status)}</b>",
+        (f"ID: <code>{_esc(item['id'])}</code> | Status: <b>{_esc(status)}</b>" if MODO_APROVACAO
+         else f"<i>ID: {_esc(item['id'])}</i>"),
         "",
         f"<b>{titulo}</b>" if "<b>" not in titulo else titulo,
         "",
@@ -277,6 +283,47 @@ def format_approved_post(item: Dict[str, Any]) -> str:
     if item.get("aviso"):
         lines.append(f"<i>Obs.: {_esc(item['aviso'])}</i>")
     return "\n".join(lines).strip()
+
+
+def enviar_post_ou_pauta(tg: TelegramClient, chat_id: str, item: Dict[str, Any], msg_id: Optional[int] = None) -> None:
+    """Card normal: post pronto (Instagram/WhatsApp). Alerta: pauta interna (nunca post publico)."""
+    try:
+        if str(item.get("id", "")).startswith("alr_"):
+            tg.send_message(
+                chat_id,
+                "🗂️ <b>PAUTA PARA APURAR</b> (uso interno — não publicar como está)\n\n"
+                f"<b>Assunto:</b> {_esc(item.get('titulo', ''))}\n"
+                "1. Abrir o link oficial e conferir os números do card.\n"
+                "2. Procurar contrato/licitação no PNCP e no Diário Oficial.\n"
+                "3. Pedir explicação à Prefeitura/Câmara (Lei de Acesso à Informação, se preciso).\n"
+                "4. Ouvir o outro lado (empresa/pessoa citada) antes de publicar.\n"
+                f"🔗 {_esc(item.get('link', ''))}",
+                reply_to_message_id=msg_id)
+        else:
+            tg.send_message(chat_id, "📲 <b>POST PRONTO</b> — toque e segure a próxima mensagem para copiar "
+                            "(Instagram / WhatsApp / Facebook):", reply_to_message_id=msg_id)
+            tg.send_message(chat_id, build_social_post(item), parse_mode=None)
+    except Exception as e:
+        print(f"[post] Erro ao montar post: {e}")
+
+
+def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str, Any], novos: int,
+                              proxima_min: int = 8) -> None:
+    """Aviso curto de que a varredura rodou. Apaga o aviso anterior e manda o novo (fica sempre no fim)."""
+    agora = fmt_dt()[-5:]
+    if novos:
+        txt = f"✅ Varredura {agora}: <b>{novos} novidade(s)</b> (acima). Próxima em ~{proxima_min} min."
+    else:
+        txt = f"🔎 Varredura {agora}: nada novo nas fontes. Próxima em ~{proxima_min} min."
+    antigo = state.get("aviso_varredura_id")
+    if antigo:
+        try:
+            tg.delete_message(chat_id, int(antigo))
+        except Exception:
+            pass
+    res = tg.send_message(chat_id, txt)
+    if res.get("ok"):
+        state["aviso_varredura_id"] = res["result"]["message_id"]
 
 
 def build_social_post(item: Dict[str, Any]) -> str:
@@ -405,7 +452,7 @@ def enqueue_and_notify(
         item_id = item["id"]
         if item_id in seen:
             continue
-        item["status"] = "AGUARDANDO APROVAÇÃO"
+        item["status"] = "AGUARDANDO APROVAÇÃO" if MODO_APROVACAO else "AUTOMÁTICO"
         item["created_at"] = fmt_dt()
 
         text = format_queue_message(item)
@@ -490,6 +537,17 @@ def process_updates(
 
             action, item_id = data.split(":", 1)
 
+            # 📲 Post pronto / 🗂️ pauta (sem precisar aprovar)
+            if action == "post":
+                it_post = queue.get(item_id)
+                if not it_post:
+                    tg.answer_callback_query(cb_id, "Não encontrei esse card.")
+                    continue
+                tg.answer_callback_query(cb_id, "Montando...")
+                enviar_post_ou_pauta(tg, msg_chat_id, it_post, msg_id)
+                processed += 1
+                continue
+
             # 📰 Resumo por assunto (res:<filtro>:<horas>)
             if action == "res":
                 filtro_r, _, horas_r = item_id.partition(":")
@@ -571,25 +629,8 @@ def process_updates(
                 if publish_chat_id:
                     tg.send_message(publish_chat_id, approved_text)
                 tg.answer_callback_query(cb_id, "Aprovado com sucesso!")
-                try:
-                    if str(item.get("id", "")).startswith("alr_"):
-                        # Alerta NAO vira post publico (risco de parecer acusacao): vira pauta interna de apuracao
-                        tg.send_message(
-                            msg_chat_id,
-                            "🗂️ <b>PAUTA PARA APURAR</b> (uso interno — não publicar como está)\n\n"
-                            f"<b>Assunto:</b> {_esc(item.get('titulo', ''))}\n"
-                            "1. Abrir o link oficial e conferir os números do card.\n"
-                            "2. Procurar contrato/licitação no PNCP e no Diário Oficial.\n"
-                            "3. Pedir explicação à Prefeitura/Câmara (Lei de Acesso à Informação, se preciso).\n"
-                            "4. Ouvir o outro lado (empresa/pessoa citada) antes de publicar.\n"
-                            f"🔗 {_esc(item.get('link', ''))}",
-                            reply_to_message_id=msg_id)
-                    else:  # 📲 post pronto para Instagram/WhatsApp (mensagem separada = copiar inteira)
-                        tg.send_message(msg_chat_id, "📲 <b>POST PRONTO</b> — toque e segure a próxima mensagem para copiar "
-                                        "(Instagram / WhatsApp / Facebook):", reply_to_message_id=msg_id)
-                        tg.send_message(msg_chat_id, build_social_post(item), parse_mode=None)
-                except Exception as e:
-                    print(f"[post] Erro ao montar post: {e}")
+                enviar_post_ou_pauta(tg, msg_chat_id, item, msg_id)
+
                 processed += 1
 
             elif action == "ignore":

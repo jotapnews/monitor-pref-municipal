@@ -174,6 +174,9 @@ class TelegramClient:
                 time.sleep(1.5 * tentativa)
         return {"ok": False, "description": "falha de rede ao enviar audio"}
 
+    def delete_message(self, chat_id: str, message_id: int) -> Dict[str, Any]:
+        return self._call("deleteMessage", {"chat_id": str(chat_id).strip(), "message_id": int(message_id)}, retries=1)
+
     def answer_callback_query(self, callback_query_id: str, text: str = "", show_alert: bool = False) -> Dict[str, Any]:
         payload = {
             "callback_query_id": callback_query_id,

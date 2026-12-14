@@ -733,7 +733,7 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
             partes.append(f"\nResumindo, {nome.split(' e ')[0] if ' e ' not in nome else nome}: " + "; ".join(comum) + ".")
     pend = sum(1 for it in state.get("queue", {}).values()
                if it.get("status") in ("AGUARDANDO APROVAÇÃO", "AGUARDANDO EDIÇÃO"))
-    partes.append(f"\nFila: {pend} para aprovar. Até mais, {nome}!")
+    partes.append(f"\nAté mais, {nome}!")
     texto = "\n".join(partes)
     texto = re.sub(r"…\.", "…", texto)
     texto = re.sub(r"\.\.+", ".", texto)

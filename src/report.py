@@ -134,7 +134,8 @@ def build_daily_report_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]
     lines: List[str] = [
         f"<b>📊 RELATÓRIO DIÁRIO — 🟢 [JUNQUEIRÓPOLIS]</b>",
         f"<b>Data/Hora:</b> {_esc(fmt_dt(agora))}",
-        f"<b>Fila de aprovação:</b> <b>{pendentes}</b> pendente(s) | <b>{aprovados}</b> aprovado(s) | <b>{ignorados}</b> ignorado(s)",
+        *( [f"<b>Fila de aprovação:</b> <b>{pendentes}</b> pendente(s) | <b>{aprovados}</b> aprovado(s) | <b>{ignorados}</b> ignorado(s)"]
+           if cfg.get("modo_aprovacao") else [] ),
         "",
     ]
 
@@ -201,7 +202,7 @@ def build_daily_report_junqueiropolis(cfg: Dict[str, Any], state: Dict[str, Any]
         lines.append("• Sem novas edições do Diário Oficial ou alertas extras hoje.")
 
     lines.append("")
-    lines.append("<i>Digite <b>/relatorio</b> a qualquer momento para atualizar este resumo, ou <b>/fila</b> para ver pendências. Nada publica sem sua aprovação.</i>")
+    lines.append("<i>Digite <b>/relatorio</b> a qualquer momento para atualizar este resumo.</i>")
 
     # Monta respeitando o limite de 4096 chars do Telegram SEM nunca cortar tag HTML ao meio
     safe_lines: List[str] = []
