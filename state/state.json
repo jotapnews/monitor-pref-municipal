@@ -34,7 +34,8 @@
     "prop_6eb8937419",
     "ch_aecb8dbdc1",
     "ch_f2603d68af",
-    "ac_68bf7afeba"
+    "ac_68bf7afeba",
+    "ac_69156609f7"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -60,10 +61,11 @@
     "9ac94a94a6e4",
     "f0333176ccb5",
     "9db9acb00a85",
-    "65668c152b6d"
+    "65668c152b6d",
+    "377a86ad75db"
   ],
   "cooldowns": {
-    "chuva:junqueiropolis": "2026-12-14T08:15:33.921315-03:00",
+    "chuva:junqueiropolis": "2026-12-14T10:18:47.292520-03:00",
     "chuva:dracena": "2026-12-14T09:20:50.182666-03:00"
   },
   "covid_cache": {
@@ -582,6 +584,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 09:29",
       "message_id": 221
+    },
+    "ac_69156609f7": {
+      "id": "ac_69156609f7",
+      "priority": 1,
+      "etiqueta": "ALERTA CIVIL — JUNQUEIRÓPOLIS E DRACENA",
+      "tag_header": "🚨🚨 [ALERTA CIVIL — TOPO DA FILA] (JUNQUEIRÓPOLIS E DRACENA)",
+      "titulo": "Tempestade (Junqueirópolis e Dracena)",
+      "resumo": "Tempestade (Perigo) para Junqueirópolis e Dracena.\nVigência oficial: 2026-12-15 00:00 até 2026-12-15 23:59\nRiscos: Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações,  queda de árvores e de alagamentos.\nOrientação Defesa Civil/INMET: Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda).; Se possível, desligue aparelhos elétricos e quadro geral de energia.",
+      "fonte": "INMET / Defesa Civil (Alerta Oficial)",
+      "link": "https://alertas2.inmet.gov.br/28890",
+      "data_dado": "2026-12-15 00:00",
+      "aviso": "Alerta oficial de órgão competente. Sempre verificar atualização antes de publicar.",
+      "content_hash": "377a86ad75db",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 10:20",
+      "message_id": 231
     }
   },
   "viagens_cache": {
@@ -6185,11 +6203,11 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 09:29 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[ALERTA CIVIL — JUNQUEIRÓPOLIS E DRACENA]</b> Tempestade (Junqueirópolis e Dracena)\n   📅 Publicado: 2026-12-14 09:24 (segunda-feira — aconteceu hoje)\n   📝 Tempestade (Perigo Potencial) para Junqueirópolis e Dracena.\n   🔗 <a href=\"https://alertas2.inmet.gov.br/28885\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (1 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 10:20 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[ALERTA CIVIL — JUNQUEIRÓPOLIS E DRACENA]</b> Tempestade (Junqueirópolis e Dracena)\n   📅 Publicado: 2026-12-15 00:00 (terça-feira — aconteceu amanhã)\n   📝 Tempestade (Perigo) para Junqueirópolis e Dracena.\n   🔗 <a href=\"https://alertas2.inmet.gov.br/28890\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — nada publica sem sua aprovação.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 230,
+  "aviso_varredura_id": 233,
   "audios_enviados": [
     {
       "id": 159,
@@ -6227,5 +6245,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 10:11"
+  "ultima_varredura": "2026-12-14 10:18"
 }
