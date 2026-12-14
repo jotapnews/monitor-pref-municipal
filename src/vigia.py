@@ -27,6 +27,18 @@ mentira certeza real sera sera ha havera sera quando onde como qual quais quem e
 CIDADES = ["junqueiropolis", "dracena", "tupi paulista", "irapuru", "adamantina", "panorama", "pacaembu", "ouro verde",
            "santa mercedes", "nova guataporanga", "paulicéia", "paulicea", "presidente prudente", "lucelia", "flora rica"]
 
+def acoes_resultado(ch: Dict[str, Any], frase: str) -> Dict[str, Any]:
+    """Botoes embaixo da resposta: vigiar o mesmo assunto com 1 toque, ou verificar outra coisa."""
+    h = hashlib.sha1(frase.encode("utf-8")).hexdigest()[:8]
+    ult = ch.setdefault("ultimos", {})
+    ult[h] = frase[:200]
+    for k in list(ult)[:-20]:
+        ult.pop(k, None)
+    return {"inline_keyboard": [[{"text": "👀 Vigiar esse assunto", "callback_data": f"v:vg:{h}"},
+                                 {"text": "🔍 Verificar outra", "callback_data": "v:verificar"}],
+                                [{"text": "📋 Meus vigias", "callback_data": "v:lista"}]]}
+
+
 MENU = {"inline_keyboard": [[{"text": "🔍 Verificar", "callback_data": "v:verificar"},
                              {"text": "👀 Vigiar", "callback_data": "v:vigiar"}],
                             [{"text": "📋 O que estou vigiando", "callback_data": "v:lista"}]]}
@@ -216,13 +228,18 @@ def novo_vigia(termo: str, fontes: List[Dict[str, str]]) -> Dict[str, Any]:
     return v
 
 
+def markup_lista(ch: Dict[str, Any]) -> Dict[str, Any]:
+    linhas = [[{"text": f"🛑 Parar: {v['termo'][:28]}", "callback_data": f"v:pp:{i}"}] for i, v in enumerate(ch.get("vigias", []))]
+    return {"inline_keyboard": linhas[:10] + MENU["inline_keyboard"][:1]}
+
+
 def lista_vigias(ch: Dict[str, Any]) -> str:
     vs = ch.get("vigias", [])
     if not vs:
         return "Você ainda não está vigiando nada neste grupo. Toque em 👀 Vigiar."
     return "<b>👀 Vigiando neste grupo:</b>\n" + "\n".join(
         f"{i}. {esc(v['termo'])} <i>(desde {v['criado']})</i>" for i, v in enumerate(vs, 1)) + \
-        "\n\nPara parar: <code>/parar 2</code> (o número da lista)."
+        "\n\nToque em 🛑 para parar um deles."
 
 
 # ---------------------------------------------------------------- mensagens
@@ -249,15 +266,33 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
         return  # grupo nao autorizado: fica quieto
 
     if cb:
-        if data == "v:lista":
+        if data.startswith("v:vg:"):
+            frase = (ch.get("ultimos") or {}).get(data[5:])
+            if not frase:
+                tg.answer_callback_query(cb["id"], "Esse assunto saiu da memória, mande de novo.")
+            elif any(v["termo"] == frase for v in ch["vigias"]):
+                tg.answer_callback_query(cb["id"], "Já estou vigiando isso.")
+            else:
+                ch["vigias"].append(novo_vigia(frase, fontes))
+                tg.answer_callback_query(cb["id"], "👀 Vigiando!")
+                tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(frase)}</b>\nSó aviso o que for <b>novo</b>, "
+                                         "com fonte e data.", reply_markup=MENU)
+        elif data.startswith("v:pp:"):
+            try:
+                ch["vigias"].pop(int(data[5:]))
+                tg.answer_callback_query(cb["id"], "🛑 Parei de vigiar.")
+            except Exception:
+                tg.answer_callback_query(cb["id"], "Já tinha parado.")
+            tg.send_message(chat_id, lista_vigias(ch), reply_markup=markup_lista(ch))
+        elif data == "v:lista":
             tg.answer_callback_query(cb["id"])
-            tg.send_message(chat_id, lista_vigias(ch), reply_markup=MENU)
+            tg.send_message(chat_id, lista_vigias(ch), reply_markup=markup_lista(ch))
         elif data in ("v:verificar", "v:vigiar"):
             tg.answer_callback_query(cb["id"])
             ch["aguardando"][str(uid)] = data[2:]
             pergunta = ("O que você quer <b>verificar</b>? Mande uma frase ou um link." if data == "v:verificar" else
                         "O que você quer que eu <b>vigie</b>? Mande uma frase, um tema ou o link de uma página.")
-            tg.send_message(chat_id, pergunta, reply_markup={"force_reply": True, "selective": True,
+            tg.send_message(chat_id, pergunta, reply_markup={"force_reply": True,
                                                              "input_field_placeholder": "Escreva aqui"})
         return
 
@@ -273,8 +308,10 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
                                  "👀 <b>Vigiar</b>: fico de olho e aviso quando sair coisa nova.", reply_markup=MENU)
     elif cmd == "/verificar" or acao == "verificar" or (privado and not cmd.startswith("/") and not acao):
         alvo = resto if cmd == "/verificar" else texto
-        tg.send_message(chat_id, verificar(alvo, fontes) if alvo.strip() else "Mande: /verificar sua frase.",
-                        reply_markup=MENU)
+        if alvo.strip():
+            tg.send_message(chat_id, verificar(alvo, fontes), reply_markup=acoes_resultado(ch, alvo.strip()))
+        else:
+            tg.send_message(chat_id, "Mande: /verificar sua frase.", reply_markup=MENU)
     elif cmd == "/vigiar" or acao == "vigiar":
         alvo = (resto if cmd == "/vigiar" else texto).strip()
         if not alvo:
@@ -286,7 +323,7 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
             tg.send_message(chat_id, f"👀 Comecei a vigiar: <b>{esc(alvo)}</b>\nSó aviso o que for <b>novo</b> daqui para "
                                      "frente, com a fonte e a data.", reply_markup=MENU)
     elif cmd in ("/vigias", "/lista"):
-        tg.send_message(chat_id, lista_vigias(ch), reply_markup=MENU)
+        tg.send_message(chat_id, lista_vigias(ch), reply_markup=markup_lista(ch))
     elif cmd == "/parar":
         try:
             ch["vigias"].pop(int(resto.strip()) - 1)

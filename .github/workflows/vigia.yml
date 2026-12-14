@@ -13,7 +13,7 @@ concurrency:
 jobs:
   vigia:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Baixar repositorio
         uses: actions/checkout@v4
@@ -23,11 +23,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Executar Vigia JP (escuta ao vivo ~7 min)
+      - name: Executar Vigia JP (escuta ao vivo ~14 min)
         env:
           VIGIA_TOKEN: ${{ secrets.VIGIA_TOKEN }}
         run: |
-          cd src && python vigia.py --listen 420 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
+          cd src && python vigia.py --listen 840 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
 
       - name: Salvar estado do Vigia
         run: |
