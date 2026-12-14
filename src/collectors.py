@@ -2073,6 +2073,79 @@ def collect_saude_oficial(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Di
     return items[:3] if primeira else items
 
 
+def _intensidade(mm: float) -> str:
+    # classificacao da OMM por hora: fraca < 2,5 · moderada 2,5-7,6 · forte 7,6-50 · violenta > 50 mm/h
+    return "violenta" if mm > 50 else "forte" if mm >= 7.6 else "moderada" if mm >= 2.5 else "fraca"
+
+
+_DICAS_CHUVA = {
+    "fraca": "Chuva fraca: leve guarda-chuva; atenção a pista escorregadia.",
+    "moderada": "Chuva moderada: evite estacionar sob árvores; cuidado ao dirigir; recolha roupas e objetos soltos.",
+    "forte": "Chuva FORTE: evite áreas que alagam, não atravesse rua alagada, fique longe de árvores e postes; "
+             "Defesa Civil: 199.",
+    "violenta": "Chuva MUITO FORTE: fique em local seguro, longe de árvores, postes e córregos. Defesa Civil: 199, "
+                "Bombeiros: 193.",
+}
+
+
+def _v1(v: float) -> str:
+    return f"{v:.1f}".replace(".", ",")
+
+
+def collect_chuva_proximas_horas(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Previsao hora a hora das PROXIMAS 6 HORAS (Junqueiropolis e Dracena). Avisa quando vem chuva de verdade;
+    manda de novo se a chuva prevista piorar. Fonte: Open-Meteo (modelo; alertas oficiais seguem vindo do INMET)."""
+    items: List[Dict[str, Any]] = []
+    banco = state.setdefault("chuva_horas", {})
+    ordem = ["fraca", "moderada", "forte", "violenta"]
+    agora = now_sp()
+    for cid_key, cidade in cfg.get("cidades", {}).items():
+        url = (f"https://api.open-meteo.com/v1/forecast?latitude={cidade['lat']}&longitude={cidade['lon']}"
+               "&hourly=precipitation,precipitation_probability,wind_gusts_10m&forecast_hours=7"
+               "&timezone=America%2FSao_Paulo")
+        try:
+            h = fetch_json(url, timeout=20)["hourly"]
+        except Exception as e:
+            print(f"[chuva6h:{cid_key}] {e}")
+            continue
+        horas = []
+        for t, mm, pr, raj in zip(h["time"], h["precipitation"], h["precipitation_probability"], h["wind_gusts_10m"]):
+            horas.append((t[11:13] + "h", float(mm or 0), int(pr or 0), float(raj or 0)))
+        horas = horas[:6]
+        chuvosas = [x for x in horas if x[1] >= 1.0 or (x[2] >= 70 and x[1] >= 0.3)]
+        if not chuvosas:
+            banco[cid_key] = {"nivel": "", "ate": ""}
+            continue
+        pico = max(horas, key=lambda x: x[1])
+        nivel = _intensidade(pico[1])
+        ant = banco.get(cid_key) or {}
+        piorou = ant.get("nivel") and ordem.index(nivel) > ordem.index(ant["nivel"]) if ant.get("nivel") in ordem else True
+        if not piorou and in_cooldown(state, f"chuva6h:{cid_key}", 3):
+            continue
+        set_cooldown(state, f"chuva6h:{cid_key}")
+        banco[cid_key] = {"nivel": nivel, "ate": agora.isoformat(timespec="minutes")}
+        total = sum(x[1] for x in horas)
+        tabela = "\n".join(f"{'🌧️' if x[1] >= 1 else '🌦️' if x[1] > 0 else '☁️' if x[2] >= 40 else '🌤️'} {x[0]}: "
+                            f"{x[2]}% de chance · {_v1(x[1])} mm" + (f" · rajada {x[3]:.0f} km/h" if x[3] >= 40 else "")
+                            for x in horas)
+        badge = cidade.get("badge", f"[{cidade.get('sigla', '')}]")
+        items.append({
+            "id": make_id("chuva6h", f"{cid_key}:{agora.strftime('%Y%m%d%H')}:{nivel}"),
+            "priority": 1 if nivel in ("forte", "violenta") else 2,
+            "etiqueta": f"🌧️ CHUVA NAS PRÓXIMAS HORAS — {cidade.get('sigla', '')}",
+            "tag_header": f"{badge} 🌧️ CHUVA NAS PRÓXIMAS HORAS" + (" — ⚠️ FORTE" if nivel in ("forte", "violenta") else ""),
+            "titulo": f"{cidade['nome']}: chuva {nivel} prevista, pico às {pico[0]} ({_v1(pico[1])} mm em 1 hora)",
+            "resumo": (f"⏱️ Próximas 6 horas (atualizado às {agora.strftime('%H:%M')}):\n{tabela}\n"
+                       f"💧 Total previsto: {_v1(total)} mm\n🩺 {_DICAS_CHUVA[nivel]}\n"
+                       "ℹ️ Previsão de modelo meteorológico (Open-Meteo). Alertas OFICIAIS vêm do INMET/Defesa Civil "
+                       "e chegam aqui separados."),
+            "fonte": "Open-Meteo (previsão hora a hora)",
+            "link": f"https://open-meteo.com/en/docs#latitude={cidade['lat']}&longitude={cidade['lon']}",
+            "data_dado": agora.strftime("%d/%m/%Y %H:%M"),
+        })
+    return items
+
+
 def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, Any]]:
     collected: List[Dict[str, Any]] = []
     # 1) Alerta Civil SEMPRE primeiro (prioridade 1 = topo da fila)
@@ -2084,6 +2157,10 @@ def collect_all(cfg: Dict[str, Any], state: Dict[str, Any]) -> List[Dict[str, An
     collected.extend(collect_viagens_junqueiropolis(cfg, state))
     collected.extend(collect_prefeito_vereadores_e_noticia_ruim(cfg, state))
     collected.extend(collect_chuva_e_vento(cfg, state))
+    try:  # 🌧️ previsao hora a hora das proximas 6 horas
+        collected.extend(collect_chuva_proximas_horas(cfg, state))
+    except Exception as e:
+        print(f"[chuva6h] Erro geral: {e}")
     collected.extend(collect_covid_alta_paulista(cfg, state))
     try:
         collected.extend(collect_proposicoes(cfg, state))
