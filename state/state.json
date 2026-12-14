@@ -885,6 +885,14 @@
       "data": "14/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7492/atencao/",
       "visto_em": "14/12/2026 08:23"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "DIA DE COLETA SELECITVA ANTECIPADA PARA 23/12/2026",
+      "resumo": "Créditos: Coordenadoria Municipal de Meio Ambiente Compartilhe na Rede! (function(d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s); js.id = id; js.src = \"//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v2.8\"; fjs.parentNode.insertBefore(js, fjs); }(document, 'script', 'facebook-jssdk')); Deixe seu comentário! Nos ajude a manter",
+      "data": "23/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1701",
+      "visto_em": "14/12/2026 10:48"
     }
   ],
   "imprensa_news": [
@@ -1608,7 +1616,8 @@
     "https://altapaulistanews.com.br/esportes/evani-soares-e-maciel-santos-atletas-do-time-sao-paulo-sao-campeoes-brasileiros-de-bocha-paralimpica/",
     "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-violencia-domestica-na-zona-sul-de-sao-paulo/",
     "https://altapaulistanews.com.br/brasil/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas/",
-    "https://altapaulistanews.com.br/geral/rotas-do-cafe-de-sao-paulo-regiao-vulcanica-ganha-cinco-novos-empreendimentos-na-segunda-edicao-do-guia/"
+    "https://altapaulistanews.com.br/geral/rotas-do-cafe-de-sao-paulo-regiao-vulcanica-ganha-cinco-novos-empreendimentos-na-segunda-edicao-do-guia/",
+    "https://altapaulistanews.com.br/saopaulo/sud-mennucci-amplia-rede-de-agua-e-esgoto-e-leva-mais-qualidade-de-vida-a-centenas-de-familias/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6228,7 +6237,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 238,
+  "aviso_varredura_id": 239,
   "audios_enviados": [
     {
       "id": 159,
@@ -6266,5 +6275,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 10:40"
+  "ultima_varredura": "2026-12-14 10:47"
 }
