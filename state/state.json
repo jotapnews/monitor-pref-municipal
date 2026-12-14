@@ -50,7 +50,12 @@
     "pncp_affa81a006",
     "do_338b8ec810",
     "chuva6h_210b498994",
-    "chuva6h_f9f4011fc6"
+    "chuva6h_f9f4011fc6",
+    "tempo_drac12141537",
+    "tempo_junq12141537",
+    "covnot_dracenaconfirmamorteporcovid19ministério",
+    "covnot_mulherde67anosmorreporcomplicaçõesdacovi",
+    "covnot_oestepaulistaregistranovasmortesporcovid"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -92,7 +97,12 @@
     "7c30777a610d",
     "a1e03e088c53",
     "a2575059b136",
-    "b13475817024"
+    "b13475817024",
+    "4211e20a451b",
+    "78db6965f9e2",
+    "df50f0d5d79d",
+    "c4a0c3abd0ac",
+    "a027481dbec4"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
@@ -747,6 +757,81 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 15:30",
       "message_id": 335
+    },
+    "tempo_drac12141537": {
+      "id": "tempo_drac12141537",
+      "priority": 2,
+      "etiqueta": "🌦️ TEMPO — DRACENA",
+      "tag_header": "🔵 [DRACENA] 🌦️ TEMPO NAS PRÓXIMAS HORAS — VEREDITO CRUZADO",
+      "titulo": "Dracena: chuva possível a partir das 20h",
+      "resumo": "🗞️ <b>DRACENA, 15h37</b> — Pode chover em Dracena a partir das 20h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 7 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 4,6 mm, pico às 15h (3,7 mm)\n🌧️ Americano (NOAA): 0,7 mm, pico às 20h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>IPMet e Google Tempo não têm acesso aberto e não entram na conta. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
+      "fonte": "INMET (oficial) + CPTEC/INPE (oficial) + 6 modelos meteorológicos",
+      "link": "https://portal.inmet.gov.br/",
+      "data_dado": "14/12/2026 15:37",
+      "content_hash": "4211e20a451b",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:38",
+      "message_id": 339
+    },
+    "tempo_junq12141537": {
+      "id": "tempo_junq12141537",
+      "priority": 2,
+      "etiqueta": "🌦️ TEMPO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🌦️ TEMPO NAS PRÓXIMAS HORAS — VEREDITO CRUZADO",
+      "titulo": "Junqueirópolis: chuva possível a partir das 15h",
+      "resumo": "🗞️ <b>JUNQUEIRÓPOLIS, 15h37</b> — Pode chover em Junqueirópolis a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 7 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 4,6 mm, pico às 15h (3,7 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>IPMet e Google Tempo não têm acesso aberto e não entram na conta. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
+      "fonte": "INMET (oficial) + CPTEC/INPE (oficial) + 6 modelos meteorológicos",
+      "link": "https://portal.inmet.gov.br/",
+      "data_dado": "14/12/2026 15:37",
+      "content_hash": "78db6965f9e2",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:38",
+      "message_id": 340
+    },
+    "covnot_dracenaconfirmamorteporcovid19ministério": {
+      "id": "covnot_dracenaconfirmamorteporcovid19ministério",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (Siga Mais)",
+      "titulo": "Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias",
+      "resumo": "📰 Segundo Siga Mais: Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "Siga Mais (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnZyaDlpcDh5Y2Q5Ty00ZFNURTBuSzVGSHg3bVNBbVBRdm15R3pQOU5FMVVIUmpNOTBLdXZFeC00SWVnd1VUNkpNVm8xMDFlSE53bkZYTGx5TUNHMndVcEM1ekVKMlZnVjNuYjZRcGJPN2dwYXJjcGxnejdqaHdFZWtDa1liZEJoYURjRWJTeDAtVHlVT1EzNkh5OWN3bEpuamEyUEhpSE1IUHdzX3N4X0gzTQ?oc=5",
+      "data_dado": "02/12/2026 15:35",
+      "content_hash": "df50f0d5d79d",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:45",
+      "message_id": 343
+    },
+    "covnot_mulherde67anosmorreporcomplicaçõesdacovi": {
+      "id": "covnot_mulherde67anosmorreporcomplicaçõesdacovi",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (G1)",
+      "titulo": "Mulher de 67 anos morre por complicações da Covid-19 em Dracena",
+      "resumo": "📰 Segundo G1: Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "G1 (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5",
+      "data_dado": "03/12/2026 05:00",
+      "content_hash": "c4a0c3abd0ac",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:45",
+      "message_id": 344
+    },
+    "covnot_oestepaulistaregistranovasmortesporcovid": {
+      "id": "covnot_oestepaulistaregistranovasmortesporcovid",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (G1)",
+      "titulo": "Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina",
+      "resumo": "📰 Segundo G1: Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "G1 (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaWg1X055SGtmajZEVlhFd0NSSkNkTmhCck5reGVYUVgydDBFMS02OTFZZGRBX3I1ZkotN0FxMVkzWFpVZDFtRDZmQkZKOVlkR1U3WnJCWmVpbHlpRWR5Z29qN3RheEhDVUlMWkRZeDBRSWg1MF9lNE1oQ0t6QXZOckZKUjJqVlFVaUJxZHltT0V3ZUZlNk0tcWJWaHVHbUhDNVlLVnhEMURFdWdESmFPS2Fjd1ZrbzRiQ0VpTDlOU2R6elZfV24yRDdIV2plTW5ET2tzZnVvVEJJTUJ1eV8yZHo0OExyRkdCQ1BydmFwYmtEd2fSAYICQVVfeXFMT1pWdWFtcDI0Rk5xbEY3MUJzMzNCdWVTNG5zZmFydGI3UUczVlNYZjlxbzhGYXk4YXRJdFVJU3BQSXlIcEc2SGpLOHNicDI0WHRLa0xKXzYtTkpRVEhHVG1tcWpQV3ZHZGJUS1gyRzlVRVJSNDUwQTZGWFBocnVGaDE3YVBpV1U4LVd3Y0tYSWktTXQzUEs1TXFpQU5rSTMxcjJDTHNOQVJ1QjNoZnVqSkVQTXFCYjh3NEthaS1QeVJtYUNrQUJOY3IzdXIzRk1BYW5iamlqck1pVjY5WnU3Q2dSdEtoMzFsYlJDamRLWV9acGdWaWN4dmg5T0ViZ3Fqelhn?oc=5",
+      "data_dado": "03/12/2026 13:32",
+      "content_hash": "a027481dbec4",
+      "status": "AUTOMÁTICO",
+      "created_at": "14/12/2026 15:45",
+      "message_id": 345
     }
   },
   "viagens_cache": {
@@ -1070,6 +1155,14 @@
       "data": "14/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7496/feira-do-produtor-rural/",
       "visto_em": "14/12/2026 15:01"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "NATAL EM FAMÍLIA: DRACENA TERÁ PROGRAMAÇÃO ESPECIAL COM ATRAÇÕES CULTURAIS ATÉ 23 DE...",
+      "resumo": "A Prefeitura de Dracena, por meio da Secretaria de Cultura e Turismo, promove, entre os dias 14 e...",
+      "data": "14/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113829/natal-em-familia-dracena-tera-programacao-especial-com-atracoes-culturais-ate-23-de-dezembro/",
+      "visto_em": "14/12/2026 15:45"
     }
   ],
   "imprensa_news": [
@@ -1839,7 +1932,8 @@
     "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/",
     "https://altapaulistanews.com.br/saopaulo/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/",
     "https://altapaulistanews.com.br/policia/policia-militar-prende-tres-colombianos-por-furto-e-receptacao-na-regiao-central-de-sao-paulo/",
-    "https://altapaulistanews.com.br/economia/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife/"
+    "https://altapaulistanews.com.br/economia/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife/",
+    "https://altapaulistanews.com.br/policia/tres-armas-de-fogo-silenciador-e-228-municoes-sao-apreendidos-pela-policia-militar-em-areiopolis/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6455,12 +6549,12 @@
   },
   "proposicoes_pedidos": [],
   "contratos_prorrogados": {},
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (2 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:30 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🌧️ CHUVA NAS PRÓXIMAS HORAS — DRACENA]</b> Dracena: chuva fraca prevista, pico às 15h (1,2 mm em 1 hora)\n   📅 Publicado: 14/12/2026 15:30 (segunda-feira — aconteceu hoje)\n   📝 ⏱️ Próximas 6 horas (atualizado às 15:30):\n   🔗 <a href=\"https://open-meteo.com/en/docs#latitude=-21.4825&amp;longitude=-51.5336\">Abrir no site oficial</a>\n2. <b>[🌧️ CHUVA NAS PRÓXIMAS HORAS — JUNQUEIRÓPOLIS]</b> Junqueirópolis: chuva fraca prevista, pico às 15h (1,1 mm em 1 hora)\n   📅 Publicado: 14/12/2026 15:30 (segunda-feira — aconteceu hoje)\n   📝 ⏱️ Próximas 6 horas (atualizado às 15:30):\n   🔗 <a href=\"https://open-meteo.com/en/docs#latitude=-21.5142&amp;longitude=-51.4336\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:45 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   📅 Publicado: 02/12/2026 15:35 (quarta-feira — aconteceu há 12 dias)\n   📝 📰 Segundo Siga Mais: Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnZyaDlpcDh5Y2Q5Ty00ZFNURTBuSzVGSHg3bVNBbVBRdm15R3pQOU5FMVVIUmpNOTBLdXZFeC00SWVnd1VUNkpNVm8xMDFlSE53bkZYTGx5TUNHMndVcEM1ekVKMlZnVjNuYjZRcGJPN2dwYXJjcGxnejdqaHdFZWtDa1liZEJoYURjRWJTeDAtVHlVT1EzNkh5OWN3bEpuamEyUEhpSE1IUHdzX3N4X0gzTQ?oc=5\">Abrir no site oficial</a>\n2. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   📅 Publicado: 03/12/2026 05:00 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5\">Abrir no site oficial</a>\n3. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   📅 Publicado: 03/12/2026 13:32 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaWg1X055SGtmajZEVlhFd0NSSkNkTmhCck5reGVYUVgydDBFMS02OTFZZGRBX3I1ZkotN0FxMVkzWFpVZDFtRDZmQkZKOVlkR1U3WnJCWmVpbHlpRWR5Z29qN3RheEhDVUlMWkRZeDBRSWg1MF9lNE1oQ0t6QXZOckZKUjJqVlFVaUJxZHltT0V3ZUZlNk0tcWJWaHVHbUhDNVlLVnhEMURFdWdESmFPS2Fjd1ZrbzRiQ0VpTDlOU2R6elZfV24yRDdIV2plTW5ET2tzZnVvVEJJTUJ1eV8yZHo0OExyRkdCQ1BydmFwYmtEd2fSAYICQVVfeXFMT1pWdWFtcDI0Rk5xbEY3MUJzMzNCdWVTNG5zZmFydGI3UUczVlNYZjlxbzhGYXk4YXRJdFVJU3BQSXlIcEc2SGpLOHNicDI0WHRLa0xKXzYtTkpRVEhHVG1tcWpQV3ZHZGJUS1gyRzlVRVJSNDUwQTZGWFBocnVGaDE3YVBpV1U4LVd3Y0tYSWktTXQzUEs1TXFpQU5rSTMxcjJDTHNOQVJ1QjNoZnVqSkVQTXFCYjh3NEthaS1QeVJtYUNrQUJOY3IzdXIzRk1BYW5iamlqck1pVjY5WnU3Q2dSdEtoMzFsYlJDamRLWV9acGdWaWN4dmg5T0ViZ3Fqelhn?oc=5\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 337,
+  "aviso_varredura_id": 347,
   "audios_enviados": [
     {
       "id": 159,
@@ -6508,7 +6602,7 @@
       "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 15:30",
+  "ultima_varredura": "2026-12-14 15:44",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6697,5 +6791,66 @@
       "nivel": "fraca",
       "ate": "2026-12-14T15:30-03:00"
     }
-  }
+  },
+  "tempo": {
+    "previsoes": [
+      {
+        "id": "junq12141537",
+        "cidade": "Junqueirópolis",
+        "inicio": "15h",
+        "fim": "2026-12-14T21:00:00",
+        "hora": "15h",
+        "votos": {
+          "Europeu (ECMWF)": true,
+          "Americano (NOAA)": false,
+          "Alemão (DWD)": false,
+          "Canadense (GEM)": false,
+          "Francês (Météo-France)": false,
+          "Britânico (Met Office)": false,
+          "INMET (oficial)": true
+        },
+        "nivel": "possível",
+        "conferida": false
+      },
+      {
+        "id": "drac12141537",
+        "cidade": "Dracena",
+        "inicio": "15h",
+        "fim": "2026-12-14T21:00:00",
+        "hora": "20h",
+        "votos": {
+          "Europeu (ECMWF)": true,
+          "Americano (NOAA)": true,
+          "Alemão (DWD)": false,
+          "Canadense (GEM)": false,
+          "Francês (Météo-France)": false,
+          "Britânico (Met Office)": false,
+          "INMET (oficial)": true
+        },
+        "nivel": "possível",
+        "conferida": false
+      }
+    ],
+    "placar": {},
+    "ultimo": {
+      "Junqueirópolis": {
+        "nivel": "possível",
+        "em": "2026-12-14T15:37"
+      },
+      "Dracena": {
+        "nivel": "possível",
+        "em": "2026-12-14T15:37"
+      }
+    },
+    "ultima_analise": "2026-12-14T15:44"
+  },
+  "srag": {
+    "checado_em": "2026-12-14"
+  },
+  "covid_noticias_vistas": [
+    "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
+    "dracenaconfirmamorteporcovid19ministériodasaúdereforçavacinaçãosaúdenotícias",
+    "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina"
+  ],
+  "covid_noticias_iniciado": true
 }
