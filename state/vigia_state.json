@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236516,
+  "last_update_id": 416236524,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -8,6 +8,12 @@
           "termo": "Neto furini",
           "criado": "14/12 14:16",
           "vistos": []
+        },
+        {
+          "termo": "https://www.dracena.sp.gov.br/",
+          "criado": "14/12 14:43",
+          "vistos": [],
+          "sig": "1888c75b58f0837a24523142a5f75ff04f819a4c"
         }
       ],
       "aguardando": {},
@@ -17,15 +23,18 @@
           "junqueiropolis"
         ],
         "vistos": [
-          "fead39e280d4"
+          "fead39e280d4",
+          "4af4fe84b897"
         ],
         "dia": "2026-12-14",
-        "n_dia": 1,
-        "ultimo": "2026-12-14T14:01:44.119446-03:00"
+        "n_dia": 2,
+        "ultimo": "2026-12-14T14:44:29.289694-03:00"
       },
       "ultimos": {
         "2f61cc3e": "/ultimos Neto Furini",
-        "c13a720a": "Neto furini"
+        "c13a720a": "Neto furini",
+        "11b19639": "/VIGIAR https://www.dracena.sp.gov.br/portal/prefeito/13/1 https://www.instagram.com/geniloboprefeita/ https://www.dracena.sp.gov.br/portal/editais/3",
+        "993d2e8f": "https://www.dracena.sp.gov.br/"
       }
     },
     "-1005740504197": {
