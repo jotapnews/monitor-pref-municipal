@@ -6282,7 +6282,7 @@
   "resumos_enviados": {
     "manha": "2026-12-14"
   },
-  "aviso_varredura_id": 248,
+  "aviso_varredura_id": 249,
   "audios_enviados": [
     {
       "id": 159,
@@ -6320,5 +6320,5 @@
       "em": "2026-12-14 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-14 11:52"
+  "ultima_varredura": "2026-12-14 11:59"
 }
