@@ -1988,7 +1988,8 @@
     "https://altapaulistanews.com.br/saopaulo/transporte-sobre-trilhos-alcanca-a-marca-de-r-100-bilhoes-para-maior-expansao-e-modernizacao-da-historia-em-sao-paulo/",
     "https://altapaulistanews.com.br/brasil/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro/",
     "https://altapaulistanews.com.br/policia/uma-missao-especial-policiais-militares-auxiliam-no-nascimento-de-bebe-em-sp/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/paciente-com-esporotricose-no-interior-de-sp-nao-tinha-gato-entenda-como-a-doenca-pode-ser-transmitida.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/paciente-com-esporotricose-no-interior-de-sp-nao-tinha-gato-entenda-como-a-doenca-pode-ser-transmitida.ghtml",
+    "https://altapaulistanews.com.br/economia/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6646,7 +6647,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 431,
+  "aviso_varredura_id": 433,
   "audios_enviados": [
     {
       "id": 159,
@@ -6704,7 +6705,7 @@
       "em": "2026-12-14 17:50"
     }
   ],
-  "ultima_varredura": "2026-12-14 19:23",
+  "ultima_varredura": "2026-12-14 19:30",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7021,6 +7022,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 432
+    "-1005740504197": 434
   }
 }
