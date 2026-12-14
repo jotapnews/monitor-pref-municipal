@@ -481,6 +481,11 @@ def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, au
     """Automatico: dias uteis 07-22h, uma pista a cada 40 min por grupo, no maximo 8 por dia. Pedido: na hora."""
     tce = (load_json(path_state.replace("state.json", "tce_hist.json"), {}) or {}).get("tce_hist", {})
     cache = vst.setdefault("diario_cache", {})
+    try:  # datas das edicoes registradas pelo Monitoramento JP (fonte segura; nunca inventamos data)
+        q = (load_json(path_state, {}) or {}).get("queue") or {}
+        dt.DATAS.update({it["link"]: it.get("data_dado", "") for it in q.values() if str(it.get("id", "")).startswith("do_")})
+    except Exception:
+        pass
     agora = now_sp()
     pedidos = set(DET_PEDIDOS)
     DET_PEDIDOS.clear()
