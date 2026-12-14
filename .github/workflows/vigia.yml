@@ -1,0 +1,45 @@
+name: Vigia JP
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: vigia-jp
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Executar Vigia JP (escuta ao vivo ~7 min)
+        env:
+          VIGIA_TOKEN: ${{ secrets.VIGIA_TOKEN }}
+        run: |
+          cd src && python vigia.py --listen 420 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
+
+      - name: Salvar estado do Vigia
+        run: |
+          git config user.name "Vigia JP Bot"
+          git config user.email "vigia-jp@users.noreply.github.com"
+          git add state/vigia_state.json 2>/dev/null
+          git diff --cached --quiet || (git commit -m "chore: estado do vigia" && (git push || (git pull --rebase -X theirs && git push)))
+
+      - name: Disparar proximo ciclo (so se o token existe)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEM_TOKEN: ${{ secrets.VIGIA_TOKEN != '' }}
+        run: |
+          if [ "$TEM_TOKEN" = "true" ]; then gh workflow run vigia.yml --ref main -R ${{ github.repository }}; fi
