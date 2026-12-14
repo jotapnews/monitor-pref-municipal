@@ -33,6 +33,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
+          TRANSPARENCIA_KEY: ${{ secrets.TRANSPARENCIA_KEY }}
         run: |
           python src/main.py --mode full --listen 420
 
@@ -40,7 +41,7 @@ jobs:
         run: |
           git config user.name "Monitoramento JP Bot"
           git config user.email "monitoramento-jp@users.noreply.github.com"
-          git add state/state.json state/tce_hist.json 2>/dev/null; git add state/state.json
+          for f in state/state.json state/tce_hist.json state/emendas.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || (git commit -m "chore: atualizar estado do monitoramento" && (git push || (git pull --rebase -X theirs && git push)))
 
       # Ciclo continuo: ao terminar, dispara a proxima execucao sozinho

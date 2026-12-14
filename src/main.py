@@ -103,6 +103,11 @@ def main() -> int:
         except Exception as e:  # um coletor com erro nunca derruba o robo
             print(f"[collectors] Erro geral: {e}")
             collected["items"] = []
+        try:  # dinheiro federal (Portal da Transparencia) - fase 1: so registra em state/emendas.json
+            from emendas import coletar as coletar_emendas
+            coletar_emendas(os.path.join(os.path.dirname(args.state), "emendas.json"), now_sp())
+        except Exception as e:
+            print(f"[emendas] Erro: {e}")
         try:  # historico oficial TCE-SP (separado: se o TCE travar, os itens acima ja foram entregues)
             # trabalha numa copia: o estado principal so e alterado pela linha principal
             work = {k: state.get(k) for k in ("tce_hist", "tce_hist_pausa_ate") if k in state}
