@@ -350,7 +350,11 @@ def send_shortcut_menu(tg: TelegramClient, chat_id: str, try_pin: bool = True) -
         "• <b>Vereadores / Dracena / Capivara individual</b>\n\n"
         "<i>Dica: fixe esta mensagem no topo do grupo para usar sempre que quiser (ou digite /menu).</i>"
     )
-    res = tg.send_message(chat_id, text, reply_markup=build_shortcut_menu_markup())
+    tg._mandando_menu = True  # o painel FIXADO e o proprio menu: nao e filtrado
+    try:
+        res = tg.send_message(chat_id, text, reply_markup=build_shortcut_menu_markup())
+    finally:
+        tg._mandando_menu = False
     if try_pin and res.get("ok"):
         msg_id = res["result"]["message_id"]
         tg.pin_chat_message(chat_id, msg_id, disable_notification=True)

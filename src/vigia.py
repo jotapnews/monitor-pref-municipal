@@ -469,7 +469,7 @@ def enviar_com_foto(tg: TelegramClient, chat_id: str, texto: str, link: str) -> 
         if r.get("ok"):
             return True
         print(f"[vigia] foto recusada ({img}): {r.get('description', '')[:120]}")
-    tg.send_message(chat_id, texto, disable_web_page_preview=False)
+    tg.send_message(chat_id, texto, preview_url=link or None)  # sem foto: previa grande do site em cima
     return False
 
 
@@ -599,9 +599,12 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     v["vistos"].append(f["id"] or f["link"])
                     marca = "✅ Fonte oficial" if f["oficial"] else "📰 Imprensa (ainda sem fonte oficial)"
                     d = idade_txt(datetime.fromisoformat(f["dt"]))
-                    enviar_com_foto(tg, chat_id, f"🔥 <b>SAIU:</b> <i>{esc(v['termo'])}</i>\n{marca} — {esc(f['fonte'])}"
-                                                 f"{(' · ' + d) if d else ''}\n{esc(f['titulo'][:200])}\n"
-                                                 f"{_ln(f['link'])}", f["link"])
+                    cor = "📢⚠️" if _CONCURSO.search(f["titulo"]) else ("🟢" if f["oficial"] else "⚪")
+                    card = (f"{cor} <b>NOVIDADE · {esc(v['termo'].upper()[:40])}</b>\n"
+                            f'<a href="{esc(f["link"])}"><b>{esc(f["titulo"][:200])}</b></a>\n\n'
+                            f"<i>🕒 {d or 'agora'} · {'🏛️' if f['oficial'] else '📰'} {esc(f['fonte'][:50])}"
+                            f"{'' if f['oficial'] else ' (imprensa)'}</i>")
+                    enviar_com_foto(tg, chat_id, card, f["link"])
                     enviados += 1
                 for f in novos[3:]:
                     v["vistos"].append(f["id"] or f["link"])
@@ -1082,10 +1085,12 @@ def main() -> int:
         print("[vigia] VIGIA_TOKEN nao esta configurado (secret do GitHub). Nada a fazer.")
         return 0
     tg = TelegramClient(token)
+    tg.menu_markup = MENU  # menu sempre por ultimo em cada grupo (apaga o anterior)
     cfg = load_json(a.config, {}) or {}
     CFG.update(cfg)
     FONTES_PATH.append(a.fontes)
     vst = load_json(a.state, {}) or {}
+    tg.menu_ids = {str(k): v for k, v in (vst.get("menu_ids") or {}).items()}
     fontes = carregar_fontes(a.fontes, cfg)
     fim = time.monotonic() + a.listen
     prox_check = 0.0
@@ -1113,8 +1118,14 @@ def main() -> int:
         if DET_PEDIDOS:
             rodar_detetives(tg, vst, a.fontes, automatico=False)
             save_json(a.state, vst)
-        if ups:
+        if tg._precisa_menu:  # menu sempre por ultimo em cada grupo que recebeu mensagem
+            tg.fechar_menu()
+            vst["menu_ids"] = dict(tg.menu_ids)
             save_json(a.state, vst)
+        elif ups:
+            save_json(a.state, vst)
+    tg.fechar_menu()
+    vst["menu_ids"] = dict(tg.menu_ids)
     save_json(a.state, vst)
     return 0
 

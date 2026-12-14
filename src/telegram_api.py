@@ -9,6 +9,37 @@ class TelegramClient:
     def __init__(self, token: str):
         self.token = token.strip()
         self.base_url = f"https://api.telegram.org/bot{self.token}"
+        # Menu sempre no fim: quem usa define menu_markup; as respostas nao carregam o menu,
+        # e fechar_menu() apaga o menu anterior e manda um so, por ultimo.
+        self.menu_markup: Optional[Dict[str, Any]] = None
+        self.menu_texto = "📌 <b>Menu</b>"
+        self.menu_ids: Dict[str, int] = {}
+        self._precisa_menu: set = set()
+        self._mandando_menu = False
+
+    def _filtra_menu(self, chat_id: str, reply_markup: Optional[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+        if self.menu_markup is None or self._mandando_menu:
+            return reply_markup
+        self._precisa_menu.add(str(chat_id).strip())
+        return None if reply_markup == self.menu_markup else reply_markup
+
+    def fechar_menu(self) -> None:
+        """Apaga o menu velho e manda o menu novo por ultimo em cada chat que recebeu mensagem."""
+        if self.menu_markup is None:
+            return
+        for chat in list(self._precisa_menu):
+            antigo = self.menu_ids.get(chat)
+            if antigo:
+                self._call("deleteMessage", {"chat_id": chat, "message_id": int(antigo)}, retries=1)
+            self._mandando_menu = True
+            try:
+                res = self._call("sendMessage", {"chat_id": chat, "text": self.menu_texto, "parse_mode": "HTML",
+                                                 "reply_markup": self.menu_markup, "disable_notification": True})
+            finally:
+                self._mandando_menu = False
+            if res.get("ok"):
+                self.menu_ids[chat] = res["result"]["message_id"]
+        self._precisa_menu.clear()
 
     def _call(
         self,
@@ -63,6 +94,7 @@ class TelegramClient:
         parse_mode: Optional[str] = "HTML",
         preview_url: Optional[str] = None,
     ) -> Dict[str, Any]:
+        reply_markup = self._filtra_menu(chat_id, reply_markup)
         # Mensagem maior que o limite do Telegram (4096): divide por linha em varias partes,
         # sem cortar nada no meio; os botoes vao so na ultima parte.
         if len(text) > 3900:
@@ -122,6 +154,7 @@ class TelegramClient:
         parse_mode: Optional[str] = "HTML",
     ) -> Dict[str, Any]:
         """Manda a foto pelo link (o Telegram baixa). Legenda ate 1024 caracteres."""
+        reply_markup = self._filtra_menu(chat_id, reply_markup)
         payload: Dict[str, Any] = {"chat_id": str(chat_id).strip(), "photo": photo_url, "caption": caption[:1024]}
         if parse_mode:
             payload["parse_mode"] = parse_mode
@@ -162,6 +195,7 @@ class TelegramClient:
     ) -> Dict[str, Any]:
         """Manda um MP3 como mensagem de voz (toca direto no Telegram, com 1,5x/2x)."""
         import uuid
+        reply_markup = self._filtra_menu(chat_id, reply_markup)
 
         boundary = "----JP" + uuid.uuid4().hex
         campos: Dict[str, str] = {"chat_id": str(chat_id).strip()}

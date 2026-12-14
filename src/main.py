@@ -99,6 +99,8 @@ def main() -> int:
         print(f"[menu] Painel novo enviado: ok={res_menu.get('ok')}")
 
     # 1) Sempre processa aprovações, recusas, edições, /fila e /relatorio primeiro
+    tg.menu_markup = build_shortcut_menu_markup()  # menu sempre por ultimo (apaga o anterior)
+    tg.menu_ids = {str(k): v for k, v in (state.get("menu_ids") or {}).items()}
     cb_count = process_updates(tg, chat_id, owner_id, state, publish_chat_id=publish_chat_id, cfg=cfg)
     print(f"[approval] Atualizações processadas: {cb_count}")
 
@@ -259,8 +261,13 @@ def main() -> int:
             continue
         if n:
             total += n
-            _save()
             print(f"[listen] {n} acao(oes) respondida(s) na hora")
+        if tg._precisa_menu:  # menu sempre por ultimo: apaga o anterior e manda um so
+            tg.fechar_menu()
+            state["menu_ids"] = dict(tg.menu_ids)
+            _save()
+        elif n:
+            _save()
 
     # Garante que a coleta termina e e entregue mesmo sem escuta (ou se demorou muito)
     if collector is not None:
@@ -268,6 +275,8 @@ def main() -> int:
         _deliver_collected()
     if args.listen > 0:
         print(f"[listen] Fim da escuta. Total respondido: {total}")
+    tg.fechar_menu()
+    state["menu_ids"] = dict(tg.menu_ids)
     trim_seen(state, max_seen=max_seen)
     _save()
     return 0
