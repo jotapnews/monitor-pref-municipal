@@ -1722,8 +1722,7 @@
     "https://altapaulistanews.com.br/economia/dario-durigan-descarta-compra-do-brb-pela-caixa/",
     "https://altapaulistanews.com.br/brasil/dino-vota-para%20manter-inicio-da-escala-5x2-nesta-quarta/",
     "https://altapaulistanews.com.br/geral/presidente-prudente-r-202-mi-tabela-sus-paulista/",
-    "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/",
-    "https://altapaulistanews.com.br/saopaulo/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/"
+    "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6344,7 +6343,7 @@
     "manha": "2026-12-14",
     "tarde": "2026-12-14"
   },
-  "aviso_varredura_id": 316,
+  "aviso_varredura_id": 315,
   "audios_enviados": [
     {
       "id": 159,
@@ -6392,7 +6391,7 @@
       "em": "2026-12-14 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 14:54",
+  "ultima_varredura": "2026-12-14 14:46",
   "instagram": {
     "vistos": [
       "18404794807167516",
