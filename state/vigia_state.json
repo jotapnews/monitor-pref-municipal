@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "9a63826f9f99e9f0de66399f85e3da85bb8e3b09",
+          "sig": "ec96094c14ad68986d63180969b4b8d18e3b5831",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -968,7 +968,7 @@
             "https://www.dracena.sp.gov.br/portal/download/arquivos/qdowwj",
             "https://www.dracena.sp.gov.br/portal/download/arquivos/KRowzo"
           ],
-          "chave_v": 2
+          "chave_v": 3
         },
         {
           "termo": "https://www.pesmodding.com/search/label/SP%20Football%20Life",
@@ -976,7 +976,7 @@
           "vistos": [],
           "sig": "ce0eda1a10033aa912fed77610e4ea8d4044ee0c",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "https://sharemods.com/b50jo3urr2uk/FL27_Carabao_Cup_V1_Dre_Modding.rar.html",
             "https://modsfire.com/VsZws4rah20sDr0",
@@ -1164,7 +1164,8 @@
         "www.dracena.sp.gov.br:113831",
         "www.dracena.sp.gov.br:113830",
         "www.dracena.sp.gov.br:113832"
-      ]
+      ],
+      "materias_hashes": []
     },
     "-1005740504197": {
       "autorizado": true,
@@ -1178,7 +1179,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "256a30436e7fa55af8e2224350561c0bcb8a0e24",
+          "sig": "13eac48d97421e3ee57eadf7a54bc47510c22760",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1290,7 +1291,7 @@
             "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1870"
           ],
           "links": {},
-          "chave_v": 2
+          "chave_v": 3
         }
       ],
       "aguardando": {},
@@ -1448,7 +1449,8 @@
         "www.dracena.sp.gov.br:1866",
         "www.dracena.sp.gov.br:1836",
         "www.dracena.sp.gov.br:1870"
-      ]
+      ],
+      "materias_hashes": []
     },
     "551453458": {
       "autorizado": true,
@@ -1457,7 +1459,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "eb438ceb3e03dd44835fd536a1fb0ff404eebab8",
+          "sig": "79603c2a2ca8170f3c8fa23032e04c37f02facce",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2414,7 +2416,7 @@
             "https://www.dracena.sp.gov.br/portal/download/arquivos/KRowzo"
           ],
           "links": {},
-          "chave_v": 2
+          "chave_v": 3
         }
       ],
       "aguardando": {},
@@ -2524,7 +2526,8 @@
         "www.dracena.sp.gov.br:113831",
         "www.dracena.sp.gov.br:113830",
         "www.dracena.sp.gov.br:113832"
-      ]
+      ],
+      "materias_hashes": []
     },
     "-5429060426": {
       "autorizado": true,
@@ -2533,9 +2536,9 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "36c933e08fc362ce220e35f21f34191cf4bf811c",
+          "sig": "93eadc7e5da53aed61bce1c55323220b8cf75c59",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "https://www.junqueiropolis.sp.gov.br/portal/download/legislacao/CsxPTxo",
             "https://www.junqueiropolis.sp.gov.br/portal/download/legislacao/CBxPTxw",
@@ -4544,9 +4547,9 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "43768b3d87eaa82460708abd69b9c5ef47b745c3",
+          "sig": "f901385e15864c3d7abc5b6a0a8469338923eccb",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "www.junqueiropolis.sp.gov.br:2147",
             "www.junqueiropolis.sp.gov.br:2162",
@@ -4591,9 +4594,9 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "318e373becae6e477ccf2a861293bdb342497f92",
+          "sig": "b3dd80d32d71688fdd6cbdb9dd4df8402a866493",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "www.junqueiropolis.sp.gov.br:1807",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/ssPxL",
@@ -5095,9 +5098,9 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "4fb4720f6e045da74259a181560dbab69f896821",
+          "sig": "9418a4adf06dc7d1e3fdc01daf1475d6cc6d338a",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/CCP-T",
             "www.junqueiropolis.sp.gov.br:1807",
@@ -5583,9 +5586,9 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "7d182a028f7fa2373c92711c0cf863e479a7cd82",
+          "sig": "b3856018ead02d678014a6445f8cde9808da962c",
           "ja_vistos": [],
-          "chave_v": 2,
+          "chave_v": 3,
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
             "https://www.dracena.sp.gov.br/transparencia",
@@ -6176,7 +6179,8 @@
         "www.junqueiropolis.sp.gov.br:196",
         "www.dracena.sp.gov.br:113831",
         "www.junqueiropolis.sp.gov.br:193"
-      ]
+      ],
+      "materias_hashes": []
     },
     "531564959": {
       "autorizado": false,
