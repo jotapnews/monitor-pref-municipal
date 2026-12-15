@@ -569,6 +569,8 @@ def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str,
                               cfg: Dict[str, Any] | None = None) -> None:
     """Aviso curto de que a varredura rodou. Apaga o aviso anterior e manda o novo (fica sempre no fim)."""
     agora = fmt_dt()[-5:]
+    if not novos and (now_sp().hour >= 18 or now_sp().hour < 6):
+        return  # depois das 18h: sem novidade, sem mensagem (nao incomoda a noite)
     prox = proxima_varredura_txt(cfg)
     if novos:
         txt = f"✅ Varredura {agora}: <b>{novos} novidade(s)</b> (acima). {prox}"
