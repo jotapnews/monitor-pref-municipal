@@ -205,12 +205,13 @@ def formatar_boletim(linhas: List[str]) -> str:
 
 
 def enviar_boletim(tg: TelegramClient, chat_id: str, state: Dict[str, Any], horas: int = 24,
-                   filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "") -> bool:
+                   filtro: str = "geral", cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "",
+                   so_novos: bool = False) -> bool:
     """Boletim informativo: primeiro POR ESCRITO, depois em AUDIO (voz Antonio) com o mesmo conteudo."""
     from audio import montar_boletim
     from collectors import now_sp
 
-    texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg,
+    texto = montar_boletim(state, now_sp(), horas=horas, filtro=filtro, cfg=cfg, so_novos=so_novos,
                            ouvinte=ouvinte or (cfg or {}).get("ouvintes_boletim_automatico", "Jeff e Maíra"))
     linhas = texto.split("\n")
     html_txt = formatar_boletim(linhas)
@@ -264,7 +265,7 @@ def enviar_resumos_agendados(tg: TelegramClient, chat_id: str, state: Dict[str, 
                 tg.send_message(chat_id, build_daily_report_junqueiropolis(cfg, state),
                                 reply_markup=build_shortcut_menu_markup())
             tg.send_message(chat_id, f"🗞️ <b>{_esc(slot.get('titulo', 'Resumo'))}</b> — {agora:%d/%m %H:%M}")
-            enviar_boletim(tg, chat_id, state, horas=int(slot.get("horas_janela", 24)), filtro="geral", cfg=cfg,
+            enviar_boletim(tg, chat_id, state, horas=int(slot.get("horas_janela", 24)), filtro="geral", cfg=cfg, so_novos=True,
                            ouvinte=cfg.get("ouvintes_boletim_automatico", "Jeff e Maíra"))
             if slot.get("com_relatorio"):
                 perguntar_apagar_audios(tg, chat_id, state, agora)

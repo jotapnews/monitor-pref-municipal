@@ -224,6 +224,8 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
         f += "."
         if riscos:
             f += " " + _primeira_frase(riscos, 200) + "."
+        if it.get("_outros"):
+            f += f" Há mais {it['_outros']} alerta(s) do INMET para os próximos dias."
         out["frases"].append(f)
 
     elif tipo == "do":
@@ -679,8 +681,45 @@ def _secao(titulo: str, grupos: Dict[str, List[str]], ordem_prefixos: List[str])
     return ([f"\n{titulo}"] + linhas) if linhas else []
 
 
+def _sem_repeticao(itens: List[Dict[str, Any]], state: Dict[str, Any], agora: datetime, so_novos: bool) -> List[Dict[str, Any]]:
+    """Sem cara de exagero: 1 alerta do INMET (o mais recente, com a conta dos outros), 1 previsao por cidade,
+    leis/projetos so se forem dos ultimos 3 dias e, nos resumos automaticos, nada que ja foi dito antes."""
+    from collectors import describe_event_date
+    ditos = set(state.get("boletim_ditos") or []) if so_novos else set()
+    alertas = [i for i in itens if str(i.get("id", "")).startswith("ac_")]
+    out: List[Dict[str, Any]] = []
+    tempo_visto = set()
+    def _k(x: Dict[str, Any]) -> str:
+        c = str(x.get("created_at", ""))
+        return c[6:10] + c[3:5] + c[:2] + c[11:]
+    for it in sorted(itens, key=_k, reverse=True):
+        iid = str(it.get("id", ""))
+        tipo = iid.split("_")[0]
+        if iid in ditos:
+            continue
+        if tipo == "ac":
+            if it is not max(alertas, key=lambda x: (str(x.get("created_at", ""))[6:10] + str(x.get("created_at", ""))[3:5]
+                                                     + str(x.get("created_at", ""))[:2] + str(x.get("created_at", ""))[11:])):
+                continue
+            it = dict(it, _outros=len(alertas) - 1)
+        if tipo in ("tempo", "chuva6h"):
+            cid = _cidade(it)
+            if cid in tempo_visto:
+                continue
+            tempo_visto.add(cid)
+        if tipo in ("lei", "prop"):
+            info = describe_event_date(str(it.get("data_dado", ""))[:10])
+            if not info.get("parsed") or info.get("days_ago", 99) > 3:
+                continue
+        out.append(it)
+    if so_novos:  # tudo o que entrou na conta (inclusive o repetido que ficou de fora) conta como ja dito
+        state["boletim_ditos"] = (list(state.get("boletim_ditos") or []) + [i["id"] for i in itens if i.get("id")])[-600:]
+    out.sort(key=lambda x: (int(x.get("priority", 9)), x.get("created_at", "")))
+    return out
+
+
 def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filtro: str = "geral",
-                   cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "Jeff e Maíra") -> str:
+                   cfg: Optional[Dict[str, Any]] = None, ouvinte: str = "Jeff e Maíra", so_novos: bool = False) -> str:
     """Radio objetiva: "Fala, Jeff!" e ja entra no conteudo. Ordem: Junqueiropolis -> Dracena -> regiao.
     filtro: geral | junqueiropolis | dracena | vereadores | regiao | imprensa | <politico>."""
     filtro = _n_ascii((filtro or "geral").strip())
@@ -696,7 +735,7 @@ def montar_boletim(state: Dict[str, Any], agora: datetime, horas: int = 24, filt
                "últimas 24 horas" if horas == 24 else f"últimos {dias} dias")
     data_txt = f"{_DIAS[agora.weekday()]}, {agora.day} de {_MESES[agora.month - 1]}"
     limite = agora.replace(tzinfo=None) - timedelta(hours=horas)
-    itens = _coletar_itens(state, limite)
+    itens = _sem_repeticao(_coletar_itens(state, limite), state, agora, so_novos)
 
     if alvo:
         pessoa = re.sub(r"\s*\(.*$", "", alvo["profile"].get("nome_destaque", filtro))
