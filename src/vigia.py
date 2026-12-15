@@ -420,6 +420,7 @@ def partes_titulo(t: str) -> Tuple[str, str, str]:
     t = re.sub(r"^\d{1,2}\s+(?:JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+20\d{2}(?:\s*[-–]\s*\d{1,2}[h:]\d{2})?\s+", "", t, flags=re.I)
     t = re.sub(r"^(?:JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+\d{2}\s+", "", t)
     t = re.sub(r"\s+Ler online\s+Baixar\s+Postagem:.*$", "", t, flags=re.I).strip()
+    t = re.sub(r"^Edi[çc][ãa]o\s+extra\s+Edi[çc][ãa]o\s+", "Edição extra ", t, flags=re.I)
     m_ext = re.search(r"\s+\d{1,2}\s+de\s+[a-zç]+\s+de\s+20\d{2}.*$", t, re.I)
     if m_ext:
         t = t[:m_ext.start()].strip()
@@ -463,8 +464,41 @@ def hora_publicacao(url: str) -> str:
     return txt + (f" às {d.group(4)}h{d.group(5)}" if d.group(4) else "")
 
 
+_DIARIO_RESUMO_CACHE: Dict[str, Any] = {}
+
+
+def _resumo_diario(url: str) -> Tuple[str, str]:
+    """Le o PDF de uma edicao do Diario Oficial e devolve resumo com TEMAS/ATOS e VALORES (se houver)."""
+    try:
+        ed = dt.ler_edicao(url, _DIARIO_RESUMO_CACHE)
+    except Exception as e:
+        print(f"[vigia] erro lendo diario {url}: {e}")
+        return "", ""
+    linhas: List[str] = []
+    atos = (ed.get("resumo") or {}).get("atos") or []
+    if atos:
+        linhas.append("📋 Temas: " + " | ".join(a[:130] for a in atos[:3]))
+    vals_estrut = ed.get("valores") or []
+    vals_brutos = (ed.get("resumo") or {}).get("valores") or []
+    if vals_estrut:
+        itens_v = []
+        for v in vals_estrut[:3]:
+            emp = dt.nome_empresa(v.get("empresa") or "")
+            para = (v.get("para") or "")[:75]
+            det = f"{emp} — {para}" if emp and para else (emp or para)
+            itens_v.append(f"{v.get('valor', '')}" + (f" ({det})" if det else ""))
+        linhas.append("💰 Valores: " + "; ".join(itens_v))
+    elif vals_brutos:
+        linhas.append("💰 Valores: " + "; ".join(v[:110] for v in vals_brutos[:3]))
+    if not linhas:
+        linhas.append("📄 Edição publicada em PDF (sem texto selecionável — abra o link para ver).")
+    return "\n".join(linhas)[:620], ed.get("data", "")
+
+
 def resumo_materia(url: str, limite: int = 420) -> Tuple[str, str]:
     """(o que a materia diz, data e hora). Explica com as primeiras frases do texto da propria materia."""
+    if re.search(r"/portal/diario-oficial/ver/\d+", url, re.I):
+        return _resumo_diario(url)
     try:
         h = fetch_text(url, timeout=15)
     except Exception:
@@ -643,7 +677,11 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                         for t, u in novos_l[:5]:
                             titulo, data_m, _cat = partes_titulo(t)
                             res, quando = resumo_materia(u)
-                            if res:
+                            if not quando and not data_m:
+                                dt_i = _data_do_item(t, u)
+                                if dt_i:
+                                    quando = dt_i.strftime("%d/%m/%Y") + (f" às {dt_i.strftime('%Hh%M')}" if dt_i.hour or dt_i.minute else "")
+                            if res and not re.search(r"\.gov\.br/", u, re.I):
                                 res_pt, lang = traduzir(res)
                                 if lang and lang != "pt":
                                     res = res_pt + f" (traduzido do {_IDIOMA.get(lang, lang)})"
@@ -929,6 +967,8 @@ def explicar(url: str) -> str:
     res, _q = resumo_materia(url)
     if not res:
         return ""
+    if re.search(r"\.gov\.br/", url, re.I):
+        return f"📝 <b>O que é:</b>\n{esc(res)}" if "\n" in res else f"📝 <b>O que é:</b> {esc(res)}"
     pt, lang = traduzir(res)
     nota = f" <i>(traduzido do {_IDIOMA.get(lang, lang)})</i>" if lang and lang != "pt" and lang in _IDIOMA else ""
     return f"📝 <b>O que é:</b> {esc(pt)}{nota}"
