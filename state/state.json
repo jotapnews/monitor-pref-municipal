@@ -1200,6 +1200,22 @@
       "data": "14/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7498/atencao/",
       "visto_em": "14/12/2026 16:36"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "BOLETIM COVID-19 - 14 DE DEZEMBRO 2026",
+      "resumo": "Créditos: Coordenadoria Municipal de Saúde Compartilhe na Rede! (function(d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s); js.id = id; js.src = \"//connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v2.8\"; fjs.parentNode.insertBefore(js, fjs); }(document, 'script', 'facebook-jssdk')); Deixe seu comentário! Nos ajude a manter uma comu",
+      "data": "14/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1703",
+      "visto_em": "14/12/2026 21:27"
+    },
+    {
+      "cidade": "Paulicéia",
+      "titulo": "PAULICÉIA PROMOVEU O 1º ENCONTRO DE CONSCIENTIZAÇÃO SOBRE DIABETES COM CRIANÇAS E ADOLESCENTES",
+      "resumo": "A Coordenadoria Municipal de Saúde realizou um encontro voltado às crianças e aos adolescentes, com o objetivo de conscientizar, orientar e levar informação sobre a Diabetes Tipo 1, reforçando a importância da prevenção, da atenção aos sinais de alerta e do diagnóstico precoce. Fique atento aos sinais: sede em excesso, vontade frequente de urinar, perda de peso sem causa aparente e cansaço persis",
+      "data": "14/12/2026",
+      "link": "https://www.pauliceia.sp.gov.br/noticias_ver/1702",
+      "visto_em": "14/12/2026 21:27"
     }
   ],
   "imprensa_news": [
@@ -6655,7 +6671,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 473,
+  "aviso_varredura_id": 475,
   "audios_enviados": [
     {
       "id": 159,
@@ -6718,7 +6734,7 @@
       "em": "2026-12-14 20:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 21:19",
+  "ultima_varredura": "2026-12-14 21:26",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7034,7 +7050,7 @@
         "em": "2026-12-14T19:59"
       }
     },
-    "ultima_analise": "2026-12-14T21:14",
+    "ultima_analise": "2026-12-14T21:29",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12141659": "🗞️ <b>JUNQUEIRÓPOLIS, 16h59</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 16h59</b> — Chuva deve chegar a Dracena por volta das 20h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,7 mm, pico às 20h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -7055,6 +7071,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 474
+    "-1005740504197": 476
   }
 }
