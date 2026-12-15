@@ -2223,6 +2223,18 @@
       "link": "https://folharegionalnet.com.br/cidades/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-de-rodovia-na-regiao/",
       "cidades": [],
       "visto_em": "15/12/2026 18:16"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Visitantes são flagradas com drogas nas penitenciárias de Flórida Paulista e Lucélia",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/visitantes-sao-flagradas-com-drogas-nas-penitenciarias-de-florida-paulista-e-lucelia/",
+      "cidades": [
+        "Flórida Paulista",
+        "Lucélia"
+      ],
+      "visto_em": "15/12/2026 18:37"
     }
   ],
   "imprensa_descartados": [
@@ -2423,7 +2435,9 @@
     "https://altapaulistanews.com.br/brasil/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental/",
     "https://www.panoramadanoticia.com/exportacoes-de-goias-crescem-425-no-ano-e-garantem-superavit-de-us-752-bilhoes-de-janeiro-a-novembro",
     "https://www.panoramadanoticia.com/governo-de-goias-alerta-para-prazo-de-confirmacao-de-matriculas-na-rede-estadual",
-    "https://altapaulistanews.com.br/economia/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/"
+    "https://altapaulistanews.com.br/economia/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-traz-liga-das-nacoes-de-volei-pela-primeira-vez-ao-ginasio-do-ibirapuera-em-2027/",
+    "https://altapaulistanews.com.br/policia/do-pedido-de-socorro-ao-resgate-cameras-corporais-registram-ocorrencia-com-refem-em-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7214,7 +7228,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 18:30",
+  "ultima_varredura": "2026-12-15 18:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
