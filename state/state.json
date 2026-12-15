@@ -1891,6 +1891,26 @@
         "Junqueirópolis"
       ],
       "visto_em": "15/12/2026 08:08"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "MARIÁPOLIS: Prefeito Ricardo Watanabe apresenta balanço das conquistas e investimentos em 2026",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/mariapolis-prefeito-ricardo-watanabe-apresenta-balanco-das-conquistas-e-investimentos-em-2026/",
+      "cidades": [
+        "Mariápolis"
+      ],
+      "visto_em": "15/12/2026 08:16"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Polícia Civil investiga morte de adolescente em acidente com motocicleta",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/adolescente-morre-e-outro-fica-ferido-em-acidente-com-moto-policia-civil-investiga-o-caso/",
+      "cidades": [],
+      "visto_em": "15/12/2026 08:16"
     }
   ],
   "imprensa_descartados": [
@@ -2034,7 +2054,8 @@
     "https://altapaulistanews.com.br/brasil/assassinatos-de-criancas-superam-media-global-na-america-latina/",
     "https://altapaulistanews.com.br/geral/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/historias-de-familias-mostram-diferentes-formas-de-amar-cuidar-e-construir-lacos-no-interior-de-sp.ghtml",
-    "https://altapaulistanews.com.br/policia/operacao-da-policia-de-sp-realiza-bloqueio-de-ate-r-46-milhoes-e-sequestro-de-59-imoveis-por-fraudes-na-compra-de-medicamentos/"
+    "https://altapaulistanews.com.br/policia/operacao-da-policia-de-sp-realiza-bloqueio-de-ate-r-46-milhoes-e-sequestro-de-59-imoveis-por-fraudes-na-compra-de-medicamentos/",
+    "https://altapaulistanews.com.br/policia/bombeiros-mantem-34-militares-no-combate-ao-incendio-na-regiao-da-25-de-marco/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6693,7 +6714,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 545,
+  "aviso_varredura_id": 547,
   "audios_enviados": [
     {
       "id": 159,
@@ -6761,7 +6782,7 @@
       "em": "2026-12-14 23:08"
     }
   ],
-  "ultima_varredura": "2026-12-15 08:08",
+  "ultima_varredura": "2026-12-15 08:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7176,6 +7197,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 546
+    "-1005740504197": 548
   }
 }
