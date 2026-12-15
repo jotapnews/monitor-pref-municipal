@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799381,
+  "last_update_id": 972799384,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -2012,7 +2012,8 @@
     "https://altapaulistanews.com.br/economia/dolar-sobe-040-e-fecha-a-r-577-com-pressao-externa/",
     "https://altapaulistanews.com.br/policia/atendimento-a-vitima-de-violencia-domestica-leva-pm-a-apreensao-de-arma-e-41-municoes-em-sp/",
     "https://altapaulistanews.com.br/policia/policia-civil-prende-homem-investigado-por-roubos-a-farmacias-na-zona-sul-de-sao-paulo/",
-    "https://altapaulistanews.com.br/brasil/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia/"
+    "https://altapaulistanews.com.br/brasil/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia/",
+    "https://altapaulistanews.com.br/economia/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6671,7 +6672,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 475,
+  "aviso_varredura_id": 477,
   "audios_enviados": [
     {
       "id": 159,
@@ -6734,7 +6735,7 @@
       "em": "2026-12-14 20:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 21:26",
+  "ultima_varredura": "2026-12-14 21:34",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6942,7 +6943,8 @@
           "INMET (oficial)": true
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12141537",
@@ -6960,7 +6962,8 @@
           "INMET (oficial)": true
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12141659",
@@ -7039,7 +7042,36 @@
         "conferida": false
       }
     ],
-    "placar": {},
+    "placar": {
+      "Europeu (ECMWF)": [
+        0,
+        2
+      ],
+      "Americano (NOAA)": [
+        1,
+        2
+      ],
+      "Alemão (DWD)": [
+        2,
+        2
+      ],
+      "Canadense (GEM)": [
+        2,
+        2
+      ],
+      "Francês (Météo-France)": [
+        2,
+        2
+      ],
+      "Britânico (Met Office)": [
+        2,
+        2
+      ],
+      "INMET (oficial)": [
+        0,
+        2
+      ]
+    },
     "ultimo": {
       "Junqueirópolis": {
         "nivel": "provável",
@@ -7071,6 +7103,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 476
+    "-1005740504197": 479
   }
 }
