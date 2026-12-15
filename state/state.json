@@ -2325,7 +2325,8 @@
     "https://altapaulistanews.com.br/geral/governo-de-sp-paga-r-1715-milhoes-em-bonus-para-606-mil-profissionais-na-rmsp-e-capital/",
     "https://altapaulistanews.com.br/policia/70-autoridades-civis-e-militares-recebem-mais-alta-honraria-da-pm/",
     "https://altapaulistanews.com.br/saopaulo/do-talento-a-profissao-cultsp-pro-registra-mais-de-18-mil-alunos-em-dois-anos-de-atuacao/",
-    "https://altapaulistanews.com.br/brasil/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app/"
+    "https://altapaulistanews.com.br/brasil/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6984,7 +6985,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 738,
+  "aviso_varredura_id": 742,
   "audios_enviados": [
     {
       "id": 159,
@@ -7062,7 +7063,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 15:43",
+  "ultima_varredura": "2026-12-15 15:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7594,7 +7595,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 741
+    "-1005740504197": 743
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
