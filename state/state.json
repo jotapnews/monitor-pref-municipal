@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799402,
+  "last_update_id": 972799404,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -1409,6 +1409,14 @@
       "data": "15/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7504/atencao/",
       "visto_em": "15/12/2026 14:37"
+    },
+    {
+      "cidade": "Tupi Paulista",
+      "titulo": "Ir para o conteúdo",
+      "resumo": "Anote aí: nos dias 22 e 29 de dezembro, a feira acontecerá excepcionalmente na...",
+      "data": "15/12/2026",
+      "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2462//",
+      "visto_em": "15/12/2026 14:52"
     }
   ],
   "imprensa_news": [
@@ -6971,7 +6979,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 716,
+  "aviso_varredura_id": 718,
   "audios_enviados": [
     {
       "id": 159,
@@ -7044,7 +7052,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 14:44",
+  "ultima_varredura": "2026-12-15 14:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7371,7 +7379,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12150800",
@@ -7390,7 +7399,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "junq12150900",
@@ -7472,35 +7482,35 @@
     "placar": {
       "Europeu (ECMWF)": [
         4,
-        6
+        8
       ],
       "Americano (NOAA)": [
-        2,
-        6
+        4,
+        8
       ],
       "Alemão (DWD)": [
-        6,
-        6
+        8,
+        8
       ],
       "Canadense (GEM)": [
-        6,
-        6
+        8,
+        8
       ],
       "Francês (Météo-France)": [
-        6,
-        6
+        8,
+        8
       ],
       "Britânico (Met Office)": [
         2,
-        6
+        8
       ],
       "INMET (oficial)": [
         0,
-        6
+        8
       ],
       "MSN Clima (Microsoft)": [
-        0,
-        4
+        2,
+        6
       ]
     },
     "ultimo": {
@@ -7536,7 +7546,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 717
+    "-1005740504197": 719
   },
   "boletim_ditos": []
 }
