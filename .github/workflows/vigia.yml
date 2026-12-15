@@ -26,13 +26,13 @@ jobs:
       - name: Instalar leitor de PDF
         run: pip install --quiet pypdf
 
-      - name: Executar Vigia JP (escuta ao vivo ~14 min)
+      - name: Executar Vigia JP (escuta ao vivo ~8 min)
         env:
           VIGIA_TOKEN: ${{ secrets.VIGIA_TOKEN }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
           TRANSPARENCIA_KEY: ${{ secrets.TRANSPARENCIA_KEY }}
         run: |
-          cd src && python vigia.py --listen 840 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
+          cd src && python vigia.py --listen 480 --state ../state/vigia_state.json --fontes ../state/state.json --config ../config.json
 
       - name: Salvar estado do Vigia
         run: |

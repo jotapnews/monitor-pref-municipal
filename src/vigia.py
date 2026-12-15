@@ -1252,7 +1252,7 @@ def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, au
             if det.get("dia") != dia:
                 det["dia"], det["n_dia"] = dia, 0
             limite_dia = int(det.get("limite_dia") or 8)
-            intervalo_min = int(det.get("intervalo_min") or 30)
+            intervalo_min = int(det.get("intervalo_min") or 8)
             ult = det.get("ultimo", "")
             if det["n_dia"] >= limite_dia or (ult and (agora - datetime.fromisoformat(ult)).total_seconds() < intervalo_min * 60):
                 continue
@@ -1309,7 +1309,7 @@ def main() -> int:
             if n:
                 print(f"[vigia] {n} aviso(s) enviados")
             save_json(a.state, vst)
-            prox_check = time.monotonic() + 300
+            prox_check = time.monotonic() + 240
         ups = tg.get_updates(offset=vst.get("last_update_id", 0) + 1 if vst.get("last_update_id") else None,
                              timeout=min(20, restante - 2))
         for u in ups:
