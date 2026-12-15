@@ -2389,7 +2389,8 @@
     "https://altapaulistanews.com.br/economia/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas/",
     "https://www.panoramadanoticia.com/daniel-vilela-reconhece-importancia-da-imprensa-para-levar-informacao-aos-goianos",
     "https://www.panoramadanoticia.com/novo-complexo-da-policia-civil-sera-o-maior-e-melhor-do-brasil-afirma-daniel-vilela",
-    "https://www.panoramadanoticia.com/prazo-para-cadastro-de-eventos-agropecuarios-do-proximo-ano-termina-em-31-de-dezembro"
+    "https://www.panoramadanoticia.com/prazo-para-cadastro-de-eventos-agropecuarios-do-proximo-ano-termina-em-31-de-dezembro",
+    "https://www.panoramadanoticia.com/governo-de-goias-beneficia-mais-de-275-mil-estudantes-com-o-bolsa-estudo"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7102,7 +7103,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 772,
+  "aviso_varredura_id": 774,
   "audios_enviados": [
     {
       "id": 159,
@@ -7180,7 +7181,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 17:25",
+  "ultima_varredura": "2026-12-15 17:32",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7714,7 +7715,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 773
+    "-1005740504197": 775
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
