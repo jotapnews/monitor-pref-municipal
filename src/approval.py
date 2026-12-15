@@ -663,15 +663,39 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
             vals_str = f"\n   💰 <b>{_esc(it['valor_fmt'])}</b>" + (
                 f" — para: {_esc(it.get('valor_para', ''))}" if it.get("valor_para") else "")
 
-        # Extrai linha explicativa ("Em linguagem simples" ou primeira linha útil)
+        # Extrai ideia clara (2-3 linhas, em negrito) sem repetir prefixos tecnicos
         explicacao = ""
+        significado = _limpa(it.get("prop_explica", ""))
+        eh_proposta = bool(it.get("prop_assunto")) or "câmara" in etq.lower() or "lei" in etq.lower()
         for ln in resumo_raw.splitlines():
             ln_s = ln.strip()
-            if "linguagem simples:" in ln_s.lower() or "final de semana:" in ln_s.lower() or ln_s.startswith("• "):
-                explicacao = ln_s[:140]
-                break
+            if not ln_s:
+                continue
+            low = ln_s.lower()
+            if not explicacao and ("linguagem simples:" in low or "final de semana:" in low or ln_s.startswith("• ")):
+                explicacao = re.sub(
+                    r"^(?:📌\s*)?(?:o que prop[õo]e|o que [ée]|em linguagem simples)\s*(?:\([^)]*\))?:\s*",
+                    "",
+                    ln_s,
+                    flags=re.I,
+                ).strip()
+            elif not significado and ("o que isso significa:" in low):
+                significado = re.sub(r"^(?:📖\s*)?o que isso significa:\s*", "", ln_s, flags=re.I).strip()
         if not explicacao:
-            explicacao = resumo_raw.splitlines()[0][:140] if resumo_raw.splitlines() else ""
+            explicacao = resumo_raw.splitlines()[0].strip() if resumo_raw.splitlines() else ""
+            explicacao = re.sub(
+                r"^(?:📌\s*)?(?:o que prop[õo]e|o que [ée]|em linguagem simples)\s*(?:\([^)]*\))?:\s*",
+                "",
+                explicacao,
+                flags=re.I,
+            ).strip()
+        if significado and significado.lower() not in explicacao.lower():
+            explicacao = f"{explicacao.rstrip('.')} — na prática: {significado}"
+        if len(explicacao) > 240:
+            corte = explicacao[:240]
+            fim = max(corte.rfind(". "), corte.rfind("; "))
+            explicacao = corte[:fim + 1] if fim > 120 else corte.rsplit(" ", 1)[0] + "…"
+        rotulo_exp = "Propõe" if eh_proposta else "Resumo"
 
         quando = _format_date_line(it.get("data_dado", ""))
         link, pdf = item_links(it)
@@ -683,8 +707,7 @@ def format_batch_summary(sent_items: List[Dict[str, Any]]) -> str:
         lines.append(
             f"{cor_do_item(it)} <b>{etq}</b>: {titulo}{vals_str}\n"
             f"   📅 Publicado: {quando}\n"
-            f""
-            + (f"   📝 {_bold_names_and_values(explicacao)}" if explicacao.strip() else "").rstrip()
+            + (f"   📝 {rotulo_exp}: <b>{_esc(explicacao)}</b>" if explicacao.strip() else "").rstrip()
             + link_txt
         )
 
