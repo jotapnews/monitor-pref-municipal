@@ -1459,6 +1459,14 @@
       "data": "15/12/2026",
       "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2462//",
       "visto_em": "15/12/2026 14:52"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Treinamento",
+      "resumo": "Profissionais da Educação Infantil de Adamantina participam de formação sobre primeiros socorros...",
+      "data": "15/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7505/treinamento/",
+      "visto_em": "15/12/2026 17:47"
     }
   ],
   "imprensa_news": [
@@ -2393,7 +2401,11 @@
     "https://www.panoramadanoticia.com/governo-de-goias-beneficia-mais-de-275-mil-estudantes-com-o-bolsa-estudo",
     "https://altapaulistanews.com.br/geral/educacao-de-sp-paga-r-127-milhoes-em-bonus-para-3-638-profissionais-na-regiao-central/",
     "https://altapaulistanews.com.br/policia/pmesp-celebra-195-anos-com-solenidade-de-outorga-da-medalha-brigadeiro-tobias/",
-    "https://www.panoramadanoticia.com/daniel-vilela-anuncia-bonus-para-cerca-de-43-mil-profissionais-da-educacao-em-goias"
+    "https://www.panoramadanoticia.com/daniel-vilela-anuncia-bonus-para-cerca-de-43-mil-profissionais-da-educacao-em-goias",
+    "https://altapaulistanews.com.br/saopaulo/regiao-de-campinas-educacao-de-sp-paga-r-567-milhoes-em-bonus-para-181-mil-profissionais/",
+    "https://altapaulistanews.com.br/brasil/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental/",
+    "https://www.panoramadanoticia.com/exportacoes-de-goias-crescem-425-no-ano-e-garantem-superavit-de-us-752-bilhoes-de-janeiro-a-novembro",
+    "https://www.panoramadanoticia.com/governo-de-goias-alerta-para-prazo-de-confirmacao-de-matriculas-na-rede-estadual"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7106,7 +7118,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 776,
+  "aviso_varredura_id": 778,
   "audios_enviados": [
     {
       "id": 159,
@@ -7184,7 +7196,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 17:39",
+  "ultima_varredura": "2026-12-15 17:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7718,7 +7730,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 777
+    "-1005740504197": 779
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
