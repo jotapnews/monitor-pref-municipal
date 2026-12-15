@@ -6959,7 +6959,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 708,
+  "aviso_varredura_id": 710,
   "audios_enviados": [
     {
       "id": 159,
@@ -7032,7 +7032,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 14:15",
+  "ultima_varredura": "2026-12-15 14:22",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7524,7 +7524,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 709
+    "-1005740504197": 711
   },
   "boletim_ditos": []
 }
