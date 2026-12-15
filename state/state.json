@@ -1401,6 +1401,14 @@
       "data": "15/12/2026",
       "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2461/atencao/",
       "visto_em": "15/12/2026 14:01"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Atenção",
+      "resumo": "MEIs devem regularizar declarações e conferir débitos até 31 de dezembro para garantir perdão de...",
+      "data": "15/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7504/atencao/",
+      "visto_em": "15/12/2026 14:37"
     }
   ],
   "imprensa_news": [
@@ -2302,7 +2310,8 @@
     "https://altapaulistanews.com.br/policia/operacao-verao-integrada-reforca-seguranca-em-16-municipios-do-litoral-paulista/",
     "https://altapaulistanews.com.br/brasil/trump-e-xi-tem-protagonismo-no-g20-tregua-comercial-proxima-do-fim/",
     "https://altapaulistanews.com.br/geral/sp-valoriza-professores-com-mais-de-r-2-bilhoes-em-bonus-reajustes-salariais-e-20-mil-vagas-em-concursos-publicos/",
-    "https://altapaulistanews.com.br/policia/tor-intercepta-carregamento-de-10-mil-macos-de-cigarros-contrabandeados-em-presidente-prudente/"
+    "https://altapaulistanews.com.br/policia/tor-intercepta-carregamento-de-10-mil-macos-de-cigarros-contrabandeados-em-presidente-prudente/",
+    "https://altapaulistanews.com.br/brasil/sao-paulo-fara-intervencao-em-duas-linhas-de-trem-da-mobilidade/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6961,7 +6970,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 712,
+  "aviso_varredura_id": 714,
   "audios_enviados": [
     {
       "id": 159,
@@ -7034,7 +7043,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 14:29",
+  "ultima_varredura": "2026-12-15 14:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7526,7 +7535,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 713
+    "-1005740504197": 715
   },
   "boletim_ditos": []
 }
