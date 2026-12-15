@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "a52f2100584733a8457caeabc2cd8fc675170cd8",
+          "sig": "36bed7a433cc9122e3753c9b3ffbd7e09f2d5165",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1183,7 +1183,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "610cb8310df2c5a49a55682a059ea9bcf4247a39",
+          "sig": "fe737136978ff2afc786e30faef97db5459be025",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1467,7 +1467,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "0cea97ba429a85ed1efc498c147cf9d563f7ad49",
+          "sig": "0975ff41b66517138c1365dbdb889d7173b948f3",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2548,7 +2548,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "69397cc5c83fea020e47c2341d9596e1573e4a65",
+          "sig": "1364480bd8d1fb8e99ebbe302036bab78c715f5b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4559,7 +4559,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "8297a6e2e0545b2826c4c0694973f697f9034619",
+          "sig": "21a7f88338c91ea9408645a4eff1b68fcd872b56",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4606,7 +4606,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "f53880befc81918da20457997b529d7b76284c7c",
+          "sig": "8973fbc32ca6cc11013acc201099b41f87e50bbd",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5102,7 +5102,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/RCPjA",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/RsPjx",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/nRPjA",
-            "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/GGPoP"
+            "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/GGPoP",
+            "www.junqueiropolis.sp.gov.br:1810"
           ],
           "links": {}
         },
@@ -5110,7 +5111,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "3603867217efb1bf2692bcf788a8f99be99ae3b0",
+          "sig": "eb7d0fc7a5aa3578cb98bf1c90a802cdc31e0ae7",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5590,7 +5591,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/GnPjT",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/sCPjz",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/sGPjA",
-            "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/qqPxL"
+            "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/qqPxL",
+            "www.junqueiropolis.sp.gov.br:1810"
           ],
           "links": {}
         },
@@ -5598,7 +5600,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "a149426d7ff5318de67f074dae7830371bc09cf2",
+          "sig": "1edc4ac70e2e443f776b3c421ed8d1204ec3b5c5",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6192,10 +6194,12 @@
         "www.junqueiropolis.sp.gov.br:196",
         "www.dracena.sp.gov.br:113831",
         "www.junqueiropolis.sp.gov.br:193",
-        "www.dracena.sp.gov.br:1886"
+        "www.dracena.sp.gov.br:1886",
+        "www.junqueiropolis.sp.gov.br:1810"
       ],
       "materias_hashes": [
-        "293787476e51"
+        "293787476e51",
+        "631af41278d5"
       ]
     },
     "531564959": {
@@ -7216,6 +7220,6 @@
     "-1005740504197": 753,
     "-5550199099": 300,
     "551453458": 299,
-    "-5429060426": 301
+    "-5429060426": 303
   }
 }
