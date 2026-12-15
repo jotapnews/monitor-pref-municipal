@@ -2088,6 +2088,28 @@
       "link": "https://folharegionalnet.com.br/manchetes/adolescente-morre-e-outro-fica-ferido-em-acidente-com-moto-policia-civil-investiga-o-caso/",
       "cidades": [],
       "visto_em": "15/12/2026 08:16"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "ADAMANTINA: Papai Noel percorre o comércio da cidade e leva a magia do Natal às famílias",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/adamantina-papai-noel-percorre-o-comercio-da-cidade-e-leva-a-magia-do-natal-as-familias/",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "15/12/2026 12:47"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "ADAMANTINA: Prefeito recebe representantes da Zilor para diálogo sobre desenvolvimento econômico e atuação da empresa na região",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/adamantina-prefeito-recebe-representantes-da-zilor-para-dialogo-sobre-desenvolvimento-economico-e-atuacao-da-empresa-na-regiao/",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "15/12/2026 12:47"
     }
   ],
   "imprensa_descartados": [
@@ -6913,7 +6935,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 677,
+  "aviso_varredura_id": 681,
   "audios_enviados": [
     {
       "id": 159,
@@ -6986,7 +7008,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 12:39",
+  "ultima_varredura": "2026-12-15 12:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7478,7 +7500,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 680
+    "-1005740504197": 682
   },
   "boletim_ditos": []
 }
