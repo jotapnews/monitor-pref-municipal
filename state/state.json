@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799404,
+  "last_update_id": 972799406,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -65,7 +65,8 @@
     "prop_866b4e3a61",
     "prop_96da0b8732",
     "prop_a4f2811580",
-    "do_4c06a04052"
+    "do_4c06a04052",
+    "do_b707ba583f"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -119,7 +120,8 @@
     "03a506972c4b",
     "31b552e8a255",
     "07ac4924ab40",
-    "df830ba232f9"
+    "df830ba232f9",
+    "2d463ff16fda"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T15:21:16.582809-03:00",
@@ -987,6 +989,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "15/12/2026 16:27",
       "message_id": 754
+    },
+    "do_b707ba583f": {
+      "id": "do_b707ba583f",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1704 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (15 páginas — não precisa abrir para entender):\n• PREGÃO ELETRÔNICO Nº 035/2026 – PROCESSO Nº 039/2026 — Prefeitura Municipal de Junqueirópolis/SP\n• EXTRATO DO TERMO ADITIVO Nº 201/2026\n• PREGÃO ELETRÔNICO Nº 025/2026 – PROCESSO Nº 027/2026 — Prefeitura Municipal de Junqueirópolis/SP\n• EXTRATO DO TERMO ADITIVO Nº 229/2026\n• PREGÃO ELETRÔNICO Nº 049/2026 – PROCESSO Nº 060/2026 — Prefeitura Municipal de Junqueirópolis/SP\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 103.181,55 — para: prorrogar o contrato nº 158/2026 até 31 de dezembro de 2027\n   🏢 NUTRICIONALE COMERCIO DE ALIMENTOS LTDA (São José do Rio Preto/SP) | 📄 Extrato Do Termo Aditivo Nº 228/2026\n• R$ 87.430,36 — para: prorrogar o contrato nº 101/2026 até 31 de dezembro de 2027\n   🏢 AMAFRA LIMPEZA E HIGIENIZAÇÃO PROFISSIONAL LTDA (Tupã/SP) | 📄 Extrato Do Termo Aditivo Nº 239/2026\n• R$ 52.860,00 — para: prorrogar o contrato nº 151/2026 até 31 de dezembro de 2027\n   🏢 JOMEP-COMERCIO E ASSISTENCIA DE RELOGIOS INFORMATIZADOS LTDA (Presidente Prudente/SP) | 📄 Extrato Do Termo Aditivo Nº 201/2026\n• R$ 39.623,92 — para: prorrogar o contrato nº 098/2026 até 31 de dezembro de 2027\n   🏢 ÁGIL COMÉRCIO DIGITAL LTDA ME (Tupã/SP) | 📄 Extrato Do Termo Aditivo Nº 231/2026\n• R$ 27.778,80 — para: prorrogar o contrato nº 152/2026 até 31 de dezembro de 2027\n   🏢 W | 📄 Extrato Do Termo Aditivo Nº 235/2026\n• R$ 25.560,00 — para: prorrogar o contrato nº 258/2026 até 31 de dezembro de 2027\n   🏢 VITORIA PRODUTOS (Avaré/SP) | 📄 Extrato Do Termo Aditivo Nº 192/2026\n   (+ 4 valor(es) de itens/tabelas — ver PDF)\n📌 Em linguagem simples: Prorrogação de prazo ou ajuste de valor em um contrato já existente. Compra pública por disputa de menor preço pela internet.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202634151707cf4fd1613f7ef02b6ae4ad29d111d882.pdf",
+      "valor_fmt": "R$ 103.181,55",
+      "valor_para": "prorrogar o contrato nº 158/2026 até 31 de dezembro de 2027 — NUTRICIONALE COMERCIO DE ALIMENTOS LTDA (São José do Rio Preto/SP)",
+      "data_dado": "15/12/2026 às 17h15",
+      "aviso": "",
+      "content_hash": "2d463ff16fda",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 17:19",
+      "message_id": 769
     }
   },
   "viagens_cache": {
@@ -7024,7 +7045,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 767,
+  "aviso_varredura_id": 770,
   "audios_enviados": [
     {
       "id": 159,
@@ -7102,7 +7123,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 17:10",
+  "ultima_varredura": "2026-12-15 17:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7469,7 +7490,8 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12150900",
@@ -7488,7 +7510,8 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "junq12151200",
@@ -7570,35 +7593,35 @@
     "placar": {
       "Europeu (ECMWF)": [
         4,
-        8
+        10
       ],
       "Americano (NOAA)": [
-        4,
-        8
+        6,
+        10
       ],
       "Alemão (DWD)": [
-        8,
-        8
+        10,
+        10
       ],
       "Canadense (GEM)": [
-        8,
-        8
+        10,
+        10
       ],
       "Francês (Météo-France)": [
-        8,
-        8
+        10,
+        10
       ],
       "Britânico (Met Office)": [
         2,
-        8
+        10
       ],
       "INMET (oficial)": [
         0,
-        8
+        10
       ],
       "MSN Clima (Microsoft)": [
         2,
-        6
+        8
       ]
     },
     "ultimo": {
@@ -7634,7 +7657,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 768
+    "-1005740504197": 771
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
