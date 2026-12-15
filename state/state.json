@@ -6735,7 +6735,7 @@
       "em": "2026-12-14 20:00"
     }
   ],
-  "ultima_varredura": "2026-12-14 21:48",
+  "ultima_varredura": "2026-12-14 21:55",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -6982,7 +6982,7 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "junq12141844",
@@ -7082,7 +7082,7 @@
         "em": "2026-12-14T19:59"
       }
     },
-    "ultima_analise": "2026-12-14T21:44",
+    "ultima_analise": "2026-12-14T21:59",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12141659": "🗞️ <b>JUNQUEIRÓPOLIS, 16h59</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 16h59</b> — Chuva deve chegar a Dracena por volta das 20h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,7 mm, pico às 20h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -7103,6 +7103,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 481
+    "-1005740504197": 483
   }
 }
