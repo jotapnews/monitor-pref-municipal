@@ -346,8 +346,8 @@ def eh_materia(titulo: str, url: str) -> bool:
     """So materia/documento de verdade (tem numero no endereco ou e PDF), nunca botao de menu ('Ver mais')."""
     if re.search(r"ver mais|clique para|saiba mais|leia mais|acessar$", titulo, re.I):
         return False
-    if re.search(r"/turismo/|/galeria|/fotos|/banner", url, re.I):
-        return False  # rodizio de atrativos/banners do site
+    if re.search(r"/turismo/|/galeria|/fotos|/banner|/transparencia/|/servicos/|/secretarias/|/internautas/|/ouvidoria|/contato|/institucional|/privacidade|/newsletter|/busca/", url, re.I):
+        return False  # paginas fixas de menu/transparencia/banners nao sao materias novas
     if re.search(r"\.pdf($|\?)", url, re.I):
         return True
     # post de blog (Blogger: /2026/12/titulo.html · WordPress: /2026/12/14/titulo/)
@@ -555,9 +555,9 @@ def imagem_materia(url: str) -> str:
             if m:
                 img = m.group(1)
                 break
-        if not img:  # sem capa declarada: primeira foto do texto que nao seja icone/logo
+        if not img:  # sem capa declarada: primeira foto do texto que nao seja icone/logo/rede social
             for src in re.findall(r'<img[^>]+src=["\']([^"\']+)', h, re.I):
-                if not re.search(r"logo|icon|avatar|sprite|pixel|blank|emoji|\.svg|\.gif", src, re.I):
+                if not re.search(r"logo|icon|avatar|sprite|pixel|blank|emoji|facebook|instagram|twitter|whatsapp|youtube|social|rede|share|compartilh|btn|button|menu|header|footer|rodape|topo|brasao|bandeira|acessib|vlibras|seta|arrow|\.svg|\.gif", src, re.I):
                     img = src
                     break
         img = urllib.parse.urljoin(url, img.replace("&amp;", "&").strip()) if img else ""
@@ -657,54 +657,61 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                     ja = set(v.get("ja_vistos") or []) | set((v.get("links") or {}).keys())
                     ja_urls = set(v.get("urls_vistas") or [])
                     enviados_chat = set(ch.get("materias_enviadas") or [])  # nao repete nem entre vigias do grupo
-                    if "urls_vistas" not in v or v.get("chave_v") != 2:
-                        # 1a vez com a regra nova (inclui posts de blog pelo feed): o que ja existe conta como visto
-                        ja_urls |= {_chave_url(u) for u in foto["links"].values()}
+                    materias_atuais = [(_chave_url(u), t, u) for t, u in foto["links"].items() if eh_materia(t, u)]
+                    if "urls_vistas" not in v or v.get("chave_v") != 3:
+                        # 1a vez com o filtro novo (so materias reais, sem menu/transparencia): registra sem despejar
+                        ja_urls |= {k for k, _t, _u in materias_atuais}
                         migrando = True
-                        v["chave_v"] = 2
+                        v["chave_v"] = 3
                     novos_l, vistos_agora = [], set()
-                    for t, u in foto["links"].items():
-                        k = _chave_url(u)
-                        if k in ja_urls or k in enviados_chat or k in vistos_agora or not eh_materia(t, u):
+                    for k, t, u in materias_atuais:
+                        if k in ja_urls or k in enviados_chat or k in vistos_agora:
                             continue
                         vistos_agora.add(k)
                         novos_l.append((t, u))
+                    enviados_ok: List[Tuple[str, str]] = []
                     if v.get("sig") and novos_l and not migrando:
-                        blocos = [f"🔥 <b>NOVIDADE</b> em {esc(urllib.parse.urlsplit(v['termo']).netloc.replace('www.', ''))} "
-                                  f"({now_sp().strftime('%d/%m %H:%M')})"]
+                        cab_nov = (f"🔥 <b>NOVIDADE</b> em {esc(urllib.parse.urlsplit(v['termo']).netloc.replace('www.', ''))} "
+                                   f"({now_sp().strftime('%d/%m %H:%M')})")
                         _LISTA_CACHE.clear()
                         novos_l.sort(key=lambda x: (not _CONCURSO.search(x[0]),))  # concurso/edital primeiro
-                        for t, u in novos_l[:5]:
+                        pares_validos: List[Tuple[str, str, str]] = []
+                        for t, u in novos_l[:8]:
                             titulo, data_m, _cat = partes_titulo(t)
                             res, quando = resumo_materia(u)
                             if not quando and not data_m:
                                 dt_i = _data_do_item(t, u)
                                 if dt_i:
                                     quando = dt_i.strftime("%d/%m/%Y") + (f" às {dt_i.strftime('%Hh%M')}" if dt_i.hour or dt_i.minute else "")
+                            if not res and not quando and not data_m and not re.search(r"\.pdf($|\?)", u, re.I):
+                                continue  # pagina sem data e sem conteudo real (ex.: menu vazio): nunca mandar zerado
                             if res and not re.search(r"\.gov\.br/", u, re.I):
                                 res_pt, lang = traduzir(res)
                                 if lang and lang != "pt":
                                     res = res_pt + f" (traduzido do {_IDIOMA.get(lang, lang)})"
                             icone = "📢⚠️ <b>CONCURSO / EDITAL</b>\n" if _CONCURSO.search(t) else ""
-                            blocos.append(f'{icone}🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>'
-                                          + (f"\n🕒 Publicado em {quando or data_m}" if (quando or data_m) else "")
-                                          + (f"\n{esc(res)}" if res else ""))
-                        if len(novos_l) > 5:
-                            blocos.append(f"<i>+{len(novos_l) - 5} outras novidades na página.</i>")
-                        # cada novidade com foto vai como FOTO + legenda; as sem foto vao juntas em texto
-                        sem_foto = [blocos[0]]
-                        for (t, u), bloco in zip(novos_l[:5], blocos[1:6]):
-                            if imagem_materia(u) and len(blocos[0] + bloco) < 1000:
-                                enviar_com_foto(tg, chat_id, blocos[0] + "\n\n" + bloco, u)
+                            bloco = (f'{icone}🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>'
+                                     + (f"\n🕒 Publicado em {quando or data_m}" if (quando or data_m) else "")
+                                     + (f"\n{esc(res)}" if res else ""))
+                            pares_validos.append((t, u, bloco))
+                            if len(pares_validos) >= 5:
+                                break
+                        if pares_validos:
+                            sem_foto = [cab_nov]
+                            for t, u, bloco in pares_validos:
+                                enviados_ok.append((t, u))
+                                if imagem_materia(u) and len(cab_nov + bloco) < 1000:
+                                    enviar_com_foto(tg, chat_id, cab_nov + "\n\n" + bloco, u)
+                                    enviados += 1
+                                    continue
+                                sem_foto.append(bloco)
+                            if len(novos_l) > len(pares_validos) and len(pares_validos) == 5:
+                                sem_foto.append(f"<i>+{len(novos_l) - 5} outras novidades na página.</i>")
+                            if len(sem_foto) > 1:
+                                tg.send_message(chat_id, "\n\n".join(sem_foto))
                                 enviados += 1
-                                continue
-                            sem_foto.append(bloco)
-                        sem_foto += blocos[6:]
-                        if len(sem_foto) > 1:
-                            tg.send_message(chat_id, "\n\n".join(sem_foto))
-                            enviados += 1
-                    v["urls_vistas"] = list(ja_urls | {_chave_url(u) for u in foto["links"].values()})[-2000:]
-                    ch["materias_enviadas"] = list(enviados_chat | {_chave_url(u) for _t, u in novos_l})[-2000:]
+                    v["urls_vistas"] = list(dict.fromkeys(list(v.get("urls_vistas") or []) + [k for k, _t, _u in materias_atuais]))[-5000:]
+                    ch["materias_enviadas"] = list(dict.fromkeys(list(ch.get("materias_enviadas") or []) + [_chave_url(u) for _t, u in enviados_ok]))[-2000:]
                     v["ja_vistos"] = []
                     v["sig"], v["links"] = foto["sig"], {}
                     v.pop("frases", None)
