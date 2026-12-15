@@ -2321,7 +2321,9 @@
     "https://altapaulistanews.com.br/policia/tor-intercepta-carregamento-de-10-mil-macos-de-cigarros-contrabandeados-em-presidente-prudente/",
     "https://altapaulistanews.com.br/brasil/sao-paulo-fara-intervencao-em-duas-linhas-de-trem-da-mobilidade/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/especial-publicitario/santa-casa-presidente-prudente/noticia/2026/12/15/linha-de-credito-da-santa-casa-permite-planejar-cirurgias-em-ate-60-parcelas.ghtml",
-    "https://altapaulistanews.com.br/policia/pm-surpreende-grupo-criminoso-durante-roubo-a-residencia-e-liberta-refens-na-zona-norte-de-sp/"
+    "https://altapaulistanews.com.br/policia/pm-surpreende-grupo-criminoso-durante-roubo-a-residencia-e-liberta-refens-na-zona-norte-de-sp/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-paga-r-1715-milhoes-em-bonus-para-606-mil-profissionais-na-rmsp-e-capital/",
+    "https://altapaulistanews.com.br/policia/70-autoridades-civis-e-militares-recebem-mais-alta-honraria-da-pm/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6980,7 +6982,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 734,
+  "aviso_varredura_id": 736,
   "audios_enviados": [
     {
       "id": 159,
@@ -7058,7 +7060,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 15:28",
+  "ultima_varredura": "2026-12-15 15:35",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7571,7 +7573,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 735
+    "-1005740504197": 737
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
