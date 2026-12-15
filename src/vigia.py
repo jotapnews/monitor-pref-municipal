@@ -644,11 +644,18 @@ def foto_pagina(url: str) -> Dict[str, Any]:
     return {"sig": hashlib.sha1(texto.encode("utf-8")).hexdigest(), "links": links, "frases": frases[:400]}
 
 
+def _hash_conteudo(titulo: str, resumo: str = "") -> str:
+    """Impressao digital do conteudo (titulo + inicio do resumo) para nunca enviar dado repetido."""
+    base = f"{norm(titulo)[:120]}|{norm(resumo)[:120]}".strip("|")
+    return hashlib.sha1(base.encode("utf-8")).hexdigest()[:12] if base else ""
+
+
 def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str, str]]) -> int:
     enviados = 0
     for chat_id, ch in (vst.get("chats") or {}).items():
         if not ch.get("autorizado"):
             continue
+        hashes_chat = set(ch.get("materias_hashes") or [])
         for v in ch.get("vigias", []):
             try:
                 if v["termo"].startswith("http"):
@@ -685,6 +692,9 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                                     quando = dt_i.strftime("%d/%m/%Y") + (f" às {dt_i.strftime('%Hh%M')}" if dt_i.hour or dt_i.minute else "")
                             if not res and not quando and not data_m and not re.search(r"\.pdf($|\?)", u, re.I):
                                 continue  # pagina sem data e sem conteudo real (ex.: menu vazio): nunca mandar zerado
+                            hc = _hash_conteudo(titulo, res)
+                            if hc and hc in hashes_chat:
+                                continue  # ja enviado neste chat (mesmo titulo/resumo por outro link ou vigia)
                             if res and not re.search(r"\.gov\.br/", u, re.I):
                                 res_pt, lang = traduzir(res)
                                 if lang and lang != "pt":
@@ -693,6 +703,8 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                             bloco = (f'{icone}🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>'
                                      + (f"\n🕒 Publicado em {quando or data_m}" if (quando or data_m) else "")
                                      + (f"\n{esc(res)}" if res else ""))
+                            if hc:
+                                hashes_chat.add(hc)
                             pares_validos.append((t, u, bloco))
                             if len(pares_validos) >= 5:
                                 break
@@ -712,25 +724,38 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                                 enviados += 1
                     v["urls_vistas"] = list(dict.fromkeys(list(v.get("urls_vistas") or []) + [k for k, _t, _u in materias_atuais]))[-5000:]
                     ch["materias_enviadas"] = list(dict.fromkeys(list(ch.get("materias_enviadas") or []) + [_chave_url(u) for _t, u in enviados_ok]))[-2000:]
+                    ch["materias_hashes"] = list(dict.fromkeys(list(ch.get("materias_hashes") or []) + list(hashes_chat)))[-2000:]
                     v["ja_vistos"] = []
                     v["sig"], v["links"] = foto["sig"], {}
                     v.pop("frases", None)
                     continue
                 pal = palavras(v["termo"])
+                enviados_chat = set(ch.get("materias_enviadas") or [])
                 novos = [f for f in juntar(v["termo"], fontes, 48) if (f["id"] or f["link"]) not in v["vistos"]]
                 for f in novos[:3]:
                     v["vistos"].append(f["id"] or f["link"])
+                    ku = _chave_url(f["link"]) if f.get("link") else ""
+                    if ku and ku in enviados_chat:
+                        continue  # ja enviado neste chat por outro vigia
                     d = idade_txt(datetime.fromisoformat(f["dt"]))
                     cor = "📢⚠️" if _CONCURSO.search(f["titulo"]) else ("🟢" if f["oficial"] else "📰")
                     res_txt = ""
+                    r_m = ""
                     try:
                         r_m, _q = resumo_materia(f["link"])
                         if r_m:
-                            r_pt, lang = traduzir(r_m)
+                            r_pt, lang = (r_m, "pt") if re.search(r"\.gov\.br/", f["link"], re.I) else traduzir(r_m)
                             nota = f" (traduzido do {_IDIOMA.get(lang, lang)})" if lang and lang != "pt" and lang in _IDIOMA else ""
                             res_txt = f"\n\n📝 {esc(r_pt[:360])}{nota}"
                     except Exception:
                         pass
+                    hc = _hash_conteudo(f["titulo"], r_m)
+                    if hc and hc in hashes_chat:
+                        continue  # conteudo identico ja enviado neste chat
+                    if hc:
+                        hashes_chat.add(hc)
+                    if ku:
+                        enviados_chat.add(ku)
                     card = (f"{cor} <b>ATUALIZAÇÃO · {esc(v['termo'].upper()[:45])}</b>\n"
                             f'<a href="{esc(f["link"])}"><b>{esc(f["titulo"][:200])}</b></a>'
                             f"{res_txt}\n\n"
@@ -738,6 +763,8 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                             f"{'' if f['oficial'] else ' (imprensa)'}</i>")
                     enviar_com_foto(tg, chat_id, card, f["link"])
                     enviados += 1
+                ch["materias_enviadas"] = list(dict.fromkeys(list(ch.get("materias_enviadas") or []) + list(enviados_chat)))[-2000:]
+                ch["materias_hashes"] = list(dict.fromkeys(list(ch.get("materias_hashes") or []) + list(hashes_chat)))[-2000:]
                 for f in novos[3:]:
                     v["vistos"].append(f["id"] or f["link"])
                 v["vistos"] = v["vistos"][-300:]
@@ -1238,6 +1265,8 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
         alvo = _normalizar_alvo(resto if cmd == "/vigiar" else texto)
         if not alvo:
             tg.send_message(chat_id, "Mande: /vigiar seu tema.")
+        elif any(v["termo"].strip().rstrip("/").lower() == alvo.strip().rstrip("/").lower() for v in ch["vigias"]):
+            tg.send_message(chat_id, f"👀 Já estou vigiando <b>{esc(alvo)}</b> neste grupo (não dupliquei).", reply_markup=markup_lista(ch))
         elif len(ch["vigias"]) >= 30:
             tg.send_message(chat_id, "Já são 30 vigias neste grupo. Pare algum com /parar.")
         else:
