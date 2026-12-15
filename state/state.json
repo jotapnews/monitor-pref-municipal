@@ -120,7 +120,7 @@
     "07ac4924ab40"
   ],
   "cooldowns": {
-    "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
+    "chuva:junqueiropolis": "2026-12-15T12:17:21.932835-03:00",
     "chuva:dracena": "2026-12-15T11:20:26.730008-03:00",
     "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
     "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00"
@@ -6910,7 +6910,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 669,
+  "aviso_varredura_id": 671,
   "audios_enviados": [
     {
       "id": 159,
@@ -6983,7 +6983,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 12:09",
+  "ultima_varredura": "2026-12-15 12:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7456,7 +7456,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 670
+    "-1005740504197": 672
   },
   "boletim_ditos": []
 }
