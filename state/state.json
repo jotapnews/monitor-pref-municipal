@@ -1467,6 +1467,14 @@
       "data": "15/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7505/treinamento/",
       "visto_em": "15/12/2026 17:47"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Evento e reunião",
+      "resumo": "Prefeito de Adamantina participa da inauguração das novas instalações do Senac e se reúne com...",
+      "data": "15/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7506/evento-e-reuniao/",
+      "visto_em": "15/12/2026 18:16"
     }
   ],
   "imprensa_news": [
@@ -2206,6 +2214,15 @@
         "Tupi Paulista"
       ],
       "visto_em": "15/12/2026 17:10"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Ônibus bate na traseira de carreta deixa feridos e interdita trecho de rodovia na região",
+      "resumo": "",
+      "data": "15/12/2026",
+      "link": "https://folharegionalnet.com.br/cidades/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-de-rodovia-na-regiao/",
+      "cidades": [],
+      "visto_em": "15/12/2026 18:16"
     }
   ],
   "imprensa_descartados": [
@@ -2405,7 +2422,8 @@
     "https://altapaulistanews.com.br/saopaulo/regiao-de-campinas-educacao-de-sp-paga-r-567-milhoes-em-bonus-para-181-mil-profissionais/",
     "https://altapaulistanews.com.br/brasil/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental/",
     "https://www.panoramadanoticia.com/exportacoes-de-goias-crescem-425-no-ano-e-garantem-superavit-de-us-752-bilhoes-de-janeiro-a-novembro",
-    "https://www.panoramadanoticia.com/governo-de-goias-alerta-para-prazo-de-confirmacao-de-matriculas-na-rede-estadual"
+    "https://www.panoramadanoticia.com/governo-de-goias-alerta-para-prazo-de-confirmacao-de-matriculas-na-rede-estadual",
+    "https://altapaulistanews.com.br/economia/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7196,7 +7214,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 18:08",
+  "ultima_varredura": "2026-12-15 18:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
