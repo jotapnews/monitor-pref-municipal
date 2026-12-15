@@ -7007,7 +7007,7 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "junq12141914",
@@ -7113,6 +7113,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 493
+    "-1005740504197": 495
   }
 }
