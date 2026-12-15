@@ -291,12 +291,19 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
     prazos_resumo: List[Tuple[float, int]] = []
     nums_em = ["1️⃣", "2️⃣", "3️⃣", "4️⃣"]
     itens_p = p["itens"][:4]
+    reajustes_unicos = {((i.get("extrato") or {}).get("reajuste") or "") for i in itens_p} - {""}
+    setores_unicos = {((i.get("extrato") or {}).get("setor") or "") for i in itens_p} - {""}
+    reajuste_comum = next(iter(reajustes_unicos)) if len(itens_p) > 1 and len(reajustes_unicos) == 1 else ""
+    setor_comum = next(iter(setores_unicos)) if len(itens_p) > 1 and len(setores_unicos) == 1 else ""
+    lic_vistas: set = set()
     for idx, i in enumerate(itens_p):
         ex = i.get("extrato") or {}
         m_ct = re.search(r"contrato\s+n[º°o]?\s*([\d/\.]+)", i.get("para") or "", re.I)
         cab_parts = []
-        if ex.get("licitacao"):
-            cab_parts.append(ex["licitacao"])
+        lic_atual = ex.get("licitacao") or ""
+        if lic_atual and lic_atual not in lic_vistas:
+            cab_parts.append(lic_atual)
+            lic_vistas.add(lic_atual)
         if m_ct:
             cab_parts.append(f"Contrato nº {m_ct.group(1)}")
         elif i.get("ato"):
@@ -321,8 +328,9 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
         if prazo:
             prazos_resumo.append((float(i.get("valor_num") or 0.0), prazo))
         dt_part = f"Assinado em {ex['assinatura']} · " if ex.get("assinatura") else ""
+        para_limpo = re.sub(r"\s*o\s+contrato\s+n[º°o]?\s*[\d/\.]+\s*,?\s*", " ", i.get("para") or "", flags=re.I).strip()
         prazo_txt = f" ({prazo} meses)" if prazo else ""
-        linhas.append(f"📅 {dt_part}{_esc(i['para'][:150])}{prazo_txt}")
+        linhas.append(f"📅 {dt_part}{_esc(para_limpo[:140])}{prazo_txt}")
         val_antes = 0.0
         if ex.get("itens_det"):
             soma_a = sum(_num_br(d["qtd"]) * _num_br(d["preco_antes"]) for d in ex["itens_det"])
@@ -334,12 +342,16 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
             linhas.append(f"💰 <b>Valor anterior:</b> {_brl(val_antes)} → <b>Novo valor:</b> {i['valor']}{por_mes_txt}")
         else:
             linhas.append(f"💰 <b>Valor:</b> {i['valor']}{por_mes_txt}")
-        if ex.get("reajuste"):
+        if ex.get("reajuste") and not reajuste_comum:
             linhas.append(f"📈 <b>Reajuste:</b> {_esc(ex['reajuste'])}")
         if ex.get("mudanca"):
             linhas.append(f"✂️ <b>Mudança:</b> {_esc(ex['mudanca'])}")
-        if ex.get("setor"):
+        if ex.get("setor") and not setor_comum:
             linhas.append(f"🏛️ <b>Setor:</b> {_esc(ex['setor'])}")
+    if reajuste_comum:
+        linhas.append(f"\n📈 <b>Reajuste (todos):</b> {_esc(reajuste_comum)}")
+    if setor_comum:
+        linhas.append(f"🏛️ <b>Setor:</b> {_esc(setor_comum)}")
     if prazos_resumo:
         if len(prazos_resumo) == 1:
             v_tot, pr = prazos_resumo[0]
@@ -511,11 +523,11 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
     ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
     detalhes["extrato"] = ex
     if ex.get("licitacao"):
-        explicacoes.insert(0, f"o contrato saiu de licitação: {ex['licitacao']}")
+        explicacoes.insert(0, "contrato originado de licitação oficial (citada acima)")
     else:
         conferir.append("se houve licitação no começo (o extrato não cita o número)")
     if ex.get("reajuste"):
-        explicacoes.append(f"o aumento de preço é só o reajuste da inflação: {ex['reajuste']}")
+        explicacoes.append("reajuste dentro do índice oficial de inflação")
     if aditivo:
         conferir.append("se os preços do aditivo são os mesmos do contrato original (está no PDF)")
     reais = [r for r in reforcos if "ainda não tenho" not in r]
@@ -523,7 +535,7 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
     sem_dados = not reais and not explicacoes
     veredito = ("<b>Não consigo confirmar nem contestar</b> com os dados que tenho." if sem_dados else
                 "<b>Confere: vale olhar de perto.</b>" if radar else "<b>Contesto: não vejo nada estranho nos dados.</b>")
-    linhas = [f"{WATSON}: Conferi. {veredito}", quem_e(p)]
+    linhas = [f"{WATSON}: Conferi. {veredito}"]
     if explicacoes:
         linhas.append("✅ <b>O que explica:</b>")
         linhas += [f"• {e[:1].upper() + e[1:]}." for e in explicacoes]
@@ -549,12 +561,6 @@ def fala_fofoqueiro(p: Dict[str, Any], w: Dict[str, Any]) -> str:
               + ((f"renovou por mais {d['prazo']} meses" if d.get("prazo") else "renovou") if renov else "fechou")
               + f" o contrato" + (f" de {_esc(o_que)}" if o_que else "") + f" com {emp_txt}"
               + (f" (empresa de {_esc(cid_emp)})" if cid_emp else "") + f", até {_brl(p['total'])}."]
-    if ex.get("licitacao"):
-        frases.append(f"Veio de licitação ({_esc(ex['licitacao'])}).")
-    if ex.get("reajuste"):
-        frases.append(f"Subiu só a inflação ({_esc(ex['reajuste'].split(' (')[0])}).")
-    if ex.get("mudanca"):
-        frases.append(f"E ainda foi {_esc(ex['mudanca'][:90])}.")
     if d.get("media") and d.get("por_mes"):
         frases.append(f"Por mês dá {_brl(d['por_mes'])}; ela costuma receber {_brl(d['media'])} nos meses de pagamento grande.")
     if w.get("sem_dados"):
