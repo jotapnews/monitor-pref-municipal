@@ -2021,7 +2021,8 @@
     "https://altapaulistanews.com.br/economia/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi/",
     "https://altapaulistanews.com.br/saopaulo/mpox-sp-confirma-primeira-morte-do-ano-e-orienta-populacao-sobre-prevencao/",
     "https://altapaulistanews.com.br/brasil/assassinatos-de-criancas-superam-media-global-na-america-latina/",
-    "https://altapaulistanews.com.br/geral/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/"
+    "https://altapaulistanews.com.br/geral/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/historias-de-familias-mostram-diferentes-formas-de-amar-cuidar-e-construir-lacos-no-interior-de-sp.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6680,7 +6681,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 527,
+  "aviso_varredura_id": 529,
   "audios_enviados": [
     {
       "id": 159,
@@ -6748,7 +6749,7 @@
       "em": "2026-12-14 23:08"
     }
   ],
-  "ultima_varredura": "2026-12-15 07:23",
+  "ultima_varredura": "2026-12-15 07:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7124,6 +7125,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 528
+    "-1005740504197": 530
   }
 }
