@@ -7026,7 +7026,7 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12141959",
@@ -7045,7 +7045,7 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       }
     ],
     "placar": {
@@ -7113,6 +7113,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 495
+    "-1005740504197": 498
   }
 }
