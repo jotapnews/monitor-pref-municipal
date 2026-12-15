@@ -58,7 +58,13 @@
     "covnot_oestepaulistaregistranovasmortesporcovid",
     "do_c53422f5e7",
     "prop_cc9045105a",
-    "prop_f3bda485bc"
+    "prop_f3bda485bc",
+    "prop_e89f2d84ca",
+    "prop_0b18b32ab3",
+    "prop_3a63b98789",
+    "prop_866b4e3a61",
+    "prop_96da0b8732",
+    "prop_a4f2811580"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -106,7 +112,12 @@
     "df50f0d5d79d",
     "c4a0c3abd0ac",
     "a027481dbec4",
-    "c39c56bb4787"
+    "c39c56bb4787",
+    "536354dab2de",
+    "def77550c7a1",
+    "03a506972c4b",
+    "31b552e8a255",
+    "07ac4924ab40"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-14T12:21:50.710316-03:00",
@@ -855,6 +866,106 @@
       "status": "AUTOMÁTICO",
       "created_at": "14/12/2026 17:42",
       "message_id": 385
+    },
+    "prop_0b18b32ab3": {
+      "id": "prop_0b18b32ab3",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  Complementar nº 071/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional suplementar\n📖 O que isso significa: reforço de dinheiro numa despesa que já existia no orçamento\n🗂️ Tipo: PLC - Projetos de Lei Complementar | Número: 71/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "10/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Autoriza a abertura de crédito adicional suplementar",
+      "prop_explica": "reforço de dinheiro numa despesa que já existia no orçamento",
+      "content_hash": "536354dab2de",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 10:49",
+      "message_id": 624
+    },
+    "prop_3a63b98789": {
+      "id": "prop_3a63b98789",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 063/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Dispõe sobre autorização para venda de bens que discrimina\n🗂️ Tipo: PL - Projetos de Lei | Número: 63/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "10/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Dispõe sobre autorização para venda de bens que discrimina",
+      "prop_explica": "",
+      "content_hash": "def77550c7a1",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 10:49",
+      "message_id": 625
+    },
+    "prop_866b4e3a61": {
+      "id": "prop_866b4e3a61",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 062/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a repassar recurso financeiro ao Consórcio Público Intermunicipal de Saúde da Nova Alta Paulista\n🗂️ Tipo: PL - Projetos de Lei | Número: 62/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "08/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Autoriza o Poder Executivo a repassar recurso financeiro ao Consórcio Público Intermunicipal de Saúde da Nova Alta Paulista",
+      "prop_explica": "",
+      "content_hash": "03a506972c4b",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 10:49",
+      "message_id": 626
+    },
+    "prop_96da0b8732": {
+      "id": "prop_96da0b8732",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  Complementar nº 072/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional especial\n📖 O que isso significa: dinheiro extra no orçamento para uma despesa que não estava prevista\n🗂️ Tipo: PLC - Projetos de Lei Complementar | Número: 72/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "11/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Autoriza a abertura de crédito adicional especial",
+      "prop_explica": "dinheiro extra no orçamento para uma despesa que não estava prevista",
+      "content_hash": "31b552e8a255",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 10:49",
+      "message_id": 627
+    },
+    "prop_a4f2811580": {
+      "id": "prop_a4f2811580",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 061/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Convênio com a Entidade que especifica\n📖 O que isso significa: acordo entre a Prefeitura e outro órgão ou entidade, geralmente com repasse de dinheiro; o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)\n🗂️ Tipo: PL - Projetos de Lei | Número: 61/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "08/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Autoriza o Poder Executivo a celebrar Convênio com a Entidade que especifica",
+      "prop_explica": "acordo entre a Prefeitura e outro órgão ou entidade, geralmente com repasse de dinheiro; o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)",
+      "content_hash": "07ac4924ab40",
+      "status": "AUTOMÁTICO",
+      "created_at": "15/12/2026 10:50",
+      "message_id": 628
     }
   },
   "viagens_cache": {
@@ -1234,6 +1345,14 @@
       "data": "15/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7499/nova-conquista/",
       "visto_em": "15/12/2026 10:27"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "DECRETO ESTABELECE HORÁRIO DE EXPEDIENTE DAS REPARTIÇÕES PÚBLICAS MUNICIPAIS NOS DIAS 23 E 30 DE...",
+      "resumo": "A Prefeitura de Dracena informa que as repartições públicas municipais terão horário especial de...",
+      "data": "15/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113831/decreto-estabelece-horario-de-expediente-das-reparticoes-publicas-municipais-nos-dias-23-e-30-de-dezembro/",
+      "visto_em": "15/12/2026 10:49"
     }
   ],
   "imprensa_news": [
@@ -2089,8 +2208,8 @@
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 15:53:25",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:45:23",
       "autor": "Executivo"
     },
     "IND:175/2026:8c334d3c": {
@@ -2099,8 +2218,8 @@
       "autor": "Reinaldo Codognato"
     },
     "PL:63/2026:1bb393ca": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 16:19:15",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:44:33",
       "autor": "Executivo"
     },
     "IND:174/2026:f64498f9": {
@@ -2114,8 +2233,8 @@
       "autor": "Adriano de Marcos Lopes"
     },
     "PLC:71/2026:41bde1eb": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 09:04:15",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:45:03",
       "autor": "Executivo"
     },
     "REQ:84/2026:3d37298f": {
@@ -2124,28 +2243,28 @@
       "autor": "Anderson Marcos Viana"
     },
     "PL:62/2026:63c0a6c4": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 15:50:41",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:44:15",
       "autor": "Executivo"
     },
     "PL:61/2026:e950c9d7": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 15:49:31",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:43:56",
       "autor": "Executivo"
     },
     "PL:60/2026:ab922404": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 09:46:01",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:43:38",
       "autor": "Executivo"
     },
     "PL:59/2026:77ef9f43": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-11 08:27:50",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:42:41",
       "autor": "Executivo"
     },
     "PL:58/2026:77ef9f43": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-15 10:42:14",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-15 10:42:21",
       "autor": "Executivo"
     },
     "PL:57/2026:77ef9f43": {
@@ -6738,13 +6857,13 @@
       }
     ]
   },
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 14/12/2026 15:45 — cada item mostra a data oficial de publicação</i>\n\n1. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   📅 Publicado: 02/12/2026 15:35 (quarta-feira — aconteceu há 12 dias)\n   📝 📰 Segundo Siga Mais: Dracena confirma morte por Covid-19; Ministério da Saúde reforça vacinação | Saúde | Notícias\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnZyaDlpcDh5Y2Q5Ty00ZFNURTBuSzVGSHg3bVNBbVBRdm15R3pQOU5FMVVIUmpNOTBLdXZFeC00SWVnd1VUNkpNVm8xMDFlSE53bkZYTGx5TUNHMndVcEM1ekVKMlZnVjNuYjZRcGJPN2dwYXJjcGxnejdqaHdFZWtDa1liZEJoYURjRWJTeDAtVHlVT1EzNkh5OWN3bEpuamEyUEhpSE1IUHdzX3N4X0gzTQ?oc=5\">Abrir no site oficial</a>\n2. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   📅 Publicado: 03/12/2026 05:00 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Mulher de 67 anos morre por complicações da Covid-19 em Dracena\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUxlNlR1QXhtU0NFOVRUNmVtMWRIYWN5amdUNzNlblQycjBLOWNTSk80Qm5RclpsR1VmX2Mwd1hkeVprU2xCc05fZmp2SUpfR1djajNjOFpPWEhuRC01SXNjeFBuSUJfWHZEQ1VLMVlsTDNyTk5IdHRERGY2UDUyUDlzZWtjd3Z3Tnp5T1BENGR0VHVmU0VhNkFVNVR2RmxiY1HSAbABQVVfeXFMTWVnMEVTakVIb0lZS3BsTTZnb0FUNkE1MW9WZUdyczVuTGRJanFhdkM1c1VlSGRNUURBdkxBamJrUEI4STQ0TkJmMDJLX1JLZjdQeVZqYU1aMFlQQWpPcXJYNkM4eWxiYVpkVHhsT3RoWjIxdUM5MExGeHJYa2ZfZnU3VzE0RVd5OXRVT2ZqX0Y0VEtZLVpWMFc5V3BVdUpvaXBkRzVULVhpX3ZOLW5HU0g?oc=5\">Abrir no site oficial</a>\n3. <b>[🦠 COVID — DRACENA — NA IMPRENSA]</b> Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   📅 Publicado: 03/12/2026 13:32 (quinta-feira — aconteceu há 11 dias)\n   📝 📰 Segundo G1: Oeste Paulista registra novas mortes por Covid-19 em Dracena e Adamantina\n   🔗 <a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaWg1X055SGtmajZEVlhFd0NSSkNkTmhCck5reGVYUVgydDBFMS02OTFZZGRBX3I1ZkotN0FxMVkzWFpVZDFtRDZmQkZKOVlkR1U3WnJCWmVpbHlpRWR5Z29qN3RheEhDVUlMWkRZeDBRSWg1MF9lNE1oQ0t6QXZOckZKUjJqVlFVaUJxZHltT0V3ZUZlNk0tcWJWaHVHbUhDNVlLVnhEMURFdWdESmFPS2Fjd1ZrbzRiQ0VpTDlOU2R6elZfV24yRDdIV2plTW5ET2tzZnVvVEJJTUJ1eV8yZHo0OExyRkdCQ1BydmFwYmtEd2fSAYICQVVfeXFMT1pWdWFtcDI0Rk5xbEY3MUJzMzNCdWVTNG5zZmFydGI3UUczVlNYZjlxbzhGYXk4YXRJdFVJU3BQSXlIcEc2SGpLOHNicDI0WHRLa0xKXzYtTkpRVEhHVG1tcWpQV3ZHZGJUS1gyRzlVRVJSNDUwQTZGWFBocnVGaDE3YVBpV1U4LVd3Y0tYSWktTXQzUEs1TXFpQU5rSTMxcjJDTHNOQVJ1QjNoZnVqSkVQTXFCYjh3NEthaS1QeVJtYUNrQUJOY3IzdXIzRk1BYW5iamlqck1pVjY5WnU3Q2dSdEtoMzFsYlJDamRLWV9acGdWaWN4dmg5T0ViZ3Fqelhn?oc=5\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (5 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 15/12/2026 10:50 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  Complementar nº 071/2026 — Aprovado\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 5 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional suplementar\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 063/2026 — Aprovado\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 5 dias)\n   📝 📌 O que propõe (linguagem simples): Dispõe sobre autorização para venda de bens que discrimina\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 062/2026 — Aprovado\n   📅 Publicado: 08/12/2026 (terça-feira — aconteceu há 7 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a repassar recurso financeiro ao Consórcio Público Intermunicipal de Saúde da\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  Complementar nº 072/2026 — Aprovado\n   📅 Publicado: 11/12/2026 (sexta-feira — aconteceu há 4 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional especial\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 061/2026 — Aprovado\n   📅 Publicado: 08/12/2026 (terça-feira — aconteceu há 7 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Convênio com a Entidade que especifica\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-15",
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 618,
+  "aviso_varredura_id": 630,
   "audios_enviados": [
     {
       "id": 159,
@@ -6817,7 +6936,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 10:41",
+  "ultima_varredura": "2026-12-15 10:49",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7271,7 +7390,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 619
+    "-1005740504197": 631
   },
   "boletim_ditos": []
 }
