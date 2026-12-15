@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799401,
+  "last_update_id": 972799402,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -2232,7 +2232,8 @@
     "https://altapaulistanews.com.br/policia/tor-apreende-r-460-mil-em-mercadorias-contrabandeadas-na-sp-280/",
     "https://altapaulistanews.com.br/geral/policia-civil-operacao-contra-desvio-de-recursos-publicos-e-lavagem-de-dinheiro-no-litoral-de-sp/",
     "https://altapaulistanews.com.br/policia/denuncia-de-trafico-leva-pm-a-apreensao-de-drogas-e-armas-em-sorocaba/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-da-sp-270-em-presidente-venceslau.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-da-sp-270-em-presidente-venceslau.ghtml",
+    "https://altapaulistanews.com.br/brasil/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6891,7 +6892,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 644,
+  "aviso_varredura_id": 650,
   "audios_enviados": [
     {
       "id": 159,
@@ -6964,7 +6965,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 11:26",
+  "ultima_varredura": "2026-12-15 11:33",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7418,7 +7419,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 645
+    "-1005740504197": 651
   },
   "boletim_ditos": []
 }
