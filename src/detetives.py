@@ -51,7 +51,7 @@ def _base_empresa(emp: str) -> str:
 
 
 # ---------------------------------------------------------------- leitura do Diario (qualquer cidade Instar)
-def edicoes_recentes(slug: str, n: int = 2) -> List[str]:
+def edicoes_recentes(slug: str, n: int = 6) -> List[str]:
     base = f"https://www.{slug}.sp.gov.br/portal/diario-oficial"
     html = fetch_text(base, timeout=20)
     nums = sorted({int(x) for x in re.findall(r"/portal/diario-oficial/ver/(\d+)", html)}, reverse=True)
@@ -257,10 +257,19 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
     cid_emp = cidade_empresa(p["empresa"])
     renov = any("prorrogar" in i["para"] for i in p["itens"])
     acao = "renovou contrato com" if renov else "publicou pagamento/contrato com"
-    linhas = [f"{SHERLOCK}: A <b>Prefeitura de {nome_cidade(p['cidade'])}</b> {acao} a empresa "
-              f"<b>{_esc(nome_empresa(p['empresa']))}</b>"
-              + (f", que fica em <b>{_esc(cid_emp)}</b>" if cid_emp else "")
-              + (f" (Diário Oficial de {nome_cidade(p['cidade'])}, edição de {ed['data']})" if ed["data"] else "") + "."]
+    linhas = []
+    caso = p.get("caso_anterior")
+    if caso:
+        ult = (caso.get("ultimos") or [{}])[-1]
+        linhas.append(
+            f"🔄 <b>ATUALIZAÇÃO DE CASO</b> (já acompanhado {caso.get('vezes', 1)}x desde {caso.get('primeira_vez', '')}; "
+            f"acumulado {_brl(caso.get('total_acumulado', 0))}"
+            + (f" — última vez em {ult.get('data', '')}" if ult.get("data") else "") + ")"
+        )
+    linhas.append(f"{SHERLOCK}: A <b>Prefeitura de {nome_cidade(p['cidade'])}</b> {acao} a empresa "
+                  f"<b>{_esc(nome_empresa(p['empresa']))}</b>"
+                  + (f", que fica em <b>{_esc(cid_emp)}</b>" if cid_emp else "")
+                  + (f" (Diário Oficial de {nome_cidade(p['cidade'])}, edição de {ed['data']})" if ed["data"] else "") + ".")
     for i in p["itens"][:4]:
         linhas.append(f"• {i['valor']} — {_esc(i['para'][:140])}" + (f" ({_esc(i['ato'])})" if i.get("ato") else ""))
     ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
@@ -420,6 +429,12 @@ def fala_watson(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -
     esqueceu = f"\n👀 O Sherlock não citou: essa empresa também aparece em outra edição — {'; '.join(outras[:3])}." if outras else ""
     if outras:
         reforcos.append("aparece em mais de uma edição do Diário")
+    caso = p.get("caso_anterior")
+    if caso:
+        reforcos.append(
+            f"caso reincidente: já investigamos esta empresa {caso.get('vezes', 1)}x desde {caso.get('primeira_vez', '')} "
+            f"(total acumulado {_brl(caso.get('total_acumulado', 0))})"
+        )
     ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
     detalhes["extrato"] = ex
     if ex.get("licitacao"):
@@ -485,37 +500,148 @@ def fala_fofoqueiro(p: Dict[str, Any], w: Dict[str, Any]) -> str:
     return "\n".join(linhas)
 
 
-# ---------------------------------------------------------------- ciclo
-def proxima_pista(cfg_det: Dict[str, Any], cache: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+# ---------------------------------------------------------------- ciclo (ranking + memoria de casos)
+def pontuar_pista(p: Dict[str, Any], casos: Dict[str, Any]) -> float:
+    """Nota de relevancia para priorizar a pista mais quente (em vez de pegar so a primeira)."""
+    nota = min(p.get("total", 0.0) / 10000.0, 50.0)
+    motivos_txt = " ".join(p.get("motivos") or []).lower()
+    if "fora do estado" in motivos_txt:
+        nota += 15.0
+    if "mesma edição" in motivos_txt:
+        nota += 12.0
+    ex = next((i.get("extrato") for i in p.get("itens", []) if i.get("extrato")), {}) or {}
+    lic = (ex.get("licitacao") or "").lower()
+    if "dispensa" in lic or "inexigibilidade" in lic:
+        nota += 20.0
+    elif not lic:
+        nota += 6.0
+    if any("prorrogar" in (i.get("para") or "").lower() for i in p.get("itens", [])):
+        nota += 8.0
+    ch = _chave(p.get("base", ""))
+    if ch and ch in (casos or {}):
+        nota += 25.0  # novidade em caso ja acompanhado sobe para o topo
+    return nota
+
+
+def registrar_caso(cfg_det: Dict[str, Any], p: Dict[str, Any]) -> None:
+    """Guarda memoria de empresas/contratos investigados para conectar novidades futuras."""
+    if p.get("tipo") != "diario" or "não identificada" in (p.get("empresa") or ""):
+        return
+    ch = _chave(p.get("base", ""))
+    if not ch or len(ch) < 4:
+        return
+    casos = cfg_det.setdefault("casos", {})
+    data_ev = (p.get("ed") or {}).get("data") or now_sp().strftime("%d/%m/%Y")
+    url_ev = (p.get("ed") or {}).get("url") or ""
+    reg = casos.get(ch)
+    if not reg:
+        reg = {
+            "empresa": nome_empresa(p.get("empresa", "")),
+            "primeira_vez": data_ev,
+            "vezes": 0,
+            "total_acumulado": 0.0,
+            "ultimos": [],
+        }
+        casos[ch] = reg
+    if any(u.get("url") == url_ev for u in reg.get("ultimos", [])):
+        return
+    reg["vezes"] = int(reg.get("vezes", 0)) + 1
+    reg["total_acumulado"] = float(reg.get("total_acumulado", 0.0)) + float(p.get("total", 0.0))
+    reg["ultimos"] = (reg.get("ultimos") or [])[-4:] + [{
+        "data": data_ev,
+        "cidade": p.get("cidade", ""),
+        "valor": float(p.get("total", 0.0)),
+        "url": url_ev,
+    }]
+    if len(casos) > 200:
+        for k in list(casos.keys())[:-200]:
+            casos.pop(k, None)
+
+
+def resumo_casos(cfg_det: Dict[str, Any]) -> str:
+    """Lista os casos recentes em acompanhamento na memoria dos Detetives."""
+    casos = cfg_det.get("casos") or {}
+    if not casos:
+        return "📂 Ainda não há casos salvos na memória. Conforme os Detetives investigam, eles passam a acompanhar cada empresa."
+    ordenados = sorted(casos.values(), key=lambda c: (c.get("vezes", 0), c.get("total_acumulado", 0.0)), reverse=True)
+    linhas = [f"📂 <b>Casos em acompanhamento ({len(casos)} empresas):</b>"]
+    for c in ordenados[:10]:
+        linhas.append(
+            f"• <b>{_esc(c.get('empresa', '')[:50])}</b> — {c.get('vezes', 1)}x desde {c.get('primeira_vez', '')} "
+            f"(soma {_brl(c.get('total_acumulado', 0.0))})"
+        )
+    linhas.append("\n<i>Sempre que uma dessas empresas voltar a aparecer no Diário Oficial, o Sherlock conecta o caso automaticamente.</i>")
+    return "\n".join(linhas)
+
+
+def proxima_pista(cfg_det: Dict[str, Any], cache: Dict[str, Any], n_edicoes: int = 6) -> Optional[Dict[str, Any]]:
+    """Varre todas as edicoes recentes (dia todo + ultimos dias), rankeia por relevancia e conecta casos anteriores."""
     vistos = set(cfg_det.get("vistos", []))
+    casos = cfg_det.get("casos") or {}
+    candidatas: List[Dict[str, Any]] = []
+    resumos: List[Dict[str, Any]] = []
     for slug in cfg_det.get("cidades") or CIDADES_PADRAO:
         try:
-            for url in edicoes_recentes(slug, 2):
+            for url in edicoes_recentes(slug, n_edicoes):
                 ed = ler_edicao(url, cache)
                 pistas = pistas_da_edicao(slug, ed)
                 for p in pistas:
                     if p["id"] not in vistos:
-                        return p
+                        ch = _chave(p.get("base", ""))
+                        caso = casos.get(ch) if ch else None
+                        if caso and not any(u.get("url") == ed["url"] for u in caso.get("ultimos", [])):
+                            p["caso_anterior"] = caso
+                        p["_score"] = pontuar_pista(p, casos)
+                        candidatas.append(p)
                 rid = "res_" + hashlib.sha1(url.encode()).hexdigest()[:12]
                 r = ed.get("resumo") or {}
                 if not pistas and rid not in vistos and (r.get("atos") or r.get("valores")):
-                    return {"id": rid, "tipo": "resumo", "cidade": slug, "ed": ed}
+                    resumos.append({"id": rid, "tipo": "resumo", "cidade": slug, "ed": ed})
         except Exception as e:
             print(f"[detetives] {slug}: {e}")
+    if candidatas:
+        candidatas.sort(key=lambda x: (x.get("_score", 0.0), x.get("total", 0.0)), reverse=True)
+        return candidatas[0]
+    if resumos:
+        return resumos[0]
     return None
 
 
 def investigar(tg: Any, chat_id: str, cfg_det: Dict[str, Any], cache: Dict[str, Any], tce: Dict[str, Any],
-               pedido: bool = False, pausa: float = 3.0) -> bool:
+               pedido: bool = False, pausa: float = 3.0, novidades_oficiais: Optional[List[Dict[str, Any]]] = None) -> bool:
     p = proxima_pista(cfg_det, cache)
     if not p:
+        # Se pediu manualmente e nao ha mais edicoes novas do Diario, mostra a publicacao oficial mais recente nao vista
+        if pedido and novidades_oficiais:
+            vistos = set(cfg_det.get("vistos", []))
+            for it in novidades_oficiais:
+                iid = "pub_" + hashlib.sha1(str(it.get("id") or it.get("link") or it.get("titulo")).encode()).hexdigest()[:12]
+                if iid in vistos:
+                    continue
+                cfg_det.setdefault("vistos", []).append(iid)
+                cfg_det["vistos"] = cfg_det["vistos"][-800:]
+                tit = _esc(str(it.get("titulo") or "")[:180])
+                res = _esc(str(it.get("resumo") or "")[:500])
+                fnt = _esc(str(it.get("fonte") or "Fonte oficial"))
+                lnk = str(it.get("link") or "")
+                dt_d = _esc(str(it.get("data_dado") or ""))
+                msg = (
+                    f"{SHERLOCK}: No Diário Oficial já te mostrei tudo o que saiu até agora. "
+                    f"Mas encontrei esta publicação recente para você acompanhar:\n\n"
+                    f"📰 <b>{tit}</b>\n"
+                    + (f"{res}\n" if res else "")
+                    + f"\n<i>🏛️ {fnt}" + (f" · {dt_d}" if dt_d else "") + "</i>"
+                    + (f'\n🔗 <a href="{_esc(lnk)}">Abrir publicação oficial</a>' if lnk else "")
+                )
+                tg.send_message(chat_id, msg)
+                return True
         if pedido:
             cid = ", ".join(nome_cidade(c) for c in (cfg_det.get("cidades") or CIDADES_PADRAO))
-            tg.send_message(chat_id, f"{SHERLOCK}: Revirei as últimas edições do Diário ({cid}). "
-                                     "Nada novo fora do padrão desde a última pista. Continuo de olho.")
+            tg.send_message(chat_id, f"{SHERLOCK}: Revirei todas as edições recentes do Diário ({cid}) e as publicações oficiais. "
+                                     "Você já está 100% em dia — nada novo desde a última checagem. Continuo de olho.")
         return False
     cfg_det.setdefault("vistos", []).append(p["id"])
-    cfg_det["vistos"] = cfg_det["vistos"][-500:]
+    cfg_det["vistos"] = cfg_det["vistos"][-800:]
     if p["tipo"] == "resumo":
         tg.send_message(chat_id, fala_resumo(p))
         return True
@@ -525,6 +651,7 @@ def investigar(tg: Any, chat_id: str, cfg_det: Dict[str, Any], cache: Dict[str, 
     tg.send_message(chat_id, w["texto"])
     time.sleep(pausa)
     tg.send_message(chat_id, fala_fofoqueiro(p, w))
+    registrar_caso(cfg_det, p)
     return True
 
 

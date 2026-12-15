@@ -50,9 +50,21 @@ MENU = {"inline_keyboard": [[{"text": "🔍 Verificar", "callback_data": "v:veri
                             [{"text": "📋 O que estou vigiando", "callback_data": "v:lista"},
                              {"text": "🕵️ Detetives", "callback_data": "v:dt:menu"}]]}
 
-DET_MENU = {"inline_keyboard": [[{"text": "🕵️ Investigar agora", "callback_data": "v:dt:agora"}],
-                                [{"text": "🏙️ Cidades investigadas", "callback_data": "v:dt:cid"},
-                                 {"text": "⏯️ Pausar / ligar", "callback_data": "v:dt:onoff"}]]}
+def det_menu(det: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    d = det or {}
+    ligado = d.get("ligado", True)
+    lim = int(d.get("limite_dia") or 8)
+    lbl_on = "⏸️ Pausar Diário/Detetives" if ligado else "▶️ Despausar Diário/Detetives"
+    return {"inline_keyboard": [
+        [{"text": "🕵️ Investigar agora", "callback_data": "v:dt:agora"}],
+        [{"text": lbl_on, "callback_data": "v:dt:onoff"}],
+        [{"text": f"🎚️ Limitador: {lim}/dia", "callback_data": "v:dt:limite"},
+         {"text": "📂 Casos", "callback_data": "v:dt:casos"}],
+        [{"text": "🏙️ Cidades investigadas", "callback_data": "v:dt:cid"}],
+    ]}
+
+
+DET_MENU = det_menu()
 
 
 def norm(t: str) -> str:
@@ -326,8 +338,8 @@ def _chave_url(u: str) -> str:
     sp = urllib.parse.urlsplit(u)
     if re.search(r"/20\d{2}/\d{2}/", sp.path):  # post de blog: o numero e o ANO, nao identifica a materia
         return sp.netloc + sp.path.rstrip("/")
-    m = re.search(r"/(\d{3,})/", u)
-    return (urllib.parse.urlsplit(u).netloc + ":" + m.group(1)) if m else u.split("#")[0].rstrip("/")
+    m = re.search(r"/(\d{3,})(?:/|$|\?)", u)
+    return (sp.netloc + ":" + m.group(1)) if m else u.split("#")[0].rstrip("/")
 
 
 def eh_materia(titulo: str, url: str) -> bool:
@@ -342,12 +354,75 @@ def eh_materia(titulo: str, url: str) -> bool:
     if re.search(r"/20\d{2}/\d{2}/(\d{2}/)?[\w%-]{6,}(\.html?|/)?$", urllib.parse.urlsplit(url).path, re.I):
         return True
     tipo = re.search(r"noticia|diario|licita|edital|concurso|publica|decreto|portaria|lei|comunicado|aviso|processo", url, re.I)
-    return bool(re.search(r"/\d{3,}/", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)))
+    return bool(re.search(r"/\d{3,}(?:/|$|\?)", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)))
+
+
+_MESES_EXT = {"janeiro": 1, "fevereiro": 2, "marco": 3, "março": 3, "abril": 4, "maio": 5, "junho": 6,
+              "julho": 7, "agosto": 8, "setembro": 9, "outubro": 10, "novembro": 11, "dezembro": 12}
+
+
+def _data_do_item(titulo: str, url: str) -> Optional[datetime]:
+    """Extrai data/hora de publicacao do feed, do texto do link (varios formatos Instar/Diario) ou do endereco."""
+    dt_i = _DATAS_FEED.get(url)
+    if dt_i:
+        return dt_i
+    t = titulo or ""
+    m = re.search(r"(\d{2})/(\d{2})/(20\d{2})(?:\s*(?:[àa]s|-)?\s*(\d{1,2})[h:](\d{2}))?", t, re.I)
+    if m:
+        try:
+            return datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), int(m.group(4) or 0), int(m.group(5) or 0))
+        except ValueError:
+            pass
+    m = re.search(r"\b(\d{1,2})\s+(JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+(20\d{2})(?:\s*[-–]\s*(\d{1,2})[h:](\d{2}))?", t, re.I)
+    if m and m.group(2).upper() in _MESES_ABR:
+        try:
+            return datetime(int(m.group(3)), _MESES_ABR[m.group(2).upper()], int(m.group(1)), int(m.group(4) or 0), int(m.group(5) or 0))
+        except ValueError:
+            pass
+    m = re.search(r"\b(\d{1,2})\s+de\s+([a-zç]+)\s+de\s+(20\d{2})\b", t, re.I)
+    if m and m.group(2).lower() in _MESES_EXT:
+        try:
+            return datetime(int(m.group(3)), _MESES_EXT[m.group(2).lower()], int(m.group(1)))
+        except ValueError:
+            pass
+    m = re.search(r"\b(JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+(\d{2})\b", t)
+    if m and m.group(1) in _MESES_ABR:
+        agora = now_sp().replace(tzinfo=None)
+        ano = agora.year
+        try:
+            cand = datetime(ano, _MESES_ABR[m.group(1)], int(m.group(2)))
+            if cand > agora + timedelta(days=7):
+                cand = datetime(ano - 1, _MESES_ABR[m.group(1)], int(m.group(2)))
+            return cand
+        except ValueError:
+            pass
+    m = re.search(r"/(20\d{2})/(\d{2})/(?:(\d{2})/)?", urllib.parse.urlsplit(url).path)
+    if m:
+        try:
+            return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3) or 1))
+        except ValueError:
+            pass
+    hp = hora_publicacao(url)
+    if hp:
+        m = re.search(r"(\d{2})/(\d{2})/(20\d{2})(?:\s*[àa]s\s*(\d{1,2})h(\d{2}))?", hp, re.I)
+        if m:
+            try:
+                return datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), int(m.group(4) or 0), int(m.group(5) or 0))
+            except ValueError:
+                pass
+    return None
 
 
 def partes_titulo(t: str) -> Tuple[str, str, str]:
     """'TITULO 14/12/2026 Cultura A Prefeitura...' -> ('Titulo', '14/12/2026', 'Cultura')."""
     t = re.sub(r"\s+\d+ visualiza[çc][õo]es.*$", "", t).strip()
+    t = re.sub(r"^H[áa]\s+\d+\s+(?:dias?|horas?|minutos?)\s+", "", t, flags=re.I)
+    t = re.sub(r"^\d{1,2}\s+(?:JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+20\d{2}(?:\s*[-–]\s*\d{1,2}[h:]\d{2})?\s+", "", t, flags=re.I)
+    t = re.sub(r"^(?:JAN|FEV|MAR|ABR|MAI|JUN|JUL|AGO|SET|OUT|NOV|DEZ)\s+\d{2}\s+", "", t)
+    t = re.sub(r"\s+Ler online\s+Baixar\s+Postagem:.*$", "", t, flags=re.I).strip()
+    m_ext = re.search(r"\s+\d{1,2}\s+de\s+[a-zç]+\s+de\s+20\d{2}.*$", t, re.I)
+    if m_ext:
+        t = t[:m_ext.start()].strip()
     m = re.search(r"\s(\d{2}/\d{2}/\d{4})\s*(.*)$", t)
     titulo = t[:m.start()].strip() if m else t
     if titulo.isupper():
@@ -582,15 +657,14 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                         sem_foto = [blocos[0]]
                         for (t, u), bloco in zip(novos_l[:5], blocos[1:6]):
                             if imagem_materia(u) and len(blocos[0] + bloco) < 1000:
-                                if enviar_com_foto(tg, chat_id, blocos[0] + "\n\n" + bloco, u):
-                                    continue
+                                enviar_com_foto(tg, chat_id, blocos[0] + "\n\n" + bloco, u)
                                 enviados += 1
                                 continue
                             sem_foto.append(bloco)
                         sem_foto += blocos[6:]
                         if len(sem_foto) > 1:
                             tg.send_message(chat_id, "\n\n".join(sem_foto))
-                        enviados += 1
+                            enviados += 1
                     v["urls_vistas"] = list(ja_urls | {_chave_url(u) for u in foto["links"].values()})[-2000:]
                     ch["materias_enviadas"] = list(enviados_chat | {_chave_url(u) for _t, u in novos_l})[-2000:]
                     v["ja_vistos"] = []
@@ -601,11 +675,20 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                 novos = [f for f in juntar(v["termo"], fontes, 48) if (f["id"] or f["link"]) not in v["vistos"]]
                 for f in novos[:3]:
                     v["vistos"].append(f["id"] or f["link"])
-                    marca = "✅ Fonte oficial" if f["oficial"] else "📰 Imprensa (ainda sem fonte oficial)"
                     d = idade_txt(datetime.fromisoformat(f["dt"]))
-                    cor = "📢⚠️" if _CONCURSO.search(f["titulo"]) else ("🟢" if f["oficial"] else "⚪")
-                    card = (f"{cor} <b>NOVIDADE · {esc(v['termo'].upper()[:40])}</b>\n"
-                            f'<a href="{esc(f["link"])}"><b>{esc(f["titulo"][:200])}</b></a>\n\n'
+                    cor = "📢⚠️" if _CONCURSO.search(f["titulo"]) else ("🟢" if f["oficial"] else "📰")
+                    res_txt = ""
+                    try:
+                        r_m, _q = resumo_materia(f["link"])
+                        if r_m:
+                            r_pt, lang = traduzir(r_m)
+                            nota = f" (traduzido do {_IDIOMA.get(lang, lang)})" if lang and lang != "pt" and lang in _IDIOMA else ""
+                            res_txt = f"\n\n📝 {esc(r_pt[:360])}{nota}"
+                    except Exception:
+                        pass
+                    card = (f"{cor} <b>ATUALIZAÇÃO · {esc(v['termo'].upper()[:45])}</b>\n"
+                            f'<a href="{esc(f["link"])}"><b>{esc(f["titulo"][:200])}</b></a>'
+                            f"{res_txt}\n\n"
                             f"<i>🕒 {d or 'agora'} · {'🏛️' if f['oficial'] else '📰'} {esc(f['fonte'][:50])}"
                             f"{'' if f['oficial'] else ' (imprensa)'}</i>")
                     enviar_com_foto(tg, chat_id, card, f["link"])
@@ -618,9 +701,17 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
     return enviados
 
 
+def _normalizar_alvo(txt: str) -> str:
+    t = (txt or "").strip()
+    if re.match(r"^www\.[a-z0-9.-]+\.[a-z]{2,}", t, re.I):
+        return "https://" + t
+    return t
+
+
 def novo_vigia(termo: str, fontes: List[Dict[str, str]]) -> Dict[str, Any]:
     """Cria o vigia marcando o que JA existe como visto: so avisa coisa nova daqui para frente."""
-    v: Dict[str, Any] = {"termo": termo.strip(), "criado": now_sp().strftime("%d/%m %H:%M"), "vistos": []}
+    termo = _normalizar_alvo(termo)
+    v: Dict[str, Any] = {"termo": termo, "criado": now_sp().strftime("%d/%m %H:%M"), "vistos": []}
     if termo.startswith("http"):
         try:
             foto = foto_pagina(termo)
@@ -856,14 +947,7 @@ def ultimos_do_link(url: str, desde: datetime, rotulo: str) -> str:
         if k in vistos or not eh_materia(t, u):
             continue
         vistos.add(k)
-        dt_i = _DATAS_FEED.get(u)
-        if not dt_i:
-            _tit, data_m, _c = partes_titulo(t)
-            m = re.search(r"(\d{2})/(\d{2})/(\d{4})", data_m or "")
-            dt_i = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1))) if m else None
-        if not dt_i:
-            m = re.search(r"/(20\d{2})/(\d{2})/(?:(\d{2})/)?", urllib.parse.urlsplit(u).path)  # data no endereco do blog
-            dt_i = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3) or 1)) if m else None
+        dt_i = _data_do_item(t, u)
         if not dt_i:
             sem_data += 1
             continue
@@ -927,26 +1011,53 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
     if not ch["autorizado"]:
         return  # grupo nao autorizado: fica quieto
 
-    det = ch.setdefault("detetives", {"ligado": True, "cidades": ["junqueiropolis"], "vistos": []})
+    det = ch.setdefault("detetives", {"ligado": True, "cidades": ["junqueiropolis"], "vistos": [], "limite_dia": 8})
     if cb and data.startswith("v:dt:"):
         tg.answer_callback_query(cb["id"])
         op = data[5:]
         if op == "menu":
-            tg.send_message(chat_id, "<b>🕵️ Detetives</b>\nSherlock acha a pista no Diário Oficial, Watson confere no TCE e "
-                                     "o Fofoqueiro resume. Nunca é acusação: é o que vale apurar, com PDF oficial.\n"
-                                     f"Situação: <b>{'ligados' if det['ligado'] else 'pausados'}</b>. "
-                                     "Para incluir uma cidade, escreva: <code>investigar Dracena</code>", reply_markup=DET_MENU)
+            lim = int(det.get("limite_dia") or 8)
+            n_hoje = int(det.get("n_dia") or 0) if det.get("dia") == now_sp().strftime("%Y-%m-%d") else 0
+            tg.send_message(
+                chat_id,
+                "<b>🕵️ Detetives (Investigação Contínua)</b>\n"
+                "Sherlock varre todas as edições recentes do Diário Oficial, rankeia a pista mais importante, "
+                "conecta casos reincidentes e o Watson confere no TCE/CEIS.\n"
+                f"Situação: <b>{'▶️ Ativo (24h, com limitador)' if det['ligado'] else '⏸️ Pausado'}</b> · "
+                f"Hoje: <b>{n_hoje}/{lim}</b>\n"
+                "Para incluir cidade: <code>investigar Dracena</code>",
+                reply_markup=det_menu(det),
+            )
         elif op == "agora":
             DET_PEDIDOS.append(chat_id)
-            tg.send_message(chat_id, "🕵️ Sherlock está abrindo as últimas edições do Diário...")
+            tg.send_message(chat_id, "🕵️ Sherlock está varrendo as edições do Diário e publicações recentes...")
         elif op == "cid":
             tg.send_message(chat_id, "🏙️ Investigando: " + ", ".join(dt.nome_cidade(c) for c in det["cidades"])
                             + "\nPara incluir: <code>investigar Tupi Paulista</code> · Para tirar: <code>parar investigar Dracena</code>",
-                            reply_markup=DET_MENU)
+                            reply_markup=det_menu(det))
+        elif op == "casos":
+            tg.send_message(chat_id, dt.resumo_casos(det), reply_markup=det_menu(det))
+        elif op == "limite":
+            opcoes = [4, 8, 15, 30]
+            atual = int(det.get("limite_dia") or 8)
+            prox = opcoes[(opcoes.index(atual) + 1) % len(opcoes)] if atual in opcoes else 8
+            det["limite_dia"] = prox
+            tg.send_message(
+                chat_id,
+                f"🎚️ Limitador ajustado para <b>{prox} envio(s) automático(s) por dia</b>.\n"
+                "Se cansar, toque em <b>⏸️ Pausar</b> a qualquer momento.",
+                reply_markup=det_menu(det),
+            )
         elif op == "onoff":
             det["ligado"] = not det["ligado"]
-            tg.send_message(chat_id, "▶️ Detetives ligados: investigam sozinhos de dia (dias úteis)." if det["ligado"]
-                            else "⏸️ Detetives pausados. Ainda dá para tocar em 🕵️ Investigar agora.", reply_markup=DET_MENU)
+            lim = int(det.get("limite_dia") or 8)
+            tg.send_message(
+                chat_id,
+                f"▶️ <b>Detetives despausados!</b> Enviando novidades automaticamente (qualquer hora, limite de {lim}/dia)."
+                if det["ligado"]
+                else "⏸️ <b>Diário/Detetives pausados.</b> Não mando nada automático até você despausar (ainda pode tocar em 🕵️ Investigar agora).",
+                reply_markup=det_menu(det),
+            )
         return
     if cb:
         if data.startswith("v:ul:"):
@@ -996,9 +1107,49 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
     if not texto:
         return
     privado = msg["chat"].get("type") == "private"
-    cmd, _, resto = texto.partition(" ")
-    cmd = cmd.split("@")[0].lower()
+    m_men = re.match(r"^@vigiajpbot\b[\s,:-]*(.*)$", texto, re.I)
+    chamado_direto = bool(m_men)
+    if m_men:
+        texto = m_men.group(1).strip()
+        if not texto:
+            tg.send_message(chat_id, "<b>Vigia JP</b>\n🔍 <b>Verificar</b>: pergunto nas fontes oficiais se algo é verdade.\n"
+                                     "👀 <b>Vigiar</b>: fico de olho e aviso quando sair coisa nova.", reply_markup=MENU)
+            return
+    resp_a = (msg.get("reply_to_message") or {}).get("from") or {}
+    if not privado and not chamado_direto and resp_a.get("is_bot") and (resp_a.get("username") or "").lower() == "vigiajpbot":
+        chamado_direto = True
+    raw_cmd, _, resto = texto.partition(" ")
+    if "@" in raw_cmd and raw_cmd.startswith("/"):
+        alvo_bot = raw_cmd.split("@", 1)[1].lower()
+        if alvo_bot and alvo_bot != "vigiajpbot":
+            return  # comando direcionado a outro bot do grupo (ex.: Monitoramento JP)
+    cmd = raw_cmd.split("@")[0].lower()
     acao = ch["aguardando"].pop(str(uid), None)
+    if re.match(r"^/?(pausar|parar)\s+(di[aá]rio|detetives?)$", texto, re.I):
+        det["ligado"] = False
+        tg.send_message(chat_id, "⏸️ <b>Diário/Detetives pausados.</b> Quando quiser voltar, toque em ▶️ Despausar ou escreva <code>voltar diario</code>.",
+                        reply_markup=det_menu(det))
+        return
+    if re.match(r"^/?(despausar|voltar|ligar)\s+(di[aá]rio|detetives?)$", texto, re.I):
+        det["ligado"] = True
+        lim = int(det.get("limite_dia") or 8)
+        tg.send_message(chat_id, f"▶️ <b>Diário/Detetives despausados!</b> Enviando novidades automaticamente (limite {lim}/dia).",
+                        reply_markup=det_menu(det))
+        return
+    if cmd == "/detetives":
+        lim = int(det.get("limite_dia") or 8)
+        n_hoje = int(det.get("n_dia") or 0) if det.get("dia") == now_sp().strftime("%Y-%m-%d") else 0
+        tg.send_message(
+            chat_id,
+            "<b>🕵️ Detetives (Investigação Contínua)</b>\n"
+            f"Situação: <b>{'▶️ Ativo (24h, com limitador)' if det['ligado'] else '⏸️ Pausado'}</b> · Hoje: <b>{n_hoje}/{lim}</b>",
+            reply_markup=det_menu(det),
+        )
+        return
+    if re.match(r"^/?investigar$", texto, re.I):
+        DET_PEDIDOS.append(chat_id)
+        tg.send_message(chat_id, "🕵️ Sherlock está varrendo as edições do Diário e publicações recentes...")
+        return
     m_inv = re.match(r"^/?(parar\s+)?investigar\s+(.+)$", texto, re.I)
     if m_inv:
         slug = dt.slug_cidade(m_inv.group(2))
@@ -1029,14 +1180,15 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
     if cmd in ("/start", "/menu", "/ajuda"):
         tg.send_message(chat_id, "<b>Vigia JP</b>\n🔍 <b>Verificar</b>: pergunto nas fontes oficiais se algo é verdade.\n"
                                  "👀 <b>Vigiar</b>: fico de olho e aviso quando sair coisa nova.", reply_markup=MENU)
-    elif cmd == "/verificar" or acao == "verificar" or (privado and not cmd.startswith("/") and not acao):
-        alvo = resto if cmd == "/verificar" else texto
-        if alvo.strip():
-            tg.send_message(chat_id, verificar(alvo, fontes), reply_markup=acoes_resultado(ch, alvo.strip()))
+    elif cmd == "/verificar" or acao == "verificar" or ((privado or chamado_direto) and not cmd.startswith("/") and not acao) or (
+            not privado and not cmd.startswith("/") and not acao and re.match(r"^(https?://|www\.)\S+$", texto, re.I)):
+        alvo = _normalizar_alvo(resto if cmd == "/verificar" else texto)
+        if alvo:
+            tg.send_message(chat_id, verificar(alvo, fontes), reply_markup=acoes_resultado(ch, alvo))
         else:
-            tg.send_message(chat_id, "Mande: /verificar sua frase.", reply_markup=MENU)
+            tg.send_message(chat_id, "Mande: /verificar sua frase ou cole um link.", reply_markup=MENU)
     elif cmd == "/vigiar" or acao == "vigiar":
-        alvo = (resto if cmd == "/vigiar" else texto).strip()
+        alvo = _normalizar_alvo(resto if cmd == "/vigiar" else texto)
         if not alvo:
             tg.send_message(chat_id, "Mande: /vigiar seu tema.")
         elif len(ch["vigias"]) >= 30:
@@ -1071,12 +1223,18 @@ def tratar(tg: TelegramClient, vst: Dict[str, Any], upd: Dict[str, Any], fontes:
 
 
 def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, automatico: bool) -> None:
-    """Automatico: dias uteis 07-22h, uma pista a cada 40 min por grupo, no maximo 8 por dia. Pedido: na hora."""
+    """Automatico: 24h (qualquer hora/dia) respeitando limitador configuravel e pausa. Pedido: na hora."""
     tce = (load_json(path_state.replace("state.json", "tce_hist.json"), {}) or {}).get("tce_hist", {})
     cache = vst.setdefault("diario_cache", {})
-    try:  # datas das edicoes registradas pelo Monitoramento JP (fonte segura; nunca inventamos data)
+    novidades_oficiais: List[Dict[str, Any]] = []
+    try:  # datas das edicoes e publicacoes oficiais recentes registradas pelo Monitoramento JP
         q = (load_json(path_state, {}) or {}).get("queue") or {}
         dt.DATAS.update({it["link"]: it.get("data_dado", "") for it in q.values() if str(it.get("id", "")).startswith("do_")})
+        novidades_oficiais = sorted(
+            [it for it in q.values() if not str(it.get("id", "")).startswith("do_") and it.get("titulo")],
+            key=lambda x: str(x.get("created_at") or ""),
+            reverse=True,
+        )[:40]
     except Exception:
         pass
     agora = now_sp()
@@ -1088,16 +1246,19 @@ def rodar_detetives(tg: TelegramClient, vst: Dict[str, Any], path_state: str, au
             continue
         pedido = chat_id in pedidos
         if not pedido:
-            if not automatico or not det.get("ligado") or agora.weekday() >= 5 or not (7 <= agora.hour < 22):
+            if not automatico or not det.get("ligado"):
                 continue
             dia = agora.strftime("%Y-%m-%d")
             if det.get("dia") != dia:
                 det["dia"], det["n_dia"] = dia, 0
+            limite_dia = int(det.get("limite_dia") or 8)
+            intervalo_min = int(det.get("intervalo_min") or 30)
             ult = det.get("ultimo", "")
-            if det["n_dia"] >= 8 or (ult and (agora - datetime.fromisoformat(ult)).total_seconds() < 40 * 60):
+            if det["n_dia"] >= limite_dia or (ult and (agora - datetime.fromisoformat(ult)).total_seconds() < intervalo_min * 60):
                 continue
         try:
-            achou = dt.investigar(tg, chat_id, det, cache, tce, pedido=pedido)
+            achou = dt.investigar(tg, chat_id, det, cache, tce, pedido=pedido,
+                                  novidades_oficiais=novidades_oficiais if pedido else None)
             if achou:
                 det["ultimo"] = agora.isoformat()
                 det["n_dia"] = det.get("n_dia", 0) + (0 if pedido else 1)
