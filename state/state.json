@@ -2229,7 +2229,10 @@
     "https://altapaulistanews.com.br/brasil/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero/",
     "https://altapaulistanews.com.br/capital/sp-crescer-seguro-protecao/",
     "https://altapaulistanews.com.br/geral/espaco-juventude-itirapina/",
-    "https://altapaulistanews.com.br/policia/tor-apreende-r-460-mil-em-mercadorias-contrabandeadas-na-sp-280/"
+    "https://altapaulistanews.com.br/policia/tor-apreende-r-460-mil-em-mercadorias-contrabandeadas-na-sp-280/",
+    "https://altapaulistanews.com.br/geral/policia-civil-operacao-contra-desvio-de-recursos-publicos-e-lavagem-de-dinheiro-no-litoral-de-sp/",
+    "https://altapaulistanews.com.br/policia/denuncia-de-trafico-leva-pm-a-apreensao-de-drogas-e-armas-em-sorocaba/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-da-sp-270-em-presidente-venceslau.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6888,7 +6891,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 638,
+  "aviso_varredura_id": 644,
   "audios_enviados": [
     {
       "id": 159,
@@ -6961,7 +6964,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 11:18",
+  "ultima_varredura": "2026-12-15 11:26",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7392,7 +7395,7 @@
         "em": "2026-12-15T09:00"
       }
     },
-    "ultima_analise": "2026-12-15T11:15",
+    "ultima_analise": "2026-12-15T11:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12141659": "🗞️ <b>JUNQUEIRÓPOLIS, 16h59</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 16h59</b> — Chuva deve chegar a Dracena por volta das 20h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,7 mm, pico às 20h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -7415,7 +7418,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 639
+    "-1005740504197": 645
   },
   "boletim_ditos": []
 }
