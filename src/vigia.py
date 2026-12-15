@@ -646,7 +646,7 @@ def foto_pagina(url: str) -> Dict[str, Any]:
 
 def _hash_conteudo(titulo: str, resumo: str = "") -> str:
     """Impressao digital do conteudo (titulo + inicio do resumo) para nunca enviar dado repetido."""
-    base = f"{norm(titulo)[:120]}|{norm(resumo)[:120]}".strip("|")
+    base = f"{norm(titulo).strip()[:120]}|{norm(resumo).strip()[:120]}".strip("|")
     return hashlib.sha1(base.encode("utf-8")).hexdigest()[:12] if base else ""
 
 
