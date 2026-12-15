@@ -2071,7 +2071,8 @@
     "https://altapaulistanews.com.br/geral/cic-ferraz-dividas/",
     "https://altapaulistanews.com.br/brasil/sao-paulo-tem-primeira-morte-por-mpox-em-2026/",
     "https://altapaulistanews.com.br/policia/policia-militar-do-estado-de-sao-paulo-195-anos-de-historia-e-compromisso-com-a-sociedade/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/carreta-com-sucata-tomba-em-alca-de-acesso-da-assis-chateaubriand-e-interdita-trecho-por-mais-de-3-horas-em-martinopolis.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/carreta-com-sucata-tomba-em-alca-de-acesso-da-assis-chateaubriand-e-interdita-trecho-por-mais-de-3-horas-em-martinopolis.ghtml",
+    "https://altapaulistanews.com.br/policia/acao-integrada-do-10o-baep-e-do-gaeco-resulta-na-apreensao-de-armas-e-municoes-em-rio-claro/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6730,7 +6731,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 600,
+  "aviso_varredura_id": 612,
   "audios_enviados": [
     {
       "id": 159,
@@ -6803,7 +6804,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 10:12",
+  "ultima_varredura": "2026-12-15 10:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7257,7 +7258,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 602
+    "-1005740504197": 613
   },
   "boletim_ditos": []
 }
