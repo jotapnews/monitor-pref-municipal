@@ -2058,7 +2058,8 @@
     "https://altapaulistanews.com.br/policia/bombeiros-mantem-34-militares-no-combate-ao-incendio-na-regiao-da-25-de-marco/",
     "https://altapaulistanews.com.br/brasil/homem-que-matou-prefeito-de-rio-bonito-tem-prisao-preventiva-decretada/",
     "https://altapaulistanews.com.br/capital/policia-civil-mira-quadrilha-que-roubava-canetas-emagrecedoras-e-causou-prejuizo-de-r-1-milhao-em-sorocaba/",
-    "https://altapaulistanews.com.br/geral/der-sp-mobiliza-14-mil-colaboradores-e-323-veiculos-para-a-operacao-verao-nas-rodovias-estaduais/"
+    "https://altapaulistanews.com.br/geral/der-sp-mobiliza-14-mil-colaboradores-e-323-veiculos-para-a-operacao-verao-nas-rodovias-estaduais/",
+    "https://altapaulistanews.com.br/saopaulo/trampolim-2027-trabalho-novo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6717,7 +6718,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 549,
+  "aviso_varredura_id": 555,
   "audios_enviados": [
     {
       "id": 159,
@@ -6785,7 +6786,7 @@
       "em": "2026-12-14 23:08"
     }
   ],
-  "ultima_varredura": "2026-12-15 08:23",
+  "ultima_varredura": "2026-12-15 08:30",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7200,6 +7201,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 550
+    "-1005740504197": 556
   }
 }
