@@ -2349,7 +2349,9 @@
     "https://altapaulistanews.com.br/brasil/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
     "https://altapaulistanews.com.br/policia/gate-resgata-refem-mantido-sob-ameaca-de-faca-em-apartamento-na-zona-oeste-de-sp/",
-    "https://altapaulistanews.com.br/economia/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis/"
+    "https://altapaulistanews.com.br/economia/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis/",
+    "https://altapaulistanews.com.br/geral/poupatempo-chega-a-final-do-premio-ibest-2026-pelo-voto-popular-e-pela-academia/",
+    "https://altapaulistanews.com.br/policia/o-que-tres-minutos-representam-para-voce/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7008,7 +7010,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 755,
+  "aviso_varredura_id": 757,
   "audios_enviados": [
     {
       "id": 159,
@@ -7086,7 +7088,7 @@
       "em": "2026-12-15 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-15 16:26",
+  "ultima_varredura": "2026-12-15 16:33",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7618,7 +7620,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 756
+    "-1005740504197": 758
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
