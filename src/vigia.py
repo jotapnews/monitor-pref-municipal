@@ -568,6 +568,10 @@ def checar_vigias(tg: TelegramClient, vst: Dict[str, Any], fontes: List[Dict[str
                         for t, u in novos_l[:5]:
                             titulo, data_m, _cat = partes_titulo(t)
                             res, quando = resumo_materia(u)
+                            if res:
+                                res_pt, lang = traduzir(res)
+                                if lang and lang != "pt":
+                                    res = res_pt + f" (traduzido do {_IDIOMA.get(lang, lang)})"
                             icone = "📢⚠️ <b>CONCURSO / EDITAL</b>\n" if _CONCURSO.search(t) else ""
                             blocos.append(f'{icone}🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>'
                                           + (f"\n🕒 Publicado em {quando or data_m}" if (quando or data_m) else "")
@@ -802,6 +806,43 @@ def ultimos_sobre(termo: str, fontes: List[Dict[str, str]], periodo: str = "") -
     return "\n\n".join(partes)
 
 
+_TRAD_CACHE: Dict[str, Tuple[str, str]] = {}
+
+
+def traduzir(texto: str) -> Tuple[str, str]:
+    """(texto em portugues, idioma original). Tradutor gratuito do Google; se falhar, devolve o original."""
+    import json as _json
+    t = (texto or "").strip()
+    if not t:
+        return "", ""
+    if t in _TRAD_CACHE:
+        return _TRAD_CACHE[t]
+    try:
+        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=pt&dt=t&q="
+               + urllib.parse.quote(t[:1500]))
+        d = _json.loads(fetch_text(url, timeout=15))
+        lang = d[2] if len(d) > 2 else ""
+        res = ("".join(seg[0] for seg in d[0] if seg and seg[0]), lang) if lang and not str(lang).startswith("pt") else (t, "pt")
+    except Exception as e:
+        print(f"[traduzir] {e}")
+        res = (t, "")
+    _TRAD_CACHE[t] = res
+    return res
+
+
+_IDIOMA = {"en": "inglês", "es": "espanhol", "it": "italiano", "fr": "francês", "de": "alemão", "ja": "japonês"}
+
+
+def explicar(url: str) -> str:
+    """O que o post/materia diz, em portugues (traduz quando vem em outra lingua)."""
+    res, _q = resumo_materia(url)
+    if not res:
+        return ""
+    pt, lang = traduzir(res)
+    nota = f" <i>(traduzido do {_IDIOMA.get(lang, lang)})</i>" if lang and lang != "pt" and lang in _IDIOMA else ""
+    return f"📝 <b>O que é:</b> {esc(pt)}{nota}"
+
+
 def ultimos_do_link(url: str, desde: datetime, rotulo: str) -> str:
     """/ultimos de um LINK: le a pagina (ou o feed do blog) e lista as materias do periodo, mais novas primeiro."""
     try:
@@ -834,10 +875,11 @@ def ultimos_do_link(url: str, desde: datetime, rotulo: str) -> str:
         return (f"📌 <b>{esc(site)}</b> — {rotulo}: nenhuma publicação nova no período."
                 + (f"\n<i>{sem_data} item(ns) da página sem data visível.</i>" if sem_data else ""))
     blocos = [f"📌 <b>{esc(site)}</b> — {rotulo}: {len(itens)} publicação(ões)"]
-    for dt_i, t, u in itens[:8]:
+    for n_i, (dt_i, t, u) in enumerate(itens[:8]):
         titulo, _d, _c = partes_titulo(t)
         quando = dt_i.strftime("%d/%m/%Y") + (f" às {dt_i.strftime('%Hh%M')}" if dt_i.hour or dt_i.minute else "")
-        blocos.append(f'🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>\n🕒 {quando}')
+        exp = explicar(u) if n_i < 5 else ""  # explica (e traduz) os 5 mais novos
+        blocos.append(f'🆕 <a href="{esc(u)}"><b>{esc(titulo)}</b></a>\n🕒 {quando}' + (f"\n{exp}" if exp else ""))
     if len(itens) > 8:
         blocos.append(f"<i>+{len(itens) - 8} mais antigas no período.</i>")
     return "\n\n".join(blocos)
