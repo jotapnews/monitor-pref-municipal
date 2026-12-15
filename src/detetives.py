@@ -10,7 +10,7 @@ import re
 import time
 import unicodedata
 from collections import defaultdict
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 from collectors import abs_url, fetch_text, now_sp, _diario_valores, _ler_pdf_texto
 
@@ -162,13 +162,16 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     if itens:
         nomes = list(dict.fromkeys(i.lower() for i in itens))
         out["itens"] = ", ".join(nomes[:4]) + (f" e mais {len(nomes) - 4} itens" if len(nomes) > 4 else "")
+    ass_dt = re.search(r"Assinatura:\s*(\d{2}/\d{2}/20\d{2})", bloco, re.I)
+    if ass_dt:
+        out["assinatura"] = ass_dt.group(1)
     ass = re.search(r"Assinatura:\s*[\d/]+\.\s*([A-ZÀ-Ú][A-ZÀ-Ú\s]+?)\s*[-–]\s*([^.]{5,90})\.", bloco)
     if ass:
         out["setor"] = re.sub(r"\s+", " ", ass.group(2)).strip()
     return out
 
 
-CACHE_VERSAO = 3  # sobe quando a leitura do PDF melhora: o que foi lido antes e refeito
+CACHE_VERSAO = 4  # sobe quando a leitura do PDF melhora: o que foi lido antes e refeito
 
 
 def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:
@@ -252,11 +255,22 @@ def nome_empresa(emp: str) -> str:
     return re.sub(r"\s*\([^()]*/[A-Z]{2}\)\s*$", "", emp or "").strip()
 
 
+def _num_br(txt: str) -> float:
+    try:
+        return float(str(txt).replace(".", "").replace(",", "."))
+    except Exception:
+        return 0.0
+
+
+def _un_sing(un: str) -> str:
+    return {"litros": "litro", "toneladas": "tonelada", "kg": "kg", "caixas": "caixa", "pacotes": "pacote",
+            "sacos": "saco", "resmas": "resma", "horas": "hora", "meses": "mês", "serviços": "serviço",
+            "metros": "metro", "peças": "peça", "frascos": "frasco", "unidades": "unidade"}.get(un, un)
+
+
 def fala_sherlock(p: Dict[str, Any]) -> str:
     ed = p["ed"]
     cid_emp = cidade_empresa(p["empresa"])
-    renov = any("prorrogar" in i["para"] for i in p["itens"])
-    acao = "renovou contrato com" if renov else "publicou pagamento/contrato com"
     linhas = []
     caso = p.get("caso_anterior")
     if caso:
@@ -266,23 +280,82 @@ def fala_sherlock(p: Dict[str, Any]) -> str:
             f"acumulado {_brl(caso.get('total_acumulado', 0))}"
             + (f" — última vez em {ult.get('data', '')}" if ult.get("data") else "") + ")"
         )
-    linhas.append(f"{SHERLOCK}: A <b>Prefeitura de {nome_cidade(p['cidade'])}</b> {acao} a empresa "
-                  f"<b>{_esc(nome_empresa(p['empresa']))}</b>"
-                  + (f", que fica em <b>{_esc(cid_emp)}</b>" if cid_emp else "")
-                  + (f" (Diário Oficial de {nome_cidade(p['cidade'])}, edição de {ed['data']})" if ed["data"] else "") + ".")
-    for i in p["itens"][:4]:
-        linhas.append(f"• {i['valor']} — {_esc(i['para'][:140])}" + (f" ({_esc(i['ato'])})" if i.get("ato") else ""))
-    ex = next((i.get("extrato") for i in p["itens"] if i.get("extrato")), {}) or {}
-    if ex.get("itens"):
-        linhas.append(f"📦 O que é: {_esc(ex['itens'])}")
-    if ex.get("licitacao"):
-        linhas.append(f"📋 Licitação de origem: {_esc(ex['licitacao'])}")
-    if ex.get("reajuste"):
-        linhas.append(f"📈 Reajuste: {_esc(ex['reajuste'])}")
-    if ex.get("mudanca"):
-        linhas.append(f"✂️ Mudança: {_esc(ex['mudanca'])}")
-    linhas.append(f"🏢 Empresa: {_esc(nome_empresa(p['empresa']))}" + (f" — sede em {_esc(cid_emp)}" if cid_emp else ""))
-    linhas.append("❓ Chamou atenção: " + "; ".join(p["motivos"]) + ".")
+    linhas.append(
+        f"{SHERLOCK}: Pente fino no Diário Oficial de <b>{nome_cidade(p['cidade'])}</b>"
+        + (f" (edição de {ed['data']})" if ed.get("data") else "") + ":"
+    )
+    linhas.append(
+        f"🏢 <b>Contratada:</b> {_esc(nome_empresa(p['empresa']))}"
+        + (f" — sede em <b>{_esc(cid_emp)}</b>" if cid_emp else "")
+    )
+    prazos_resumo: List[Tuple[float, int]] = []
+    nums_em = ["1️⃣", "2️⃣", "3️⃣", "4️⃣"]
+    itens_p = p["itens"][:4]
+    for idx, i in enumerate(itens_p):
+        ex = i.get("extrato") or {}
+        m_ct = re.search(r"contrato\s+n[º°o]?\s*([\d/\.]+)", i.get("para") or "", re.I)
+        cab_parts = []
+        if ex.get("licitacao"):
+            cab_parts.append(ex["licitacao"])
+        if m_ct:
+            cab_parts.append(f"Contrato nº {m_ct.group(1)}")
+        elif i.get("ato"):
+            cab_parts.append(i["ato"])
+        prefixo = f"{nums_em[idx]} " if len(itens_p) > 1 else "📋 "
+        cab_item = " · ".join(cab_parts) if cab_parts else (i.get("ato") or "Ato publicado")
+        if m_ct and i.get("ato") and i["ato"] not in cab_item:
+            cab_item += f" ({i['ato']})"
+        linhas.append(f"\n{prefixo}<b>{_esc(cab_item)}</b>")
+        if ex.get("itens_det"):
+            desc_det = "; ".join(
+                f"{d['qtd']} {d['un']} de {d['produto']}"
+                + (f" (marca {d['marca']})" if d.get("marca") else "")
+                + f" — de R$ {d['preco_antes']} para R$ {d['preco_novo']}/{_un_sing(d['un'])}"
+                for d in ex["itens_det"][:2]
+            )
+            linhas.append(f"📦 <b>O que é:</b> {_esc(desc_det)}")
+        elif ex.get("itens"):
+            linhas.append(f"📦 <b>O que é:</b> {_esc(ex['itens'])}")
+        data_ref = ex.get("assinatura") or ed.get("data") or ""
+        prazo = _meses_ate(i.get("para") or "", data_ref) if "prorrogar" in (i.get("para") or "").lower() else None
+        if prazo:
+            prazos_resumo.append((float(i.get("valor_num") or 0.0), prazo))
+        dt_part = f"Assinado em {ex['assinatura']} · " if ex.get("assinatura") else ""
+        prazo_txt = f" ({prazo} meses)" if prazo else ""
+        linhas.append(f"📅 {dt_part}{_esc(i['para'][:150])}{prazo_txt}")
+        val_antes = 0.0
+        if ex.get("itens_det"):
+            soma_a = sum(_num_br(d["qtd"]) * _num_br(d["preco_antes"]) for d in ex["itens_det"])
+            soma_n = sum(_num_br(d["qtd"]) * _num_br(d["preco_novo"]) for d in ex["itens_det"])
+            if soma_a > 0 and soma_n > 0 and abs(soma_n - float(i.get("valor_num") or 0.0)) <= max(5.0, float(i.get("valor_num") or 0.0) * 0.03):
+                val_antes = soma_a
+        por_mes_txt = f" (~{_brl(float(i['valor_num']) / prazo)}/mês em {prazo} meses)" if prazo and i.get("valor_num") else ""
+        if val_antes > 0:
+            linhas.append(f"💰 <b>Valor anterior:</b> {_brl(val_antes)} → <b>Novo valor:</b> {i['valor']}{por_mes_txt}")
+        else:
+            linhas.append(f"💰 <b>Valor:</b> {i['valor']}{por_mes_txt}")
+        if ex.get("reajuste"):
+            linhas.append(f"📈 <b>Reajuste:</b> {_esc(ex['reajuste'])}")
+        if ex.get("mudanca"):
+            linhas.append(f"✂️ <b>Mudança:</b> {_esc(ex['mudanca'])}")
+        if ex.get("setor"):
+            linhas.append(f"🏛️ <b>Setor:</b> {_esc(ex['setor'])}")
+    if prazos_resumo:
+        if len(prazos_resumo) == 1:
+            v_tot, pr = prazos_resumo[0]
+            linhas.append(
+                f"\n🔎 <b>Ou seja:</b> não é um pagamento único de 1 dia — são <b>{_brl(v_tot)}</b> para <b>{pr} meses</b> "
+                f"(cerca de <b>{_brl(v_tot / pr)} por mês</b>)."
+            )
+        else:
+            pr_ref = max(pr for _, pr in prazos_resumo)
+            soma_v = sum(v for v, _ in prazos_resumo)
+            soma_mes = sum(v / pr for v, pr in prazos_resumo if pr > 0)
+            linhas.append(
+                f"\n🔎 <b>Ou seja:</b> não é gasto avulso — somando os {len(prazos_resumo)} contratos, são <b>{_brl(soma_v)}</b> "
+                f"diluídos em até <b>{pr_ref} meses</b> (cerca de <b>{_brl(soma_mes)} por mês</b> no total)."
+            )
+    linhas.append("\n❓ <b>Chamou atenção:</b> " + "; ".join(p["motivos"]) + ".")
     if ed["pdf"]:
         linhas.append(f'📄 <a href="{_esc(ed["pdf"])}">PDF oficial</a> · 🔗 <a href="{_esc(ed["url"])}">página da edição</a>')
     return "\n".join(linhas)
