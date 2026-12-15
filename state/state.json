@@ -2252,7 +2252,9 @@
     "https://altapaulistanews.com.br/brasil/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina/",
     "https://altapaulistanews.com.br/policia/apos-sete-horas-de-buscas-em-area-de-mata-pm-localiza-mulher-desaparecida-em-sao-bernardo-do-campo/",
     "https://altapaulistanews.com.br/economia/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar/",
-    "https://altapaulistanews.com.br/policia/pm-formacao-sargentos/"
+    "https://altapaulistanews.com.br/policia/pm-formacao-sargentos/",
+    "https://altapaulistanews.com.br/brasil/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal/",
+    "https://altapaulistanews.com.br/geral/itanhaem-inaugura-espaco-juventude-com-investimento-de-r-200-mil/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -6911,7 +6913,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 673,
+  "aviso_varredura_id": 675,
   "audios_enviados": [
     {
       "id": 159,
@@ -6984,7 +6986,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 12:24",
+  "ultima_varredura": "2026-12-15 12:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7457,7 +7459,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 674
+    "-1005740504197": 676
   },
   "boletim_ditos": []
 }
