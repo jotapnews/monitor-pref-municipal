@@ -6718,7 +6718,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 555,
+  "aviso_varredura_id": 557,
   "audios_enviados": [
     {
       "id": 159,
@@ -6786,7 +6786,7 @@
       "em": "2026-12-14 23:08"
     }
   ],
-  "ultima_varredura": "2026-12-15 08:30",
+  "ultima_varredura": "2026-12-15 08:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7201,6 +7201,6 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 556
+    "-1005740504197": 558
   }
 }
