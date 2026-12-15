@@ -1353,6 +1353,14 @@
       "data": "15/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113831/decreto-estabelece-horario-de-expediente-das-reparticoes-publicas-municipais-nos-dias-23-e-30-de-dezembro/",
       "visto_em": "15/12/2026 10:49"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Atenção",
+      "resumo": "Poupatempo de Adamantina terá horário especial de atendimento durante as festas de fim de...",
+      "data": "15/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7500/atencao/",
+      "visto_em": "15/12/2026 10:56"
     }
   ],
   "imprensa_news": [
@@ -2204,7 +2212,8 @@
     "https://altapaulistanews.com.br/policia/acao-integrada-do-10o-baep-e-do-gaeco-resulta-na-apreensao-de-armas-e-municoes-em-rio-claro/",
     "https://altapaulistanews.com.br/brasil/ibaneis-rocha-e-alvo-de-nova-fase-da-operacao-compliance-zero/",
     "https://altapaulistanews.com.br/capital/sp-crescer-seguro-protecao/",
-    "https://altapaulistanews.com.br/geral/espaco-juventude-itirapina/"
+    "https://altapaulistanews.com.br/geral/espaco-juventude-itirapina/",
+    "https://altapaulistanews.com.br/policia/tor-apreende-r-460-mil-em-mercadorias-contrabandeadas-na-sp-280/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -2374,7 +2383,7 @@
     },
     "PL:45/2026:ac9be399": {
       "situacao": "Aprovado",
-      "atualizado": "2026-12-15 10:41:35",
+      "atualizado": "2026-12-15 10:55:01",
       "autor": "Executivo"
     },
     "IND:167/2026:8c334d3c": {
@@ -6863,7 +6872,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 630,
+  "aviso_varredura_id": 632,
   "audios_enviados": [
     {
       "id": 159,
@@ -6936,7 +6945,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 10:49",
+  "ultima_varredura": "2026-12-15 10:56",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7367,7 +7376,7 @@
         "em": "2026-12-15T09:00"
       }
     },
-    "ultima_analise": "2026-12-15T10:45",
+    "ultima_analise": "2026-12-15T11:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12141659": "🗞️ <b>JUNQUEIRÓPOLIS, 16h59</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 16h59</b> — Chuva deve chegar a Dracena por volta das 20h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,7 mm, pico às 20h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 1,4 mm, pico às 21h (1,4 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌧️ MSN Clima (Microsoft): 37% às 16h, 1,0 mm (chuvas leves)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -7390,7 +7399,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 631
+    "-1005740504197": 633
   },
   "boletim_ditos": []
 }
