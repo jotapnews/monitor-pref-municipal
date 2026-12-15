@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799397,
+  "last_update_id": 972799400,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -6728,7 +6728,7 @@
     "tarde": "2026-12-14",
     "noite": "2026-12-14"
   },
-  "aviso_varredura_id": 577,
+  "aviso_varredura_id": 585,
   "audios_enviados": [
     {
       "id": 159,
@@ -6801,7 +6801,7 @@
       "em": "2026-12-15 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-15 09:29",
+  "ultima_varredura": "2026-12-15 09:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7255,7 +7255,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 578
+    "-1005740504197": 586
   },
   "boletim_ditos": []
 }
