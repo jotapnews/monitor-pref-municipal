@@ -68,7 +68,9 @@
     "do_4c06a04052",
     "do_b707ba583f",
     "do_f66da7289e",
-    "do_fc9fa401ad"
+    "do_fc9fa401ad",
+    "pncp_2cc66f22b7",
+    "pncp_5bae133101"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -125,7 +127,9 @@
     "df830ba232f9",
     "2d463ff16fda",
     "25f6a96f2d97",
-    "fbd3184905f0"
+    "fbd3184905f0",
+    "0f6b444c1c70",
+    "9bbe2da34a5b"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1050,6 +1054,42 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 10:26",
       "message_id": 972
+    },
+    "pncp_2cc66f22b7": {
+      "id": "pncp_2cc66f22b7",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Edital nº 116/2026",
+      "resumo": "🏛️ Órgão: MUNICIPIO DE JUNQUEIROPOLIS\n📌 Em linguagem simples: A Prefeitura abriu licitação para: sistema de registro de preços (srp).\n💰 Valor: não informado no PNCP para este item (confira no link oficial)\n📄 Objeto: SISTEMA DE REGISTRO DE PREÇOS (SRP), visando a AQUISIÇÃO DE CACO CERÂMICO E MOLEDO PARA OS SERVIÇOS DE MANUTENÇÃO DAS ESTRADAS RURAIS DO MUNICÍPIO DE JUNQUEIRÓPOLIS/SP",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/44881449000181/2026/170",
+      "data_dado": "16/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "valor_fmt": "",
+      "valor_para": "Sistema de registro de preços (srp)",
+      "content_hash": "0f6b444c1c70",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 10:48",
+      "message_id": 979
+    },
+    "pncp_5bae133101": {
+      "id": "pncp_5bae133101",
+      "priority": 2,
+      "etiqueta": "PNCP EDITAL / LICITAÇÃO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📑 PNCP — EDITAL / LICITAÇÃO",
+      "titulo": "Edital nº 115/2026",
+      "resumo": "🏛️ Órgão: MUNICIPIO DE JUNQUEIROPOLIS\n📌 Em linguagem simples: A Prefeitura abriu licitação para: contratação de empresa especializada para a prestação de serviços de coleta.\n💰 Valor: não informado no PNCP para este item (confira no link oficial)\n📄 Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS DE COLETA, TRANSPORTE, TRATAMENTO E DESTINAÇÃO FINAL DE RESÍDUOS DE SERVIÇOS DE SAÚDE - RSS, DOS GRUPOS \"A ( A1 A A5)\", \"B\" E \"E\", PARA A DIRETORIA DE SAÚDE DO MUNICÍPIO DE JUNQUEIRÓPOLIS/SP",
+      "fonte": "PNCP — Portal Nacional de Contratações Públicas (Oficial)",
+      "link": "https://pncp.gov.br/app/editais/44881449000181/2026/169",
+      "data_dado": "16/12/2026",
+      "aviso": "Somente Junqueirópolis/SP — conferir no link oficial do PNCP antes de publicar.",
+      "valor_fmt": "",
+      "valor_para": "Contratação de empresa especializada para a prestação de serviços de coleta",
+      "content_hash": "9bbe2da34a5b",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 10:48",
+      "message_id": 980
     }
   },
   "viagens_cache": {
@@ -7413,7 +7453,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 977,
+  "aviso_varredura_id": 981,
   "audios_enviados": [
     {
       "id": 159,
@@ -7501,7 +7541,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 10:40",
+  "ultima_varredura": "2026-12-16 10:47",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8135,7 +8175,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 978
+    "-1005740504197": 982
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
