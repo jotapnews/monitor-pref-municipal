@@ -2344,6 +2344,15 @@
         "Lucélia"
       ],
       "visto_em": "16/12/2026 08:31"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "FAI abre inscrições para 15 vagas remanescentes de Medicina destinadas a portadores de diploma",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/fai-abre-inscricoes-para-15-vagas-remanescentes-de-medicina-destinadas-a-portadores-de-diploma/",
+      "cidades": [],
+      "visto_em": "16/12/2026 08:37"
     }
   ],
   "imprensa_descartados": [
@@ -2580,7 +2589,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/morador-fatura-ate-r-15-mil-com-decoracoes-de-natal-no-interior-de-sp-conheca-profissao.ghtml",
     "https://altapaulistanews.com.br/economia/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/",
     "https://altapaulistanews.com.br/geral/ferias-natureza-programacao/",
-    "https://altapaulistanews.com.br/brasil/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio/"
+    "https://altapaulistanews.com.br/brasil/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio/",
+    "https://altapaulistanews.com.br/policia/policia-militar-apreende-fuzil-ak-47-508-municoes-e-drogas-em-imovel-no-guaruja/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7293,7 +7303,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 888,
+  "aviso_varredura_id": 890,
   "audios_enviados": [
     {
       "id": 159,
@@ -7376,7 +7386,7 @@
       "em": "2026-12-15 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-16 08:29",
+  "ultima_varredura": "2026-12-16 08:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8010,7 +8020,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 889
+    "-1005740504197": 891
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
