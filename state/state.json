@@ -1525,6 +1525,14 @@
       "data": "16/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113834/evento-destaques-do-ano-homenageia-estudantes-professora-e-profissionais-da-educacao-em-dracena/",
       "visto_em": "16/12/2026 10:18"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "REFIS 2026 ENTRA NA ÚLTIMA SEMANA DE ADESÃO; PRAZO TERMINA EM 22 DE DEZEMBRO",
+      "resumo": "A Prefeitura de Dracena alerta que o prazo para adesão ao Programa de Recuperação Fiscal Municipal...",
+      "data": "16/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113833/refis-2026-entra-na-ultima-semana-de-adesao-prazo-termina-em-22-de-dezembro/",
+      "visto_em": "16/12/2026 10:33"
     }
   ],
   "imprensa_news": [
@@ -7404,7 +7412,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 973,
+  "aviso_varredura_id": 975,
   "audios_enviados": [
     {
       "id": 159,
@@ -7492,7 +7500,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 10:25",
+  "ultima_varredura": "2026-12-16 10:33",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8126,7 +8134,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 974
+    "-1005740504197": 976
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
