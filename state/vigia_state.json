@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "b38a9c82a88e69ceafbebda3758c3fa5f2d4c133",
+          "sig": "df29dcf66886d327064bdcd36410f592e1489004",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1077,11 +1077,12 @@
           "c9d83b16581e",
           "b7b606479b70",
           "e959404eb1df",
-          "b3d37198236d"
+          "b3d37198236d",
+          "6b285a1ecb2a"
         ],
         "dia": "2026-12-16",
-        "n_dia": 1,
-        "ultimo": "2026-12-16T00:02:17.578541-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-16T00:10:39.431635-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1164,6 +1165,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 116805.87,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
+              }
+            ]
+          },
+          "fasilproduto": {
+            "empresa": "FASIL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 176040.0,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 176040.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
               }
             ]
           }
@@ -1337,11 +1352,12 @@
           "c9d83b16581e",
           "b7b606479b70",
           "e959404eb1df",
-          "b3d37198236d"
+          "b3d37198236d",
+          "6b285a1ecb2a"
         ],
         "dia": "2026-12-16",
-        "n_dia": 1,
-        "ultimo": "2026-12-16T00:02:17.578541-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-16T00:10:39.431635-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1426,6 +1442,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
+          },
+          "fasilproduto": {
+            "empresa": "FASIL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 176040.0,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 176040.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
+              }
+            ]
           }
         }
       },
@@ -1497,7 +1527,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "affc0ed1038ed92fd29931cc9400d27f9f3eb075",
+          "sig": "0881643d041a53e37fbd9e9d5448b12a0cbd094a",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2481,11 +2511,12 @@
           "c9d83b16581e",
           "b7b606479b70",
           "e959404eb1df",
-          "b3d37198236d"
+          "b3d37198236d",
+          "6b285a1ecb2a"
         ],
         "dia": "2026-12-16",
-        "n_dia": 1,
-        "ultimo": "2026-12-16T00:02:17.578541-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-16T00:10:39.431635-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -2568,6 +2599,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 116805.87,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
+              }
+            ]
+          },
+          "fasilproduto": {
+            "empresa": "FASIL INDUSTRIA E COMERCIO DE PRODUTOS QUIMICOS LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 176040.0,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 176040.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
               }
             ]
           }
@@ -4651,7 +4696,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "1c890096e82cba462226956e7c14a49f7b630e61",
+          "sig": "a1c990549def238bbb303a4554ed000ccb44d9e5",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5156,7 +5201,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "55c437bdc4ceaedabe0b9c3eca3f753bfe92e46c",
+          "sig": "b999d38cf344d00916a146f1f986b87d60e0211f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5645,7 +5690,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "609aaa089377ad41cd183171a7a6bf9a2d40b668",
+          "sig": "2044ddee50426a83c10145f612ab5382dc1a2bb3",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6185,11 +6230,12 @@
           "68aa0b3ca902",
           "fa3be52a97ed",
           "4af4fe84b897",
-          "927c3dec8168"
+          "927c3dec8168",
+          "ff1fce929a03"
         ],
         "dia": "2026-12-16",
-        "n_dia": 1,
-        "ultimo": "2026-12-16T00:02:17.578541-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-16T00:10:39.431635-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6236,6 +6282,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 106636.2,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807"
+              }
+            ]
+          },
+          "marialourdes": {
+            "empresa": "MARIA DE LOURDES ALVES PINTO DRACENA",
+            "primeira_vez": "11/12/2026",
+            "vezes": 1,
+            "total_acumulado": 237273.6,
+            "ultimos": [
+              {
+                "data": "11/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 237273.6,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808"
               }
             ]
           }
@@ -7739,9 +7799,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 804,
-    "-5550199099": 315,
-    "551453458": 313,
-    "-5429060426": 314
+    "-1005740504197": 808,
+    "-5550199099": 327,
+    "551453458": 325,
+    "-5429060426": 326
   }
 }
