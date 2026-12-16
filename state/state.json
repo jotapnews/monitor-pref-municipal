@@ -2938,7 +2938,8 @@
     "https://altapaulistanews.com.br/economia/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte/",
     "https://altapaulistanews.com.br/brasil/tv-brasil-passa-exibir-caminhos-da-reportagem-aos-sabados/",
     "https://altapaulistanews.com.br/social/governo-de-sp-cria-centros-tea-paulista-na-capital-e-no-interior-anuncia-servico-em-todas-as-regioes-e-oferece-teleatendimento-24-horas/",
-    "https://altapaulistanews.com.br/geral/com-investimento-de-r-790-mil-governo-de-sp-inaugura-casa-da-juventude-em-sao-luiz-do-paraitinga/"
+    "https://altapaulistanews.com.br/geral/com-investimento-de-r-790-mil-governo-de-sp-inaugura-casa-da-juventude-em-sao-luiz-do-paraitinga/",
+    "https://altapaulistanews.com.br/saopaulo/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7651,7 +7652,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1088,
+  "aviso_varredura_id": 1090,
   "audios_enviados": [
     {
       "id": 159,
@@ -7744,7 +7745,7 @@
       "em": "2026-12-16 15:02"
     }
   ],
-  "ultima_varredura": "2026-12-16 16:24",
+  "ultima_varredura": "2026-12-16 16:32",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8382,7 +8383,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1089
+    "-1005740504197": 1091
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
