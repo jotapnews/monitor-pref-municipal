@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "c13249df5b140f099614e758d011cf55d4ab970a",
+          "sig": "566c306d1a4fc79fd46944784eba969f1b8adb4e",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1090,11 +1090,12 @@
           "ca1a50ca0b17",
           "b777ac2b989b",
           "c44e5d37013a",
-          "944a676c42ff"
+          "944a676c42ff",
+          "d01d7196a19d"
         ],
         "dia": "2026-12-16",
-        "n_dia": 6,
-        "ultimo": "2026-12-16T00:43:18.518462-03:00",
+        "n_dia": 7,
+        "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1297,7 +1298,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "3c36ba2c4586d46b3494f51781234a3931299e34",
+          "sig": "aa318bdfed7f1b5d0f64953c2fe1eef0c6443779",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1474,11 +1475,12 @@
           "ca1a50ca0b17",
           "b777ac2b989b",
           "c44e5d37013a",
-          "944a676c42ff"
+          "944a676c42ff",
+          "d01d7196a19d"
         ],
         "dia": "2026-12-16",
-        "n_dia": 6,
-        "ultimo": "2026-12-16T00:43:18.518462-03:00",
+        "n_dia": 7,
+        "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1716,7 +1718,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "28c3a16298a127d013ae91136508e9622cf48d40",
+          "sig": "bf003d465112c72ca31a760df7dda88d3df621a3",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2743,11 +2745,12 @@
           "ca1a50ca0b17",
           "b777ac2b989b",
           "c44e5d37013a",
-          "944a676c42ff"
+          "944a676c42ff",
+          "d01d7196a19d"
         ],
         "dia": "2026-12-16",
-        "n_dia": 6,
-        "ultimo": "2026-12-16T00:43:18.518462-03:00",
+        "n_dia": 7,
+        "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -2946,7 +2949,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "e98420116d5b1404f5a68e62a87c91f7f252c21e",
+          "sig": "04a2d545f69a1db63e87386b48f6c6b82c45ed9e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4957,7 +4960,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "2e274bcbf0e28dcd931b1670ea6ff14068379c7e",
+          "sig": "e5a17c739af66b93ce32fb1eb8c4b2d3eb43a6a2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5004,7 +5007,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "9d641c0b42690c0bff73b61f5d70f7b80800553a",
+          "sig": "a64963b779dbc7d5fac6e2b93c139c73b0c9358d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5501,7 +5504,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/RsPjx",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/nRPjA",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/GGPoP",
-            "www.junqueiropolis.sp.gov.br:1810"
+            "www.junqueiropolis.sp.gov.br:1810",
+            "www.junqueiropolis.sp.gov.br:1811"
           ],
           "links": {}
         },
@@ -5509,7 +5513,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b72b44cb8853bbc5bf02717d69fb97b5d79ae7c3",
+          "sig": "ec95d6dc36028e1bff92944e8f145ddeaf1d090a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5990,7 +5994,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/sCPjz",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/sGPjA",
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/qqPxL",
-            "www.junqueiropolis.sp.gov.br:1810"
+            "www.junqueiropolis.sp.gov.br:1810",
+            "www.junqueiropolis.sp.gov.br:1811"
           ],
           "links": {}
         },
@@ -5998,7 +6003,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "c436edc8c46dd93f4c15d482f27efadf1ed7cbce",
+          "sig": "9cdfe16b9910b2350a68585e032e10f410e02271",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6721,7 +6726,8 @@
         "www.dracena.sp.gov.br:113835",
         "www.dracena.sp.gov.br:113836",
         "www.dracena.sp.gov.br:113837",
-        "www.dracena.sp.gov.br:1889"
+        "www.dracena.sp.gov.br:1889",
+        "www.junqueiropolis.sp.gov.br:1811"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6733,7 +6739,8 @@
         "d2482c44d47c",
         "581d003e667f",
         "9ce66a93bf44",
-        "7e982fcd46f9"
+        "7e982fcd46f9",
+        "f1fad5e2ba6a"
       ]
     },
     "531564959": {
@@ -8210,12 +8217,80 @@
         ]
       },
       "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1811": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1811",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202602161713ed066fdec6c8e0f1013e03a8c96bf8bf.pdf",
+      "data": "",
+      "edicao": "1705",
+      "valores": [
+        {
+          "valor": "R$ 114.910,08",
+          "valor_num": 114910.08,
+          "para": "prorrogar o contrato nº 342/2025 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Extrato Do Termo Aditivo Nº 237/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 342/2025 até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 083/2025",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens": "serviços de poda de árvores de medio e grande",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 49.700,00",
+          "valor_num": 49700.0,
+          "para": "ficam prorrogados os prazos de execução e de vigência do Contrato nº 233/2025 até o dia 24 de março de 2027, de acordo com o protocolo nº 3861/2026, de 02 de dezembro de ",
+          "empresa": "Maycon Jean Del Bianco - CPF: 382",
+          "ato": "Extrato Do Termo Aditivo Nº 246/2026",
+          "objeto": "Ficam prorrogados os prazos de execução e de vigência do Contrato nº 233/2025 até o dia 24 de março de 2027, de acordo com o protocolo nº 3861/2026, de 02 de dezembro de 2026. Assinatura: 16/12/2026. JOAQUIM ROSA CORRADI-Diretor de Planejamento, Obras, Serviços e Manutenção RESUMO DE CONTRATO CONTRA",
+          "extrato": {
+            "licitacao": "Concorrência Eletrônica nº 002/2025",
+            "assinatura": "16/12/2026",
+            "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção RESUMO DE CONTRATO CONTRATO N"
+          }
+        },
+        {
+          "valor": "R$ 12.750,00",
+          "valor_num": 12750.0,
+          "para": "fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 147/2026 até o dia 31 de dezembro de 2027",
+          "empresa": "MMW PRODUTOS HOSPITALARES LTDA (Guarapuava/PR)",
+          "ato": "Extrato Do Termo Aditivo Nº 243/2026",
+          "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 147/2026 até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Contratos Extrato De Termo Aditivo Pregão Eletrônico Nº 083/2025: – PROCESSO Nº 106/2025 Prefeitura Municipal de Junqueirópolis/SP EXTRATO DO TERMO ADITIVO Nº 237/2026 PREGÃO ELETRÔNICO Nº 083/2025 – PROCESSO Nº 106/2025 Contratante: Pr",
+          "Extrato Do Termo Aditivo Nº 237/2026 Pregão Eletrônico Nº 083/2025: – PROCESSO Nº 106/2025 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 243/2026 Pregão Eletrônico Nº 025/2026: – PROCESSO Nº 027/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 246/2026 Concorrência Eletrônica Nº 002/2025: – PROCESSO Nº 098/2025 Contratante: PREFEITURA MUNICIPAL DE JUNQUEIRÓPOLIS. Contratada: MATHEL PRESTADORA DE SERVIÇOS LTDA – Dracena/SP. Objeto: Ficam prorrogados os praz",
+          "Contrato Contrato N.º 375/2026: Contratante: Prefeitura Municipal de Junqueirópolis - CNPJ: 44.881.449/0001-81",
+          "Extrato De Edital Pregão Eletrônico Nº 115/2026 - Processo Administrativo Nº 158/2026: Extrato de Edital de Pregão Eletrônico n° 115/2026 Objeto: A Prefeitura de Junqueirópolis/SP, em cumprimento a Lei Federal n° 14.133/2021 e Decreto Municipal nº 7.421/202"
+        ],
+        "valores": [
+          "R$ 114.910,08 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 342/2025 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 12.750,00 — orrogado o prazo de vigência, bem como os quantitativos, do contrato nº 147/2026 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 49.700,00 — Objeto: Dação em pagamento do imóvel urbano de Matrícula nº 14.491, avaliado em",
+          "R$ 49.700,00 — Valor:",
+          "R$ 165.000,00 — o a celebrar, no exercício de 2027, Termo de Colaboração com a Associação de Assistência Social Santo Antônio de Junqueirópolis, no valor anual de até",
+          "R$ 180.000,00 —  2027, Termo de Colaboração com o SAICA SEMEAR Junqueirópolis (Serviço de Acolhimento Institucional de Crianças e Adolescentes), no valor anual de até"
+        ]
+      },
+      "v": 5
     }
   },
   "menu_ids": {
-    "-1005740504197": 1083,
-    "-5550199099": 461,
-    "551453458": 462,
-    "-5429060426": 463
+    "-1005740504197": 1103,
+    "-5550199099": 469,
+    "551453458": 467,
+    "-5429060426": 468
   }
 }
