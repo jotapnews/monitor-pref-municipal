@@ -71,7 +71,8 @@
     "do_fc9fa401ad",
     "pncp_2cc66f22b7",
     "pncp_5bae133101",
-    "pncp_da69504081"
+    "pncp_da69504081",
+    "conc_1ef95df1f3"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -131,7 +132,8 @@
     "fbd3184905f0",
     "0f6b444c1c70",
     "9bbe2da34a5b",
-    "7262244b2177"
+    "7262244b2177",
+    "063a53af1f74"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1110,6 +1112,21 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 13:59",
       "message_id": 1036
+    },
+    "conc_1ef95df1f3": {
+      "id": "conc_1ef95df1f3",
+      "priority": 2,
+      "etiqueta": "📢⚠️ CONCURSO / EDITAL — DRACENA",
+      "tag_header": "CONCURSO / EDITAL — 🔵 DRACENA",
+      "titulo": "PREFEITURA DE DRACENA ABRE INSCRIÇÕES PARA PROCESSOS SELETIVOS DA EDUCAÇÃO",
+      "resumo": "📝 Estão abertas, a partir desta quarta-feira (16), as inscrições para os processos seletivos da...\n👉 Abra o link para ver vagas, requisitos e prazo de inscrição.",
+      "fonte": "Site oficial da Prefeitura de Dracena",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113837/prefeitura-de-dracena-abre-inscricoes-para-processos-seletivos-da-educacao/",
+      "data_dado": "16/12/2026",
+      "content_hash": "063a53af1f74",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 14:50",
+      "message_id": 1053
     }
   },
   "viagens_cache": {
@@ -1633,6 +1650,22 @@
       "data": "16/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113836/alunos-da-rede-municipal-de-dracena-produzem-livro-de-cronicas-e-entregam-exemplar-a-biblioteca-municipal/",
       "visto_em": "16/12/2026 14:42"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "PREFEITURA DE DRACENA ABRE INSCRIÇÕES PARA PROCESSOS SELETIVOS DA EDUCAÇÃO",
+      "resumo": "Estão abertas, a partir desta quarta-feira (16), as inscrições para os processos seletivos da...",
+      "data": "16/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113837/prefeitura-de-dracena-abre-inscricoes-para-processos-seletivos-da-educacao/",
+      "visto_em": "16/12/2026 14:50"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Solidariedade",
+      "resumo": "Fundo Social de Solidariedade de Adamantina entrega 467 quilos de alimentos a entidades do...",
+      "data": "16/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7509/solidariedade/",
+      "visto_em": "16/12/2026 14:50"
     }
   ],
   "imprensa_news": [
@@ -2865,7 +2898,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/apos-perseguicao-e-batida-em-viatura-motorista-e-preso-com-cigarros-contrabandeados-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/brasil/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro/",
     "https://altapaulistanews.com.br/geral/sp-dobra-repasses-saude/",
-    "https://altapaulistanews.com.br/saopaulo/rotas-do-cafe-regiao-itaqueri/"
+    "https://altapaulistanews.com.br/saopaulo/rotas-do-cafe-regiao-itaqueri/",
+    "https://altapaulistanews.com.br/esportes/atleta-do-time-sao-paulo-cristian-ribera-e-campeao-na-copa-do-mundo-de-esqui-cross-country/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7578,7 +7612,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1051,
+  "aviso_varredura_id": 1054,
   "audios_enviados": [
     {
       "id": 159,
@@ -7666,7 +7700,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 14:42",
+  "ultima_varredura": "2026-12-16 14:49",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8299,10 +8333,12 @@
     "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina"
   ],
   "covid_noticias_iniciado": true,
-  "concursos_vistos": [],
+  "concursos_vistos": [
+    "https://www.dracena.sp.gov.br/portal/noticias/0/3/113837/prefeitura-de-dracena-abre-inscricoes-para-processos-seletivos-da-educacao/"
+  ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1052
+    "-1005740504197": 1055
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
