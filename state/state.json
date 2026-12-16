@@ -7744,7 +7744,7 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12151900",
@@ -7852,7 +7852,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 798
+    "-1005740504197": 800
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
