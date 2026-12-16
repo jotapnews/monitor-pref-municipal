@@ -277,6 +277,16 @@ def _ln(link: str) -> str:
 def verificar(frase: str, fontes: List[Dict[str, str]], horas: int = 48) -> str:
     frase = frase.strip()
     if re.match(r"https?://", frase):
+        sp = urllib.parse.urlsplit(frase)
+        if "news.google.com" in sp.netloc.lower():
+            q_val = urllib.parse.parse_qs(sp.query).get("q", [""])[0]
+            q_val = re.sub(r"\bwhen:\S+", "", q_val).strip()
+            if q_val:
+                return verificar(q_val, fontes, horas)
+        if "instagram.com" in sp.netloc.lower() and re.search(r"instagram\.com/([A-Za-z0-9_.]+)", frase, re.I):
+            desde = now_sp().replace(tzinfo=None) - timedelta(hours=horas)
+            rot = "24 horas" if horas <= 24 else "48 horas" if horas <= 48 else f"{horas // 24} dias"
+            return ultimos_do_link(frase, desde, rot)
         return verificar_link(frase)
     pal = palavras(frase)
     if not pal:
@@ -1009,7 +1019,12 @@ def explicar(url: str) -> str:
 
 
 def ultimos_do_link(url: str, desde: datetime, rotulo: str) -> str:
-    """/ultimos de um LINK: le a pagina (ou o feed do blog) e lista as materias do periodo, mais novas primeiro."""
+    """/ultimos de um LINK: le a pagina (ou o feed do blog, ou Instagram via API da Meta) e lista as materias do periodo."""
+    m_ig = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", url, re.I)
+    if m_ig and m_ig.group(1).lower() not in ("p", "reel", "reels", "stories", "explore", "accounts"):
+        handle = m_ig.group(1)
+        linhas_ig = ultimos_ig({"instagram": url}, desde=desde)
+        return f"📸 <b>Instagram @{esc(handle)}</b> — {rotulo}:\n\n" + "\n\n".join(linhas_ig)
     try:
         foto = foto_pagina(url)
     except Exception as e:
