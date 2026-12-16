@@ -1,5 +1,5 @@
 {
- "ultima_coleta": "2026-12-16T12:09:18",
+ "ultima_coleta": "2026-12-16T18:16:16",
  "cidade": "junqueiropolis",
  "ibge": "3526001",
  "transferencias": [
@@ -1956,524 +1956,8 @@
  ],
  "convenios": [
   {
-   "id": 356251923,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2009-12-31",
-   "dataFinalVigencia": "2013-12-30",
-   "dataPublicacao": "2010-01-20",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2013-12-30",
-   "dimConvenio": {
-    "codigo": "718407",
-    "objeto": "Aquisicao de (04) Arquivo para documentos tipo fichario com gaveta; (20) Banco/ Longarinas; (04)Bebedouro eletrico para garrafao de agua mineral; (02) Televisao; (03) Compressor Odontologico; (05) Ultra Som Odontologico; (05) Aparelho para Polimerizacao de Resinas; (05) Cadeira Odontologica Completa (equipo/ sugador/ refletor); (05) Amalgador Odontologico; (03) Carrinho de Curativos; (03) Laringoscopio; (03)Geladeira",
-    "numero": "01425/2009"
-   },
-   "situacao": "CONVÊNIO ANULADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "257001",
-    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 200000.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 6000.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "25000658184200979"
-  },
-  {
-   "id": 356301334,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2023-11-30",
-   "dataFinalVigencia": "2027-11-05",
-   "dataPublicacao": "2023-12-04",
-   "dataUltimaLiberacao": "2025-12-30",
-   "dataConclusao": "2027-11-05",
-   "dimConvenio": {
-    "codigo": "949442",
-    "objeto": "Pavimentacao asfaltica em CBUQ e construcao de Rotatoria.",
-    "numero": "53631/2023"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 384205.0,
-   "valorLiberado": 384205.0,
-   "valorContrapartida": 23792.96,
-   "valorDaUltimaLiberacao": 384205.0,
-   "numeroProcesso": "536312023"
-  },
-  {
-   "id": 359061720,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2011-12-29",
-   "dataFinalVigencia": "2012-12-27",
-   "dataPublicacao": "2012-01-02",
-   "dataUltimaLiberacao": "2012-04-02",
-   "dataConclusao": null,
-   "dimConvenio": {
-    "codigo": "669938",
-    "objeto": "AQUISIÇÃO DE VEÍCULOS ESCOLARES,NO AMBITO DO PROGRAMA CAMINHO DA       ESCOLA",
-    "numero": "701165/2011"
-   },
-   "situacao": "ARQUIVADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundo Nacional de Desenvolvimento da Educação",
-    "codigoSIAFI": "26298",
-    "cnpj": "00378257000181",
-    "sigla": "FNDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "153173",
-    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "26298",
-     "cnpj": "00378257000181",
-     "sigla": "FNDE",
-     "nome": "Fundo Nacional de Desenvolvimento da Educação"
-    },
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": 500877,
-    "codigo": "001",
-    "descricao": "CONVENIO"
-   },
-   "valor": 130680.0,
-   "valorLiberado": 130680.0,
-   "valorContrapartida": 1320.0,
-   "valorDaUltimaLiberacao": 130680.0,
-   "numeroProcesso": "23400003589201151"
-  },
-  {
-   "id": 359152922,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2021-10-22",
-   "dataFinalVigencia": "2024-09-05",
-   "dataPublicacao": "2021-10-25",
-   "dataUltimaLiberacao": "2024-03-13",
-   "dataConclusao": "2024-09-05",
-   "dimConvenio": {
-    "codigo": "917618",
-    "objeto": "Pavimentacao asfaltica de diversas vias urbanas no municipio de Junqueiropolis/SP.",
-    "numero": "41381/2021"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 287306.0,
-   "valorLiberado": 287306.0,
-   "valorContrapartida": 51692.32,
-   "valorDaUltimaLiberacao": 287306.0,
-   "numeroProcesso": "413812021"
-  },
-  {
-   "id": 359909465,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2001-11-21",
-   "dataFinalVigencia": "2002-07-18",
-   "dataPublicacao": "2001-12-14",
-   "dataUltimaLiberacao": "2001-12-18",
-   "dataConclusao": null,
-   "dimConvenio": {
-    "codigo": "425845",
-    "objeto": "- AQUISICAO DE VEICULO AUTOMOTOR DE TRANSPORTE COLETIVO, ZERO QUILOMETRO, COM CAPACIDADE IGUAL OU SUPERIOR A 21 (VINTE) PASSAGEIROS, CONFORME O PLANO DE TRABALHO, DESTINADO EXCLUSIVAMENTE AO TRANSPORTE DE ALUNOS MATRICULADOS NO ENSINO PUBLICO FUNDAMENTAL, RESIDENTES PRIORITARIAMENTE NA ZONA RURAL, DE MODO A GARANTIR O SEU ACESSO E PERMANENCIA NA ESCOLA",
-    "numero": "750253/2001"
-   },
-   "situacao": "ARQUIVADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundo Nacional de Desenvolvimento da Educação",
-    "codigoSIAFI": "26298",
-    "cnpj": "00378257000181",
-    "sigla": "FNDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "153173",
-    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "26298",
-     "cnpj": "00378257000181",
-     "sigla": "FNDE",
-     "nome": "Fundo Nacional de Desenvolvimento da Educação"
-    },
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": 500877,
-    "codigo": "001",
-    "descricao": "CONVENIO"
-   },
-   "valor": 50000.0,
-   "valorLiberado": 50000.0,
-   "valorContrapartida": 15000.0,
-   "valorDaUltimaLiberacao": 50000.0,
-   "numeroProcesso": "23400007552200121"
-  },
-  {
-   "id": 360167567,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2010-10-27",
-   "dataFinalVigencia": "2012-09-05",
-   "dataPublicacao": "2010-11-08",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2012-09-05",
-   "dimConvenio": {
-    "codigo": "734229",
-    "objeto": "Pavimentacao Asfaltica e Construcao de Guias e Sarjetas de Concreto em vias de circulacao neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
-    "numero": "32789/2010"
-   },
-   "situacao": "CONVÊNIO ANULADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 98200.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 29647.04,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "032789/2010"
-  },
-  {
-   "id": 362423051,
-   "dataReferencia": "2026-12-04",
+   "id": 355871313,
+   "dataReferencia": "2026-12-11",
    "dataInicioVigencia": "2019-12-23",
    "dataFinalVigencia": "2022-12-05",
    "dataPublicacao": "2019-12-30",
@@ -2558,189 +2042,17 @@
    "numeroProcesso": "397772019"
   },
   {
-   "id": 364909257,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2019-12-31",
-   "dataFinalVigencia": "2022-12-05",
-   "dataPublicacao": "2020-01-06",
-   "dataUltimaLiberacao": "2020-11-23",
-   "dataConclusao": "2022-12-05",
-   "dimConvenio": {
-    "codigo": "896704",
-    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao no municipio de Junqueiropolis/SP.",
-    "numero": "55527/2019"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 955000.0,
-   "valorLiberado": 955000.0,
-   "valorContrapartida": 955.96,
-   "valorDaUltimaLiberacao": 764000.0,
-   "numeroProcesso": "555272019"
-  },
-  {
-   "id": 365023564,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2007-12-28",
-   "dataFinalVigencia": "2011-04-07",
-   "dataPublicacao": "2007-12-31",
-   "dataUltimaLiberacao": "2010-08-24",
-   "dataConclusao": "2026-11-13",
-   "dimConvenio": {
-    "codigo": "602561",
-    "objeto": "ESTE CONVENIO TEM POR OBJETO  CONCEDER APOIO FINANCEIRO  PARA O DESENVOLVIMENTO DE ACOES QUE VISAM PROPORCIONAR A SOCIEDADE A MELHORIA DA INFRA-ESTRUTURA DA REDE FISICA ESCOLAR, COM A CONSTRUCAO DE ESCOLA(S) CONFORME ESTABELECE O PROGRAMA NACIONAL DE REESTRUTURACAO E APARELHAGEM DA REDE ESCOLAR PUBLICA DE EDUCACAO INFANTIL - PROINF.NCIA.",
-    "numero": "830460/2007"
-   },
-   "situacao": "CONCLUÍDO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundo Nacional de Desenvolvimento da Educação",
-    "codigoSIAFI": "26298",
-    "cnpj": "00378257000181",
-    "sigla": "FNDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "153173",
-    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "26298",
-     "cnpj": "00378257000181",
-     "sigla": "FNDE",
-     "nome": "Fundo Nacional de Desenvolvimento da Educação"
-    },
-    "orgaoMaximo": {
-     "codigo": "26000",
-     "sigla": "MEC",
-     "nome": "Ministério da Educação"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": 500877,
-    "codigo": "001",
-    "descricao": "CONVENIO"
-   },
-   "valor": 940695.76,
-   "valorLiberado": 940695.76,
-   "valorContrapartida": 9501.98,
-   "valorDaUltimaLiberacao": 240695.76,
-   "numeroProcesso": "23400003179200724"
-  },
-  {
-   "id": 365023628,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2000-06-27",
-   "dataFinalVigencia": "2001-02-28",
-   "dataPublicacao": "2000-06-29",
-   "dataUltimaLiberacao": "2000-06-30",
+   "id": 356709142,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2001-11-21",
+   "dataFinalVigencia": "2002-07-18",
+   "dataPublicacao": "2001-12-14",
+   "dataUltimaLiberacao": "2001-12-18",
    "dataConclusao": null,
    "dimConvenio": {
-    "codigo": "393128",
-    "objeto": "ESTE CONVENIO TEM POR OBJETO A AQUISICAO DE VEICULO(S) AUTOMOTORE(S), ZERO KM, TIPO MICROONIBUS, EM CONSONANCIA COM O PLANO DE TRABALHO APROVADO, DESTINADO AO TRANSPORTE DE ESTUDANTES MATRICULADOS NO ENSINO PUBLICO FUNDAMENTAL OU ESPECIAL, DAS REDES MUNICIPAL E/OU ESTADUAL, RESIDENTES, PRIORITARIAMENTE, NA ZONA RURAL.",
-    "numero": "750219/2000"
+    "codigo": "425845",
+    "objeto": "- AQUISICAO DE VEICULO AUTOMOTOR DE TRANSPORTE COLETIVO, ZERO QUILOMETRO, COM CAPACIDADE IGUAL OU SUPERIOR A 21 (VINTE) PASSAGEIROS, CONFORME O PLANO DE TRABALHO, DESTINADO EXCLUSIVAMENTE AO TRANSPORTE DE ALUNOS MATRICULADOS NO ENSINO PUBLICO FUNDAMENTAL, RESIDENTES PRIORITARIAMENTE NA ZONA RURAL, DE MODO A GARANTIR O SEU ACESSO E PERMANENCIA NA ESCOLA",
+    "numero": "750253/2001"
    },
    "situacao": "ARQUIVADO",
    "convenente": {
@@ -2811,701 +2123,13 @@
    },
    "valor": 50000.0,
    "valorLiberado": 50000.0,
-   "valorContrapartida": 38700.0,
+   "valorContrapartida": 15000.0,
    "valorDaUltimaLiberacao": 50000.0,
-   "numeroProcesso": "234000171349901"
+   "numeroProcesso": "23400007552200121"
   },
   {
-   "id": 365487200,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2016-10-14",
-   "dataFinalVigencia": "2020-03-30",
-   "dataPublicacao": "2016-10-18",
-   "dataUltimaLiberacao": "2018-06-26",
-   "dataConclusao": "2020-03-30",
-   "dimConvenio": {
-    "codigo": "830182",
-    "objeto": "Infraestrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
-    "numero": "16890/2016"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 245850.0,
-   "valorLiberado": 245850.0,
-   "valorContrapartida": 81800.19,
-   "valorDaUltimaLiberacao": 122925.0,
-   "numeroProcesso": "0168902016"
-  },
-  {
-   "id": 365509149,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2021-12-29",
-   "dataFinalVigencia": "2027-06-28",
-   "dataPublicacao": "2021-12-31",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2027-06-28",
-   "dimConvenio": {
-    "codigo": "920933",
-    "objeto": "Aquisicao de caminhoes e outros veiculos a serem utilizados nas atividades de coleta e transporte de materiais reciclaveis.",
-    "numero": "01583/2021"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 368317908,
-    "cpfFormatado": "",
-    "cnpjFormatado": "27.572.462/0001-30",
-    "numeroInscricaoSocial": "",
-    "nome": "COOPERJUNQ - COOPERATIVA DE TRABALHO DOS CATADORES DE MATERIAIS RECICLAVEIS DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "COOPERJUNQ - COOPERATIVA DE TRABALHO DOS CATADORES DE MATERIAIS RECICLAVEIS DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "COOPERJUNQ",
-    "tipo": "Entidades Empresariais Privadas"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundação Nacional de Saúde",
-    "codigoSIAFI": "36211",
-    "cnpj": "26989350000116",
-    "sigla": "FNS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "255000",
-    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36211",
-     "cnpj": "26989350000116",
-     "sigla": "FNS",
-     "nome": "Fundação Nacional de Saúde"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 583000.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 0.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "25100007472202129"
-  },
-  {
-   "id": 365560480,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2010-12-15",
-   "dataFinalVigencia": "2015-03-05",
-   "dataPublicacao": "2010-12-24",
-   "dataUltimaLiberacao": "2014-07-25",
-   "dataConclusao": "2015-03-05",
-   "dimConvenio": {
-    "codigo": "742816",
-    "objeto": "Pavimentacao Asfaltica da Rua Luiz Chignolli, Rua Sao Paulo e Rua D. Pedro II, neste municipio.",
-    "numero": "32753/2010"
-   },
-   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Turismo - Unidades com vínculo direto",
-    "codigoSIAFI": "54000",
-    "cnpj": "05457283000119",
-    "sigla": "MTUR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "540007",
-    "nome": "CAIXA - SNINFRA",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "54000",
-     "cnpj": "05457283000119",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "301",
-    "descricaoSubfuncap": "Atenção básica",
-    "funcao": {
-     "codigoFuncao": "26",
-     "descricaoFuncao": "TRANSPORTE"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 146250.0,
-   "valorLiberado": 146250.0,
-   "valorContrapartida": 6232.14,
-   "valorDaUltimaLiberacao": 1740.37,
-   "numeroProcesso": "032753/2010"
-  },
-  {
-   "id": 365589918,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2009-12-31",
-   "dataFinalVigencia": "2015-09-05",
-   "dataPublicacao": "2010-01-12",
-   "dataUltimaLiberacao": "2015-02-12",
-   "dataConclusao": "2015-09-05",
-   "dimConvenio": {
-    "codigo": "719886",
-    "objeto": "Construcao de Praca Publica, no municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
-    "numero": "02172/2009"
-   },
-   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Turismo - Unidades com vínculo direto",
-    "codigoSIAFI": "54000",
-    "cnpj": "05457283000119",
-    "sigla": "MTUR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "540007",
-    "nome": "CAIXA - SNINFRA",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "54000",
-     "cnpj": "05457283000119",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "301",
-    "descricaoSubfuncap": "Atenção básica",
-    "funcao": {
-     "codigoFuncao": "26",
-     "descricaoFuncao": "TRANSPORTE"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 121875.0,
-   "valorLiberado": 121875.0,
-   "valorContrapartida": 70642.42,
-   "valorDaUltimaLiberacao": 10493.44,
-   "numeroProcesso": "021723/2009"
-  },
-  {
-   "id": 365634397,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2009-12-21",
-   "dataFinalVigencia": "2014-02-05",
-   "dataPublicacao": "2010-01-08",
-   "dataUltimaLiberacao": "2012-11-13",
-   "dataConclusao": "2014-02-05",
-   "dimConvenio": {
-    "codigo": "714560",
-    "objeto": "Pavimentacao asfaltica e guias e sarjetas no Bairro Urbano Jardim Junqueiropolis, neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
-    "numero": "28034/2009"
-   },
-   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Turismo - Unidades com vínculo direto",
-    "codigoSIAFI": "54000",
-    "cnpj": "05457283000119",
-    "sigla": "MTUR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "540007",
-    "nome": "CAIXA - SNINFRA",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "54000",
-     "cnpj": "05457283000119",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 136500.0,
-   "valorLiberado": 136500.0,
-   "valorContrapartida": 21927.64,
-   "valorDaUltimaLiberacao": 108640.35,
-   "numeroProcesso": "028034/2009"
-  },
-  {
-   "id": 365635932,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2025-12-31",
-   "dataFinalVigencia": "2026-12-12",
-   "dataPublicacao": "2026-01-21",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2026-12-12",
-   "dimConvenio": {
-    "codigo": "990037",
-    "objeto": "81o Aniversario de Junqueiropolis",
-    "numero": "068317/2025"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Turismo - Unidades com vínculo direto",
-    "codigoSIAFI": "54000",
-    "cnpj": "05457283000119",
-    "sigla": "MTUR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "540012",
-    "nome": "SNPTUR - CONVENIOS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "54000",
-     "cnpj": "05457283000119",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 300000.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 1000.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "72031011799202570"
-  },
-  {
-   "id": 367314179,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2015-12-15",
-   "dataFinalVigencia": "2018-10-05",
-   "dataPublicacao": "2015-12-23",
-   "dataUltimaLiberacao": "2018-03-09",
-   "dataConclusao": "2018-10-05",
-   "dimConvenio": {
-    "codigo": "823827",
-    "objeto": "Infraestrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
-    "numero": "48112/2015"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 245850.0,
-   "valorLiberado": 245850.0,
-   "valorContrapartida": 17842.31,
-   "valorDaUltimaLiberacao": 122925.0,
-   "numeroProcesso": "0481122015"
-  },
-  {
-   "id": 368343909,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2016-12-09",
-   "dataFinalVigencia": "2018-05-10",
-   "dataPublicacao": "2016-12-19",
-   "dataUltimaLiberacao": "2017-05-10",
-   "dataConclusao": "2018-05-10",
-   "dimConvenio": {
-    "codigo": "833865",
-    "objeto": "AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
-    "numero": "24331/2016"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 1120212,
-    "cpfFormatado": "",
-    "cnpjFormatado": "51.274.850/0001-19",
-    "numeroInscricaoSocial": "",
-    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
-    "tipo": "Entidades Sem Fins Lucrativos"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "257001",
-    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "302",
-    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
-    "funcao": {
-     "codigoFuncao": "10",
-     "descricaoFuncao": "Saúde"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 99800.0,
-   "valorLiberado": 99800.0,
-   "valorContrapartida": 0.0,
-   "valorDaUltimaLiberacao": 99800.0,
-   "numeroProcesso": "25000075343201624"
-  },
-  {
-   "id": 368397538,
-   "dataReferencia": "2026-12-04",
+   "id": 359411035,
+   "dataReferencia": "2026-12-11",
    "dataInicioVigencia": "2019-12-26",
    "dataFinalVigencia": "2021-05-22",
    "dataPublicacao": "2019-12-31",
@@ -3590,1298 +2214,8 @@
    "numeroProcesso": "25000206957201915"
   },
   {
-   "id": 370971498,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2016-12-31",
-   "dataFinalVigencia": "2022-04-05",
-   "dataPublicacao": "2017-01-06",
-   "dataUltimaLiberacao": "2021-04-29",
-   "dataConclusao": "2022-04-05",
-   "dimConvenio": {
-    "codigo": "842658",
-    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
-    "numero": "40444/2016"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 1120212,
-    "cpfFormatado": "",
-    "cnpjFormatado": "51.274.850/0001-19",
-    "numeroInscricaoSocial": "",
-    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
-    "tipo": "Entidades Sem Fins Lucrativos"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "250107",
-    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "302",
-    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
-    "funcao": {
-     "codigoFuncao": "10",
-     "descricaoFuncao": "Saúde"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 299910.0,
-   "valorLiberado": 299910.0,
-   "valorContrapartida": 0.0,
-   "valorDaUltimaLiberacao": 59982.0,
-   "numeroProcesso": "0404442016"
-  },
-  {
-   "id": 371232426,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2024-07-29",
-   "dataFinalVigencia": "2027-07-05",
-   "dataPublicacao": "2024-07-31",
-   "dataUltimaLiberacao": "2025-11-24",
-   "dataConclusao": "2027-07-05",
-   "dimConvenio": {
-    "codigo": "965207",
-    "objeto": "Recapeamento Asfaltico em CBUQ de diversas vias urbanas no municipio de Junqueiropolis/SP.",
-    "numero": "14372/2024"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 385293.0,
-   "valorLiberado": 385293.0,
-   "valorContrapartida": 15411.0,
-   "valorDaUltimaLiberacao": 385293.0,
-   "numeroProcesso": "143722024"
-  },
-  {
-   "id": 371232490,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2018-07-31",
-   "dataFinalVigencia": "2022-07-05",
-   "dataPublicacao": "2018-08-03",
-   "dataUltimaLiberacao": "2020-04-29",
-   "dataConclusao": "2022-07-05",
-   "dimConvenio": {
-    "codigo": "875864",
-    "objeto": "Infraestrutura urbana - Recapeamento asfaltico em CBUQ, em vias de circulacao no municipio de Junqueiropolis/SP, em trechos da Rua Duque de Caxias, Rua Curitiba, Avenida Bandeirantes, Rua Sao Salvador, Rua Belo Horizonte e Avenida Junqueira.",
-    "numero": "35322/2018"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 222857.14,
-   "valorLiberado": 222857.14,
-   "valorContrapartida": 168207.71,
-   "valorDaUltimaLiberacao": 89142.86,
-   "numeroProcesso": "353222018"
-  },
-  {
-   "id": 371232554,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2010-12-31",
-   "dataFinalVigencia": "2012-12-31",
-   "dataPublicacao": "2011-01-20",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2012-12-31",
-   "dimConvenio": {
-    "codigo": "751392",
-    "objeto": "Elaboracao de Plano Municipal de Saneamento Basico",
-    "numero": "00476/2010"
-   },
-   "situacao": "CONVÊNIO ANULADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundação Nacional de Saúde",
-    "codigoSIAFI": "36211",
-    "cnpj": "26989350000116",
-    "sigla": "FNS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "255000",
-    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36211",
-     "cnpj": "26989350000116",
-     "sigla": "FNS",
-     "nome": "Fundação Nacional de Saúde"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 145189.6,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 4490.4,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "25100041524201033"
-  },
-  {
-   "id": 371241515,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2010-10-27",
-   "dataFinalVigencia": "2013-09-05",
-   "dataPublicacao": "2010-11-08",
-   "dataUltimaLiberacao": "2012-10-26",
-   "dataConclusao": "2013-09-05",
-   "dimConvenio": {
-    "codigo": "741428",
-    "objeto": "Pavimentacao asfaltica e construcao de guias e sarjetas de concreto na Rua Alberto Nucci - Vila Santa Ruth e Rua Cezar Montroni - Vila Santo Antonio, neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo",
-    "numero": "26179/2010"
-   },
-   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Turismo - Unidades com vínculo direto",
-    "codigoSIAFI": "54000",
-    "cnpj": "05457283000119",
-    "sigla": "MTUR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "540007",
-    "nome": "CAIXA - SNINFRA",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "54000",
-     "cnpj": "05457283000119",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "54000",
-     "sigla": "MTUR",
-     "nome": "Ministério do Turismo"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 97500.0,
-   "valorLiberado": 97500.0,
-   "valorContrapartida": 16354.93,
-   "valorDaUltimaLiberacao": 809.25,
-   "numeroProcesso": "026179/2010"
-  },
-  {
-   "id": 371280808,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2024-08-06",
-   "dataFinalVigencia": "2027-08-05",
-   "dataPublicacao": "2024-08-08",
-   "dataUltimaLiberacao": "2025-11-24",
-   "dataConclusao": "2027-08-05",
-   "dimConvenio": {
-    "codigo": "966817",
-    "objeto": "Recapeamento Asfaltico em CBUQ de diversas vias urbanas no municipio de Junqueiropolis/SP.",
-    "numero": "21989/2024"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 384205.0,
-   "valorLiberado": 384205.0,
-   "valorContrapartida": 15368.0,
-   "valorDaUltimaLiberacao": 384205.0,
-   "numeroProcesso": "219892024"
-  },
-  {
-   "id": 371314279,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2017-11-13",
-   "dataFinalVigencia": "2021-12-05",
-   "dataPublicacao": "2017-11-22",
-   "dataUltimaLiberacao": "2019-09-23",
-   "dataConclusao": "2021-12-05",
-   "dimConvenio": {
-    "codigo": "845046",
-    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
-    "numero": "23685/2017"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 245850.0,
-   "valorLiberado": 245850.0,
-   "valorContrapartida": 72277.01,
-   "valorDaUltimaLiberacao": 98340.0,
-   "numeroProcesso": "0236852017"
-  },
-  {
-   "id": 374080624,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2001-12-31",
-   "dataFinalVigencia": "2003-01-28",
-   "dataPublicacao": "2002-01-28",
-   "dataUltimaLiberacao": "2002-07-03",
-   "dataConclusao": null,
-   "dimConvenio": {
-    "codigo": "451178",
-    "objeto": "CONSTRUCAO DE GALERIAS DE AGUAS PLUVIAIS E PAVIMENTACAO ASFALTICA.",
-    "numero": "CONV. 1268/2001-MI"
-   },
-   "situacao": "INADIMPLÊNCIA SUSPENSA",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto",
-    "codigoSIAFI": "53000",
-    "cnpj": "03353358000196",
-    "sigla": "MIDR",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "53000",
-     "sigla": "MIDR",
-     "nome": "Ministério da Integração e do Desenvolvimento Regional"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "530012",
-    "nome": "1ECRETARIA NACIONAL PROTECAO E DEFESA CIVIL",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "53000",
-     "cnpj": "03353358000196",
-     "sigla": "MIDR",
-     "nome": "Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "53000",
-     "sigla": "MIDR",
-     "nome": "Ministério da Integração e do Desenvolvimento Regional"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": 500877,
-    "codigo": "001",
-    "descricao": "CONVENIO"
-   },
-   "valor": 1000000.0,
-   "valorLiberado": 1000000.0,
-   "valorContrapartida": 300625.29,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "59000.003703/2001-21"
-  },
-  {
-   "id": 374119600,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2019-12-31",
-   "dataFinalVigencia": "2022-12-05",
-   "dataPublicacao": "2020-01-06",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2022-12-05",
-   "dimConvenio": {
-    "codigo": "884072",
-    "objeto": "ESTRUTURACAO DA REDE DE SERVICOS DO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)  CONSTRUCAO DE CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL  CRAS.",
-    "numero": "03986/2019"
-   },
-   "situacao": "CONVÊNIO ANULADO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vínculo direto",
-    "codigoSIAFI": "55000",
-    "cnpj": "05526783000165",
-    "sigla": "MDS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "55000",
-     "sigla": "MDS",
-     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "550015",
-    "nome": "PROJETO DE OPERACION. DOS PROGRAMAS DA SNAS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "55000",
-     "cnpj": "05526783000165",
-     "sigla": "MDS",
-     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "55000",
-     "sigla": "MDS",
-     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 382000.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 4000.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "71000013517201925"
-  },
-  {
-   "id": 375702257,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2020-07-15",
-   "dataFinalVigencia": "2026-12-05",
-   "dataPublicacao": "2020-07-17",
-   "dataUltimaLiberacao": "2026-01-29",
-   "dataConclusao": "2026-12-05",
-   "dimConvenio": {
-    "codigo": "900867",
-    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
-    "numero": "06911/2020"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 1120212,
-    "cpfFormatado": "",
-    "cnpjFormatado": "51.274.850/0001-19",
-    "numeroInscricaoSocial": "",
-    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
-    "tipo": "Entidades Sem Fins Lucrativos"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "250107",
-    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "302",
-    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
-    "funcao": {
-     "codigoFuncao": "10",
-     "descricaoFuncao": "Saúde"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 250965.0,
-   "valorLiberado": 250965.0,
-   "valorContrapartida": 146473.42,
-   "valorDaUltimaLiberacao": 250965.0,
-   "numeroProcesso": "69112020"
-  },
-  {
-   "id": 375705521,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2016-12-13",
-   "dataFinalVigencia": "2021-06-30",
-   "dataPublicacao": "2016-12-19",
-   "dataUltimaLiberacao": "2019-05-17",
-   "dataConclusao": "2021-06-30",
-   "dimConvenio": {
-    "codigo": "839861",
-    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
-    "numero": "33410/2016"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 1120212,
-    "cpfFormatado": "",
-    "cnpjFormatado": "51.274.850/0001-19",
-    "numeroInscricaoSocial": "",
-    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
-    "tipo": "Entidades Sem Fins Lucrativos"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "250107",
-    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "302",
-    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
-    "funcao": {
-     "codigoFuncao": "10",
-     "descricaoFuncao": "Saúde"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 278950.0,
-   "valorLiberado": 278950.0,
-   "valorContrapartida": 25949.65,
-   "valorDaUltimaLiberacao": 139475.0,
-   "numeroProcesso": "0334102016"
-  },
-  {
-   "id": 376258221,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2026-06-01",
-   "dataFinalVigencia": "2027-11-23",
-   "dataPublicacao": "2026-06-09",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": "2027-11-23",
-   "dimConvenio": {
-    "codigo": "998646",
-    "objeto": "AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE",
-    "numero": "23376/2026"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 1120212,
-    "cpfFormatado": "",
-    "cnpjFormatado": "51.274.850/0001-19",
-    "numeroInscricaoSocial": "",
-    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
-    "tipo": "Entidades Sem Fins Lucrativos"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério da Saúde - Unidades com vínculo direto",
-    "codigoSIAFI": "36000",
-    "cnpj": "00394544000185",
-    "sigla": "SAÚDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "257001",
-    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36000",
-     "cnpj": "00394544000185",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 400000.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 1242.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "25000074309202612"
-  },
-  {
-   "id": 376435694,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2025-12-31",
-   "dataFinalVigencia": "2029-04-05",
-   "dataPublicacao": "2026-01-07",
-   "dataUltimaLiberacao": "2026-09-01",
-   "dataConclusao": "2029-04-05",
-   "dimConvenio": {
-    "codigo": "992003",
-    "objeto": "Provisao de Unidades Habitacionais Urbanas do Programa Minha Casa, Minha Vida - FNHIS Sub 50 no Municipio de Junqueiropolis/SP.",
-    "numero": "41376/2025"
-   },
-   "situacao": "EM EXECUÇÃO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundo Nacional de Habitação de Interesse Social",
-    "codigoSIAFI": "56902",
-    "cnpj": "05465986000601",
-    "sigla": "FNHIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "560018",
-    "nome": "CAIXA ECONOMICA FEDERAL - FNHIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56902",
-     "cnpj": "05465986000601",
-     "sigla": "FNHIS",
-     "nome": "Fundo Nacional de Habitação de Interesse Social"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "482",
-    "descricaoSubfuncap": "Habitação urbana",
-    "funcao": {
-     "codigoFuncao": "16",
-     "descricaoFuncao": "Habitação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 2800000.0,
-   "valorLiberado": 1568000.0,
-   "valorContrapartida": 0.0,
-   "valorDaUltimaLiberacao": 420000.0,
-   "numeroProcesso": "413762025"
-  },
-  {
-   "id": 376570614,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2004-12-27",
-   "dataFinalVigencia": "2006-06-27",
-   "dataPublicacao": "2004-12-29",
-   "dataUltimaLiberacao": null,
-   "dataConclusao": null,
-   "dimConvenio": {
-    "codigo": "533311",
-    "objeto": "MELHORIAS SANITARIAS DOMICILIARES",
-    "numero": "EP 1923/04"
-   },
-   "situacao": "EXCLUÍDO",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Fundação Nacional de Saúde",
-    "codigoSIAFI": "36211",
-    "cnpj": "26989350000116",
-    "sigla": "FNS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "255000",
-    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "36211",
-     "cnpj": "26989350000116",
-     "sigla": "FNS",
-     "nome": "Fundação Nacional de Saúde"
-    },
-    "orgaoMaximo": {
-     "codigo": "36000",
-     "sigla": "SAÚDE",
-     "nome": "Ministério da Saúde"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "-1",
-    "descricaoSubfuncap": "Sem informação",
-    "funcao": {
-     "codigoFuncao": "-1",
-     "descricaoFuncao": "Sem informação"
-    }
-   },
-   "tipoInstrumento": {
-    "id": 500877,
-    "codigo": "001",
-    "descricao": "CONVENIO"
-   },
-   "valor": 39964.0,
-   "valorLiberado": 0.0,
-   "valorContrapartida": 1236.0,
-   "valorDaUltimaLiberacao": 0.0,
-   "numeroProcesso": "25100.042036/04-03"
-  },
-  {
-   "id": 376602806,
-   "dataReferencia": "2026-12-04",
-   "dataInicioVigencia": "2017-11-13",
-   "dataFinalVigencia": "2021-12-05",
-   "dataPublicacao": "2017-11-23",
-   "dataUltimaLiberacao": "2019-09-23",
-   "dataConclusao": "2021-12-05",
-   "dimConvenio": {
-    "codigo": "845584",
-    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
-    "numero": "23715/2017"
-   },
-   "situacao": "NORMAL",
-   "convenente": {
-    "id": 4820083,
-    "cpfFormatado": "",
-    "cnpjFormatado": "44.881.449/0001-81",
-    "numeroInscricaoSocial": "",
-    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
-    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
-    "tipo": "Administração Pública Municipal"
-   },
-   "localidadePessoa": {
-    "id": 3,
-    "descricao": "Municipal"
-   },
-   "municipioConvenente": {
-    "codigoIBGE": "3526001",
-    "nomeIBGE": "JUNQUEIRÓPOLIS",
-    "codigoRegiao": "3",
-    "nomeRegiao": "SUDESTE",
-    "pais": "BRASIL",
-    "uf": {
-     "sigla": "SÃO PAULO",
-     "nome": "SP"
-    }
-   },
-   "orgao": {
-    "nome": "Ministério das Cidades - Unidades com vínculo direto",
-    "codigoSIAFI": "56000",
-    "cnpj": "05465986000199",
-    "sigla": "MCID",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "unidadeGestora": {
-    "codigo": "175004",
-    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
-    "descricaoPoder": "EXECUTIVO",
-    "orgaoVinculado": {
-     "codigoSIAFI": "56000",
-     "cnpj": "05465986000199",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades - Unidades com vínculo direto"
-    },
-    "orgaoMaximo": {
-     "codigo": "56000",
-     "sigla": "MCID",
-     "nome": "Ministério das Cidades"
-    }
-   },
-   "subfuncao": {
-    "codigoSubfuncao": "451",
-    "descricaoSubfuncap": "infra-estrutura urbana",
-    "funcao": {
-     "codigoFuncao": "15",
-     "descricaoFuncao": "Urbanismo"
-    }
-   },
-   "tipoInstrumento": {
-    "id": -2,
-    "codigo": "-2",
-    "descricao": "Não se aplica"
-   },
-   "valor": 245850.0,
-   "valorLiberado": 245850.0,
-   "valorContrapartida": 104434.55,
-   "valorDaUltimaLiberacao": 98340.0,
-   "numeroProcesso": "0237152017"
-  },
-  {
-   "id": 376773240,
-   "dataReferencia": "2026-12-04",
+   "id": 360574671,
+   "dataReferencia": "2026-12-11",
    "dataInicioVigencia": "2010-12-14",
    "dataFinalVigencia": "2014-03-05",
    "dataPublicacao": "2010-12-24",
@@ -4966,8 +2300,180 @@
    "numeroProcesso": "57265"
   },
   {
-   "id": 376773304,
-   "dataReferencia": "2026-12-04",
+   "id": 360574735,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2017-11-13",
+   "dataFinalVigencia": "2021-12-05",
+   "dataPublicacao": "2017-11-23",
+   "dataUltimaLiberacao": "2019-09-23",
+   "dataConclusao": "2021-12-05",
+   "dimConvenio": {
+    "codigo": "845584",
+    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
+    "numero": "23715/2017"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 245850.0,
+   "valorLiberado": 245850.0,
+   "valorContrapartida": 104434.55,
+   "valorDaUltimaLiberacao": 98340.0,
+   "numeroProcesso": "0237152017"
+  },
+  {
+   "id": 360574799,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2017-11-13",
+   "dataFinalVigencia": "2021-12-05",
+   "dataPublicacao": "2017-11-22",
+   "dataUltimaLiberacao": "2019-09-23",
+   "dataConclusao": "2021-12-05",
+   "dimConvenio": {
+    "codigo": "845046",
+    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
+    "numero": "23685/2017"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 245850.0,
+   "valorLiberado": 245850.0,
+   "valorContrapartida": 72277.01,
+   "valorDaUltimaLiberacao": 98340.0,
+   "numeroProcesso": "0236852017"
+  },
+  {
+   "id": 362455885,
+   "dataReferencia": "2026-12-11",
    "dataInicioVigencia": "2017-10-04",
    "dataFinalVigencia": "2021-10-05",
    "dataPublicacao": "2017-10-18",
@@ -5052,8 +2558,1298 @@
    "numeroProcesso": "0235282017"
   },
   {
-   "id": 378002540,
-   "dataReferencia": "2026-12-04",
+   "id": 364502922,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2011-12-29",
+   "dataFinalVigencia": "2012-12-27",
+   "dataPublicacao": "2012-01-02",
+   "dataUltimaLiberacao": "2012-04-02",
+   "dataConclusao": null,
+   "dimConvenio": {
+    "codigo": "669938",
+    "objeto": "AQUISIÇÃO DE VEÍCULOS ESCOLARES,NO AMBITO DO PROGRAMA CAMINHO DA       ESCOLA",
+    "numero": "701165/2011"
+   },
+   "situacao": "ARQUIVADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundo Nacional de Desenvolvimento da Educação",
+    "codigoSIAFI": "26298",
+    "cnpj": "00378257000181",
+    "sigla": "FNDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "153173",
+    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "26298",
+     "cnpj": "00378257000181",
+     "sigla": "FNDE",
+     "nome": "Fundo Nacional de Desenvolvimento da Educação"
+    },
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": 500877,
+    "codigo": "001",
+    "descricao": "CONVENIO"
+   },
+   "valor": 130680.0,
+   "valorLiberado": 130680.0,
+   "valorContrapartida": 1320.0,
+   "valorDaUltimaLiberacao": 130680.0,
+   "numeroProcesso": "23400003589201151"
+  },
+  {
+   "id": 364585482,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2010-12-31",
+   "dataFinalVigencia": "2012-12-31",
+   "dataPublicacao": "2011-01-20",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2012-12-31",
+   "dimConvenio": {
+    "codigo": "751392",
+    "objeto": "Elaboracao de Plano Municipal de Saneamento Basico",
+    "numero": "00476/2010"
+   },
+   "situacao": "CONVÊNIO ANULADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundação Nacional de Saúde",
+    "codigoSIAFI": "36211",
+    "cnpj": "26989350000116",
+    "sigla": "FNS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "255000",
+    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36211",
+     "cnpj": "26989350000116",
+     "sigla": "FNS",
+     "nome": "Fundação Nacional de Saúde"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 145189.6,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 4490.4,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "25100041524201033"
+  },
+  {
+   "id": 364804106,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2016-12-09",
+   "dataFinalVigencia": "2018-05-10",
+   "dataPublicacao": "2016-12-19",
+   "dataUltimaLiberacao": "2017-05-10",
+   "dataConclusao": "2018-05-10",
+   "dimConvenio": {
+    "codigo": "833865",
+    "objeto": "AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE PARA UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
+    "numero": "24331/2016"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 1120212,
+    "cpfFormatado": "",
+    "cnpjFormatado": "51.274.850/0001-19",
+    "numeroInscricaoSocial": "",
+    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
+    "tipo": "Entidades Sem Fins Lucrativos"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "257001",
+    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "302",
+    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
+    "funcao": {
+     "codigoFuncao": "10",
+     "descricaoFuncao": "Saúde"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 99800.0,
+   "valorLiberado": 99800.0,
+   "valorContrapartida": 0.0,
+   "valorDaUltimaLiberacao": 99800.0,
+   "numeroProcesso": "25000075343201624"
+  },
+  {
+   "id": 365487500,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2009-12-31",
+   "dataFinalVigencia": "2013-12-30",
+   "dataPublicacao": "2010-01-20",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2013-12-30",
+   "dimConvenio": {
+    "codigo": "718407",
+    "objeto": "Aquisicao de (04) Arquivo para documentos tipo fichario com gaveta; (20) Banco/ Longarinas; (04)Bebedouro eletrico para garrafao de agua mineral; (02) Televisao; (03) Compressor Odontologico; (05) Ultra Som Odontologico; (05) Aparelho para Polimerizacao de Resinas; (05) Cadeira Odontologica Completa (equipo/ sugador/ refletor); (05) Amalgador Odontologico; (03) Carrinho de Curativos; (03) Laringoscopio; (03)Geladeira",
+    "numero": "01425/2009"
+   },
+   "situacao": "CONVÊNIO ANULADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "257001",
+    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 200000.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 6000.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "25000658184200979"
+  },
+  {
+   "id": 365926468,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2000-06-27",
+   "dataFinalVigencia": "2001-02-28",
+   "dataPublicacao": "2000-06-29",
+   "dataUltimaLiberacao": "2000-06-30",
+   "dataConclusao": null,
+   "dimConvenio": {
+    "codigo": "393128",
+    "objeto": "ESTE CONVENIO TEM POR OBJETO A AQUISICAO DE VEICULO(S) AUTOMOTORE(S), ZERO KM, TIPO MICROONIBUS, EM CONSONANCIA COM O PLANO DE TRABALHO APROVADO, DESTINADO AO TRANSPORTE DE ESTUDANTES MATRICULADOS NO ENSINO PUBLICO FUNDAMENTAL OU ESPECIAL, DAS REDES MUNICIPAL E/OU ESTADUAL, RESIDENTES, PRIORITARIAMENTE, NA ZONA RURAL.",
+    "numero": "750219/2000"
+   },
+   "situacao": "ARQUIVADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundo Nacional de Desenvolvimento da Educação",
+    "codigoSIAFI": "26298",
+    "cnpj": "00378257000181",
+    "sigla": "FNDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "153173",
+    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "26298",
+     "cnpj": "00378257000181",
+     "sigla": "FNDE",
+     "nome": "Fundo Nacional de Desenvolvimento da Educação"
+    },
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": 500877,
+    "codigo": "001",
+    "descricao": "CONVENIO"
+   },
+   "valor": 50000.0,
+   "valorLiberado": 50000.0,
+   "valorContrapartida": 38700.0,
+   "valorDaUltimaLiberacao": 50000.0,
+   "numeroProcesso": "234000171349901"
+  },
+  {
+   "id": 366177696,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2023-11-30",
+   "dataFinalVigencia": "2027-11-05",
+   "dataPublicacao": "2023-12-04",
+   "dataUltimaLiberacao": "2025-12-30",
+   "dataConclusao": "2027-11-05",
+   "dimConvenio": {
+    "codigo": "949442",
+    "objeto": "Pavimentacao asfaltica em CBUQ e construcao de Rotatoria.",
+    "numero": "53631/2023"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 384205.0,
+   "valorLiberado": 384205.0,
+   "valorContrapartida": 23792.96,
+   "valorDaUltimaLiberacao": 384205.0,
+   "numeroProcesso": "536312023"
+  },
+  {
+   "id": 366231391,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2019-12-31",
+   "dataFinalVigencia": "2022-12-05",
+   "dataPublicacao": "2020-01-06",
+   "dataUltimaLiberacao": "2020-11-23",
+   "dataConclusao": "2022-12-05",
+   "dimConvenio": {
+    "codigo": "896704",
+    "objeto": "Infra-estrutura urbana - Recapeamento asfaltico de vias de circulacao no municipio de Junqueiropolis/SP.",
+    "numero": "55527/2019"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 955000.0,
+   "valorLiberado": 955000.0,
+   "valorContrapartida": 955.96,
+   "valorDaUltimaLiberacao": 764000.0,
+   "numeroProcesso": "555272019"
+  },
+  {
+   "id": 366235551,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2015-12-15",
+   "dataFinalVigencia": "2018-10-05",
+   "dataPublicacao": "2015-12-23",
+   "dataUltimaLiberacao": "2018-03-09",
+   "dataConclusao": "2018-10-05",
+   "dimConvenio": {
+    "codigo": "823827",
+    "objeto": "Infraestrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
+    "numero": "48112/2015"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 245850.0,
+   "valorLiberado": 245850.0,
+   "valorContrapartida": 17842.31,
+   "valorDaUltimaLiberacao": 122925.0,
+   "numeroProcesso": "0481122015"
+  },
+  {
+   "id": 366263069,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2009-12-21",
+   "dataFinalVigencia": "2014-02-05",
+   "dataPublicacao": "2010-01-08",
+   "dataUltimaLiberacao": "2012-11-13",
+   "dataConclusao": "2014-02-05",
+   "dimConvenio": {
+    "codigo": "714560",
+    "objeto": "Pavimentacao asfaltica e guias e sarjetas no Bairro Urbano Jardim Junqueiropolis, neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
+    "numero": "28034/2009"
+   },
+   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Turismo - Unidades com vínculo direto",
+    "codigoSIAFI": "54000",
+    "cnpj": "05457283000119",
+    "sigla": "MTUR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "540007",
+    "nome": "CAIXA - SNINFRA",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "54000",
+     "cnpj": "05457283000119",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 136500.0,
+   "valorLiberado": 136500.0,
+   "valorContrapartida": 21927.64,
+   "valorDaUltimaLiberacao": 108640.35,
+   "numeroProcesso": "028034/2009"
+  },
+  {
+   "id": 366275101,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2010-10-27",
+   "dataFinalVigencia": "2012-09-05",
+   "dataPublicacao": "2010-11-08",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2012-09-05",
+   "dimConvenio": {
+    "codigo": "734229",
+    "objeto": "Pavimentacao Asfaltica e Construcao de Guias e Sarjetas de Concreto em vias de circulacao neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
+    "numero": "32789/2010"
+   },
+   "situacao": "CONVÊNIO ANULADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 98200.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 29647.04,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "032789/2010"
+  },
+  {
+   "id": 367276738,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2001-12-31",
+   "dataFinalVigencia": "2003-01-28",
+   "dataPublicacao": "2002-01-28",
+   "dataUltimaLiberacao": "2002-07-03",
+   "dataConclusao": null,
+   "dimConvenio": {
+    "codigo": "451178",
+    "objeto": "CONSTRUCAO DE GALERIAS DE AGUAS PLUVIAIS E PAVIMENTACAO ASFALTICA.",
+    "numero": "CONV. 1268/2001-MI"
+   },
+   "situacao": "INADIMPLÊNCIA SUSPENSA",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto",
+    "codigoSIAFI": "53000",
+    "cnpj": "03353358000196",
+    "sigla": "MIDR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "53000",
+     "sigla": "MIDR",
+     "nome": "Ministério da Integração e do Desenvolvimento Regional"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "530012",
+    "nome": "1ECRETARIA NACIONAL PROTECAO E DEFESA CIVIL",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "53000",
+     "cnpj": "03353358000196",
+     "sigla": "MIDR",
+     "nome": "Ministério da Integração e do Desenvolvimento Regional - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "53000",
+     "sigla": "MIDR",
+     "nome": "Ministério da Integração e do Desenvolvimento Regional"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": 500877,
+    "codigo": "001",
+    "descricao": "CONVENIO"
+   },
+   "valor": 1000000.0,
+   "valorLiberado": 1000000.0,
+   "valorContrapartida": 300625.29,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "59000.003703/2001-21"
+  },
+  {
+   "id": 367707011,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2007-12-28",
+   "dataFinalVigencia": "2011-04-07",
+   "dataPublicacao": "2007-12-31",
+   "dataUltimaLiberacao": "2010-08-24",
+   "dataConclusao": "2026-11-13",
+   "dimConvenio": {
+    "codigo": "602561",
+    "objeto": "ESTE CONVENIO TEM POR OBJETO  CONCEDER APOIO FINANCEIRO  PARA O DESENVOLVIMENTO DE ACOES QUE VISAM PROPORCIONAR A SOCIEDADE A MELHORIA DA INFRA-ESTRUTURA DA REDE FISICA ESCOLAR, COM A CONSTRUCAO DE ESCOLA(S) CONFORME ESTABELECE O PROGRAMA NACIONAL DE REESTRUTURACAO E APARELHAGEM DA REDE ESCOLAR PUBLICA DE EDUCACAO INFANTIL - PROINF.NCIA.",
+    "numero": "830460/2007"
+   },
+   "situacao": "CONCLUÍDO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundo Nacional de Desenvolvimento da Educação",
+    "codigoSIAFI": "26298",
+    "cnpj": "00378257000181",
+    "sigla": "FNDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "153173",
+    "nome": "FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "26298",
+     "cnpj": "00378257000181",
+     "sigla": "FNDE",
+     "nome": "Fundo Nacional de Desenvolvimento da Educação"
+    },
+    "orgaoMaximo": {
+     "codigo": "26000",
+     "sigla": "MEC",
+     "nome": "Ministério da Educação"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": 500877,
+    "codigo": "001",
+    "descricao": "CONVENIO"
+   },
+   "valor": 940695.76,
+   "valorLiberado": 940695.76,
+   "valorContrapartida": 9501.98,
+   "valorDaUltimaLiberacao": 240695.76,
+   "numeroProcesso": "23400003179200724"
+  },
+  {
+   "id": 369305700,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2024-08-06",
+   "dataFinalVigencia": "2027-08-05",
+   "dataPublicacao": "2024-08-08",
+   "dataUltimaLiberacao": "2025-11-24",
+   "dataConclusao": "2027-08-05",
+   "dimConvenio": {
+    "codigo": "966817",
+    "objeto": "Recapeamento Asfaltico em CBUQ de diversas vias urbanas no municipio de Junqueiropolis/SP.",
+    "numero": "21989/2024"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 384205.0,
+   "valorLiberado": 384205.0,
+   "valorContrapartida": 15368.0,
+   "valorDaUltimaLiberacao": 384205.0,
+   "numeroProcesso": "219892024"
+  },
+  {
+   "id": 369312290,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2024-07-29",
+   "dataFinalVigencia": "2027-07-05",
+   "dataPublicacao": "2024-07-31",
+   "dataUltimaLiberacao": "2025-11-24",
+   "dataConclusao": "2027-07-05",
+   "dimConvenio": {
+    "codigo": "965207",
+    "objeto": "Recapeamento Asfaltico em CBUQ de diversas vias urbanas no municipio de Junqueiropolis/SP.",
+    "numero": "14372/2024"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 385293.0,
+   "valorLiberado": 385293.0,
+   "valorContrapartida": 15411.0,
+   "valorDaUltimaLiberacao": 385293.0,
+   "numeroProcesso": "143722024"
+  },
+  {
+   "id": 369379878,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2016-12-13",
+   "dataFinalVigencia": "2021-06-30",
+   "dataPublicacao": "2016-12-19",
+   "dataUltimaLiberacao": "2019-05-17",
+   "dataConclusao": "2021-06-30",
+   "dimConvenio": {
+    "codigo": "839861",
+    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
+    "numero": "33410/2016"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 1120212,
+    "cpfFormatado": "",
+    "cnpjFormatado": "51.274.850/0001-19",
+    "numeroInscricaoSocial": "",
+    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
+    "tipo": "Entidades Sem Fins Lucrativos"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "250107",
+    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "302",
+    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
+    "funcao": {
+     "codigoFuncao": "10",
+     "descricaoFuncao": "Saúde"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 278950.0,
+   "valorLiberado": 278950.0,
+   "valorContrapartida": 25949.65,
+   "valorDaUltimaLiberacao": 139475.0,
+   "numeroProcesso": "0334102016"
+  },
+  {
+   "id": 371866923,
+   "dataReferencia": "2026-12-11",
    "dataInicioVigencia": "2018-07-31",
    "dataFinalVigencia": "2022-07-05",
    "dataPublicacao": "2018-08-03",
@@ -5136,6 +3932,1210 @@
    "valorContrapartida": 204475.21,
    "valorDaUltimaLiberacao": 89142.86,
    "numeroProcesso": "353102018"
+  },
+  {
+   "id": 371866987,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2019-12-31",
+   "dataFinalVigencia": "2022-12-05",
+   "dataPublicacao": "2020-01-06",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2022-12-05",
+   "dimConvenio": {
+    "codigo": "884072",
+    "objeto": "ESTRUTURACAO DA REDE DE SERVICOS DO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)  CONSTRUCAO DE CENTRO DE REFERENCIA DE ASSISTENCIA SOCIAL  CRAS.",
+    "numero": "03986/2019"
+   },
+   "situacao": "CONVÊNIO ANULADO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vínculo direto",
+    "codigoSIAFI": "55000",
+    "cnpj": "05526783000165",
+    "sigla": "MDS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "55000",
+     "sigla": "MDS",
+     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "550015",
+    "nome": "PROJETO DE OPERACION. DOS PROGRAMAS DA SNAS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "55000",
+     "cnpj": "05526783000165",
+     "sigla": "MDS",
+     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "55000",
+     "sigla": "MDS",
+     "nome": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 382000.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 4000.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "71000013517201925"
+  },
+  {
+   "id": 371878955,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2021-10-22",
+   "dataFinalVigencia": "2024-09-05",
+   "dataPublicacao": "2021-10-25",
+   "dataUltimaLiberacao": "2024-03-13",
+   "dataConclusao": "2024-09-05",
+   "dimConvenio": {
+    "codigo": "917618",
+    "objeto": "Pavimentacao asfaltica de diversas vias urbanas no municipio de Junqueiropolis/SP.",
+    "numero": "41381/2021"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 287306.0,
+   "valorLiberado": 287306.0,
+   "valorContrapartida": 51692.32,
+   "valorDaUltimaLiberacao": 287306.0,
+   "numeroProcesso": "413812021"
+  },
+  {
+   "id": 371927271,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2009-12-31",
+   "dataFinalVigencia": "2015-09-05",
+   "dataPublicacao": "2010-01-12",
+   "dataUltimaLiberacao": "2015-02-12",
+   "dataConclusao": "2015-09-05",
+   "dimConvenio": {
+    "codigo": "719886",
+    "objeto": "Construcao de Praca Publica, no municipio e comarca de Junqueiropolis, Estado de Sao Paulo.",
+    "numero": "02172/2009"
+   },
+   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Turismo - Unidades com vínculo direto",
+    "codigoSIAFI": "54000",
+    "cnpj": "05457283000119",
+    "sigla": "MTUR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "540007",
+    "nome": "CAIXA - SNINFRA",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "54000",
+     "cnpj": "05457283000119",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "301",
+    "descricaoSubfuncap": "Atenção básica",
+    "funcao": {
+     "codigoFuncao": "26",
+     "descricaoFuncao": "TRANSPORTE"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 121875.0,
+   "valorLiberado": 121875.0,
+   "valorContrapartida": 70642.42,
+   "valorDaUltimaLiberacao": 10493.44,
+   "numeroProcesso": "021723/2009"
+  },
+  {
+   "id": 376547259,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2004-12-27",
+   "dataFinalVigencia": "2006-06-27",
+   "dataPublicacao": "2004-12-29",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": null,
+   "dimConvenio": {
+    "codigo": "533311",
+    "objeto": "MELHORIAS SANITARIAS DOMICILIARES",
+    "numero": "EP 1923/04"
+   },
+   "situacao": "EXCLUÍDO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundação Nacional de Saúde",
+    "codigoSIAFI": "36211",
+    "cnpj": "26989350000116",
+    "sigla": "FNS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "255000",
+    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36211",
+     "cnpj": "26989350000116",
+     "sigla": "FNS",
+     "nome": "Fundação Nacional de Saúde"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": 500877,
+    "codigo": "001",
+    "descricao": "CONVENIO"
+   },
+   "valor": 39964.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 1236.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "25100.042036/04-03"
+  },
+  {
+   "id": 376834165,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2025-12-31",
+   "dataFinalVigencia": "2026-12-12",
+   "dataPublicacao": "2026-01-21",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2026-12-12",
+   "dimConvenio": {
+    "codigo": "990037",
+    "objeto": "81o Aniversario de Junqueiropolis",
+    "numero": "068317/2025"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Turismo - Unidades com vínculo direto",
+    "codigoSIAFI": "54000",
+    "cnpj": "05457283000119",
+    "sigla": "MTUR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "540012",
+    "nome": "SNPTUR - CONVENIOS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "54000",
+     "cnpj": "05457283000119",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 300000.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 1000.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "72031011799202570"
+  },
+  {
+   "id": 376834229,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2010-10-27",
+   "dataFinalVigencia": "2013-09-05",
+   "dataPublicacao": "2010-11-08",
+   "dataUltimaLiberacao": "2012-10-26",
+   "dataConclusao": "2013-09-05",
+   "dimConvenio": {
+    "codigo": "741428",
+    "objeto": "Pavimentacao asfaltica e construcao de guias e sarjetas de concreto na Rua Alberto Nucci - Vila Santa Ruth e Rua Cezar Montroni - Vila Santo Antonio, neste municipio e comarca de Junqueiropolis, Estado de Sao Paulo",
+    "numero": "26179/2010"
+   },
+   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Turismo - Unidades com vínculo direto",
+    "codigoSIAFI": "54000",
+    "cnpj": "05457283000119",
+    "sigla": "MTUR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "540007",
+    "nome": "CAIXA - SNINFRA",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "54000",
+     "cnpj": "05457283000119",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 97500.0,
+   "valorLiberado": 97500.0,
+   "valorContrapartida": 16354.93,
+   "valorDaUltimaLiberacao": 809.25,
+   "numeroProcesso": "026179/2010"
+  },
+  {
+   "id": 376864558,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2021-12-29",
+   "dataFinalVigencia": "2027-06-28",
+   "dataPublicacao": "2021-12-31",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2027-06-28",
+   "dimConvenio": {
+    "codigo": "920933",
+    "objeto": "Aquisicao de caminhoes e outros veiculos a serem utilizados nas atividades de coleta e transporte de materiais reciclaveis.",
+    "numero": "01583/2021"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 368317908,
+    "cpfFormatado": "",
+    "cnpjFormatado": "27.572.462/0001-30",
+    "numeroInscricaoSocial": "",
+    "nome": "COOPERJUNQ - COOPERATIVA DE TRABALHO DOS CATADORES DE MATERIAIS RECICLAVEIS DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "COOPERJUNQ - COOPERATIVA DE TRABALHO DOS CATADORES DE MATERIAIS RECICLAVEIS DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "COOPERJUNQ",
+    "tipo": "Entidades Empresariais Privadas"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundação Nacional de Saúde",
+    "codigoSIAFI": "36211",
+    "cnpj": "26989350000116",
+    "sigla": "FNS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "255000",
+    "nome": "FUNDACAO NACIONAL DE SAUDE - DF",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36211",
+     "cnpj": "26989350000116",
+     "sigla": "FNS",
+     "nome": "Fundação Nacional de Saúde"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 583000.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 0.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "25100007472202129"
+  },
+  {
+   "id": 376933687,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2018-07-31",
+   "dataFinalVigencia": "2022-07-05",
+   "dataPublicacao": "2018-08-03",
+   "dataUltimaLiberacao": "2020-04-29",
+   "dataConclusao": "2022-07-05",
+   "dimConvenio": {
+    "codigo": "875864",
+    "objeto": "Infraestrutura urbana - Recapeamento asfaltico em CBUQ, em vias de circulacao no municipio de Junqueiropolis/SP, em trechos da Rua Duque de Caxias, Rua Curitiba, Avenida Bandeirantes, Rua Sao Salvador, Rua Belo Horizonte e Avenida Junqueira.",
+    "numero": "35322/2018"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 222857.14,
+   "valorLiberado": 222857.14,
+   "valorContrapartida": 168207.71,
+   "valorDaUltimaLiberacao": 89142.86,
+   "numeroProcesso": "353222018"
+  },
+  {
+   "id": 376933751,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2016-10-14",
+   "dataFinalVigencia": "2020-03-30",
+   "dataPublicacao": "2016-10-18",
+   "dataUltimaLiberacao": "2018-06-26",
+   "dataConclusao": "2020-03-30",
+   "dimConvenio": {
+    "codigo": "830182",
+    "objeto": "Infraestrutura urbana - Recapeamento asfaltico de vias de circulacao em CBUQ no municipio de Junqueiropolis/SP.",
+    "numero": "16890/2016"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério das Cidades - Unidades com vínculo direto",
+    "codigoSIAFI": "56000",
+    "cnpj": "05465986000199",
+    "sigla": "MCID",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "175004",
+    "nome": "CAIXA ECONOMICA FEDERAL - PROGRAMAS SOCIAIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56000",
+     "cnpj": "05465986000199",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "451",
+    "descricaoSubfuncap": "infra-estrutura urbana",
+    "funcao": {
+     "codigoFuncao": "15",
+     "descricaoFuncao": "Urbanismo"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 245850.0,
+   "valorLiberado": 245850.0,
+   "valorContrapartida": 81800.19,
+   "valorDaUltimaLiberacao": 122925.0,
+   "numeroProcesso": "0168902016"
+  },
+  {
+   "id": 377076910,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2010-12-15",
+   "dataFinalVigencia": "2015-03-05",
+   "dataPublicacao": "2010-12-24",
+   "dataUltimaLiberacao": "2014-07-25",
+   "dataConclusao": "2015-03-05",
+   "dimConvenio": {
+    "codigo": "742816",
+    "objeto": "Pavimentacao Asfaltica da Rua Luiz Chignolli, Rua Sao Paulo e Rua D. Pedro II, neste municipio.",
+    "numero": "32753/2010"
+   },
+   "situacao": "PRESTAÇÃO DE CONTAS APROVADA",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério do Turismo - Unidades com vínculo direto",
+    "codigoSIAFI": "54000",
+    "cnpj": "05457283000119",
+    "sigla": "MTUR",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "540007",
+    "nome": "CAIXA - SNINFRA",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "54000",
+     "cnpj": "05457283000119",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "54000",
+     "sigla": "MTUR",
+     "nome": "Ministério do Turismo"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "301",
+    "descricaoSubfuncap": "Atenção básica",
+    "funcao": {
+     "codigoFuncao": "26",
+     "descricaoFuncao": "TRANSPORTE"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 146250.0,
+   "valorLiberado": 146250.0,
+   "valorContrapartida": 6232.14,
+   "valorDaUltimaLiberacao": 1740.37,
+   "numeroProcesso": "032753/2010"
+  },
+  {
+   "id": 377274414,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2026-06-01",
+   "dataFinalVigencia": "2027-11-23",
+   "dataPublicacao": "2026-06-09",
+   "dataUltimaLiberacao": null,
+   "dataConclusao": "2027-11-23",
+   "dimConvenio": {
+    "codigo": "998646",
+    "objeto": "AQUISICAO DE EQUIPAMENTO E MATERIAL PERMANENTE",
+    "numero": "23376/2026"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 1120212,
+    "cpfFormatado": "",
+    "cnpjFormatado": "51.274.850/0001-19",
+    "numeroInscricaoSocial": "",
+    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
+    "tipo": "Entidades Sem Fins Lucrativos"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "257001",
+    "nome": "DIRETORIA EXECUTIVA DO FUNDO NAC. DE SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "-1",
+    "descricaoSubfuncap": "Sem informação",
+    "funcao": {
+     "codigoFuncao": "-1",
+     "descricaoFuncao": "Sem informação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 400000.0,
+   "valorLiberado": 0.0,
+   "valorContrapartida": 1242.0,
+   "valorDaUltimaLiberacao": 0.0,
+   "numeroProcesso": "25000074309202612"
+  },
+  {
+   "id": 377428340,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2016-12-31",
+   "dataFinalVigencia": "2022-04-05",
+   "dataPublicacao": "2017-01-06",
+   "dataUltimaLiberacao": "2021-04-29",
+   "dataConclusao": "2022-04-05",
+   "dimConvenio": {
+    "codigo": "842658",
+    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
+    "numero": "40444/2016"
+   },
+   "situacao": "NORMAL",
+   "convenente": {
+    "id": 1120212,
+    "cpfFormatado": "",
+    "cnpjFormatado": "51.274.850/0001-19",
+    "numeroInscricaoSocial": "",
+    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
+    "tipo": "Entidades Sem Fins Lucrativos"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "250107",
+    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "302",
+    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
+    "funcao": {
+     "codigoFuncao": "10",
+     "descricaoFuncao": "Saúde"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 299910.0,
+   "valorLiberado": 299910.0,
+   "valorContrapartida": 0.0,
+   "valorDaUltimaLiberacao": 59982.0,
+   "numeroProcesso": "0404442016"
+  },
+  {
+   "id": 377567286,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2020-07-15",
+   "dataFinalVigencia": "2027-06-05",
+   "dataPublicacao": "2020-07-17",
+   "dataUltimaLiberacao": "2026-01-29",
+   "dataConclusao": "2027-06-05",
+   "dimConvenio": {
+    "codigo": "900867",
+    "objeto": "REFORMA DE UNIDADE DE ATENCAO ESPECIALIZADA EM SAUDE",
+    "numero": "06911/2020"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 1120212,
+    "cpfFormatado": "",
+    "cnpjFormatado": "51.274.850/0001-19",
+    "numeroInscricaoSocial": "",
+    "nome": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "SANTA CASA JUNQUEIROPOLIS",
+    "tipo": "Entidades Sem Fins Lucrativos"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Ministério da Saúde - Unidades com vínculo direto",
+    "codigoSIAFI": "36000",
+    "cnpj": "00394544000185",
+    "sigla": "SAÚDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "250107",
+    "nome": "CEF-PROGRAMAS DO MINISTERIO DA SAUDE",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "36000",
+     "cnpj": "00394544000185",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde - Unidades com vínculo direto"
+    },
+    "orgaoMaximo": {
+     "codigo": "36000",
+     "sigla": "SAÚDE",
+     "nome": "Ministério da Saúde"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "302",
+    "descricaoSubfuncap": "Assistência hospitalar e ambulatorial",
+    "funcao": {
+     "codigoFuncao": "10",
+     "descricaoFuncao": "Saúde"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 250965.0,
+   "valorLiberado": 250965.0,
+   "valorContrapartida": 146473.42,
+   "valorDaUltimaLiberacao": 250965.0,
+   "numeroProcesso": "69112020"
+  },
+  {
+   "id": 378715244,
+   "dataReferencia": "2026-12-11",
+   "dataInicioVigencia": "2025-12-31",
+   "dataFinalVigencia": "2029-04-05",
+   "dataPublicacao": "2026-01-07",
+   "dataUltimaLiberacao": "2026-09-01",
+   "dataConclusao": "2029-04-05",
+   "dimConvenio": {
+    "codigo": "992003",
+    "objeto": "Provisao de Unidades Habitacionais Urbanas do Programa Minha Casa, Minha Vida - FNHIS Sub 50 no Municipio de Junqueiropolis/SP.",
+    "numero": "41376/2025"
+   },
+   "situacao": "EM EXECUÇÃO",
+   "convenente": {
+    "id": 4820083,
+    "cpfFormatado": "",
+    "cnpjFormatado": "44.881.449/0001-81",
+    "numeroInscricaoSocial": "",
+    "nome": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "razaoSocialReceita": "MUNICIPIO DE JUNQUEIROPOLIS",
+    "nomeFantasiaReceita": "JUNQUEIROPOLIS GABINETE DO PREFEITO",
+    "tipo": "Administração Pública Municipal"
+   },
+   "localidadePessoa": {
+    "id": 3,
+    "descricao": "Municipal"
+   },
+   "municipioConvenente": {
+    "codigoIBGE": "3526001",
+    "nomeIBGE": "JUNQUEIRÓPOLIS",
+    "codigoRegiao": "3",
+    "nomeRegiao": "SUDESTE",
+    "pais": "BRASIL",
+    "uf": {
+     "sigla": "SÃO PAULO",
+     "nome": "SP"
+    }
+   },
+   "orgao": {
+    "nome": "Fundo Nacional de Habitação de Interesse Social",
+    "codigoSIAFI": "56902",
+    "cnpj": "05465986000601",
+    "sigla": "FNHIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "unidadeGestora": {
+    "codigo": "560018",
+    "nome": "CAIXA ECONOMICA FEDERAL - FNHIS",
+    "descricaoPoder": "EXECUTIVO",
+    "orgaoVinculado": {
+     "codigoSIAFI": "56902",
+     "cnpj": "05465986000601",
+     "sigla": "FNHIS",
+     "nome": "Fundo Nacional de Habitação de Interesse Social"
+    },
+    "orgaoMaximo": {
+     "codigo": "56000",
+     "sigla": "MCID",
+     "nome": "Ministério das Cidades"
+    }
+   },
+   "subfuncao": {
+    "codigoSubfuncao": "482",
+    "descricaoSubfuncap": "Habitação urbana",
+    "funcao": {
+     "codigoFuncao": "16",
+     "descricaoFuncao": "Habitação"
+    }
+   },
+   "tipoInstrumento": {
+    "id": -2,
+    "codigo": "-2",
+    "descricao": "Não se aplica"
+   },
+   "valor": 2800000.0,
+   "valorLiberado": 1568000.0,
+   "valorContrapartida": 0.0,
+   "valorDaUltimaLiberacao": 420000.0,
+   "numeroProcesso": "413762025"
   }
  ],
  "tipos_transferencia": [
