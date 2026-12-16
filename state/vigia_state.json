@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236605,
+  "last_update_id": 416236610,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "d554943d16e152bcc217161942009bd71db76d10",
+          "sig": "cab6d57bda55e33aa88d5c3939ae78c4a5f50e98",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1276,7 +1276,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "95a5521c5da59a580530388e45eda256bf5a7996",
+          "sig": "bf0bf60f30acd293d36a89789977e578427bafde",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1655,7 +1655,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "fc818600f5d28742ad526bf9bc9255b736641829",
+          "sig": "3c807ca275b2f8d1bade0e8ba3c29879a334fc5d",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2615,6 +2615,31 @@
           ],
           "links": {},
           "chave_v": 3
+        },
+        {
+          "termo": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+          "criado": "16/12 09:42",
+          "vistos": [],
+          "sig": ""
+        },
+        {
+          "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
+          "criado": "16/12 09:44",
+          "vistos": [],
+          "sig": "295d2415c7d6a97e900aed551ddffb2c1da4ba8f",
+          "ja_vistos": [
+            "Presidente Prudente e Região",
+            "Com El Niño forte à vista, Defesa Civil distribui kits e reforça estrutura de municípios do Oeste Paulista",
+            "Cadela caramelo coloca cabeça em cano para espiar faxina, fica presa e mobiliza bombeiros no interior de SP",
+            "Aniversários com shows, espetáculos teatrais e estreia de 'Entrando Numa Grande Fria': confira as atrações culturais do Oeste Paulista",
+            "Homem é condenado a 30 anos por estupro de vulnerável contra a própria filha em Junqueirópolis",
+            "Polícia Ambiental apreende itens de pesca proibidos e adverte pescadores durante pré-piracema no interior de SP",
+            "VÍDEO: motociclista fica ferido após colidir contra carro em cruzamento de avenida no interior de SP",
+            "Veja o resultado da votação em cada cidade da região de Presidente Prudente",
+            "Daniel, João Bosco e Vinicius, festival de cerâmicas e festas: confira as principais atrações culturais do Oeste Paulista",
+            "princípios editoriais",
+            "política de privacidade"
+          ]
         }
       ],
       "aguardando": {},
@@ -2809,7 +2834,9 @@
         "limite_dia": 15
       },
       "ultimos": {
-        "993d2e8f": "https://www.dracena.sp.gov.br/"
+        "993d2e8f": "https://www.dracena.sp.gov.br/",
+        "9320fd70": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+        "abc00450": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/"
       },
       "materias_enviadas": [
         "www.dracena.sp.gov.br:113831",
@@ -4888,7 +4915,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "0c438f51b3d4def4068d5b46b20dcc4727dcc977",
+          "sig": "1f067356d9d7a28eec7b9fa0b7e16ffe26ba1c69",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5393,7 +5420,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "319eaf5eca755801fd4cb129f1e6df8b663fa79d",
+          "sig": "f40925ea91e946fe3e2a3d8bc2f7899e19d9d967",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5882,7 +5909,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "20eef7ca52c9efd3ccf89519459fd90180aa84be",
+          "sig": "a29a85ea1e25c8a1ae4ac211599a5c4725b09e60",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8078,7 +8105,7 @@
   "menu_ids": {
     "-1005740504197": 928,
     "-5550199099": 389,
-    "551453458": 403,
+    "551453458": 417,
     "-5429060426": 388
   }
 }
