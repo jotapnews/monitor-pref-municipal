@@ -1716,6 +1716,14 @@
       "data": "16/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7510/preservacao-da-historia/",
       "visto_em": "16/12/2026 17:16"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Solidariedade",
+      "resumo": "Fundo Social de Adamantina recebe 646 quilos de alimentos arrecadados em apresentação da Companhia...",
+      "data": "16/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7511/solidariedade/",
+      "visto_em": "16/12/2026 17:31"
     }
   ],
   "imprensa_news": [
@@ -2704,6 +2712,17 @@
         "Dracena"
       ],
       "visto_em": "16/12/2026 15:04"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Flórida Paulista confirma 52 casos de Covid-19 em 15 dias",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/uncategorized/florida-paulista-confirma-52-casos-de-covid-19-em-15-dias/",
+      "cidades": [
+        "Flórida Paulista"
+      ],
+      "visto_em": "16/12/2026 17:31"
     }
   ],
   "imprensa_descartados": [
@@ -2971,7 +2990,9 @@
     "https://altapaulistanews.com.br/saopaulo/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/",
     "https://altapaulistanews.com.br/economia/luiz-marinho-critica-resistencia-empresarial-a-reducao-da-jornada/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/comerciante-e-indiciado-por-venda-irregular-de-cigarros-eletronicos-no-interior-de-sp-apos-apreensao-de-centenas-de-produtos.ghtml",
-    "https://altapaulistanews.com.br/geral/sete-homens-sao-presos-pela-pm-por-roubo-a-residencia-em-ribeirao-pires/"
+    "https://altapaulistanews.com.br/geral/sete-homens-sao-presos-pela-pm-por-roubo-a-residencia-em-ribeirao-pires/",
+    "https://altapaulistanews.com.br/saopaulo/governo-de-sao-paulo-destina-mais-de-r-77-milhoes-para-atender-167-mil-atingidos-pelas-chuvas-em-11-cidades/",
+    "https://altapaulistanews.com.br/brasil/sao-paulo-confirma-segunda-morte-por-mpox-em-2026/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7693,7 +7714,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1108,
+  "aviso_varredura_id": 1111,
   "audios_enviados": [
     {
       "id": 159,
@@ -7786,7 +7807,7 @@
       "em": "2026-12-16 15:02"
     }
   ],
-  "ultima_varredura": "2026-12-16 17:23",
+  "ultima_varredura": "2026-12-16 17:30",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8424,7 +8445,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1110
+    "-1005740504197": 1112
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
