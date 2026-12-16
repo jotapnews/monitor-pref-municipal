@@ -1496,6 +1496,14 @@
       "data": "15/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7506/evento-e-reuniao/",
       "visto_em": "15/12/2026 18:16"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "EVENTO DESTAQUES DO ANO HOMENAGEIA ESTUDANTES, PROFESSORA E PROFISSIONAIS DA EDUCAÇÃO EM DRACENA",
+      "resumo": "O Lions Clube de Dracena, em parceria com a Secretaria de Educação, realizou o evento Destaques do...",
+      "data": "16/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113834/evento-destaques-do-ano-homenageia-estudantes-professora-e-profissionais-da-educacao-em-dracena/",
+      "visto_em": "16/12/2026 10:18"
     }
   ],
   "imprensa_news": [
@@ -2395,6 +2403,17 @@
         "Dracena"
       ],
       "visto_em": "16/12/2026 09:57"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Corpo de homem é encontrado dentro de carro estacionado em Dracena",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/policia/corpo-de-homem-e-encontrado-dentro-de-carro-estacionado-em-dracena/",
+      "cidades": [
+        "Dracena"
+      ],
+      "visto_em": "16/12/2026 10:19"
     }
   ],
   "imprensa_descartados": [
@@ -2639,7 +2658,8 @@
     "https://altapaulistanews.com.br/capital/pm-interrompe-roubo-a-residencia-e-prende-quatro-homens-na-zona-norte-de-sp/",
     "https://altapaulistanews.com.br/policia/policia-civil-de-sp-investiga-rede-suspeita-de-movimentar-r-261-milhoes-em-fraudes-eletronicas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/motociclista-se-recupera-apos-ser-atingido-por-placas-de-metal-durante-ventania-no-interior-de-sp-foi-um-susto.ghtml",
-    "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-trafico-de-drogas-na-rodovia-dos-imigrantes/"
+    "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-trafico-de-drogas-na-rodovia-dos-imigrantes/",
+    "https://altapaulistanews.com.br/brasil/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7352,7 +7372,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 966,
+  "aviso_varredura_id": 968,
   "audios_enviados": [
     {
       "id": 159,
@@ -7440,7 +7460,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 10:11",
+  "ultima_varredura": "2026-12-16 10:18",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8074,7 +8094,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 967
+    "-1005740504197": 969
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
