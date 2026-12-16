@@ -2510,6 +2510,17 @@
         "Osvaldo Cruz"
       ],
       "visto_em": "16/12/2026 10:26"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Polícia Civil investiga morte de homem de 65 anos encontrado dentro de carro em Dracena",
+      "resumo": "Morte em Dracena: Polícia Civil investiga o caso de um homem de 65 anos encontrado sem vida dentro de um carro estacionado perto do Teatro Municipal da cidade.",
+      "data": "16/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/policia-civil-investiga-morte-de-homem-encontrado-dentro-de-carro-em-dracena.ghtml",
+      "cidades": [
+        "Dracena"
+      ],
+      "visto_em": "16/12/2026 11:47"
     }
   ],
   "imprensa_descartados": [
@@ -7470,7 +7481,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 995,
+  "aviso_varredura_id": 997,
   "audios_enviados": [
     {
       "id": 159,
@@ -7558,7 +7569,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 11:38",
+  "ultima_varredura": "2026-12-16 11:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8192,7 +8203,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 996
+    "-1005740504197": 998
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
