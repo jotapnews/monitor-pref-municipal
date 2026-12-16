@@ -2362,6 +2362,28 @@
       "link": "https://folharegionalnet.com.br/manchetes/florida-recurso-viabilizado-pelo-vereador-dario-garante-implantacao-de-tres-lombadas-no-centro-da-cidade/",
       "cidades": [],
       "visto_em": "16/12/2026 08:44"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "JUNQUEIRÓPOLIS: 2º Campeonato Municipal de Basquete arrecada mais de 150 litros de leite",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/junqueiropolis-2o-campeonato-municipal-de-basquete-arrecada-mais-de-150-litros-de-leite/",
+      "cidades": [
+        "Junqueirópolis"
+      ],
+      "visto_em": "16/12/2026 08:51"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "PACAEMBU: Maioria dos vereadores rejeita criação de comissão para apurar apontamentos da Promotoria sobre o Conselho Tutelar",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/pacaembu-maioria-dos-vereadores-rejeita-criacao-de-comissao-para-apurar-apontamentos-da-promotoria-sobre-o-conselho-tutelar/",
+      "cidades": [
+        "Pacaembu"
+      ],
+      "visto_em": "16/12/2026 08:51"
     }
   ],
   "imprensa_descartados": [
@@ -7312,7 +7334,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 895,
+  "aviso_varredura_id": 897,
   "audios_enviados": [
     {
       "id": 159,
@@ -7400,7 +7422,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 08:43",
+  "ultima_varredura": "2026-12-16 08:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8034,7 +8056,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 896
+    "-1005740504197": 898
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
