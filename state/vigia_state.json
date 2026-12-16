@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236587,
+  "last_update_id": 416236604,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "3166ac1daeb4a5b66ebe9dc8d34dc38b7c8726c4",
+          "sig": "ffe658a3afa837f47ea1796d21440b00ffb6f046",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1276,7 +1276,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "400544b0df174fb693b828db8c1bf3ab815577be",
+          "sig": "e34d0893c3c321dd6c282ba7bff9c0a097ffda63",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1581,11 +1581,13 @@
               }
             ]
           }
-        }
+        },
+        "limite_dia": 30
       },
       "ultimos": {
         "f2595a25": "https://www.dracena.sp.gov.br/portal/diario-oficial",
-        "44de6d41": "Mayra Amô zumba cara hein ?"
+        "44de6d41": "Mayra Amô zumba cara hein ?",
+        "9320fd70": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
       },
       "materias_enviadas": [
         "www.dracena.sp.gov.br:1850",
@@ -1653,7 +1655,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "e026543c15e2c857065bc1a8e0d360d2379e9c10",
+          "sig": "8c7c16ca4dde13a2997cafb6743edd8b7ba80f8e",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2803,7 +2805,8 @@
               }
             ]
           }
-        }
+        },
+        "limite_dia": 15
       },
       "ultimos": {
         "993d2e8f": "https://www.dracena.sp.gov.br/"
@@ -2827,7 +2830,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "83affab597d23953e8ec089a2a33ff6e90de6db4",
+          "sig": "2f3b510245dd974e51a14e792483e4004b016ae4",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4838,7 +4841,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "f4f591a2abb1b91f83445023db1760b3f2cee4cb",
+          "sig": "65f2bf690618cee9245589d5c5d1c7fa01315b77",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4885,7 +4888,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "4ad773b160179603f2cb811de6c0628182d0da0f",
+          "sig": "2c8cfc4815bac1472f10af01a7a205be85fd6037",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5390,7 +5393,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "d1eb9dd9b7639e220cb90a0546a9b49088f24e68",
+          "sig": "8886df5ca84047493a86496d7006a7d8b55cc323",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5879,7 +5882,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "9ccd0e5c15b59574577fbad8de95eca160e50fd9",
+          "sig": "48e0ccfa0277d8d6123cea7884bdd1b112c39758",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8073,9 +8076,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 884,
+    "-1005740504197": 926,
     "-5550199099": 389,
-    "551453458": 387,
+    "551453458": 403,
     "-5429060426": 388
   }
 }
