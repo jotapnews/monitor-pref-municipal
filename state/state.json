@@ -2625,7 +2625,9 @@
     "https://altapaulistanews.com.br/geral/defesa-civil-amplia-em-1-172-o-envio-de-alertas-cell-broadcast-e-intensifica-prevencao-diante-das-chuvas-em-sao-paulo/",
     "https://altapaulistanews.com.br/policia/cao-farejador-ajuda-a-encontrar-mais-de-8-kg-de-drogas-e-casal-e-preso-na-zona-leste-de-sao-paulo/",
     "https://altapaulistanews.com.br/brasil/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba/",
-    "https://altapaulistanews.com.br/capital/pm-interrompe-roubo-a-residencia-e-prende-quatro-homens-na-zona-norte-de-sp/"
+    "https://altapaulistanews.com.br/capital/pm-interrompe-roubo-a-residencia-e-prende-quatro-homens-na-zona-norte-de-sp/",
+    "https://altapaulistanews.com.br/policia/policia-civil-de-sp-investiga-rede-suspeita-de-movimentar-r-261-milhoes-em-fraudes-eletronicas/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/motociclista-se-recupera-apos-ser-atingido-por-placas-de-metal-durante-ventania-no-interior-de-sp-foi-um-susto.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7338,7 +7340,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 931,
+  "aviso_varredura_id": 933,
   "audios_enviados": [
     {
       "id": 159,
@@ -7426,7 +7428,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 09:27",
+  "ultima_varredura": "2026-12-16 09:34",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8060,7 +8062,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 932
+    "-1005740504197": 934
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
