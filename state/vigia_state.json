@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "3237a412482c3c86ef550cb0862238478e531598",
+          "sig": "8162c0d6726b3311599fbaa0b4e323a98910b8fc",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1273,7 +1273,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "2320e997aec5ebe49e8cdf12190179f7162bb8ed",
+          "sig": "64877f244f2afb2f06e01f90ef93af87d4c90036",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1647,7 +1647,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "5209cb0eeaf89ed6492773a7aeeec140a83c9356",
+          "sig": "9c38190df8227a13c54a9d3cafcb234e6c5b6cd6",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -4876,7 +4876,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "ab0d911dc18a661334bc04e4f8be7a3361a23d89",
+          "sig": "937090b0b4894626983eed868c7037e3c325863a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5381,7 +5381,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "d85d8f4c3074eb52f9c5a0b6f746a9935c65802a",
+          "sig": "c2b22813294869b8c5a5c5a0adc80eb028be0855",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5870,7 +5870,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "34c4789f3ace61ca59397afee703da166b71602d",
+          "sig": "889ce05e26a158a46c9d3a83d74f042e20297a97",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6935,7 +6935,7 @@
           "R$ 295.232,41 — orrogado o prazo de vigência do contrato nº 022/2026, bem como os quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
       },
-      "v": 4
+      "v": 5
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1809": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1809",
@@ -7171,7 +7171,7 @@
           "R$ 5.530,50 — UBRIFICANTE E ACIONAR OU ROMPER QUALQUER TIPO DE DISPOSITIVO COM SUBSTÂNCIA LUBRIFICANTE - MARCA: COLOPLAST - 450 UNIDADES - R$ 12,29/UNIDADE - Valor:"
         ]
       },
-      "v": 4
+      "v": 5
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807",
@@ -7313,7 +7313,7 @@
           "R$ 40.140,00 — do o prazo de vigência do contrato nº 300/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
       },
-      "v": 4
+      "v": 5
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806",
@@ -7498,7 +7498,7 @@
           "R$ 26.418,96 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 232/2025 até 31 de dezembro de 2027, totalizando o valor de"
         ]
       },
-      "v": 4
+      "v": 5
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1805": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1805",
@@ -7611,7 +7611,7 @@
           "R$ 21,45 — Validade mínima de 120 dias a contar da data de entrega – Marca: GOLF BEEF – 2.650 unidades x"
         ]
       },
-      "v": 4
+      "v": 5
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1804": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1804",
@@ -8057,7 +8057,7 @@
           "R$ 13.624,32 — do o prazo de vigência do contrato nº 096/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
       },
-      "v": 4
+      "v": 5
     }
   },
   "menu_ids": {
