@@ -66,7 +66,8 @@
     "prop_96da0b8732",
     "prop_a4f2811580",
     "do_4c06a04052",
-    "do_b707ba583f"
+    "do_b707ba583f",
+    "do_f66da7289e"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -121,7 +122,8 @@
     "31b552e8a255",
     "07ac4924ab40",
     "df830ba232f9",
-    "2d463ff16fda"
+    "2d463ff16fda",
+    "25f6a96f2d97"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1008,6 +1010,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "15/12/2026 17:19",
       "message_id": 769
+    },
+    "do_f66da7289e": {
+      "id": "do_f66da7289e",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1437 — Dracena",
+      "resumo": "Resumo automático do PDF (72 páginas — não precisa abrir para entender):\n• TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.218/2026.\n• Termo de Colaboração será precedida de processo de inexigibilidade de chamamento público, no que tange aos — requisitos da Lei Federal n° 13.019/2014.\n• inexigibilidade relacionada à existência de lei que autorize a transferência e identifique expressamente a entidade — beneficiária.\n• inexigibilidade, permanece necessária a demonstração de que a entidade indicada possui capacidade para executar — adequadamente o objeto da parceria.\n• EDITAL DO PROCESSO SELETIVO – EDUCAÇÃO — N.° 002, DE 16 DE DEZEMBRO DE 2026\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Repasse de verba pública para parceria com entidade/instituição.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1887",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_20262816081392101653a77ae3ef9215ea2f0be7b3d2.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "16/12/2026 às 08h13",
+      "aviso": "",
+      "content_hash": "25f6a96f2d97",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 08:24",
+      "message_id": 885
     }
   },
   "viagens_cache": {
@@ -2301,6 +2322,17 @@
         "Santa Mercedes"
       ],
       "visto_em": "16/12/2026 06:02"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Depois de jacaré, cobra de grande porte é flagrada na ciclovia em Lucélia",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/depois-de-jacare-cobra-de-grande-porte-e-flagrada-na-ciclovia-em-lucelia/",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "16/12/2026 08:24"
     }
   ],
   "imprensa_descartados": [
@@ -7250,7 +7282,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 881,
+  "aviso_varredura_id": 886,
   "audios_enviados": [
     {
       "id": 159,
@@ -7333,7 +7365,7 @@
       "em": "2026-12-15 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-16 08:14",
+  "ultima_varredura": "2026-12-16 08:22",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7967,7 +7999,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 882
+    "-1005740504197": 887
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
