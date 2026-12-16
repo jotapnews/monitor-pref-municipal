@@ -73,7 +73,8 @@
     "pncp_5bae133101",
     "pncp_da69504081",
     "conc_1ef95df1f3",
-    "do_d1fa920d2e"
+    "do_d1fa920d2e",
+    "do_7865df7da0"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -135,7 +136,8 @@
     "9bbe2da34a5b",
     "7262244b2177",
     "063a53af1f74",
-    "8d253978e99f"
+    "8d253978e99f",
+    "0bb683b96349"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1148,6 +1150,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 16:03",
       "message_id": 1080
+    },
+    "do_7865df7da0": {
+      "id": "do_7865df7da0",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1705 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (12 páginas — não precisa abrir para entender):\n• PREGÃO ELETRÔNICO Nº 083/2025 – PROCESSO Nº 106/2025 — Prefeitura Municipal de Junqueirópolis/SP\n• EXTRATO DO TERMO ADITIVO Nº 237/2026\n• PREGÃO ELETRÔNICO Nº 025/2026 – PROCESSO Nº 027/2026 — Prefeitura Municipal de Junqueirópolis/SP\n• EXTRATO DO TERMO ADITIVO Nº 243/2026\n• CONCORRÊNCIA ELETRÔNICA Nº 002/2025 – PROCESSO Nº\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 114.910,08 — para: prorrogar o contrato nº 342/2025 até 31 de dezembro de 2027\n   🏢 54 | 📄 Extrato Do Termo Aditivo Nº 237/2026\n• R$ 49.700,00 — para: ficam prorrogados os prazos de execução e de vigência do Contrato nº 233/2025 até o dia 24 de março de 2027, de acordo com o protocolo nº 3861/2026, de 02 de dezembro de \n   🏢 Maycon Jean Del Bianco - CPF: 382 | 📄 Extrato Do Termo Aditivo Nº 246/2026\n• R$ 12.750,00 — para: fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 147/2026 até o dia 31 de dezembro de 2027\n   🏢 MMW PRODUTOS HOSPITALARES LTDA (Guarapuava/PR) | 📄 Extrato Do Termo Aditivo Nº 243/2026\n   (+ 8 valor(es) de itens/tabelas — ver PDF)\n👤 Nomes citados no PDF: Neto Furini (Elio Furini Neto)\n📌 Em linguagem simples: Prorrogação de prazo ou ajuste de valor em um contrato já existente. Compra pública por disputa de menor preço pela internet.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1811",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202602161713ed066fdec6c8e0f1013e03a8c96bf8bf.pdf",
+      "valor_fmt": "R$ 114.910,08",
+      "valor_para": "prorrogar o contrato nº 342/2025 até 31 de dezembro de 2027 — 54",
+      "data_dado": "16/12/2026 às 17h15",
+      "aviso": "",
+      "content_hash": "0bb683b96349",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 17:16",
+      "message_id": 1104
     }
   },
   "viagens_cache": {
@@ -1687,6 +1708,14 @@
       "data": "16/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7509/solidariedade/",
       "visto_em": "16/12/2026 14:50"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Preservação da história",
+      "resumo": "Lançamento de nova edição do livro “Reviver Adamantina” valoriza a história e a memória do...",
+      "data": "16/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7510/preservacao-da-historia/",
+      "visto_em": "16/12/2026 17:16"
     }
   ],
   "imprensa_news": [
@@ -2940,7 +2969,8 @@
     "https://altapaulistanews.com.br/social/governo-de-sp-cria-centros-tea-paulista-na-capital-e-no-interior-anuncia-servico-em-todas-as-regioes-e-oferece-teleatendimento-24-horas/",
     "https://altapaulistanews.com.br/geral/com-investimento-de-r-790-mil-governo-de-sp-inaugura-casa-da-juventude-em-sao-luiz-do-paraitinga/",
     "https://altapaulistanews.com.br/saopaulo/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/",
-    "https://altapaulistanews.com.br/economia/luiz-marinho-critica-resistencia-empresarial-a-reducao-da-jornada/"
+    "https://altapaulistanews.com.br/economia/luiz-marinho-critica-resistencia-empresarial-a-reducao-da-jornada/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/comerciante-e-indiciado-por-venda-irregular-de-cigarros-eletronicos-no-interior-de-sp-apos-apreensao-de-centenas-de-produtos.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7653,7 +7683,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1100,
+  "aviso_varredura_id": 1105,
   "audios_enviados": [
     {
       "id": 159,
@@ -7746,7 +7776,7 @@
       "em": "2026-12-16 15:02"
     }
   ],
-  "ultima_varredura": "2026-12-16 17:08",
+  "ultima_varredura": "2026-12-16 17:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8384,7 +8414,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1101
+    "-1005740504197": 1106
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
