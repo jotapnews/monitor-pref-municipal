@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "df29dcf66886d327064bdcd36410f592e1489004",
+          "sig": "9920f86d9a0bd4b8068b845fd0e4fcc9aa46e09b",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1078,11 +1078,12 @@
           "b7b606479b70",
           "e959404eb1df",
           "b3d37198236d",
-          "6b285a1ecb2a"
+          "6b285a1ecb2a",
+          "ca1a50ca0b17"
         ],
         "dia": "2026-12-16",
-        "n_dia": 2,
-        "ultimo": "2026-12-16T00:10:39.431635-03:00",
+        "n_dia": 3,
+        "ultimo": "2026-12-16T00:18:51.358521-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1178,6 +1179,20 @@
                 "data": "16/12/2026",
                 "cidade": "junqueiropolis",
                 "valor": 176040.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
+              }
+            ]
+          },
+          "paovinhopani": {
+            "empresa": "PÃO E VINHO PANIFICADORA LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 88367.98,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 88367.98,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
               }
             ]
@@ -1353,11 +1368,12 @@
           "b7b606479b70",
           "e959404eb1df",
           "b3d37198236d",
-          "6b285a1ecb2a"
+          "6b285a1ecb2a",
+          "ca1a50ca0b17"
         ],
         "dia": "2026-12-16",
-        "n_dia": 2,
-        "ultimo": "2026-12-16T00:10:39.431635-03:00",
+        "n_dia": 3,
+        "ultimo": "2026-12-16T00:18:51.358521-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1456,6 +1472,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
               }
             ]
+          },
+          "paovinhopani": {
+            "empresa": "PÃO E VINHO PANIFICADORA LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 88367.98,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 88367.98,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
+              }
+            ]
           }
         }
       },
@@ -1527,7 +1557,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "0881643d041a53e37fbd9e9d5448b12a0cbd094a",
+          "sig": "dbe8b56ca05722e9ddd900f9ec21883d585d4b6e",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2512,11 +2542,12 @@
           "b7b606479b70",
           "e959404eb1df",
           "b3d37198236d",
-          "6b285a1ecb2a"
+          "6b285a1ecb2a",
+          "ca1a50ca0b17"
         ],
         "dia": "2026-12-16",
-        "n_dia": 2,
-        "ultimo": "2026-12-16T00:10:39.431635-03:00",
+        "n_dia": 3,
+        "ultimo": "2026-12-16T00:18:51.358521-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -2612,6 +2643,20 @@
                 "data": "16/12/2026",
                 "cidade": "junqueiropolis",
                 "valor": 176040.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
+              }
+            ]
+          },
+          "paovinhopani": {
+            "empresa": "PÃO E VINHO PANIFICADORA LTDA",
+            "primeira_vez": "16/12/2026",
+            "vezes": 1,
+            "total_acumulado": 88367.98,
+            "ultimos": [
+              {
+                "data": "16/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 88367.98,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
               }
             ]
@@ -4696,7 +4741,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "a1c990549def238bbb303a4554ed000ccb44d9e5",
+          "sig": "18b85063667a03c1023fe94211f3938ecb2e15ce",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5201,7 +5246,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b999d38cf344d00916a146f1f986b87d60e0211f",
+          "sig": "b61075832e622fe4efba97d4cc81fac84ac949c4",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5690,7 +5735,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "2044ddee50426a83c10145f612ab5382dc1a2bb3",
+          "sig": "eeb8f2d5b7e691c12bffe0e43c0b439e55bf7401",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6231,11 +6276,12 @@
           "fa3be52a97ed",
           "4af4fe84b897",
           "927c3dec8168",
-          "ff1fce929a03"
+          "ff1fce929a03",
+          "b3d37198236d"
         ],
         "dia": "2026-12-16",
-        "n_dia": 2,
-        "ultimo": "2026-12-16T00:10:39.431635-03:00",
+        "n_dia": 3,
+        "ultimo": "2026-12-16T00:18:51.358521-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6296,6 +6342,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 237273.6,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808"
+              }
+            ]
+          },
+          "nutricionale": {
+            "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA",
+            "primeira_vez": "15/12/2026",
+            "vezes": 1,
+            "total_acumulado": 116805.87,
+            "ultimos": [
+              {
+                "data": "15/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 116805.87,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
           }
@@ -7799,9 +7859,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 808,
-    "-5550199099": 327,
-    "551453458": 325,
-    "-5429060426": 326
+    "-1005740504197": 812,
+    "-5550199099": 338,
+    "551453458": 337,
+    "-5429060426": 339
   }
 }
