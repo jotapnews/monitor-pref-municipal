@@ -2854,7 +2854,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/especial-publicitario/sicredi/noticia/2026/12/16/sicredi-rio-parana-fortalece-a-economia-e-transforma-vidas-ao-longo-de-2026.ghtml",
     "https://altapaulistanews.com.br/policia/pm-apreende-fuzil-e-22-quilos-de-drogas-em-residencia-no-guaruja/",
     "https://altapaulistanews.com.br/brasil/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/apos-perseguicao-e-batida-em-viatura-motorista-e-preso-com-cigarros-contrabandeados-no-interior-de-sp.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/apos-perseguicao-e-batida-em-viatura-motorista-e-preso-com-cigarros-contrabandeados-no-interior-de-sp.ghtml",
+    "https://altapaulistanews.com.br/brasil/ibge-mostra-como-estao-ruas-iluminacao-e-arborizacao-no-seu-bairro/",
+    "https://altapaulistanews.com.br/geral/sp-dobra-repasses-saude/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7567,7 +7569,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1041,
+  "aviso_varredura_id": 1043,
   "audios_enviados": [
     {
       "id": 159,
@@ -7655,7 +7657,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 14:13",
+  "ultima_varredura": "2026-12-16 14:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8291,7 +8293,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1042
+    "-1005740504197": 1044
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
