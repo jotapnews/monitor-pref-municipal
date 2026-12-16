@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "9fc53c7293f2ff66146ef1f7028774ea71eb6184",
+          "sig": "3fcb7a23e506a0ba70b65a6b5ccdd305580505ef",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -968,7 +968,9 @@
             "https://www.dracena.sp.gov.br/portal/download/arquivos/qdowwj",
             "https://www.dracena.sp.gov.br/portal/download/arquivos/KRowzo",
             "www.dracena.sp.gov.br:1886",
-            "www.dracena.sp.gov.br:1887"
+            "www.dracena.sp.gov.br:1887",
+            "www.dracena.sp.gov.br:113834",
+            "www.dracena.sp.gov.br:1888"
           ],
           "chave_v": 3
         },
@@ -1257,11 +1259,15 @@
         "www.dracena.sp.gov.br:113830",
         "www.dracena.sp.gov.br:113832",
         "www.dracena.sp.gov.br:1886",
-        "www.dracena.sp.gov.br:1887"
+        "www.dracena.sp.gov.br:1887",
+        "www.dracena.sp.gov.br:113834",
+        "www.dracena.sp.gov.br:1888"
       ],
       "materias_hashes": [
         "293787476e51",
-        "c940fa4184a4"
+        "c940fa4184a4",
+        "f598b461fcd4",
+        "0d362c28ed07"
       ]
     },
     "-1005740504197": {
@@ -1276,7 +1282,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "89bb56516ceb1984bcf51b561991867e1d1d24eb",
+          "sig": "4b548a49466d3621faa63d0c968cf31584834b76",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1387,7 +1393,8 @@
             "www.dracena.sp.gov.br:1836",
             "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1870",
             "www.dracena.sp.gov.br:1886",
-            "www.dracena.sp.gov.br:1887"
+            "www.dracena.sp.gov.br:1887",
+            "www.dracena.sp.gov.br:1888"
           ],
           "links": {},
           "chave_v": 3
@@ -1672,11 +1679,13 @@
         "www.dracena.sp.gov.br:1836",
         "www.dracena.sp.gov.br:1870",
         "www.dracena.sp.gov.br:1886",
-        "www.dracena.sp.gov.br:1887"
+        "www.dracena.sp.gov.br:1887",
+        "www.dracena.sp.gov.br:1888"
       ],
       "materias_hashes": [
         "293787476e51",
-        "c940fa4184a4"
+        "c940fa4184a4",
+        "355ea27aa869"
       ]
     },
     "551453458": {
@@ -1686,7 +1695,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "5b95dd7d0255dfc09af115b36931880fcd0bed46",
+          "sig": "157784c535c8663fcd3dbf31c799e43870ff2e89",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2642,7 +2651,9 @@
             "https://www.dracena.sp.gov.br/portal/download/arquivos/qdowwj",
             "https://www.dracena.sp.gov.br/portal/download/arquivos/KRowzo",
             "www.dracena.sp.gov.br:1886",
-            "www.dracena.sp.gov.br:1887"
+            "www.dracena.sp.gov.br:1887",
+            "www.dracena.sp.gov.br:113834",
+            "www.dracena.sp.gov.br:1888"
           ],
           "links": {},
           "chave_v": 3
@@ -2874,11 +2885,15 @@
         "www.dracena.sp.gov.br:113830",
         "www.dracena.sp.gov.br:113832",
         "www.dracena.sp.gov.br:1886",
-        "www.dracena.sp.gov.br:1887"
+        "www.dracena.sp.gov.br:1887",
+        "www.dracena.sp.gov.br:113834",
+        "www.dracena.sp.gov.br:1888"
       ],
       "materias_hashes": [
         "293787476e51",
-        "c940fa4184a4"
+        "c940fa4184a4",
+        "f598b461fcd4",
+        "0d362c28ed07"
       ]
     },
     "-5429060426": {
@@ -4946,7 +4961,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "a1adb2ee569f995d477479c17f938d823f245101",
+          "sig": "f45d01d86636cb136a7e5662a34b9a837c646385",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5451,7 +5466,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "032651493638c16dcb366aa2b2cdc98d5973a0b5",
+          "sig": "fd3a89f56eff292216f3de30efd72b0fc03b0a9e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5940,7 +5955,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "fa2a7f2ffe01431038501bf3759c1c5dfbb6a2f9",
+          "sig": "2e3dd9de8b693ce9fddec36e02b6dedc1c64a833",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6461,7 +6476,9 @@
             "https://www.dracena.sp.gov.br/portal/download/arquivos/KRowzo",
             "https://www.dracena.sp.gov.br/portal/download/arquivos/Knowzo",
             "www.dracena.sp.gov.br:1886",
-            "www.dracena.sp.gov.br:1887"
+            "www.dracena.sp.gov.br:1887",
+            "www.dracena.sp.gov.br:113834",
+            "www.dracena.sp.gov.br:1888"
           ],
           "links": {}
         }
@@ -6649,12 +6666,16 @@
         "www.junqueiropolis.sp.gov.br:193",
         "www.dracena.sp.gov.br:1886",
         "www.junqueiropolis.sp.gov.br:1810",
-        "www.dracena.sp.gov.br:1887"
+        "www.dracena.sp.gov.br:1887",
+        "www.dracena.sp.gov.br:113834",
+        "www.dracena.sp.gov.br:1888"
       ],
       "materias_hashes": [
         "293787476e51",
         "631af41278d5",
-        "c940fa4184a4"
+        "c940fa4184a4",
+        "f598b461fcd4",
+        "0d362c28ed07"
       ]
     },
     "531564959": {
@@ -8134,9 +8155,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 959,
-    "-5550199099": 389,
-    "551453458": 419,
-    "-5429060426": 388
+    "-1005740504197": 971,
+    "-5550199099": 431,
+    "551453458": 429,
+    "-5429060426": 430
   }
 }
