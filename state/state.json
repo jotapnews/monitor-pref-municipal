@@ -2643,6 +2643,17 @@
         "Lucélia"
       ],
       "visto_em": "16/12/2026 13:07"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Unifadra Dracena conquista conceito 3 no Enamed e supera patamar satisfatório de proficiência",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/unifadra-dracena-conquista-conceito-3-no-enamed-e-supera-patamar-satisfatorio-de-proficiencia/",
+      "cidades": [
+        "Dracena"
+      ],
+      "visto_em": "16/12/2026 15:04"
     }
   ],
   "imprensa_descartados": [
@@ -7612,7 +7623,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1056,
+  "aviso_varredura_id": 1063,
   "audios_enviados": [
     {
       "id": 159,
@@ -7705,7 +7716,7 @@
       "em": "2026-12-16 15:02"
     }
   ],
-  "ultima_varredura": "2026-12-16 14:57",
+  "ultima_varredura": "2026-12-16 15:04",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8343,7 +8354,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1062
+    "-1005740504197": 1064
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
