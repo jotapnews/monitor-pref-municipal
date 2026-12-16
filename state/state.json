@@ -2748,7 +2748,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/motociclista-se-recupera-apos-ser-atingido-por-placas-de-metal-durante-ventania-no-interior-de-sp-foi-um-susto.ghtml",
     "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-trafico-de-drogas-na-rodovia-dos-imigrantes/",
     "https://altapaulistanews.com.br/brasil/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas/",
-    "https://altapaulistanews.com.br/economia/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/"
+    "https://altapaulistanews.com.br/economia/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/",
+    "https://altapaulistanews.com.br/brasil/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7461,7 +7462,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 987,
+  "aviso_varredura_id": 989,
   "audios_enviados": [
     {
       "id": 159,
@@ -7549,7 +7550,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 11:09",
+  "ultima_varredura": "2026-12-16 11:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8183,7 +8184,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 988
+    "-1005740504197": 990
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
