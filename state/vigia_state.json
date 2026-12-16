@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "d3a149fa74839048982c5b740c45429180f0ccfa",
+          "sig": "d3fd9be7aeea38b16e6fa5625e3c4fff451e0f26",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1288,7 +1288,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "7ba57ee387e468bfd2389e23c10ef48706e5d51a",
+          "sig": "dfc4dce7d649f0bec0d4249840100c6b178b99b6",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1420,7 +1420,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
-            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml"
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
+            "https://g1.globo.com/sp/presidente-prudente-e-regiao"
           ],
           "links": {}
         },
@@ -1686,12 +1687,14 @@
         "www.dracena.sp.gov.br:1870",
         "www.dracena.sp.gov.br:1886",
         "www.dracena.sp.gov.br:1887",
-        "www.dracena.sp.gov.br:1888"
+        "www.dracena.sp.gov.br:1888",
+        "https://g1.globo.com/sp/presidente-prudente-e-regiao"
       ],
       "materias_hashes": [
         "293787476e51",
         "c940fa4184a4",
-        "355ea27aa869"
+        "355ea27aa869",
+        "4030bdaf38ba"
       ]
     },
     "551453458": {
@@ -1701,7 +1704,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "1e25b96ad03ea2d03e3ecb12d9db3c14a7814bd6",
+          "sig": "840d3f5687d6daf5196ddd105dd620ebdd4a3461",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2670,7 +2673,11 @@
           "termo": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
           "criado": "16/12 09:42",
           "vistos": [],
-          "sig": ""
+          "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "chave_v": 3,
+          "urls_vistas": [],
+          "ja_vistos": [],
+          "links": {}
         },
         {
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
@@ -2687,7 +2694,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
-            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml"
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
+            "https://g1.globo.com/sp/presidente-prudente-e-regiao"
           ],
           "links": {}
         }
@@ -2897,7 +2905,8 @@
         "www.dracena.sp.gov.br:113834",
         "www.dracena.sp.gov.br:1888",
         "www.dracena.sp.gov.br:113833",
-        "www.dracena.sp.gov.br:113835"
+        "www.dracena.sp.gov.br:113835",
+        "https://g1.globo.com/sp/presidente-prudente-e-regiao"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -2905,7 +2914,8 @@
         "f598b461fcd4",
         "0d362c28ed07",
         "3ef3175eed69",
-        "d2482c44d47c"
+        "d2482c44d47c",
+        "4030bdaf38ba"
       ]
     },
     "-5429060426": {
@@ -4973,7 +4983,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "29bfd07c17fb7c38b328d8e21057fd94be36866d",
+          "sig": "d7b4b47b71d4900469c416ce7a3ae71dfbdf748c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5478,7 +5488,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "c1e8a5db99494dfe92961a633c624481bef75f70",
+          "sig": "d7d65d00c892e8f777a1f10bce6ba5af7aaf5a3f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5967,7 +5977,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "dff4f56af23c070d28fa70a7d066ae1d8038b857",
+          "sig": "89ff1b4503421af47f8d4a88d179ff80ed80edd5",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6492,7 +6502,8 @@
             "www.dracena.sp.gov.br:113834",
             "www.dracena.sp.gov.br:1888",
             "www.dracena.sp.gov.br:113833",
-            "www.dracena.sp.gov.br:113835"
+            "www.dracena.sp.gov.br:113835",
+            "www.dracena.sp.gov.br:113836"
           ],
           "links": {}
         }
@@ -6684,7 +6695,8 @@
         "www.dracena.sp.gov.br:113834",
         "www.dracena.sp.gov.br:1888",
         "www.dracena.sp.gov.br:113833",
-        "www.dracena.sp.gov.br:113835"
+        "www.dracena.sp.gov.br:113835",
+        "www.dracena.sp.gov.br:113836"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6693,7 +6705,8 @@
         "f598b461fcd4",
         "0d362c28ed07",
         "3ef3175eed69",
-        "d2482c44d47c"
+        "d2482c44d47c",
+        "581d003e667f"
       ]
     },
     "531564959": {
@@ -8173,9 +8186,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 971,
+    "-1005740504197": 1048,
     "-5550199099": 443,
-    "551453458": 442,
-    "-5429060426": 439
+    "551453458": 445,
+    "-5429060426": 447
   }
 }
