@@ -67,7 +67,8 @@
     "prop_a4f2811580",
     "do_4c06a04052",
     "do_b707ba583f",
-    "do_f66da7289e"
+    "do_f66da7289e",
+    "do_fc9fa401ad"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -123,7 +124,8 @@
     "07ac4924ab40",
     "df830ba232f9",
     "2d463ff16fda",
-    "25f6a96f2d97"
+    "25f6a96f2d97",
+    "fbd3184905f0"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1029,6 +1031,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 08:24",
       "message_id": 885
+    },
+    "do_fc9fa401ad": {
+      "id": "do_fc9fa401ad",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1437-A — Dracena",
+      "resumo": "Resumo automático do PDF (2 páginas — não precisa abrir para entender):\n• Trecho inicial: 1 RESOLUÇÃO Nº 026/2026 DRACENA (SP), 16 DE DEZEMBRO DE 2026. ================================================================= DISPÕE SOBRE A CONVOCAÇÃO PARA A REALIZAÇÃO DO CONSELHO DE CLASSE/SÉRIE DAS ESCOLAS MUNICIPAIS DE ENSINO FUNDAMENTAL E INFANTIL (EME...\n📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1888",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_202619161019334eb1a113a00127d4d5056875ace73d.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "16/12/2026 às 10h19",
+      "aviso": "",
+      "content_hash": "fbd3184905f0",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 10:26",
+      "message_id": 972
     }
   },
   "viagens_cache": {
@@ -2414,6 +2435,17 @@
         "Dracena"
       ],
       "visto_em": "16/12/2026 10:19"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Homem é condenado a 41 anos de prisão por matar ex-mulher a facadas em Osvaldo Cruz",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/policia/homem-e-condenado-a-41-anos-de-prisao-por-matar-ex-mulher-a-facadas-em-osvaldo-cruz/",
+      "cidades": [
+        "Osvaldo Cruz"
+      ],
+      "visto_em": "16/12/2026 10:26"
     }
   ],
   "imprensa_descartados": [
@@ -7372,7 +7404,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 968,
+  "aviso_varredura_id": 973,
   "audios_enviados": [
     {
       "id": 159,
@@ -7460,7 +7492,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 10:18",
+  "ultima_varredura": "2026-12-16 10:25",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8071,7 +8103,7 @@
         "em": "2026-12-16T06:00"
       }
     },
-    "ultima_analise": "2026-12-16T10:15",
+    "ultima_analise": "2026-12-16T10:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12151500": "🗞️ <b>JUNQUEIRÓPOLIS, 15h00</b> — Chuva deve chegar a Junqueirópolis por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 9,8 mm, pico às 19h (4,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 15,4 mm, pico às 20h (10,7 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 64% às 19h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 15h00</b> — Chuva deve chegar a Dracena por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 8,2 mm, pico às 19h (3,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 29,5 mm, pico às 20h (21,1 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 64% às 19h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -8094,7 +8126,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 969
+    "-1005740504197": 974
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
