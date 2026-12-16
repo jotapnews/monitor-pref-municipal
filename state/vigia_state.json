@@ -7,13 +7,15 @@
         {
           "termo": "Neto furini",
           "criado": "14/12 14:16",
-          "vistos": []
+          "vistos": [
+            "do_7865df7da0"
+          ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "566c306d1a4fc79fd46944784eba969f1b8adb4e",
+          "sig": "078ae18d4dfb44d35366c40c57b9a3277972b61f",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1272,7 +1274,8 @@
         "www.dracena.sp.gov.br:113835",
         "www.dracena.sp.gov.br:113836",
         "www.dracena.sp.gov.br:113837",
-        "www.dracena.sp.gov.br:1889"
+        "www.dracena.sp.gov.br:1889",
+        "www.junqueiropolis.sp.gov.br:1811"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1283,7 +1286,8 @@
         "d2482c44d47c",
         "581d003e667f",
         "9ce66a93bf44",
-        "7e982fcd46f9"
+        "7e982fcd46f9",
+        "e0fa710dfef3"
       ]
     },
     "-1005740504197": {
@@ -1292,13 +1296,15 @@
         {
           "termo": "Neto Furini",
           "criado": "14/12 13:37",
-          "vistos": []
+          "vistos": [
+            "do_7865df7da0"
+          ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "aa318bdfed7f1b5d0f64953c2fe1eef0c6443779",
+          "sig": "dd21f4e10e3d23e21aa0c4208abb3b0376d7a6ce",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1420,7 +1426,7 @@
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
           "criado": "16/12 09:45",
           "vistos": [],
-          "sig": "f7d7f7a4471dd4ca0b7ecc27dc3fd6a3d7d21d33",
+          "sig": "f454a17afc02f04da5fdfc4329502a68af70b3f8",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -1701,14 +1707,16 @@
         "www.dracena.sp.gov.br:1887",
         "www.dracena.sp.gov.br:1888",
         "https://g1.globo.com/sp/presidente-prudente-e-regiao",
-        "www.dracena.sp.gov.br:1889"
+        "www.dracena.sp.gov.br:1889",
+        "www.junqueiropolis.sp.gov.br:1811"
       ],
       "materias_hashes": [
         "293787476e51",
         "c940fa4184a4",
         "355ea27aa869",
         "4030bdaf38ba",
-        "bf01769c25ba"
+        "bf01769c25ba",
+        "e0fa710dfef3"
       ]
     },
     "551453458": {
@@ -1718,7 +1726,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "bf003d465112c72ca31a760df7dda88d3df621a3",
+          "sig": "d1f4cb1ce180ce8474b412d0c4f47b253c6221e4",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5007,7 +5015,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "a64963b779dbc7d5fac6e2b93c139c73b0c9358d",
+          "sig": "1209a508a690f4428b93725bffb61996aa6cd5f8",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5513,7 +5521,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "ec95d6dc36028e1bff92944e8f145ddeaf1d090a",
+          "sig": "c06a9ca5d4eb5ed318c7e44c4d205902933241e7",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6003,7 +6011,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "9cdfe16b9910b2350a68585e032e10f410e02271",
+          "sig": "ee904f789c2fca8b5fe92588df60ce2c151bde7b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8288,8 +8296,8 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1103,
-    "-5550199099": 469,
+    "-1005740504197": 1109,
+    "-5550199099": 471,
     "551453458": 467,
     "-5429060426": 468
   }
