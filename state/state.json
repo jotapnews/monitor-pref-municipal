@@ -2563,6 +2563,17 @@
         "Flórida Paulista"
       ],
       "visto_em": "16/12/2026 12:53"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "LUCÉLIA: Com apenas um voto a favor, vereadores rejeitam mudanças na taxa do lixo",
+      "resumo": "",
+      "data": "16/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/lucelia-com-apenas-um-voto-a-favor-vereadores-rejeitam-mudancas-na-taxa-do-lixo/",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "16/12/2026 13:07"
     }
   ],
   "imprensa_descartados": [
@@ -7526,7 +7537,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1020,
+  "aviso_varredura_id": 1022,
   "audios_enviados": [
     {
       "id": 159,
@@ -7614,7 +7625,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 13:00",
+  "ultima_varredura": "2026-12-16 13:07",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8250,7 +8261,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1021
+    "-1005740504197": 1023
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
