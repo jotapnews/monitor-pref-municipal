@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236610,
+  "last_update_id": 416236620,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "cab6d57bda55e33aa88d5c3939ae78c4a5f50e98",
+          "sig": "6cd97e510e2751999bd1eef2d1b32ad61fcf92fc",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1276,7 +1276,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "bf0bf60f30acd293d36a89789977e578427bafde",
+          "sig": "e6d15554178693596d1f1f09668d2dcbe80a265f",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1391,6 +1391,35 @@
           ],
           "links": {},
           "chave_v": 3
+        },
+        {
+          "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
+          "criado": "16/12 09:45",
+          "vistos": [],
+          "sig": "295d2415c7d6a97e900aed551ddffb2c1da4ba8f",
+          "ja_vistos": [],
+          "chave_v": 3,
+          "urls_vistas": [
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/17/com-el-nino-forte-a-vista-defesa-civil-distribui-kits-e-reforca-estrutura-de-municipios-do-oeste-paulista.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/11/cadela-caramelo-coloca-cabeca-em-cano-para-espiar-faxina-fica-presa-e-mobiliza-bombeiros-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/05/confira-as-atracoes-culturais-do-oeste-paulista-em-novembro.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/04/homem-e-condenado-a-30-anos-por-estupro-de-vulneravel-contra-a-propria-filha-em-junqueiropolis.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml"
+          ],
+          "links": {}
+        },
+        {
+          "termo": "https://www.instagram.com/portal_fr/",
+          "criado": "16/12 09:46",
+          "vistos": [],
+          "sig": "c5ef6776b4bb3aeaf39d67ab1afe8ee34d787c92",
+          "ja_vistos": [],
+          "chave_v": 3,
+          "urls_vistas": [],
+          "links": {}
         }
       ],
       "aguardando": {},
@@ -1587,7 +1616,9 @@
       "ultimos": {
         "f2595a25": "https://www.dracena.sp.gov.br/portal/diario-oficial",
         "44de6d41": "Mayra Amô zumba cara hein ?",
-        "9320fd70": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+        "9320fd70": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+        "abc00450": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
+        "0721b5ee": "https://www.instagram.com/portal_fr/"
       },
       "materias_enviadas": [
         "www.dracena.sp.gov.br:1850",
@@ -1655,7 +1686,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "3c807ca275b2f8d1bade0e8ba3c29879a334fc5d",
+          "sig": "5bc017c3677035232780ba6b001b4ad82ef6c688",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2627,19 +2658,19 @@
           "criado": "16/12 09:44",
           "vistos": [],
           "sig": "295d2415c7d6a97e900aed551ddffb2c1da4ba8f",
-          "ja_vistos": [
-            "Presidente Prudente e Região",
-            "Com El Niño forte à vista, Defesa Civil distribui kits e reforça estrutura de municípios do Oeste Paulista",
-            "Cadela caramelo coloca cabeça em cano para espiar faxina, fica presa e mobiliza bombeiros no interior de SP",
-            "Aniversários com shows, espetáculos teatrais e estreia de 'Entrando Numa Grande Fria': confira as atrações culturais do Oeste Paulista",
-            "Homem é condenado a 30 anos por estupro de vulnerável contra a própria filha em Junqueirópolis",
-            "Polícia Ambiental apreende itens de pesca proibidos e adverte pescadores durante pré-piracema no interior de SP",
-            "VÍDEO: motociclista fica ferido após colidir contra carro em cruzamento de avenida no interior de SP",
-            "Veja o resultado da votação em cada cidade da região de Presidente Prudente",
-            "Daniel, João Bosco e Vinicius, festival de cerâmicas e festas: confira as principais atrações culturais do Oeste Paulista",
-            "princípios editoriais",
-            "política de privacidade"
-          ]
+          "ja_vistos": [],
+          "chave_v": 3,
+          "urls_vistas": [
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/17/com-el-nino-forte-a-vista-defesa-civil-distribui-kits-e-reforca-estrutura-de-municipios-do-oeste-paulista.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/11/cadela-caramelo-coloca-cabeca-em-cano-para-espiar-faxina-fica-presa-e-mobiliza-bombeiros-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/05/confira-as-atracoes-culturais-do-oeste-paulista-em-novembro.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/04/homem-e-condenado-a-30-anos-por-estupro-de-vulneravel-contra-a-propria-filha-em-junqueiropolis.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml"
+          ],
+          "links": {}
         }
       ],
       "aguardando": {},
@@ -4915,7 +4946,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "1f067356d9d7a28eec7b9fa0b7e16ffe26ba1c69",
+          "sig": "2d555d7c0a26994a5cfd72cb00fd54e6c9228f7a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5420,7 +5451,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "f40925ea91e946fe3e2a3d8bc2f7899e19d9d967",
+          "sig": "87321b405d98a97ab0bc6938f47cd7e2ea5a6a13",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5909,7 +5940,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "a29a85ea1e25c8a1ae4ac211599a5c4725b09e60",
+          "sig": "af4ad144e2763e38d58573c1c01eef6331870b7d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8103,9 +8134,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 928,
+    "-1005740504197": 959,
     "-5550199099": 389,
-    "551453458": 417,
+    "551453458": 419,
     "-5429060426": 388
   }
 }
