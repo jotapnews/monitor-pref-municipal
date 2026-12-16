@@ -66,7 +66,8 @@ _TITULO_ATO = re.compile(
 
 def resumir_texto(texto: str) -> Dict[str, List[str]]:
     """Resumo de qualquer edicao legivel: atos publicados (titulo + do que trata) e valores com o contexto."""
-    flat = re.sub(r"\s+", " ", texto or "")
+    limpo = re.sub(r"[=\-_~*#•·]{3,}", " ", texto or "")
+    flat = re.sub(r"\s+", " ", limpo).strip()
     atos, vistos = [], set()
     for m in _TITULO_ATO.finditer(flat):
         titulo = re.sub(r"\s+", " ", m.group(1)).strip(" ,.-")
@@ -75,11 +76,17 @@ def resumir_texto(texto: str) -> Dict[str, List[str]]:
             partes = titulo.rsplit(" ", 1)
             if len(partes) == 2:
                 titulo, fim = partes[0], m.end() - len(partes[1])
+        # Remove duplicacao no proprio cabecalho (ex.: 'Decreto Nº 8.260/2026 Decreto Nº 8.260')
+        titulo = re.sub(r"^((?:DECRETO|PORTARIA|LEI|EDITAL|EXTRATO)\s+N[º°o]?\s*[\d\./]+)\s+\1", r"\1", titulo, flags=re.I)
         if len(titulo.split()) < 2 or titulo[:40] in vistos or titulo.count(". ") >= 1:
             continue
         vistos.add(titulo[:40])
         depois = flat[fim:fim + 400]
-        frase = re.split(r"(?<=[a-z0-9\)])\.\s", depois, 1)[0].strip(" .:-")
+        frase = re.split(r"(?<=[a-z0-9\)])\.\s", depois, 1)[0].strip(" .:-=")
+        frase = re.sub(r"[=\-_~*#•·]{3,}", " ", frase)
+        frase = re.sub(r"\s+", " ", frase).strip(" .:-")
+        if len(re.findall(r"[A-Za-zÀ-ú]", frase)) < 6:
+            frase = ""
         atos.append(f"{titulo.title()[:90]}: {frase[:170]}" if frase else titulo.title()[:90])
         if len(atos) >= 6:
             break
@@ -171,7 +178,7 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
     return out
 
 
-CACHE_VERSAO = 4  # sobe quando a leitura do PDF melhora: o que foi lido antes e refeito
+CACHE_VERSAO = 5  # sobe quando a leitura do PDF melhora: o que foi lido antes e refeito
 
 
 def ler_edicao(url: str, cache: Dict[str, Any]) -> Dict[str, Any]:

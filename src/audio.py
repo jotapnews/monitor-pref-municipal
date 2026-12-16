@@ -243,7 +243,10 @@ def _frase_item(it: Dict[str, Any]) -> Dict[str, Any]:
         for ln in linhas:
             m = re.match(r"^\s*•\s*([^R$][^—]{3,90}?)\s*—\s*(.{8,})$", ln)
             if m and "R$" not in ln:
-                atos.append(_sem_numeros(m.group(2)).rstrip(".").lower())
+                ato_limpo = re.sub(r"[=\-_~*#•·]{3,}", " ", m.group(2))
+                ato_limpo = re.sub(r"\s+", " ", _sem_numeros(ato_limpo)).strip(" .:-")
+                if len(re.findall(r"[A-Za-zÀ-ú]", ato_limpo)) >= 8:
+                    atos.append(ato_limpo.lower())
         for valor, para, emp in valores[:4]:
             f = f"{para[:1].upper() + para[1:]}" + (f", com a empresa {emp}" if emp else "") + f", no valor de {valor}."
             out["frases"].append(_sem_numeros(f))
