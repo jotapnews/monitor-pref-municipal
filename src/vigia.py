@@ -26,7 +26,11 @@ DET_PEDIDOS: List[str] = []  # chats que tocaram em 'Investigar agora'
 OWNER_ID = 551453458
 STOP = set("""a o as os um uma uns umas de do da dos das em no na nos nas por para pra com sem sobre ao aos que e eh ou
 se foi vai vao ser ter tem teve tera esta estao era sao mais muito tambem isso isto esse essa esses essas verdade
-mentira certeza real sera sera ha havera sera quando onde como qual quais quem entao ja nao sim""".split())
+mentira certeza real sera ha havera quando onde como qual quais quem entao ja nao sim
+quero saber alguma algum coisa coisas hoje ontem agora recente recentes ultimo ultima ultimos ultimas
+verifica verificar procura procurar busca buscar olha olhar mostra mostrar fala falar diz dizer
+aconteceu acontecendo saiu saindo existe estou voce vc bot vigia favor aqui ali la tudo nada site link noticia noticias
+novo nova novos novas me dizia manda mandar ve ver pesquisa pesquisar""".split())
 CIDADES = ["junqueiropolis", "dracena", "tupi paulista", "irapuru", "adamantina", "panorama", "pacaembu", "ouro verde",
            "santa mercedes", "nova guataporanga", "paulicéia", "paulicea", "presidente prudente", "lucelia", "flora rica"]
 
@@ -287,7 +291,18 @@ def verificar(frase: str, fontes: List[Dict[str, str]], horas: int = 48) -> str:
             desde = now_sp().replace(tzinfo=None) - timedelta(hours=horas)
             rot = "24 horas" if horas <= 24 else "48 horas" if horas <= 48 else f"{horas // 24} dias"
             return ultimos_do_link(frase, desde, rot)
-        return verificar_link(frase)
+        # Qualquer outro link/site: mostra segurança do domínio + últimas publicações reais (ou resumo da matéria)
+        base_seg = verificar_link(frase)
+        desde = now_sp().replace(tzinfo=None) - timedelta(days=30 if horas <= 48 else max(7, horas // 24))
+        rot = "últimos 30 dias" if horas <= 48 else f"últimos {horas // 24} dias"
+        if eh_materia("", frase):
+            exp = explicar(frase)
+            return base_seg + (f"\n\n{exp}" if exp else "")
+        ult = ultimos_do_link(frase, desde, rot)
+        if "nenhuma publicação nova" not in ult.lower():
+            return base_seg + "\n\n" + ult
+        exp = explicar(frase)
+        return base_seg + (f"\n\n{exp}" if exp else "\n\n" + ult)
     pal = palavras(frase)
     if not pal:
         return "Não entendi o que verificar. Escreva uma frase, por exemplo: <i>concurso na prefeitura de Dracena</i>."
