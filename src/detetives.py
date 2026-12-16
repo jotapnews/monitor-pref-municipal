@@ -152,7 +152,7 @@ def detalhes_extrato(texto: str, ato: str) -> Dict[str, str]:
                               else ""),
                     "preco_antes": p_ant, "preco_novo": p_novo})
     if det:
-        out["itens_det"] = det[:6]
+        out["itens_det"] = det[:20]
         itens = itens or [d["produto"] for d in det]
     if not itens:
         itens = re.findall(r"\b\d[\d\.]*\s+(?:UN|UND|KG|L|TON|TONELADAS?|M3|M³|M2|M²|LITROS?|CX|PCT|SC|SACOS?)\s+"
@@ -742,13 +742,18 @@ def ficha_completa(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]
     setores_u = {((i.get("extrato") or {}).get("setor") or "") for i in itens_p} - {""}
     reaj_comum = next(iter(reajustes_u)) if len(reajustes_u) == 1 else ""
     setor_comum = next(iter(setores_u)) if len(setores_u) == 1 else ""
-    meta_topo = []
-    if setor_comum:
-        meta_topo.append(f"🏛️ {_esc(setor_comum)}")
-    if reaj_comum:
-        meta_topo.append(f"📈 {_esc(reaj_comum)}")
-    if meta_topo:
-        linhas.append(" · ".join(meta_topo))
+
+    # Contexto em 1 frase direta para ninguém ficar boiando
+    renov = any("prorrogar" in (i.get("para") or "").lower() for i in itens_p)
+    n_ct = len(itens_p)
+    acao_ctx = (f"renovou (aditivo) {n_ct} contratos já existentes" if n_ct > 1 else "renovou (aditivo) um contrato já existente") if renov else (
+        f"publicou {n_ct} contratos/pagamentos" if n_ct > 1 else "fechou um contrato/pagamento"
+    )
+    setor_ctx = f" para a área de {setor_comum}" if setor_comum else ""
+    reaj_ctx = f", com reajuste de {reaj_comum}" if reaj_comum else ""
+    linhas.append(
+        f"📌 <b>O que aconteceu:</b> a Prefeitura de {nome_cidade(p['cidade'])} {acao_ctx} com essa empresa{setor_ctx}{reaj_ctx}."
+    )
 
     prazos_resumo: List[Tuple[float, int]] = []
     nums_em = ["1️⃣", "2️⃣", "3️⃣", "4️⃣"]
@@ -763,21 +768,17 @@ def ficha_completa(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]
             lic_vistas.add(lic_atual)
         if m_ct:
             cab_parts.append(f"Contrato {m_ct.group(1)}")
-        ato_curto = re.sub(r"^Extrato D[oa]\s+Termo\s+", "", i.get("ato") or "", flags=re.I).strip()
         prefixo = f"{nums_em[idx]} " if len(itens_p) > 1 else "📋 "
-        cab_item = " · ".join(cab_parts) if cab_parts else (ato_curto or "Ato publicado")
-        if ato_curto and ato_curto not in cab_item:
-            cab_item += f" ({ato_curto})"
+        cab_item = " · ".join(cab_parts) if cab_parts else (i.get("ato") or "Ato publicado")
         linhas.append(f"\n{prefixo}<b>{_esc(cab_item)}</b>")
 
         if ex.get("itens_det"):
-            desc_det = "; ".join(
-                f"{itd['qtd']} {itd['un']} de {itd['produto']}"
-                + (f" ({itd['marca']})" if itd.get("marca") else "")
-                + f" — R$ {itd['preco_antes']} → R$ {itd['preco_novo']}/{_un_sing(itd['un'])}"
-                for itd in ex["itens_det"][:2]
-            )
-            linhas.append(f"• 📦 {_esc(desc_det)}")
+            for itd in ex["itens_det"]:
+                linhas.append(
+                    f"• 📦 {_esc(itd['qtd'])} {_esc(itd['un'])} de {_esc(itd['produto'])}"
+                    + (f" ({_esc(itd['marca'])})" if itd.get("marca") else "")
+                    + f" — R$ {itd['preco_antes']} → R$ {itd['preco_novo']}/{_un_sing(itd['un'])}"
+                )
         elif ex.get("itens"):
             linhas.append(f"• 📦 {_esc(ex['itens'])}")
 
