@@ -72,7 +72,8 @@
     "pncp_2cc66f22b7",
     "pncp_5bae133101",
     "pncp_da69504081",
-    "conc_1ef95df1f3"
+    "conc_1ef95df1f3",
+    "do_d1fa920d2e"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -133,7 +134,8 @@
     "0f6b444c1c70",
     "9bbe2da34a5b",
     "7262244b2177",
-    "063a53af1f74"
+    "063a53af1f74",
+    "8d253978e99f"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1127,6 +1129,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 14:50",
       "message_id": 1053
+    },
+    "do_d1fa920d2e": {
+      "id": "do_d1fa920d2e",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1437-B — Dracena",
+      "resumo": "Resumo automático do PDF (16 páginas — não precisa abrir para entender):\n• TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.299/2026.\n• Termo de Colaboração será precedida de processo de inexigibilidade de chamamento público, no que tange aos — requisitos da Lei Federal n° 13.019/2014..\n• TERMO DE COLABORAÇÃO E DOS TERMOS ADITIVOS. SEVERA — RECOMENDAÇÃO. 1. A celebração do termo de colaboração é opção\n• inexigibilidade, permanece necessária a demonstração de que a entidade indicada possui capacidade para executar — adequadamente o objeto da parceria.\n• CHAMAMENTO PÚBLICO, para a celebração do Termo de Colaboração, com fundamento no art. 31, inciso II, — da Lei Federal n° 13.019/2014.\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Repasse de verba pública para parceria com entidade/instituição.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1889",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026321616006d5bd7ae3d839385ac3260b54a916fcc.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "16/12/2026 às 16h00",
+      "aviso": "",
+      "content_hash": "8d253978e99f",
+      "status": "AUTOMÁTICO",
+      "created_at": "16/12/2026 16:03",
+      "message_id": 1080
     }
   },
   "viagens_cache": {
@@ -7627,7 +7648,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1077,
+  "aviso_varredura_id": 1081,
   "audios_enviados": [
     {
       "id": 159,
@@ -7720,7 +7741,7 @@
       "em": "2026-12-16 15:02"
     }
   ],
-  "ultima_varredura": "2026-12-16 15:55",
+  "ultima_varredura": "2026-12-16 16:02",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8358,7 +8379,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1078
+    "-1005740504197": 1082
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
