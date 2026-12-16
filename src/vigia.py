@@ -368,18 +368,26 @@ def _chave_url(u: str) -> str:
 
 
 def eh_materia(titulo: str, url: str) -> bool:
-    """So materia/documento de verdade (tem numero no endereco ou e PDF), nunca botao de menu ('Ver mais')."""
+    """So materia/documento/post de verdade, nunca botao de menu ('Ver mais') nem pagina fixa de transparencia."""
     if re.search(r"ver mais|clique para|saiba mais|leia mais|acessar$", titulo, re.I):
         return False
-    if re.search(r"/turismo/|/galeria|/fotos|/banner|/transparencia/|/servicos/|/secretarias/|/internautas/|/ouvidoria|/contato|/institucional|/privacidade|/newsletter|/busca/", url, re.I):
+    if re.search(r"/turismo/|/galeria|/fotos|/banner|/transparencia/|/servicos/|/secretarias/|/internautas/|/ouvidoria|/contato|/institucional|/privacidade|/newsletter|/busca/|/login|/cadastro", url, re.I):
         return False  # paginas fixas de menu/transparencia/banners nao sao materias novas
+    if url in _DATAS_FEED or "news.google.com" in url.lower():
+        return True  # item vindo de feed RSS/Atom ou Google Noticias e sempre materia real
     if re.search(r"\.pdf($|\?)", url, re.I):
         return True
+    sp = urllib.parse.urlsplit(url)
     # post de blog (Blogger: /2026/12/titulo.html · WordPress: /2026/12/14/titulo/)
-    if re.search(r"/20\d{2}/\d{2}/(\d{2}/)?[\w%-]{6,}(\.html?|/)?$", urllib.parse.urlsplit(url).path, re.I):
+    if re.search(r"/20\d{2}/\d{2}/(\d{2}/)?[\w%-]{6,}(\.html?|/)?$", sp.path, re.I):
         return True
-    tipo = re.search(r"noticia|diario|licita|edital|concurso|publica|decreto|portaria|lei|comunicado|aviso|processo", url, re.I)
-    return bool(re.search(r"/\d{3,}(?:/|$|\?)", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)))
+    tipo = re.search(r"noticia|diario|licita|edital|concurso|publica|decreto|portaria|lei|comunicado|aviso|processo|materia|artigo|post|ghtml", url, re.I)
+    if re.search(r"/\d{3,}(?:/|$|\?)", url) and (tipo or re.search(r"\d{2}/\d{2}/\d{4}", titulo)):
+        return True
+    # Qualquer outro site de noticias/blog (mesmo sem .gov.br ou numero): precisa ter caminho de materia + titulo real
+    if not sp.netloc.lower().endswith(".gov.br") and len(sp.path.strip("/")) >= 12 and len((titulo or "").strip()) >= 25:
+        return True
+    return False
 
 
 _MESES_EXT = {"janeiro": 1, "fevereiro": 2, "marco": 3, "março": 3, "abril": 4, "maio": 5, "junho": 6,
@@ -655,8 +663,20 @@ def _links_do_feed(feed: str) -> Dict[str, str]:
 
 
 def foto_pagina(url: str) -> Dict[str, Any]:
-    """O que a pagina mostra: links com titulo (noticias, editais, avisos) + frases do texto. Para dizer O QUE mudou."""
+    """O que a pagina mostra: links com titulo (noticias, editais, RSS, Google News, qualquer site) + frases do texto."""
+    sp = urllib.parse.urlsplit(url)
+    # Google Noticias (/search?q=...) -> converte automaticamente para o feed RSS oficial (/rss/search?q=...)
+    if "news.google.com" in sp.netloc.lower() and sp.path.startswith("/search"):
+        rss_url = urllib.parse.urlunsplit((sp.scheme, sp.netloc, "/rss" + sp.path, sp.query, ""))
+        links = _links_do_feed(rss_url)
+        sig = hashlib.sha1("\n".join(sorted(links.keys())).encode("utf-8")).hexdigest()
+        return {"sig": sig, "links": links, "frases": []}
     html = fetch_text(url, timeout=20)
+    # Se a propria URL ja e um feed RSS/Atom direto
+    if re.match(r"^\s*(?:<\?xml|<rss\b|<feed\b)", html[:300], re.I):
+        links = _links_do_feed(url)
+        sig = hashlib.sha1("\n".join(sorted(links.keys())).encode("utf-8")).hexdigest()
+        return {"sig": sig, "links": links, "frases": []}
     feed = _feed_da_pagina(url, html)
     html = re.sub(r"<(script|style|noscript)\b.*?</\1>", " ", html, flags=re.S | re.I)
     links: Dict[str, str] = _links_do_feed(feed) if feed else {}
