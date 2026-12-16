@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "c5f448378699c69fb5cf2015f16a8d062fadb3e6",
+          "sig": "b38a9c82a88e69ceafbebda3758c3fa5f2d4c133",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1076,11 +1076,12 @@
           "927c3dec8168",
           "c9d83b16581e",
           "b7b606479b70",
-          "e959404eb1df"
+          "e959404eb1df",
+          "b3d37198236d"
         ],
-        "dia": "2026-12-15",
-        "n_dia": 8,
-        "ultimo": "2026-12-15T11:38:08.288492-03:00",
+        "dia": "2026-12-16",
+        "n_dia": 1,
+        "ultimo": "2026-12-16T00:02:17.578541-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1149,6 +1150,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 115226.0,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807"
+              }
+            ]
+          },
+          "nutricionale": {
+            "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA",
+            "primeira_vez": "15/12/2026",
+            "vezes": 1,
+            "total_acumulado": 116805.87,
+            "ultimos": [
+              {
+                "data": "15/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 116805.87,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
           }
@@ -1321,11 +1336,12 @@
           "927c3dec8168",
           "c9d83b16581e",
           "b7b606479b70",
-          "e959404eb1df"
+          "e959404eb1df",
+          "b3d37198236d"
         ],
-        "dia": "2026-12-15",
-        "n_dia": 8,
-        "ultimo": "2026-12-15T11:38:08.288492-03:00",
+        "dia": "2026-12-16",
+        "n_dia": 1,
+        "ultimo": "2026-12-16T00:02:17.578541-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1394,6 +1410,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 115226.0,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807"
+              }
+            ]
+          },
+          "nutricionale": {
+            "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA",
+            "primeira_vez": "15/12/2026",
+            "vezes": 1,
+            "total_acumulado": 116805.87,
+            "ultimos": [
+              {
+                "data": "15/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 116805.87,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
           }
@@ -1467,7 +1497,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "26b22a2351b570f1ed824bc264f988cf03e8e8f1",
+          "sig": "affc0ed1038ed92fd29931cc9400d27f9f3eb075",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2450,11 +2480,12 @@
           "927c3dec8168",
           "c9d83b16581e",
           "b7b606479b70",
-          "e959404eb1df"
+          "e959404eb1df",
+          "b3d37198236d"
         ],
-        "dia": "2026-12-15",
-        "n_dia": 8,
-        "ultimo": "2026-12-15T11:38:08.288492-03:00",
+        "dia": "2026-12-16",
+        "n_dia": 1,
+        "ultimo": "2026-12-16T00:02:17.578541-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -2523,6 +2554,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 115226.0,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807"
+              }
+            ]
+          },
+          "nutricionale": {
+            "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA",
+            "primeira_vez": "15/12/2026",
+            "vezes": 1,
+            "total_acumulado": 116805.87,
+            "ultimos": [
+              {
+                "data": "15/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 116805.87,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
           }
@@ -4606,7 +4651,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "d69eb47ae07a81cbb7244fb69efc2909c5235708",
+          "sig": "1c890096e82cba462226956e7c14a49f7b630e61",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5111,7 +5156,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "bb70912fcadd74b7d08f638ed111f6edfbf6cb80",
+          "sig": "55c437bdc4ceaedabe0b9c3eca3f753bfe92e46c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5600,7 +5645,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "fd10b5a7bae11d6c05b4501b83034f463192fbf7",
+          "sig": "609aaa089377ad41cd183171a7a6bf9a2d40b668",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6139,11 +6184,12 @@
           "fead39e280d4",
           "68aa0b3ca902",
           "fa3be52a97ed",
-          "4af4fe84b897"
+          "4af4fe84b897",
+          "927c3dec8168"
         ],
-        "dia": "2026-12-15",
-        "n_dia": 8,
-        "ultimo": "2026-12-15T11:25:29.489126-03:00",
+        "dia": "2026-12-16",
+        "n_dia": 1,
+        "ultimo": "2026-12-16T00:02:17.578541-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6176,6 +6222,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 295232.41,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1808"
+              }
+            ]
+          },
+          "emporiodasli": {
+            "empresa": "EMPORIO DAS LICITACOES COMERCIO LTDA",
+            "primeira_vez": "10/12/2026",
+            "vezes": 1,
+            "total_acumulado": 106636.2,
+            "ultimos": [
+              {
+                "data": "10/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 106636.2,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807"
               }
             ]
           }
@@ -6253,6 +6313,7 @@
               }
             ],
             "itens": "areia fina lavada n.s aparecida 48, pedra pulmão, pedrisco fino de brita 7mm mgl 88",
+            "assinatura": "07/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6267,6 +6328,7 @@
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
             "itens": "arame recozido torcido, arame recozido torcido fio nº, barra de apoio reta, bloco cerâmico furado e mais 9 itens",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6291,6 +6353,7 @@
               }
             ],
             "itens": "leite pasteurizado integral",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6323,6 +6386,7 @@
               }
             ],
             "itens": "bebida lactea, cafe em po torrado e moido",
+            "assinatura": "09/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6337,6 +6401,7 @@
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
             "itens": "padrão completo bifásico, padrão completo monofásico, padrão completo trifásico",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6361,6 +6426,7 @@
               }
             ],
             "itens": "bloco vazado concreto",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6401,6 +6467,7 @@
               }
             ],
             "itens": "biscoito doce tipo leite, biscoito doce tipo maisena, biscoito salgado tipo cream cracker",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6414,6 +6481,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 129/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
+            "assinatura": "11/12/2026",
             "setor": "Diretora de Assistência Social"
           }
         },
@@ -6428,6 +6496,7 @@
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
             "itens": "padrão completo bifásico, padrão completo monofásico, padrão completo trifásico",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6441,6 +6510,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "itens": "padrão completo bifásico, padrão completo monofásico, padrão completo trifásico",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6465,6 +6535,7 @@
               }
             ],
             "itens": "cha erva mate",
+            "assinatura": "09/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6477,6 +6548,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 263/2025 até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 090/2025",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Fazenda, Compras, Almoxarifado, Recursos Humanos e Patrimônio"
           }
         },
@@ -6490,6 +6562,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "itens": "arame recozido torcido, arame recozido torcido fio nº, barra de apoio reta, bloco cerâmico furado e mais 9 itens",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6503,6 +6576,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "itens": "arame recozido torcido, arame recozido torcido fio nº, barra de apoio reta, bloco cerâmico furado e mais 9 itens",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6516,6 +6590,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 150/2025",
             "itens": "arame recozido torcido, arame recozido torcido fio nº, barra de apoio reta, bloco cerâmico furado e mais 9 itens",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         }
@@ -6538,7 +6613,7 @@
           "R$ 295.232,41 — orrogado o prazo de vigência do contrato nº 022/2026, bem como os quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
       },
-      "v": 3
+      "v": 4
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1809": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1809",
@@ -6555,6 +6630,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 066/2026 até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 008/2026",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6567,6 +6643,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 066/2026 até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 008/2026",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6578,7 +6655,8 @@
           "ato": "Contrato Nº 196/2026",
           "objeto": "Fica prorrogado o prazo de vigência do Contrato nº 196/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, visando dar continuidade ao fornecimento do item nº 01, dentro dos padrões, normas e características estabelecidas pelo Edital e Termo de Referência, para atendimento dos p",
           "extrato": {
-            "licitacao": "Pregão Eletrônico nº 048/2026"
+            "licitacao": "Pregão Eletrônico nº 048/2026",
+            "assinatura": "11/12/2026"
           }
         },
         {
@@ -6590,6 +6668,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do Contrato nº 193/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, visando dar continuidade no Exercício de 2027 ao fornecimento dos itens: nº 03, e nº 09, dentro dos padrões, normas e características estabelecidas pelo Edital e Termo de R",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 048/2026",
+            "assinatura": "09/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6602,6 +6681,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do Contrato nº 193/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, visando dar continuidade no Exercício de 2027 ao fornecimento dos itens: nº 03, e nº 09, dentro dos padrões, normas e características estabelecidas pelo Edital e Termo de R",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 048/2026",
+            "assinatura": "09/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6626,6 +6706,7 @@
               }
             ],
             "itens": "areia grossa gama 49",
+            "assinatura": "11/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -6638,6 +6719,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do Contrato nº 262/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, visando dar continuidade ao fornecimento de suplemento alimentar adulto, dentro dos padrões, normas e características estabelecidas pelo Edital e Termo de Referência; para ",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 073/2026",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6650,6 +6732,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do Contrato nº 194/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2026, visando dar continuidade no Exercício de 2027 ao fornecimento dos itens: nº 04, e nº 07, dentro dos padrões, normas e características estabelecidas pelo Edital e Termo de R",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 048/2026",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6662,6 +6745,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 148/2026 até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "11/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6675,6 +6759,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 025/2026",
             "itens": "alcool liquido",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6688,6 +6773,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 031/2026",
             "itens": "toner, cartucho de tinta nº, toner nº cf283a-1ª qualidade, toner mlt- d204l-1ª qualidade e mais 4 itens",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6700,6 +6786,7 @@
           "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 136/2026, até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6713,6 +6800,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 072/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
+            "assinatura": "11/12/2026",
             "setor": "Diretora de Assistência Social"
           }
         },
@@ -6725,6 +6813,7 @@
           "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 141/2026, até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "11/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6737,6 +6826,7 @@
           "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, até o dia 31 de dezembro de 2027, do contrato nº 125/2026",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "09/12/2026",
             "setor": "Diretora de Saúde"
           }
         }
@@ -6759,7 +6849,7 @@
           "R$ 5.530,50 — UBRIFICANTE E ACIONAR OU ROMPER QUALQUER TIPO DE DISPOSITIVO COM SUBSTÂNCIA LUBRIFICANTE - MARCA: COLOPLAST - 450 UNIDADES - R$ 12,29/UNIDADE - Valor:"
         ]
       },
-      "v": 3
+      "v": 4
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1807",
@@ -6777,6 +6867,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 008/2026",
             "itens": "filé de tilapia congelado pelo sistema",
+            "assinatura": "04/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6801,6 +6892,7 @@
               }
             ],
             "itens": "papel sulfite a4",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -6813,6 +6905,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 299/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 081/2026",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6825,6 +6918,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 300/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 081/2026",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6849,6 +6943,7 @@
               }
             ],
             "itens": "ministração de aulas de zumba presencial",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         },
@@ -6873,6 +6968,7 @@
               }
             ],
             "itens": "serviço de ministração de aulas de dança",
+            "assinatura": "10/12/2026",
             "setor": "Diretora de Saúde"
           }
         }
@@ -6895,7 +6991,7 @@
           "R$ 40.140,00 — do o prazo de vigência do contrato nº 300/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
       },
-      "v": 3
+      "v": 4
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806",
@@ -6923,7 +7019,8 @@
                 "preco_novo": "9,31"
               }
             ],
-            "itens": "hipoclorito de sodio com teor de cloro ativo"
+            "itens": "hipoclorito de sodio com teor de cloro ativo",
+            "assinatura": "09/12/2026"
           }
         },
         {
@@ -6955,6 +7052,7 @@
               }
             ],
             "itens": "lanche frio embalado individualmente no mini, placa de bolo com leite ninho com morango",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -7003,6 +7101,7 @@
               }
             ],
             "itens": "mini pao de queijo, mini pastel com recheio de carne moida, salgadinho assado com recheio de: frango, suco pronto pasteurizado de laranja e uva",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -7015,6 +7114,7 @@
           "objeto": "Fica prorrogado o prazo de vigência do contrato nº 291/2026, bem como os quantitativos, até o dia 31 de dezembro de 2027",
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 086/2026",
+            "assinatura": "08/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -7028,6 +7128,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 072/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
+            "assinatura": "08/12/2026",
             "setor": "Diretora de Assistência Social"
           }
         },
@@ -7052,6 +7153,7 @@
               }
             ],
             "itens": "polpa de acerola e uva: polpa de fruta 100%",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         }
@@ -7074,7 +7176,7 @@
           "R$ 26.418,96 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 232/2025 até 31 de dezembro de 2027, totalizando o valor de"
         ]
       },
-      "v": 3
+      "v": 4
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1805": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1805",
@@ -7114,6 +7216,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 062/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
+            "assinatura": "07/12/2026",
             "setor": "Diretor de Planejamento, Obras, Serviços e Manutenção"
           }
         },
@@ -7127,6 +7230,7 @@
           "extrato": {
             "licitacao": "Pregão Eletrônico nº 151/2025",
             "reajuste": "4,63% pelo IPCA (inflação)",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
           }
         },
@@ -7151,6 +7255,7 @@
               }
             ],
             "itens": "un projeto: oficina de canto / coral",
+            "assinatura": "07/12/2026",
             "setor": "Diretora de Assistência Social"
           }
         },
@@ -7184,7 +7289,7 @@
           "R$ 21,45 — Validade mínima de 120 dias a contar da data de entrega – Marca: GOLF BEEF – 2.650 unidades x"
         ]
       },
-      "v": 3
+      "v": 4
     },
     "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1804": {
       "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1804",
@@ -7214,12 +7319,429 @@
         ]
       },
       "v": 3
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202634151707cf4fd1613f7ef02b6ae4ad29d111d882.pdf",
+      "data": "15/12/2026",
+      "edicao": "1704",
+      "valores": [
+        {
+          "valor": "R$ 103.181,55",
+          "valor_num": 103181.55,
+          "para": "prorrogar o contrato nº 158/2026 até 31 de dezembro de 2027",
+          "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA (São José do Rio Preto/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 228/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 158/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "25.105",
+                "un": "pacotes",
+                "produto": "copo descartável para água com capacidade para 180 ml",
+                "marca": "Totalplast",
+                "preco_antes": "3,93",
+                "preco_novo": "4,11"
+              }
+            ],
+            "itens": "copo descartável para água com capacidade",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 87.430,36",
+          "valor_num": 87430.36,
+          "para": "prorrogar o contrato nº 101/2026 até 31 de dezembro de 2027",
+          "empresa": "AMAFRA LIMPEZA E HIGIENIZAÇÃO PROFISSIONAL LTDA (Tupã/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 239/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 101/2026, bem como seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "106",
+                "un": "galões",
+                "produto": "impermeabilizante auto trafego para pisos laváveis",
+                "marca": "Tamani",
+                "preco_antes": "43,00",
+                "preco_novo": "44,99"
+              },
+              {
+                "qtd": "10.790",
+                "un": "unidades",
+                "produto": "limpador instantâneo multiuso para limpeza geral com bico",
+                "marca": "",
+                "preco_antes": "1,60",
+                "preco_novo": "1,67"
+              },
+              {
+                "qtd": "14.114",
+                "un": "pacotes",
+                "produto": "papel higiênico folha dupla",
+                "marca": "Sirius",
+                "preco_antes": "4,38",
+                "preco_novo": "4,58"
+              }
+            ],
+            "itens": "impermeabilizante auto trafego para pisos, limpador instantâneo multiuso para limpeza, papel higiênico folha dupla",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 52.860,00",
+          "valor_num": 52860.0,
+          "para": "prorrogar o contrato nº 151/2026 até 31 de dezembro de 2027",
+          "empresa": "JOMEP-COMERCIO E ASSISTENCIA DE RELOGIOS INFORMATIZADOS LTDA (Presidente Prudente/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 201/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 151/2026, bem como seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 035/2026",
+            "assinatura": "09/12/2026",
+            "setor": "Diretor Administrativo"
+          }
+        },
+        {
+          "valor": "R$ 39.623,92",
+          "valor_num": 39623.92,
+          "para": "prorrogar o contrato nº 098/2026 até 31 de dezembro de 2027",
+          "empresa": "ÁGIL COMÉRCIO DIGITAL LTDA ME (Tupã/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 231/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 098/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "1.635",
+                "un": "unidades",
+                "produto": "flanela",
+                "marca": "Vima",
+                "preco_antes": "1,98",
+                "preco_novo": "2,07"
+              },
+              {
+                "qtd": "377",
+                "un": "unidades",
+                "produto": "pá de lixo em plástico",
+                "marca": "Bellimp",
+                "preco_antes": "3,79",
+                "preco_novo": "3,97"
+              },
+              {
+                "qtd": "364",
+                "un": "unidades",
+                "produto": "rodo puxa e seca de polipropileno",
+                "marca": "Bellimp",
+                "preco_antes": "4,49",
+                "preco_novo": "4,70"
+              },
+              {
+                "qtd": "383",
+                "un": "unidades",
+                "produto": "rodo puxa e seca de polipropileno",
+                "marca": "Bellimp",
+                "preco_antes": "6,75",
+                "preco_novo": "7,06"
+              },
+              {
+                "qtd": "5.575",
+                "un": "unidades",
+                "produto": "sabao em po composto de tensoato anionico",
+                "marca": "Própria",
+                "preco_antes": "5,20",
+                "preco_novo": "5,44"
+              }
+            ],
+            "itens": "flanela, pá de lixo em plástico, rodo puxa e seca de polipropileno, sabao em po composto de tensoato anionico",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 27.778,80",
+          "valor_num": 27778.8,
+          "para": "prorrogar o contrato nº 152/2026 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Extrato Do Termo Aditivo Nº 235/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 152/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "25",
+                "un": "unidades",
+                "produto": "avental em p.v.c",
+                "marca": "",
+                "preco_antes": "16,00",
+                "preco_novo": "16,74"
+              },
+              {
+                "qtd": "96",
+                "un": "unidades",
+                "produto": "avental térmico",
+                "marca": "Deovalley",
+                "preco_antes": "109,00",
+                "preco_novo": "114,05"
+              },
+              {
+                "qtd": "7.815",
+                "un": "pacotes",
+                "produto": "copo descartável para café com capacidade para 50ml",
+                "marca": "Orleplast",
+                "preco_antes": "2,01",
+                "preco_novo": "2,10"
+              }
+            ],
+            "itens": "avental em p.v.c, avental térmico, copo descartável para café com capacidade",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 25.560,00",
+          "valor_num": 25560.0,
+          "para": "prorrogar o contrato nº 258/2026 até 31 de dezembro de 2027",
+          "empresa": "VITORIA PRODUTOS (Avaré/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 192/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 258/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 049/2026",
+            "assinatura": "08/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        },
+        {
+          "valor": "R$ 19.740,00",
+          "valor_num": 19740.0,
+          "para": "fica prorrogado o prazo de vigência, bem como os quantitativos, até o dia 31 de dezembro de 2027, do contrato nº 130/2026",
+          "empresa": "DK DIAGNOSTICA COMERICO DE PRODUTOS CIENTIFICOS EIRELLI (Itu/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 236/2026",
+          "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, até o dia 31 de dezembro de 2027, do contrato nº 130/2026",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 025/2026",
+            "itens": "coletor para exame parasitológico",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        },
+        {
+          "valor": "R$ 15.938,22",
+          "valor_num": 15938.22,
+          "para": "prorrogar o contrato nº 157/2026 até 31 de dezembro de 2027",
+          "empresa": "",
+          "ato": "Extrato Do Termo Aditivo Nº 240/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 157/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "itens_det": [
+              {
+                "qtd": "1.687",
+                "un": "unidades",
+                "produto": "luva de borracha para limpeza confeccionada de borracha natural",
+                "marca": "Medix",
+                "preco_antes": "2,18",
+                "preco_novo": "2,28"
+              },
+              {
+                "qtd": "3.200",
+                "un": "unidades",
+                "produto": "luva de borracha para limpeza confeccionada de borracha natural",
+                "marca": "Medix",
+                "preco_antes": "2,00",
+                "preco_novo": "2,09"
+              },
+              {
+                "qtd": "372",
+                "un": "unidades",
+                "produto": "touca descartável sanfonada",
+                "marca": "Medix",
+                "preco_antes": "6,10",
+                "preco_novo": "6,38"
+              }
+            ],
+            "itens": "luva de borracha para limpeza confeccionada, touca descartável sanfonada",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 15.470,00",
+          "valor_num": 15470.0,
+          "para": "prorrogar o contrato nº 260/2026 até 31 de dezembro de 2027",
+          "empresa": "SUPERMED COMERCIO E IMPORTACAO DE PRODUTOS MEDICOS E HOSPITALARES LTDA (Arujá/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 186/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 260/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 049/2026",
+            "assinatura": "07/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        },
+        {
+          "valor": "R$ 15.279,09",
+          "valor_num": 15279.09,
+          "para": "prorrogar o contrato nº 154/2026 até 31 de dezembro de 2027",
+          "empresa": "HC GROUP DO BRASIL IMPORTAÇÃO DISTRIBUIÇÃO LTDA (Tijucas/SC)",
+          "ato": "Extrato Do Termo Aditivo Nº 238/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 154/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "612",
+                "un": "caixas",
+                "produto": "luvas para procedimento não cirurgico",
+                "marca": "Healthcare",
+                "preco_antes": "17,45",
+                "preco_novo": "18,26"
+              },
+              {
+                "qtd": "221",
+                "un": "caixas",
+                "produto": "luvas para procedimento não cirurgico",
+                "marca": "Healthcare",
+                "preco_antes": "17,75",
+                "preco_novo": "18,57"
+              }
+            ],
+            "itens": "luvas para procedimento não cirurgico",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 13.624,32",
+          "valor_num": 13624.32,
+          "para": "prorrogar o contrato nº 096/2026 até 31 de dezembro de 2027",
+          "empresa": "NUTRICIONALE COMERCIO DE ALIMENTOS LTDA (São José do Rio Preto/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 227/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 096/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "1.774",
+                "un": "unidades",
+                "produto": "desodorisador de ambientes",
+                "marca": "Fresh",
+                "preco_antes": "7,34",
+                "preco_novo": "7,68"
+              }
+            ],
+            "itens": "desodorisador de ambientes",
+            "assinatura": "14/12/2026"
+          }
+        },
+        {
+          "valor": "R$ 13.470,96",
+          "valor_num": 13470.96,
+          "para": "prorrogar o contrato nº 161/2026 até 31 de dezembro de 2027",
+          "empresa": "RPM JUNQUEIRA PRODUTOS DE LIMPEZA E JARDINAGEM LTDA (Junqueirópolis/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 234/2026",
+          "objeto": "CLÁUSULA PRIMEIRA: Fica prorrogado o prazo de vigência do contrato nº 161/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "444",
+                "un": "pacotes",
+                "produto": "papel higienico rolon de alta qualidade",
+                "marca": "Prosperity",
+                "preco_antes": "29,00",
+                "preco_novo": "30,34"
+              }
+            ],
+            "itens": "papel higienico rolon de alta qualidade",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 12.169,50",
+          "valor_num": 12169.5,
+          "para": "fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 174/2026, até o dia 31 de dezembro de 2027",
+          "empresa": "SOQUIMICA LABORATORIOS LTDA (São José do Rio Preto/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 229/2026",
+          "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 174/2026, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        },
+        {
+          "valor": "R$ 10.568,00",
+          "valor_num": 10568.0,
+          "para": "fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 134/2026, até o dia 31 de dezembro de 2027",
+          "empresa": "DIMEBRÁS COMERCIAL HOSPITALAR LTDA (Ribeirão Preto/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 233/2026",
+          "objeto": "Fica prorrogado o prazo de vigência, bem como os quantitativos, do contrato nº 134/2026, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 025/2026",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Saúde"
+          }
+        },
+        {
+          "valor": "R$ 6.453,72",
+          "valor_num": 6453.72,
+          "para": "prorrogar o contrato nº 106/2026 até 31 de dezembro de 2027",
+          "empresa": "SANMARCOS VASSOURAS E PRODUTOS DE LIMPEZA LTDA (Borborema/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 232/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 106/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "364",
+                "un": "unidades",
+                "produto": "vassoura caipira com cerdas de palha",
+                "marca": "Própria",
+                "preco_antes": "16,95",
+                "preco_novo": "17,73"
+              }
+            ],
+            "itens": "vassoura caipira com cerdas de palha",
+            "assinatura": "14/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Contratos Extrato De Termo Aditivo Pregão Eletrônico Nº 035/2026: – PROCESSO Nº 039/2026 Prefeitura Municipal de Junqueirópolis/SP EXTRATO DO TERMO ADITIVO Nº 201/2026 PREGÃO ELETRÔNICO Nº 035/2026 – PROCESSO Nº 039/2026 Contratante: Pr",
+          "Extrato Do Termo Aditivo Nº 201/2026 Pregão Eletrônico Nº 035/2026: – PROCESSO Nº 039/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 229/2026 Pregão Eletrônico Nº 025/2026: – PROCESSO Nº 027/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 175/2026 Pregão Eletrônico Nº 049/2026: – PROCESSO Nº 060/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 186/2026 Pregão Eletrônico Nº 049/2026: – PROCESSO Nº 060/2026 Junqueirópolis/SP, Terça-feira, 15 de Dezembro de 2026 - Edição 1704 - Página 2 Diário Oficial do Município de Junqueirópolis/SP - 2 de 15 https://",
+          "Extrato Do Termo Aditivo Nº 192/2026 Pregão Eletrônico Nº 049/2026: – PROCESSO Nº 060/2026 Contratante: Prefeitura Municipal de Junqueirópolis"
+        ],
+        "valores": [
+          "R$ 52.860,00 — rogado o prazo de vigência do contrato nº 151/2026, bem como seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 12.169,50 — rrogado o prazo de vigência, bem como os quantitativos, do contrato nº 174/2026, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 2.160,00 — do o prazo de vigência do contrato nº 257/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 15.470,00 — do o prazo de vigência do contrato nº 260/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 25.560,00 — do o prazo de vigência do contrato nº 258/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 13.624,32 — do o prazo de vigência do contrato nº 096/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
+        ]
+      },
+      "v": 4
     }
   },
   "menu_ids": {
-    "-1005740504197": 753,
-    "-5550199099": 300,
-    "551453458": 299,
-    "-5429060426": 303
+    "-1005740504197": 804,
+    "-5550199099": 315,
+    "551453458": 313,
+    "-5429060426": 314
   }
 }
