@@ -13,7 +13,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "22dadf3d68144e47fa2c2e2b233e748d79838f8a",
+          "sig": "cd25d5deb30834945e397808da7ab5d963d65a72",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -974,7 +974,8 @@
             "www.dracena.sp.gov.br:113833",
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
-            "www.dracena.sp.gov.br:113837"
+            "www.dracena.sp.gov.br:113837",
+            "www.dracena.sp.gov.br:1889"
           ],
           "chave_v": 3
         },
@@ -1269,7 +1270,8 @@
         "www.dracena.sp.gov.br:113833",
         "www.dracena.sp.gov.br:113835",
         "www.dracena.sp.gov.br:113836",
-        "www.dracena.sp.gov.br:113837"
+        "www.dracena.sp.gov.br:113837",
+        "www.dracena.sp.gov.br:1889"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1279,7 +1281,8 @@
         "3ef3175eed69",
         "d2482c44d47c",
         "581d003e667f",
-        "9ce66a93bf44"
+        "9ce66a93bf44",
+        "7e982fcd46f9"
       ]
     },
     "-1005740504197": {
@@ -1294,7 +1297,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "3bb8bc54ba123f9de25b3a5535519eea34ab09e0",
+          "sig": "fcf2f02b057a3cb93f61767a75647a773446978b",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1406,7 +1409,8 @@
             "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1870",
             "www.dracena.sp.gov.br:1886",
             "www.dracena.sp.gov.br:1887",
-            "www.dracena.sp.gov.br:1888"
+            "www.dracena.sp.gov.br:1888",
+            "www.dracena.sp.gov.br:1889"
           ],
           "links": {},
           "chave_v": 3
@@ -1694,13 +1698,15 @@
         "www.dracena.sp.gov.br:1886",
         "www.dracena.sp.gov.br:1887",
         "www.dracena.sp.gov.br:1888",
-        "https://g1.globo.com/sp/presidente-prudente-e-regiao"
+        "https://g1.globo.com/sp/presidente-prudente-e-regiao",
+        "www.dracena.sp.gov.br:1889"
       ],
       "materias_hashes": [
         "293787476e51",
         "c940fa4184a4",
         "355ea27aa869",
-        "4030bdaf38ba"
+        "4030bdaf38ba",
+        "bf01769c25ba"
       ]
     },
     "551453458": {
@@ -1710,7 +1716,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "4c1eea6bc8fcf99153247aa0163e492b4acb0f47",
+          "sig": "b9349ff87da3f7d71edd56453d52633b6b611586",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2672,7 +2678,8 @@
             "www.dracena.sp.gov.br:113833",
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
-            "www.dracena.sp.gov.br:113837"
+            "www.dracena.sp.gov.br:113837",
+            "www.dracena.sp.gov.br:1889"
           ],
           "links": {},
           "chave_v": 3
@@ -2916,7 +2923,8 @@
         "www.dracena.sp.gov.br:113835",
         "https://g1.globo.com/sp/presidente-prudente-e-regiao",
         "www.dracena.sp.gov.br:113836",
-        "www.dracena.sp.gov.br:113837"
+        "www.dracena.sp.gov.br:113837",
+        "www.dracena.sp.gov.br:1889"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -2927,7 +2935,8 @@
         "d2482c44d47c",
         "4030bdaf38ba",
         "581d003e667f",
-        "9ce66a93bf44"
+        "9ce66a93bf44",
+        "7e982fcd46f9"
       ]
     },
     "-5429060426": {
@@ -2937,7 +2946,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "a8983fbc1cdac1ada63b31520ec1b9b88771689a",
+          "sig": "ea18c577c7e4752d20cab51598d13daed23ef47d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4948,7 +4957,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "fb63ba07e9a38b0cd85b59441fddaedaf5beef38",
+          "sig": "5d97ac12cbc91c393ab9b46bdd102a346994e02f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4995,7 +5004,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "15c2c91aac15467832e853e10882fa8b901030f2",
+          "sig": "4ee8d61fa2e0efca8ec97a5dfd9380cb5beebb4f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5500,7 +5509,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "5fad079e6d6dffc7bf906895f44f9094487c40b4",
+          "sig": "d04e0a1c3c8e85d82535c7cf7a76e1a2f46783ce",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5989,7 +5998,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "b562ca3cb20aac1f773227ce2dbde3afe47fd451",
+          "sig": "50ee09c6ae2fc1afaccca5f2adcb58e20684fe4a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6516,7 +6525,8 @@
             "www.dracena.sp.gov.br:113833",
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
-            "www.dracena.sp.gov.br:113837"
+            "www.dracena.sp.gov.br:113837",
+            "www.dracena.sp.gov.br:1889"
           ],
           "links": {}
         }
@@ -6710,7 +6720,8 @@
         "www.dracena.sp.gov.br:113833",
         "www.dracena.sp.gov.br:113835",
         "www.dracena.sp.gov.br:113836",
-        "www.dracena.sp.gov.br:113837"
+        "www.dracena.sp.gov.br:113837",
+        "www.dracena.sp.gov.br:1889"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6721,7 +6732,8 @@
         "3ef3175eed69",
         "d2482c44d47c",
         "581d003e667f",
-        "9ce66a93bf44"
+        "9ce66a93bf44",
+        "7e982fcd46f9"
       ]
     },
     "531564959": {
@@ -8201,9 +8213,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1048,
-    "-5550199099": 455,
-    "551453458": 456,
-    "-5429060426": 457
+    "-1005740504197": 1083,
+    "-5550199099": 461,
+    "551453458": 462,
+    "-5429060426": 463
   }
 }
