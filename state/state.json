@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799417,
+  "last_update_id": 972799420,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -2621,7 +2621,9 @@
     "https://altapaulistanews.com.br/economia/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/",
     "https://altapaulistanews.com.br/geral/ferias-natureza-programacao/",
     "https://altapaulistanews.com.br/brasil/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio/",
-    "https://altapaulistanews.com.br/policia/policia-militar-apreende-fuzil-ak-47-508-municoes-e-drogas-em-imovel-no-guaruja/"
+    "https://altapaulistanews.com.br/policia/policia-militar-apreende-fuzil-ak-47-508-municoes-e-drogas-em-imovel-no-guaruja/",
+    "https://altapaulistanews.com.br/geral/defesa-civil-amplia-em-1-172-o-envio-de-alertas-cell-broadcast-e-intensifica-prevencao-diante-das-chuvas-em-sao-paulo/",
+    "https://altapaulistanews.com.br/policia/cao-farejador-ajuda-a-encontrar-mais-de-8-kg-de-drogas-e-casal-e-preso-na-zona-leste-de-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7334,7 +7336,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 899,
+  "aviso_varredura_id": 901,
   "audios_enviados": [
     {
       "id": 159,
@@ -7422,7 +7424,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 08:58",
+  "ultima_varredura": "2026-12-16 09:05",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8056,7 +8058,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 900
+    "-1005740504197": 902
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
