@@ -693,6 +693,157 @@ def proxima_pista(cfg_det: Dict[str, Any], cache: Dict[str, Any], n_edicoes: int
     return None
 
 
+def _ha_dias(data_str: str) -> str:
+    """'14/12/2026' -> '14/12/2026 (há 2 dias)' ou '16/12/2026 (hoje)'."""
+    m = re.search(r"(\d{2})/(\d{2})/(20\d{2})", data_str or "")
+    if not m:
+        return data_str or ""
+    try:
+        from datetime import date
+        d = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        hoje = now_sp().date()
+        diff = (hoje - d).days
+        if diff <= 0:
+            suf = "hoje"
+        elif diff == 1:
+            suf = "ontem — há 1 dia"
+        else:
+            suf = f"há {diff} dias"
+        return f"{m.group(0)} ({suf})"
+    except Exception:
+        return m.group(0)
+
+
+def ficha_completa(p: Dict[str, Any], tce: Dict[str, Any], cache: Dict[str, Any]) -> str:
+    """Ficha única compacta (Sherlock + Watson + Veredito): sem omitir nenhum dado, sem parede de 3 mensagens."""
+    ed = p["ed"]
+    w = fala_watson(p, tce, cache)
+    d = w.get("detalhes", {}) or {}
+    cid_emp = cidade_empresa(p["empresa"])
+    data_pub = _ha_dias(ed.get("data") or "")
+    cab_data = f" | Publicado {data_pub}" if data_pub else ""
+
+    linhas: List[str] = []
+    caso = p.get("caso_anterior")
+    if caso:
+        ult = (caso.get("ultimos") or [{}])[-1]
+        linhas.append(
+            f"🔄 <b>ATUALIZAÇÃO DE CASO</b> ({caso.get('vezes', 1)}x desde {caso.get('primeira_vez', '')} · "
+            f"soma {_brl(caso.get('total_acumulado', 0))}"
+            + (f" · últ. {ult.get('data', '')}" if ult.get("data") else "") + ")"
+        )
+    linhas.append(f"🕵️ <b>SHERLOCK · {nome_cidade(p['cidade'])}</b>{cab_data}")
+    linhas.append(
+        f"🏢 <b>{_esc(nome_empresa(p['empresa']))}</b>" + (f" ({_esc(cid_emp)})" if cid_emp else "")
+    )
+
+    itens_p = p["itens"][:4]
+    reajustes_u = {((i.get("extrato") or {}).get("reajuste") or "") for i in itens_p} - {""}
+    setores_u = {((i.get("extrato") or {}).get("setor") or "") for i in itens_p} - {""}
+    reaj_comum = next(iter(reajustes_u)) if len(reajustes_u) == 1 else ""
+    setor_comum = next(iter(setores_u)) if len(setores_u) == 1 else ""
+    meta_topo = []
+    if setor_comum:
+        meta_topo.append(f"🏛️ {_esc(setor_comum)}")
+    if reaj_comum:
+        meta_topo.append(f"📈 {_esc(reaj_comum)}")
+    if meta_topo:
+        linhas.append(" · ".join(meta_topo))
+
+    prazos_resumo: List[Tuple[float, int]] = []
+    nums_em = ["1️⃣", "2️⃣", "3️⃣", "4️⃣"]
+    lic_vistas: set = set()
+    for idx, i in enumerate(itens_p):
+        ex = i.get("extrato") or {}
+        m_ct = re.search(r"contrato\s+n[º°o]?\s*([\d/\.]+)", i.get("para") or "", re.I)
+        cab_parts = []
+        lic_atual = ex.get("licitacao") or ""
+        if lic_atual and lic_atual not in lic_vistas:
+            cab_parts.append(lic_atual)
+            lic_vistas.add(lic_atual)
+        if m_ct:
+            cab_parts.append(f"Contrato {m_ct.group(1)}")
+        ato_curto = re.sub(r"^Extrato D[oa]\s+Termo\s+", "", i.get("ato") or "", flags=re.I).strip()
+        prefixo = f"{nums_em[idx]} " if len(itens_p) > 1 else "📋 "
+        cab_item = " · ".join(cab_parts) if cab_parts else (ato_curto or "Ato publicado")
+        if ato_curto and ato_curto not in cab_item:
+            cab_item += f" ({ato_curto})"
+        linhas.append(f"\n{prefixo}<b>{_esc(cab_item)}</b>")
+
+        if ex.get("itens_det"):
+            desc_det = "; ".join(
+                f"{itd['qtd']} {itd['un']} de {itd['produto']}"
+                + (f" ({itd['marca']})" if itd.get("marca") else "")
+                + f" — R$ {itd['preco_antes']} → R$ {itd['preco_novo']}/{_un_sing(itd['un'])}"
+                for itd in ex["itens_det"][:2]
+            )
+            linhas.append(f"• 📦 {_esc(desc_det)}")
+        elif ex.get("itens"):
+            linhas.append(f"• 📦 {_esc(ex['itens'])}")
+
+        data_ref = ex.get("assinatura") or ed.get("data") or ""
+        prazo = _meses_ate(i.get("para") or "", data_ref) if "prorrogar" in (i.get("para") or "").lower() else None
+        if prazo:
+            prazos_resumo.append((float(i.get("valor_num") or 0.0), prazo))
+        para_limpo = re.sub(r"\s*o\s+contrato\s+n[º°o]?\s*[\d/\.]+\s*,?\s*", " ", i.get("para") or "", flags=re.I).strip()
+        dt_ass = f"Assinado {_ha_dias(ex['assinatura'])} · " if ex.get("assinatura") else ""
+        linhas.append(f"• 📅 {dt_ass}{_esc(para_limpo[:110])}" + (f" ({prazo} meses)" if prazo else ""))
+
+        val_antes = 0.0
+        if ex.get("itens_det"):
+            soma_a = sum(_num_br(itd["qtd"]) * _num_br(itd["preco_antes"]) for itd in ex["itens_det"])
+            soma_n = sum(_num_br(itd["qtd"]) * _num_br(itd["preco_novo"]) for itd in ex["itens_det"])
+            if soma_a > 0 and soma_n > 0 and abs(soma_n - float(i.get("valor_num") or 0.0)) <= max(5.0, float(i.get("valor_num") or 0.0) * 0.03):
+                val_antes = soma_a
+        por_mes_txt = f" (~{_brl(float(i['valor_num']) / prazo)}/mês)" if prazo and i.get("valor_num") else ""
+        if val_antes > 0:
+            linhas.append(f"• 💰 {_brl(val_antes)} → <b>{i['valor']}</b>{por_mes_txt}")
+        else:
+            linhas.append(f"• 💰 <b>{i['valor']}</b>{por_mes_txt}")
+        if ex.get("reajuste") and not reaj_comum:
+            linhas.append(f"• 📈 {_esc(ex['reajuste'])}")
+        if ex.get("mudanca"):
+            linhas.append(f"• ✂️ {_esc(ex['mudanca'])}")
+        if ex.get("setor") and not setor_comum:
+            linhas.append(f"• 🏛️ {_esc(ex['setor'])}")
+
+    if prazos_resumo:
+        soma_v = sum(v for v, _ in prazos_resumo)
+        pr_ref = max(pr for _, pr in prazos_resumo)
+        soma_mes = sum(v / pr for v, pr in prazos_resumo if pr > 0)
+        linhas.append(
+            f"\n🔎 <b>Na prática:</b> não é gasto de 1 dia — são <b>{_brl(soma_v)}</b> diluídos em <b>{pr_ref} meses</b> "
+            f"(~<b>{_brl(soma_mes)}/mês</b>)."
+        )
+
+    # Conferência compacta do Watson (TCE + CEIS + outras edições)
+    watson_pts: List[str] = []
+    for r_item in w.get("reforcos") or []:
+        watson_pts.append(r_item)
+    if d.get("meses"):
+        watson_pts.append(f"TCE: {_brl(d['total'])} em {d['meses']} meses (média {_brl(d['media'])}/mês)")
+    if not any("CEIS" in x or "punidas" in x for x in watson_pts):
+        if any("CEIS" in x for x in (w.get("explicacoes") or [])):
+            watson_pts.append("sem punição no CEIS/CNEP")
+    if watson_pts:
+        linhas.append("🔍 <b>Watson:</b> " + " · ".join(watson_pts[:3]) + ".")
+
+    if w.get("sem_dados"):
+        veredito = "🟡 <b>Pista em aberto</b> (sem dados suficientes para cruzar)"
+    elif w["radar"]:
+        veredito = "⚠️ <b>Fica no radar</b> — vale olhar de perto"
+    else:
+        veredito = "✅ <b>Nada estranho nos dados</b> (pode arquivar)"
+    linhas.append(f"🗣️ <b>Veredito:</b> {veredito}.")
+
+    links_p = []
+    if ed.get("pdf"):
+        links_p.append(f'📄 <a href="{_esc(ed["pdf"])}">PDF oficial</a>')
+    links_p.append(f'🔗 <a href="{_esc(ed["url"])}">Página da edição</a>')
+    linhas.append(" · ".join(links_p) + "\n<i>Dados oficiais — não é acusação.</i>")
+    return "\n".join(linhas)
+
+
 def investigar(tg: Any, chat_id: str, cfg_det: Dict[str, Any], cache: Dict[str, Any], tce: Dict[str, Any],
                pedido: bool = False, pausa: float = 3.0, novidades_oficiais: Optional[List[Dict[str, Any]]] = None) -> bool:
     p = proxima_pista(cfg_det, cache)
@@ -710,7 +861,7 @@ def investigar(tg: Any, chat_id: str, cfg_det: Dict[str, Any], cache: Dict[str, 
                 res = _esc(str(it.get("resumo") or "")[:500])
                 fnt = _esc(str(it.get("fonte") or "Fonte oficial"))
                 lnk = str(it.get("link") or "")
-                dt_d = _esc(str(it.get("data_dado") or ""))
+                dt_d = _esc(_ha_dias(str(it.get("data_dado") or "")))
                 msg = (
                     f"{SHERLOCK}: No Diário Oficial já te mostrei tudo o que saiu até agora. "
                     f"Mas encontrei esta publicação recente para você acompanhar:\n\n"
@@ -731,12 +882,7 @@ def investigar(tg: Any, chat_id: str, cfg_det: Dict[str, Any], cache: Dict[str, 
     if p["tipo"] == "resumo":
         tg.send_message(chat_id, fala_resumo(p))
         return True
-    tg.send_message(chat_id, fala_sherlock(p))
-    time.sleep(pausa)
-    w = fala_watson(p, tce, cache)
-    tg.send_message(chat_id, w["texto"])
-    time.sleep(pausa)
-    tg.send_message(chat_id, fala_fofoqueiro(p, w))
+    tg.send_message(chat_id, ficha_completa(p, tce, cache))
     registrar_caso(cfg_det, p)
     return True
 
