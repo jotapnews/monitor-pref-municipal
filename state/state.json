@@ -2535,7 +2535,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/morador-fatura-ate-r-15-mil-com-decoracoes-de-natal-no-interior-de-sp-conheca-profissao.ghtml",
-    "https://altapaulistanews.com.br/economia/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/"
+    "https://altapaulistanews.com.br/economia/escala-5x2-veja-o-que-muda-a-partir-desta-quarta-feira/",
+    "https://altapaulistanews.com.br/geral/ferias-natureza-programacao/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7248,7 +7249,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 877,
+  "aviso_varredura_id": 879,
   "audios_enviados": [
     {
       "id": 159,
@@ -7331,7 +7332,7 @@
       "em": "2026-12-15 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-16 08:00",
+  "ultima_varredura": "2026-12-16 08:07",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -7965,7 +7966,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 878
+    "-1005740504197": 880
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
