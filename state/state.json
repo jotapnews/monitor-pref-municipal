@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799425,
+  "last_update_id": 972799427,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -2788,7 +2788,9 @@
     "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-trafico-de-drogas-na-rodovia-dos-imigrantes/",
     "https://altapaulistanews.com.br/brasil/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas/",
     "https://altapaulistanews.com.br/economia/alckmin-sanciona-lei-que-institui-imposto-para-big-techs/",
-    "https://altapaulistanews.com.br/brasil/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio/"
+    "https://altapaulistanews.com.br/brasil/enamed-1-em-cada-6-cursos-de-medicina-tem-conceito-insatisfatorio/",
+    "https://altapaulistanews.com.br/brasil/conservacao-em-areas-privadas-no-cerrado-e-mata-atlantica-e-ampliada/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/especial-publicitario/sicredi/noticia/2026/12/16/sicredi-rio-parana-fortalece-a-economia-e-transforma-vidas-ao-longo-de-2026.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7501,7 +7503,7 @@
     "tarde": "2026-12-15",
     "noite": "2026-12-15"
   },
-  "aviso_varredura_id": 1006,
+  "aviso_varredura_id": 1008,
   "audios_enviados": [
     {
       "id": 159,
@@ -7589,7 +7591,7 @@
       "em": "2026-12-16 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-16 12:08",
+  "ultima_varredura": "2026-12-16 12:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8134,7 +8136,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12160600",
@@ -8153,41 +8156,42 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       }
     ],
     "placar": {
       "Europeu (ECMWF)": [
-        6,
-        15
+        8,
+        17
       ],
       "Americano (NOAA)": [
-        8,
-        15
+        10,
+        17
       ],
       "Alemão (DWD)": [
-        13,
-        15
+        15,
+        17
       ],
       "Canadense (GEM)": [
-        12,
-        15
+        14,
+        17
       ],
       "Francês (Météo-France)": [
         10,
-        15
+        17
       ],
       "Britânico (Met Office)": [
-        2,
-        15
+        4,
+        17
       ],
       "INMET (oficial)": [
         2,
-        15
+        17
       ],
       "MSN Clima (Microsoft)": [
-        5,
-        13
+        7,
+        15
       ]
     },
     "ultimo": {
@@ -8223,7 +8227,7 @@
   "concursos_vistos": [],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1007
+    "-1005740504197": 1009
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
