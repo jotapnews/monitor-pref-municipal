@@ -3224,7 +3224,9 @@
     "https://altapaulistanews.com.br/policia/homicidios-dolosos-caem-e-atingem-menor-patamar-da-serie-historica-no-estado/",
     "https://altapaulistanews.com.br/brasil/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos/",
     "https://altapaulistanews.com.br/economia/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027/",
-    "https://altapaulistanews.com.br/geral/psicologia-famerp-maxima-enade/"
+    "https://altapaulistanews.com.br/geral/psicologia-famerp-maxima-enade/",
+    "https://altapaulistanews.com.br/saopaulo/butantan-curso-biofarmacos/",
+    "https://altapaulistanews.com.br/brasil/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7946,7 +7948,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1245,
+  "aviso_varredura_id": 1247,
   "audios_enviados": [
     {
       "id": 159,
@@ -8049,7 +8051,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 11:58",
+  "ultima_varredura": "2026-12-17 12:05",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8859,7 +8861,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1246
+    "-1005740504197": 1248
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
