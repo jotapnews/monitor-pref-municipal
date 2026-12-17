@@ -15,7 +15,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "eaa3d7b7d61f8f4f10fc3fe7893b78a6383674d5",
+          "sig": "415b19cc41879c452e544a711379c08bbf677651",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1095,8 +1095,8 @@
           "944a676c42ff",
           "d01d7196a19d"
         ],
-        "dia": "2026-12-16",
-        "n_dia": 7,
+        "dia": "2026-12-17",
+        "n_dia": 0,
         "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
@@ -1304,7 +1304,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "e34289c24339d9582a9fdbee4ba79ca9fdfbbd5f",
+          "sig": "c0d14920388be8c9737f256957aa3248e475b086",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1484,8 +1484,8 @@
           "944a676c42ff",
           "d01d7196a19d"
         ],
-        "dia": "2026-12-16",
-        "n_dia": 7,
+        "dia": "2026-12-17",
+        "n_dia": 0,
         "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
@@ -1726,7 +1726,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "d56ca7d1649d4c2db5b42c61644f24723096bef2",
+          "sig": "02e2bd2c9d8383c00d7eab9644a4db540060e5c9",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2756,8 +2756,8 @@
           "944a676c42ff",
           "d01d7196a19d"
         ],
-        "dia": "2026-12-16",
-        "n_dia": 7,
+        "dia": "2026-12-17",
+        "n_dia": 0,
         "ultimo": "2026-12-16T17:15:46.388097-03:00",
         "casos": {
           "vitoriaalime": {
@@ -5015,7 +5015,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "a04945a3d8201eb288c32e4c1c3b023d32a9d72a",
+          "sig": "a8b25c6a792f78558b2024987c3f951c09980e5b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5521,7 +5521,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "84cac2882aac3a51d7717b626b08420e9492fb51",
+          "sig": "a5213d56adaee1d556d613b3c15b35ebc79244cf",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6011,7 +6011,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "3720fc467c34ccd8efa728012156ea7f836965f3",
+          "sig": "81dd41f232974a34becdf87c4549a209599371d6",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6566,11 +6566,12 @@
           "c9d83b16581e",
           "b7b606479b70",
           "a1a5a3ee7833",
-          "e959404eb1df"
+          "e959404eb1df",
+          "d01d7196a19d"
         ],
-        "dia": "2026-12-16",
-        "n_dia": 8,
-        "ultimo": "2026-12-16T00:59:36.102712-03:00",
+        "dia": "2026-12-17",
+        "n_dia": 1,
+        "ultimo": "2026-12-17T00:00:50.529251-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -8299,6 +8300,6 @@
     "-1005740504197": 1109,
     "-5550199099": 471,
     "551453458": 467,
-    "-5429060426": 468
+    "-5429060426": 473
   }
 }
