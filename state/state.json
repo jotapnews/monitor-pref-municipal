@@ -3200,7 +3200,8 @@
     "https://altapaulistanews.com.br/policia/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/",
     "https://altapaulistanews.com.br/capital/policia-civil-de-sp-mira-agentes-publicos-e-instituicoes-financeiras-na-segunda-fase-da-operacao-falso-hipocrates/",
     "https://altapaulistanews.com.br/geral/ipva-2027-calendario-para-pagamento-do-imposto-com-3-de-desconto-em-sao-paulo-comeca-em-11-de-janeiro-confira/",
-    "https://altapaulistanews.com.br/policia/homicidios-dolosos-caem-e-atingem-menor-patamar-da-serie-historica-no-estado/"
+    "https://altapaulistanews.com.br/policia/homicidios-dolosos-caem-e-atingem-menor-patamar-da-serie-historica-no-estado/",
+    "https://altapaulistanews.com.br/brasil/pampa-agricultura-avanca-sobre-campos-nativos-usados-como-pastos/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7922,7 +7923,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1224,
+  "aviso_varredura_id": 1226,
   "audios_enviados": [
     {
       "id": 159,
@@ -8025,7 +8026,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 10:59",
+  "ultima_varredura": "2026-12-17 11:06",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8817,7 +8818,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1225
+    "-1005740504197": 1227
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
