@@ -567,7 +567,9 @@ def proxima_varredura_txt(cfg: Dict[str, Any] | None, agora=None) -> str:
 
 def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str, Any], novos: int,
                               cfg: Dict[str, Any] | None = None) -> None:
-    """Aviso curto de que a varredura rodou. Apaga o aviso anterior e manda o novo (fica sempre no fim)."""
+    """Aviso curto de que a varredura rodou.
+    - Sem novidades: edita a MESMA mensagem no lugar (nao manda mensagem nova nem repete o Menu).
+    - Com novidades: apaga o aviso anterior e manda o novo no fim (com 1 Menu limpo embaixo)."""
     agora = fmt_dt()[-5:]
     if not novos and (now_sp().hour >= 18 or now_sp().hour < 6):
         return  # depois das 18h: sem novidade, sem mensagem (nao incomoda a noite)
@@ -577,12 +579,17 @@ def atualizar_aviso_varredura(tg: TelegramClient, chat_id: str, state: Dict[str,
     else:
         txt = f"🔎 Varredura {agora}: nada novo nas fontes. {prox}"
     antigo = state.get("aviso_varredura_id")
+    if not novos and antigo:
+        # Atualiza no lugar sem poluir o chat e sem disparar novo 📌 Menu
+        res_ed = tg.edit_message_text(chat_id, int(antigo), txt)
+        if res_ed.get("ok") or "not modified" in str(res_ed.get("description", "")).lower():
+            return
     if antigo:
         try:
             tg.delete_message(chat_id, int(antigo))
         except Exception:
             pass
-    res = tg.send_message(chat_id, txt, reply_markup=build_shortcut_menu_markup())  # painel sempre embaixo
+    res = tg.send_message(chat_id, txt, reply_markup=build_shortcut_menu_markup())
     if res.get("ok"):
         state["aviso_varredura_id"] = res["result"]["message_id"]
 
