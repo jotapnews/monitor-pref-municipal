@@ -3191,7 +3191,8 @@
     "https://altapaulistanews.com.br/policia/cabine-muralha-paulista-e-policia-integrada-4-0-recebem-premio-de-qualidade-da-gestao/",
     "https://altapaulistanews.com.br/capital/pm-de-sp-prende-mulher-transportando-mais-de-14-mil-porcoes-de-drogas-em-mala-de-viagem-e-sacolas/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
-    "https://altapaulistanews.com.br/policia/denuncia-de-trafico-de-drogas-leva-pm-a-prender-traficante-em-candido-mota/"
+    "https://altapaulistanews.com.br/policia/denuncia-de-trafico-de-drogas-leva-pm-a-prender-traficante-em-candido-mota/",
+    "https://altapaulistanews.com.br/brasil/livro-dos-herois-e-heroinas-do-rio-de-janeiro-ganha-versao-fisica/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7913,7 +7914,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1189,
+  "aviso_varredura_id": 1191,
   "audios_enviados": [
     {
       "id": 159,
@@ -8016,7 +8017,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 08:53",
+  "ultima_varredura": "2026-12-17 09:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8789,7 +8790,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1190
+    "-1005740504197": 1192
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
