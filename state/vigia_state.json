@@ -15,7 +15,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "c94ccc3193e233f16faf0fc6db503d2ad6e15e3f",
+          "sig": "7e0e6dd7a250fa25fe5c4b2167380489d0e16d4a",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1304,7 +1304,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "bf7c2e24676e4c33531566729f6137368eb941ae",
+          "sig": "f613ca5e4f4746ad9098672290aa303fd938bc35",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1726,7 +1726,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "f3afd43f9ddde75edbdac5a89344ef57c5e90cdf",
+          "sig": "d1c803a2beb7c88fc244d2427b8428934c941021",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5015,7 +5015,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "5d51a67926305a26a11d663a9f8d79d1b4d1e599",
+          "sig": "19eb000a1b66ba1b639db5ceb3228330f03626a5",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5521,7 +5521,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b6d4b170e0a7d640f89d3edb72c82e2f239af7d1",
+          "sig": "7e91093810cfd4d4c08c99b57b040a99d85b9afd",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6011,7 +6011,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "36656b4212f86a7939069677607078b6e76711ad",
+          "sig": "b1e9fd3460dc6fbd5b324329267032bd4ee61db2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6569,11 +6569,12 @@
           "e959404eb1df",
           "d01d7196a19d",
           "6b285a1ecb2a",
-          "ca1a50ca0b17"
+          "ca1a50ca0b17",
+          "b777ac2b989b"
         ],
         "dia": "2026-12-17",
-        "n_dia": 3,
-        "ultimo": "2026-12-17T00:20:36.403100-03:00",
+        "n_dia": 4,
+        "ultimo": "2026-12-17T00:28:53.290801-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6738,6 +6739,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 88367.98,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1806"
+              }
+            ]
+          },
+          "amafralimpez": {
+            "empresa": "AMAFRA LIMPEZA E HIGIENIZAÇÃO PROFISSIONAL LTDA",
+            "primeira_vez": "15/12/2026",
+            "vezes": 1,
+            "total_acumulado": 87430.36,
+            "ultimos": [
+              {
+                "data": "15/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 87430.36,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
           }
@@ -8330,6 +8345,6 @@
     "-1005740504197": 1109,
     "-5550199099": 471,
     "551453458": 467,
-    "-5429060426": 477
+    "-5429060426": 479
   }
 }
