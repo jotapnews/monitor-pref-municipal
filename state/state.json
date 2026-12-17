@@ -3188,7 +3188,10 @@
     "https://altapaulistanews.com.br/policia/operacao-da-policia-de-sp-mira-grupo-que-desviou-r-8-milhoes-de-fundos-de-investimento-e-lavou-dinheiro-em-criptoativos/",
     "https://altapaulistanews.com.br/brasil/mprj-e-policia-fazem-operacao-contra-contraventor-e-crime-organizado/",
     "https://altapaulistanews.com.br/economia/marcio-pochmann-defende-criacao-de-big-tech-publica-brasileira/",
-    "https://altapaulistanews.com.br/policia/cabine-muralha-paulista-e-policia-integrada-4-0-recebem-premio-de-qualidade-da-gestao/"
+    "https://altapaulistanews.com.br/policia/cabine-muralha-paulista-e-policia-integrada-4-0-recebem-premio-de-qualidade-da-gestao/",
+    "https://altapaulistanews.com.br/capital/pm-de-sp-prende-mulher-transportando-mais-de-14-mil-porcoes-de-drogas-em-mala-de-viagem-e-sacolas/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
+    "https://altapaulistanews.com.br/policia/denuncia-de-trafico-de-drogas-leva-pm-a-prender-traficante-em-candido-mota/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7910,7 +7913,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1187,
+  "aviso_varredura_id": 1189,
   "audios_enviados": [
     {
       "id": 159,
@@ -8013,7 +8016,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 08:46",
+  "ultima_varredura": "2026-12-17 08:53",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8761,7 +8764,7 @@
         "em": "2026-12-17T08:00"
       }
     },
-    "ultima_analise": "2026-12-17T08:45",
+    "ultima_analise": "2026-12-17T09:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12151545": "🗞️ <b>JUNQUEIRÓPOLIS, 15h45</b> — Chuva deve chegar a Junqueirópolis por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (7 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 9,8 mm, pico às 19h (4,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 15,4 mm, pico às 20h (10,7 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌧️ MSN Clima (Microsoft): 74% às 18h, 0,1 mm (chuva leve)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 15h45</b> — Chuva deve chegar a Dracena por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (7 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 8,2 mm, pico às 19h (3,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 29,5 mm, pico às 20h (21,1 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌧️ MSN Clima (Microsoft): 78% às 18h, 0,2 mm (chuva leve)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -8786,7 +8789,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1188
+    "-1005740504197": 1190
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
