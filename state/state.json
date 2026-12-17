@@ -1976,6 +1976,14 @@
       "data": "17/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7518/saude/",
       "visto_em": "17/12/2026 19:26"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Serviços",
+      "resumo": "Prefeitura mantém trabalhos de recuperação da ponte sobre o córrego Tupi e aguarda condições...",
+      "data": "17/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7519/servicos/",
+      "visto_em": "17/12/2026 20:17"
     }
   ],
   "imprensa_news": [
@@ -3468,7 +3476,9 @@
     "https://altapaulistanews.com.br/geral/previsao-do-tempo-para-sexta-feira-18-em-sp-tempo-instavel/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/17/idosa-de-82-anos-morre-apos-carro-tombar-em-estrada-rural-de-euclides-da-cunha-paulista.ghtml",
     "https://altapaulistanews.com.br/policia/operacao-saturacao-mais-de-mil-porcoes-de-drogas-sao-apreendidas-em-laranjal-paulista/",
-    "https://altapaulistanews.com.br/economia/durigan-preve-deficit-de-ate-r-60-bilhoes-nas-contas-de-2026-2/"
+    "https://altapaulistanews.com.br/economia/durigan-preve-deficit-de-ate-r-60-bilhoes-nas-contas-de-2026-2/",
+    "https://altapaulistanews.com.br/geral/fundo-social-de-sp-e-defesa-civil-reforcam-ajuda-humanitaria-a-cinco-municipios-atingidos-pelas-chuvas/",
+    "https://altapaulistanews.com.br/policia/forca-tatica-prende-homem-por-trafico-de-drogas-em-santo-anastacio/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8326,7 +8336,7 @@
       "em": "2026-12-17 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-17 20:09",
+  "ultima_varredura": "2026-12-17 20:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
