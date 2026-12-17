@@ -8,14 +8,15 @@
           "termo": "Neto furini",
           "criado": "14/12 14:16",
           "vistos": [
-            "do_7865df7da0"
+            "do_7865df7da0",
+            "do_723010bacb"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "61b3902cb3e8c7a3e2afcd5e0d6bb7b971102c50",
+          "sig": "a51b038c4c4c32cb3970eb991ab308fae3304622",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1299,7 +1300,8 @@
         "www.dracena.sp.gov.br:1890",
         "www.dracena.sp.gov.br:113838",
         "www.dracena.sp.gov.br:113839",
-        "www.dracena.sp.gov.br:1891"
+        "www.dracena.sp.gov.br:1891",
+        "www.junqueiropolis.sp.gov.br:1813"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1315,7 +1317,8 @@
         "6b17e166fadc",
         "8dd0c66e3925",
         "079c044c3801",
-        "c64711fcb7bc"
+        "c64711fcb7bc",
+        "b971212ba054"
       ]
     },
     "-1005740504197": {
@@ -1325,14 +1328,15 @@
           "termo": "Neto Furini",
           "criado": "14/12 13:37",
           "vistos": [
-            "do_7865df7da0"
+            "do_7865df7da0",
+            "do_723010bacb"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "cd582bf635a4917c311368a6c97a2f08b4a381bb",
+          "sig": "4d015fbc1fe8782755098b2fad4f1e8fdb422282",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1759,7 +1763,8 @@
         "www.junqueiropolis.sp.gov.br:1811",
         "www.facebook.com:261704639352628",
         "www.dracena.sp.gov.br:1890",
-        "www.dracena.sp.gov.br:1891"
+        "www.dracena.sp.gov.br:1891",
+        "www.junqueiropolis.sp.gov.br:1813"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1770,7 +1775,8 @@
         "e0fa710dfef3",
         "b1e1301b7f69",
         "6b17e166fadc",
-        "ce235923f15a"
+        "ce235923f15a",
+        "b971212ba054"
       ]
     },
     "551453458": {
@@ -1780,7 +1786,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "ca88ff377794cad2647b4a78dbc70f1b5c609fc2",
+          "sig": "0a087e93e588f08543036260f4f6691a1180c051",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5097,7 +5103,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "05daf62969c2dfdbf5908d4923e3b404aeccb623",
+          "sig": "d3e430f22469e48e3fdb9a6349b04edbace0467c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5605,7 +5611,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b7071000831c1b5925ca2f07161d0fbfb442b262",
+          "sig": "9a3a4094d9ff56ab4dbb0c764c3eeaa65a75676d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6097,7 +6103,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "de52cdbf187179d04678782e63e43092e855aeed",
+          "sig": "f4e4a9f79c12c2bd03e40e08c1279c4e3540c3f2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8577,8 +8583,8 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1296,
-    "-5550199099": 519,
+    "-1005740504197": 1303,
+    "-5550199099": 523,
     "551453458": 521,
     "-5429060426": 520
   }
