@@ -106,7 +106,8 @@
     "cv_378715244_2026-09-01",
     "fed_202610_31_3730136",
     "fed_202611_17_1393050",
-    "fed_202612_12_989926"
+    "fed_202612_12_989926",
+    "do_f805972b49"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -169,7 +170,8 @@
     "7262244b2177",
     "063a53af1f74",
     "8d253978e99f",
-    "0bb683b96349"
+    "0bb683b96349",
+    "eb57900cc961"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1243,6 +1245,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "17/12/2026 06:05",
       "message_id": 1129
+    },
+    "do_f805972b49": {
+      "id": "do_f805972b49",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1438 — Dracena",
+      "resumo": "Resumo automático do PDF (6 páginas — não precisa abrir para entender):\n• TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO\n• Termo de Colaboração será precedida de processo de inexigibilidade de chamamento público, no que tange aos — requisitos da Lei Federal n° 13.019/2014.\n• TERMO DE COLABORAÇÃO E DOS TERMOS ADITIVOS. SEVERA — RECOMENDAÇÃO. 1. A celebração do termo de colaboração é opção\n• inexigibilidade, permanece necessária a demonstração de que a entidade indicada possui capacidade para executar — adequadamente o objeto da parceria.\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Repasse de verba pública para parceria com entidade/instituição.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1890",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_202600170834132ded81ea99f09417d8c09530d2e0ce.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "17/12/2026 às 08h33",
+      "aviso": "",
+      "content_hash": "eb57900cc961",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 08:39",
+      "message_id": 1179
     }
   },
   "viagens_cache": {
@@ -7885,11 +7906,11 @@
   },
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 17/12/2026 06:05 — cada item mostra a data oficial de publicação</i>\n\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 31 repasse(s) federal(is) novo(s) para Junqueirópolis — 10/2026: <b>R$ 3.730.136,58</b> | Valores: <b>R$ 3.730.136,58</b>, <b>R$ 2.034.370,02</b>, <b>R$ 391.164,54</b>\n   📅 Publicado: 10/2026\n   📝 Resumo: <b>• R$ 2.034.370,02 — Transferencia ao fundo de participacao dos municipios - fpm (cf, art.159) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 17 repasse(s) federal(is) novo(s) para Junqueirópolis — 11/2026: <b>R$ 1.393.050,75</b> | Valores: <b>R$ 1.393.050,75</b>, <b>R$ 398.000,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 11/2026\n   📝 Resumo: <b>• R$ 398.000,00 — Transferencias especiais (Ministério da Gestão e da Inovação em Serviços Públicos - Un; repasse federal; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 12 repasse(s) federal(is) novo(s) para Junqueirópolis — 12/2026: <b>R$ 989.926,77</b> | Valores: <b>R$ 989.926,77</b>, <b>R$ 298.264,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 12/2026\n   📝 Resumo: <b>• R$ 298.264,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
-    "manha": "2026-12-16",
+    "manha": "2026-12-17",
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1176,
+  "aviso_varredura_id": 1180,
   "audios_enviados": [
     {
       "id": 159,
@@ -7985,9 +8006,14 @@
       "id": 1123,
       "chat": "-1005740504197",
       "em": "2026-12-16 20:01"
+    },
+    {
+      "id": 1185,
+      "chat": "-1005740504197",
+      "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 08:31",
+  "ultima_varredura": "2026-12-17 08:38",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8735,7 +8761,7 @@
         "em": "2026-12-17T08:00"
       }
     },
-    "ultima_analise": "2026-12-17T08:30",
+    "ultima_analise": "2026-12-17T08:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12151545": "🗞️ <b>JUNQUEIRÓPOLIS, 15h45</b> — Chuva deve chegar a Junqueirópolis por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (7 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 9,8 mm, pico às 19h (4,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 15,4 mm, pico às 20h (10,7 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌧️ MSN Clima (Microsoft): 74% às 18h, 0,1 mm (chuva leve)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 15h45</b> — Chuva deve chegar a Dracena por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (7 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 8,2 mm, pico às 19h (3,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 29,5 mm, pico às 20h (21,1 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌧️ MSN Clima (Microsoft): 78% às 18h, 0,2 mm (chuva leve)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -8760,7 +8786,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1177
+    "-1005740504197": 1186
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
@@ -8788,7 +8814,11 @@
     "pncp_da69504081",
     "conc_1ef95df1f3",
     "do_d1fa920d2e",
-    "do_7865df7da0"
+    "do_7865df7da0",
+    "fed_202610_31_3730136",
+    "fed_202611_17_1393050",
+    "fed_202612_12_989926",
+    "do_f805972b49"
   ],
   "report_tce_hash": "c90d21415f17",
   "report_viagens_hash": "b9bd915fda44"
