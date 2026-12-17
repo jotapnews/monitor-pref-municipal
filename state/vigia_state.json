@@ -15,7 +15,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "d04a48cabc067b26e17592d520247aeca6f89a05",
+          "sig": "280646eb7c07b065ae02e209e882f83a0438e1e2",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -977,7 +977,8 @@
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
             "www.dracena.sp.gov.br:113837",
-            "www.dracena.sp.gov.br:1889"
+            "www.dracena.sp.gov.br:1889",
+            "www.dracena.sp.gov.br:1890"
           ],
           "chave_v": 3
         },
@@ -1275,7 +1276,8 @@
         "www.dracena.sp.gov.br:113836",
         "www.dracena.sp.gov.br:113837",
         "www.dracena.sp.gov.br:1889",
-        "www.junqueiropolis.sp.gov.br:1811"
+        "www.junqueiropolis.sp.gov.br:1811",
+        "www.dracena.sp.gov.br:1890"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1287,7 +1289,8 @@
         "581d003e667f",
         "9ce66a93bf44",
         "7e982fcd46f9",
-        "e0fa710dfef3"
+        "e0fa710dfef3",
+        "6b17e166fadc"
       ]
     },
     "-1005740504197": {
@@ -1304,7 +1307,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "2f41765309779047f8d451dc84ff719f0fef3d4f",
+          "sig": "683c598a935b6489897a31944ac40f5c1838f83a",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1417,7 +1420,8 @@
             "www.dracena.sp.gov.br:1886",
             "www.dracena.sp.gov.br:1887",
             "www.dracena.sp.gov.br:1888",
-            "www.dracena.sp.gov.br:1889"
+            "www.dracena.sp.gov.br:1889",
+            "www.dracena.sp.gov.br:1890"
           ],
           "links": {},
           "chave_v": 3
@@ -1711,7 +1715,8 @@
         "https://g1.globo.com/sp/presidente-prudente-e-regiao",
         "www.dracena.sp.gov.br:1889",
         "www.junqueiropolis.sp.gov.br:1811",
-        "www.facebook.com:261704639352628"
+        "www.facebook.com:261704639352628",
+        "www.dracena.sp.gov.br:1890"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1720,7 +1725,8 @@
         "4030bdaf38ba",
         "bf01769c25ba",
         "e0fa710dfef3",
-        "b1e1301b7f69"
+        "b1e1301b7f69",
+        "6b17e166fadc"
       ]
     },
     "551453458": {
@@ -1730,7 +1736,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "c15d2c5d1e97070841f0d558442d2da20d02697d",
+          "sig": "f5a64f70a227bfa229f9421ce34b3188613cdc2c",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2693,7 +2699,8 @@
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
             "www.dracena.sp.gov.br:113837",
-            "www.dracena.sp.gov.br:1889"
+            "www.dracena.sp.gov.br:1889",
+            "www.dracena.sp.gov.br:1890"
           ],
           "links": {},
           "chave_v": 3
@@ -2939,7 +2946,8 @@
         "https://g1.globo.com/sp/presidente-prudente-e-regiao",
         "www.dracena.sp.gov.br:113836",
         "www.dracena.sp.gov.br:113837",
-        "www.dracena.sp.gov.br:1889"
+        "www.dracena.sp.gov.br:1889",
+        "www.dracena.sp.gov.br:1890"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -2951,7 +2959,8 @@
         "4030bdaf38ba",
         "581d003e667f",
         "9ce66a93bf44",
-        "7e982fcd46f9"
+        "7e982fcd46f9",
+        "6b17e166fadc"
       ]
     },
     "-5429060426": {
@@ -5019,7 +5028,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "ba8ea433378a39b62c39aa272b1984bb8c1b0a60",
+          "sig": "704af57577bbfaf4be9692795c3c7be4d3b926d3",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5525,7 +5534,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "651c2491db29bd8102429a5c31bf86d0102e0c41",
+          "sig": "5087dd91b4eea1eed09237162bc1dd5765d53680",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6015,7 +6024,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "f793b69cc1f1372512ea21d47fe1d5eb5bf84039",
+          "sig": "8763639a68f017d9e2985fe5bf3cfd0fcf61541c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6543,7 +6552,8 @@
             "www.dracena.sp.gov.br:113835",
             "www.dracena.sp.gov.br:113836",
             "www.dracena.sp.gov.br:113837",
-            "www.dracena.sp.gov.br:1889"
+            "www.dracena.sp.gov.br:1889",
+            "www.dracena.sp.gov.br:1890"
           ],
           "links": {}
         }
@@ -6830,7 +6840,8 @@
         "www.dracena.sp.gov.br:113836",
         "www.dracena.sp.gov.br:113837",
         "www.dracena.sp.gov.br:1889",
-        "www.junqueiropolis.sp.gov.br:1811"
+        "www.junqueiropolis.sp.gov.br:1811",
+        "www.dracena.sp.gov.br:1890"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6843,7 +6854,8 @@
         "581d003e667f",
         "9ce66a93bf44",
         "7e982fcd46f9",
-        "f1fad5e2ba6a"
+        "f1fad5e2ba6a",
+        "6b17e166fadc"
       ]
     },
     "531564959": {
@@ -8391,9 +8403,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1175,
-    "-5550199099": 471,
-    "551453458": 467,
-    "-5429060426": 485
+    "-1005740504197": 1181,
+    "-5550199099": 491,
+    "551453458": 490,
+    "-5429060426": 487
   }
 }
