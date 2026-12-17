@@ -3236,7 +3236,9 @@
     "https://altapaulistanews.com.br/geral/psicologia-famerp-maxima-enade/",
     "https://altapaulistanews.com.br/saopaulo/butantan-curso-biofarmacos/",
     "https://altapaulistanews.com.br/brasil/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt/",
-    "https://altapaulistanews.com.br/policia/contra-a-forca-da-correnteza-veja-como-pms-salvaram-homem-que-caiu-em-rio-em-itapevi/"
+    "https://altapaulistanews.com.br/policia/contra-a-forca-da-correnteza-veja-como-pms-salvaram-homem-que-caiu-em-rio-em-itapevi/",
+    "https://altapaulistanews.com.br/brasil/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-abre-inscricoes-para-o-creativesp-2027-com-11-missoes-internacionais-previstas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7958,7 +7960,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1261,
+  "aviso_varredura_id": 1263,
   "audios_enviados": [
     {
       "id": 159,
@@ -8061,7 +8063,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 12:56",
+  "ultima_varredura": "2026-12-17 13:04",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8871,7 +8873,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1262
+    "-1005740504197": 1264
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
