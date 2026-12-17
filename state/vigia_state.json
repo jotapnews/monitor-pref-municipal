@@ -15,7 +15,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "df9bff3b7f087294a971d59c09405454ca130637",
+          "sig": "d04a48cabc067b26e17592d520247aeca6f89a05",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1304,7 +1304,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "031ba1fde41c058c247626a87ac4f2ea88f3c33e",
+          "sig": "2f41765309779047f8d451dc84ff719f0fef3d4f",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1449,7 +1449,9 @@
           "sig": "c5ef6776b4bb3aeaf39d67ab1afe8ee34d787c92",
           "ja_vistos": [],
           "chave_v": 3,
-          "urls_vistas": [],
+          "urls_vistas": [
+            "www.facebook.com:261704639352628"
+          ],
           "links": {}
         }
       ],
@@ -1708,7 +1710,8 @@
         "www.dracena.sp.gov.br:1888",
         "https://g1.globo.com/sp/presidente-prudente-e-regiao",
         "www.dracena.sp.gov.br:1889",
-        "www.junqueiropolis.sp.gov.br:1811"
+        "www.junqueiropolis.sp.gov.br:1811",
+        "www.facebook.com:261704639352628"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1716,7 +1719,8 @@
         "355ea27aa869",
         "4030bdaf38ba",
         "bf01769c25ba",
-        "e0fa710dfef3"
+        "e0fa710dfef3",
+        "b1e1301b7f69"
       ]
     },
     "551453458": {
@@ -1726,7 +1730,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "fc0201a8ccb8a2dffbd5d53743296d35289c95cb",
+          "sig": "c15d2c5d1e97070841f0d558442d2da20d02697d",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2957,7 +2961,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "1ebf916f9710d258e330142aafef8df548625ff1",
+          "sig": "0bd425ccc6e8e61392e24cd772085dc4b508e832",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -4968,7 +4972,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "798f7bf865c6c90738dabf85f47dd2a0af2ddfe2",
+          "sig": "1bdde5b6c2e5f3a132fbd2466ce7dce0192808b3",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5015,7 +5019,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "fe95bba407360f763ac2911ed0676def9fb997d6",
+          "sig": "ba8ea433378a39b62c39aa272b1984bb8c1b0a60",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5521,7 +5525,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "fbf40a6a66de6a699f6c17cca64a61d2b35ac35d",
+          "sig": "651c2491db29bd8102429a5c31bf86d0102e0c41",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6011,7 +6015,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "36fc5fc69a7b67f153e908d4062fe16c9eef2ce4",
+          "sig": "f793b69cc1f1372512ea21d47fe1d5eb5bf84039",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8387,7 +8391,7 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1109,
+    "-1005740504197": 1175,
     "-5550199099": 471,
     "551453458": 467,
     "-5429060426": 485
