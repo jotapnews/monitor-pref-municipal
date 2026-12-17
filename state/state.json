@@ -109,7 +109,8 @@
     "fed_202612_12_989926",
     "do_f805972b49",
     "do_23f1013e74",
-    "prop_bdab8d8c64"
+    "prop_bdab8d8c64",
+    "do_9f08e67ac3"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -175,7 +176,8 @@
     "0bb683b96349",
     "eb57900cc961",
     "2ce53288dc92",
-    "ee1dcf4a69dc"
+    "ee1dcf4a69dc",
+    "bb5a52f21ac5"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
@@ -1307,6 +1309,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "17/12/2026 14:04",
       "message_id": 1276
+    },
+    "do_9f08e67ac3": {
+      "id": "do_9f08e67ac3",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1438-A — Dracena",
+      "resumo": "Resumo automático do PDF (12 páginas — não precisa abrir para entender):\n• TERMO DE HOMOLOGAÇÃO E JUSTIFICATIVA DA INEXIGIBILIDADE DO CHAMAMENTO PÚBLICO — Processo de Inexigibilidade n.º 16.359/2026.\n• Termo de Colaboração será precedida de processo de inexigibilidade de chamamento público, no que tange aos — requisitos da Lei Federal n° 13.019/2014..\n• TERMO DE COLABORAÇÃO E DOS TERMOS ADITIVOS. SEVERA — RECOMENDAÇÃO. 1. A celebração do termo de colaboração é opção\n• inexigibilidade, permanece necessária a demonstração de que a entidade indicada possui capacidade para executar — adequadamente o objeto da parceria.\n• Termo de Colaboração, para aporte de recursos da Prefeitura Municipal. — Além disso, a Associação de Voluntários de Apoio ao Paciente de Câncer -\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 651.932,00 — para: contratação de empresa especializada para o fornecimento de uniformes escolares destinados aos alunos da Rede Municipal de Ensino, visando atender às necessidades das uni\n   📄 Lei Nº 14.133/2021\n• R$ 380.000,00 — para: contratação de empresa especializada para o fornecimento de uniformes escolares destinados aos alunos da Rede Municipal de Ensino, visando atender às necessidades das uni\n   📄 Lei Nº 14.133/2021\n• R$ 144.000,00 — para: contratação de empresa especializada para o fornecimento de uniformes escolares destinados aos alunos da Rede Municipal de Ensino, visando atender às necessidades das uni\n   📄 Lei Nº 14.133/2021\n• R$ 127.932,00 — para: contratação de empresa especializada para o fornecimento de uniformes escolares destinados aos alunos da Rede Municipal de Ensino, visando atender às necessidades das uni\n   📄 Lei Nº 14.133/2021\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Repasse de verba pública para parceria com entidade/instituição.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1891",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026011715308807352276f711ed427d0187d236167f.pdf",
+      "valor_fmt": "R$ 651.932,00",
+      "valor_para": "contratação de empresa especializada para o fornecimento de uniformes escolares destinados aos alunos da Rede Municipal de Ensino, visando atender às necessidades das uni",
+      "data_dado": "17/12/2026 às 15h29",
+      "aviso": "",
+      "content_hash": "bb5a52f21ac5",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 15:31",
+      "message_id": 1287
     }
   },
   "viagens_cache": {
@@ -1886,6 +1907,14 @@
       "data": "17/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7513/participe/",
       "visto_em": "17/12/2026 14:41"
+    },
+    {
+      "cidade": "Dracena",
+      "titulo": "CESTAS VERDES FORTALECEM A AGRICULTURA FAMILIAR E BENEFICIAM FAMÍLIAS ATENDIDAS PELO CRAS",
+      "resumo": "Famílias atendidas pelo Centro de Referência de Assistência Social (CRAS) receberam, na...",
+      "data": "17/12/2026",
+      "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113839/cestas-verdes-fortalecem-a-agricultura-familiar-e-beneficiam-familias-atendidas-pelo-cras/",
+      "visto_em": "17/12/2026 15:31"
     }
   ],
   "imprensa_news": [
@@ -8057,7 +8086,7 @@
     "tarde": "2026-12-17",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1277,
+  "aviso_varredura_id": 1288,
   "audios_enviados": [
     {
       "id": 159,
@@ -8165,7 +8194,7 @@
       "em": "2026-12-17 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-17 15:23",
+  "ultima_varredura": "2026-12-17 15:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9015,7 +9044,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1286
+    "-1005740504197": 1289
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
