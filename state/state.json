@@ -3196,7 +3196,8 @@
     "https://altapaulistanews.com.br/geral/sp-ultrapassa-meio-milhao-de-matriculas-no-ensino-medio-tecnico-e-dobra-numero-de-formados-na-gestao/",
     "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/17/vai-viajar-nas-festas-de-fim-de-ano-especialistas-dao-dicas-para-deixar-seu-pet-em-um-hotel-ou-creche.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/17/motorista-foge-para-area-de-mata-e-abandona-carro-com-15-mil-macos-de-cigarros-e-medicamentos-no-interior-de-sp.ghtml",
-    "https://altapaulistanews.com.br/brasil/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp/"
+    "https://altapaulistanews.com.br/brasil/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp/",
+    "https://altapaulistanews.com.br/policia/operacao-combate-esquema-que-abastecia-presidio-com-drogas-e-celulares-no-litoral-de-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7918,7 +7919,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1211,
+  "aviso_varredura_id": 1213,
   "audios_enviados": [
     {
       "id": 159,
@@ -8021,7 +8022,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 10:15",
+  "ultima_varredura": "2026-12-17 10:22",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8794,7 +8795,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1212
+    "-1005740504197": 1214
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
