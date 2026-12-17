@@ -15,7 +15,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "5cd0f898fc90e65b523e91fe665f9f3ec45a5da4",
+          "sig": "982abb9ea7282731e728cf8dff701642fbbfd3e7",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1098,11 +1098,12 @@
           "c44e5d37013a",
           "944a676c42ff",
           "d01d7196a19d",
-          "res_f19b75e10f83"
+          "res_f19b75e10f83",
+          "ff92e3e3f2b1"
         ],
         "dia": "2026-12-17",
-        "n_dia": 1,
-        "ultimo": "2026-12-17T11:15:33.783752-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1257,6 +1258,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
+          },
+          "flexxlimp": {
+            "empresa": "FLEXXLIMP COMERCIAL LTDA",
+            "primeira_vez": "17/12/2026",
+            "vezes": 1,
+            "total_acumulado": 124474.0,
+            "ultimos": [
+              {
+                "data": "17/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 124474.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
+              }
+            ]
           }
         }
       },
@@ -1317,7 +1332,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "37e20963794694be8f2de7714f1fc234fc7084f1",
+          "sig": "85d3bdb225872f9ea1716170e72aa69403feead9",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1500,11 +1515,12 @@
           "c44e5d37013a",
           "944a676c42ff",
           "d01d7196a19d",
-          "res_f19b75e10f83"
+          "res_f19b75e10f83",
+          "ff92e3e3f2b1"
         ],
         "dia": "2026-12-17",
-        "n_dia": 1,
-        "ultimo": "2026-12-17T11:15:33.783752-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1659,6 +1675,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
+          },
+          "flexxlimp": {
+            "empresa": "FLEXXLIMP COMERCIAL LTDA",
+            "primeira_vez": "17/12/2026",
+            "vezes": 1,
+            "total_acumulado": 124474.0,
+            "ultimos": [
+              {
+                "data": "17/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 124474.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
+              }
+            ]
           }
         },
         "limite_dia": 30
@@ -1750,7 +1780,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "762128365ee2b3df3b62b5c83db69a80d1854a89",
+          "sig": "727c874fb87d46bbb8fc36023af9ffafdaa35747",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2783,11 +2813,12 @@
           "c44e5d37013a",
           "944a676c42ff",
           "d01d7196a19d",
-          "res_f19b75e10f83"
+          "res_f19b75e10f83",
+          "ff92e3e3f2b1"
         ],
         "dia": "2026-12-17",
-        "n_dia": 1,
-        "ultimo": "2026-12-17T11:15:33.783752-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -2942,6 +2973,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
               }
             ]
+          },
+          "flexxlimp": {
+            "empresa": "FLEXXLIMP COMERCIAL LTDA",
+            "primeira_vez": "17/12/2026",
+            "vezes": 1,
+            "total_acumulado": 124474.0,
+            "ultimos": [
+              {
+                "data": "17/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 124474.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
+              }
+            ]
           }
         },
         "limite_dia": 15
@@ -2994,7 +3039,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "3fd8114a8f1993079ba82ff2eb96272324454de2",
+          "sig": "3a1f79e0c61b754a991ef30e00853ca7c88600b7",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5005,7 +5050,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "fdf748a759f2ffc1e59d73ecb57fbcce286d6a81",
+          "sig": "bdf9e83bfdeb823522b20a88319a2e41fc27c91a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5052,7 +5097,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "0f8a7cb930fe7be697df05e28f6b6708ac542c6d",
+          "sig": "e80d6446d7295d9e7049c69b67b68ae13f4df2ef",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5551,7 +5596,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/GGPoP",
             "www.junqueiropolis.sp.gov.br:1810",
             "www.junqueiropolis.sp.gov.br:1811",
-            "www.junqueiropolis.sp.gov.br:1812"
+            "www.junqueiropolis.sp.gov.br:1812",
+            "www.junqueiropolis.sp.gov.br:1813"
           ],
           "links": {}
         },
@@ -5559,7 +5605,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "4e685bf42491f7161f0d0dab1978451975b0e009",
+          "sig": "3c9fdfc84ff3672d135a16d17240d1d5191f882d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6042,7 +6088,8 @@
             "https://www.junqueiropolis.sp.gov.br/portal/download/arquivos/qqPxL",
             "www.junqueiropolis.sp.gov.br:1810",
             "www.junqueiropolis.sp.gov.br:1811",
-            "www.junqueiropolis.sp.gov.br:1812"
+            "www.junqueiropolis.sp.gov.br:1812",
+            "www.junqueiropolis.sp.gov.br:1813"
           ],
           "links": {}
         },
@@ -6050,7 +6097,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "36b501fbb782c5f72d80e177a6fd7b550c24588d",
+          "sig": "971d25bfc573741c889071662f0c8f0f70ba5110",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6875,7 +6922,8 @@
         "www.junqueiropolis.sp.gov.br:1812",
         "www.dracena.sp.gov.br:113838",
         "www.dracena.sp.gov.br:113839",
-        "www.dracena.sp.gov.br:1891"
+        "www.dracena.sp.gov.br:1891",
+        "www.junqueiropolis.sp.gov.br:1813"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6893,7 +6941,8 @@
         "e55ab07c984f",
         "8dd0c66e3925",
         "079c044c3801",
-        "c64711fcb7bc"
+        "c64711fcb7bc",
+        "ef01a36c8b52"
       ]
     },
     "531564959": {
@@ -8452,12 +8501,85 @@
         "valores": []
       },
       "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202645171705d2e690035466a8906fec52391fb79c62.pdf",
+      "data": "",
+      "edicao": "1707",
+      "valores": [
+        {
+          "valor": "R$ 124.474,00",
+          "valor_num": 124474.0,
+          "para": "prorrogar o contrato nº 153/2026 até 31 de dezembro de 2027",
+          "empresa": "FLEXXLIMP COMERCIAL LTDA (Birigui/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 241/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 153/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "11.900",
+                "un": "pacotes",
+                "produto": "papel toalha branco medindo 20 x 20 com 100% fibra virgens",
+                "marca": "Biopel",
+                "preco_antes": "10,00",
+                "preco_novo": "10,46"
+              }
+            ],
+            "itens": "papel toalha branco medindo 20 x 20 com 100%",
+            "assinatura": "15/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        },
+        {
+          "valor": "R$ 1.316,00",
+          "valor_num": 1316.0,
+          "para": "prorrogar o contrato nº 099/2026 até 31 de dezembro de 2027",
+          "empresa": "AVF COMERCIO E IMPORTAÇÃO EXPORTAÇÃO LTDA (Belo Horizonte/MG)",
+          "ato": "Extrato Do Termo Aditivo Nº 245/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 099/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 011/2026",
+            "reajuste": "4,63% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "1.400",
+                "un": "unidades",
+                "produto": "aparelho de barbear descartavel com 2 lâminas aih",
+                "marca": "",
+                "preco_antes": "0,90",
+                "preco_novo": "0,94"
+              }
+            ],
+            "itens": "aparelho de barbear descartavel com 2",
+            "assinatura": "16/12/2026",
+            "setor": "Diretora de Educação, Cultura, Esporte, Lazer e Turismo"
+          }
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Contratos Extrato De Termo Aditivo Pregão Eletrônico Nº 011/2026: – PROCESSO Nº 012/2026 Prefeitura Municipal de Junqueirópolis/SP EXTRATO DO TERMO ADITIVO Nº 245/2026 PREGÃO ELETRÔNICO Nº 011/2026 – PROCESSO Nº 012/2026 Contratante: Pr",
+          "Extrato Do Termo Aditivo Nº 245/2026 Pregão Eletrônico Nº 011/2026: – PROCESSO Nº 012/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 241/2026 Pregão Eletrônico Nº 011/2026: – PROCESSO Nº 012/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo N°247/2026 Pregão Eletrônico Nº 052/2026: – PROCESSO Nº 065/2026 Contratante: PREFEITURA MUNICIPAL DE JUNQUEIRÓPOLIS. Detentora: LA DALLAPORTA JUNIOR Objeto: Fica alterado o ANEXO A da Ata de Registro de Preços n",
+          "Extrato De Termo De Rescisão Pregão Eletrônico Nº 153/2025: – PROCESSO Nº 210/2025 TERMO DE RESCISÃO UNILATERAL DO CONTRATO Nº 031/2026 Contratante: Prefeitura Municipal de Junqueirópolis Contratada: PÉROLA IMPORTADORA E DISTRIBUI",
+          "Termo De Rescisão Unilateral Do Contrato Nº 031/2026: Contratante: Prefeitura Municipal de Junqueirópolis Contratada: PÉROLA IMPORTADORA E DISTRIBUIDORA HOSPITALAR EIRELI – Camboriú/SC OBJETO: O presente termo tem por objeto"
+        ],
+        "valores": [
+          "R$ 1.316,00 — do o prazo de vigência do contrato nº 099/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 124.474,00 — do o prazo de vigência do contrato nº 153/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
+        ]
+      },
+      "v": 5
     }
   },
   "menu_ids": {
-    "-1005740504197": 1291,
-    "-5550199099": 514,
-    "551453458": 515,
-    "-5429060426": 510
+    "-1005740504197": 1296,
+    "-5550199099": 519,
+    "551453458": 521,
+    "-5429060426": 520
   }
 }
