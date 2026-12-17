@@ -107,7 +107,8 @@
     "fed_202610_31_3730136",
     "fed_202611_17_1393050",
     "fed_202612_12_989926",
-    "do_f805972b49"
+    "do_f805972b49",
+    "do_23f1013e74"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -171,7 +172,8 @@
     "063a53af1f74",
     "8d253978e99f",
     "0bb683b96349",
-    "eb57900cc961"
+    "eb57900cc961",
+    "2ce53288dc92"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
@@ -1264,6 +1266,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "17/12/2026 08:39",
       "message_id": 1179
+    },
+    "do_23f1013e74": {
+      "id": "do_23f1013e74",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1706 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (3 páginas — não precisa abrir para entender):\n• Trecho inicial: Junqueirópolis/SP, Quinta-feira, 17 de Dezembro de 2026 - Edição 1706 - Página 1 Diário Oficial do Município de Junqueirópolis/SP - 1 de 3 https://www.junqueiropolis.sp.gov.br/diario-oficial/1811/ PODER EXECUTIVO DIRETORIA DE EDUCAÇÃO RESOLUÇÕES RESOLUÇÃO Nº 0...\n📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1812",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202638171112e39ff0e02de6e519bbc5f3d1baf13c14.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "17/12/2026 às 11h15",
+      "aviso": "",
+      "content_hash": "2ce53288dc92",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 11:22",
+      "message_id": 1234
     }
   },
   "viagens_cache": {
@@ -7923,7 +7944,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1232,
+  "aviso_varredura_id": 1235,
   "audios_enviados": [
     {
       "id": 159,
@@ -8026,7 +8047,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 11:14",
+  "ultima_varredura": "2026-12-17 11:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8836,7 +8857,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1233
+    "-1005740504197": 1236
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
