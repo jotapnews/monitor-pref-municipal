@@ -108,7 +108,8 @@
     "fed_202611_17_1393050",
     "fed_202612_12_989926",
     "do_f805972b49",
-    "do_23f1013e74"
+    "do_23f1013e74",
+    "prop_bdab8d8c64"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -173,7 +174,8 @@
     "8d253978e99f",
     "0bb683b96349",
     "eb57900cc961",
-    "2ce53288dc92"
+    "2ce53288dc92",
+    "ee1dcf4a69dc"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
@@ -1285,6 +1287,26 @@
       "status": "AUTOMÁTICO",
       "created_at": "17/12/2026 11:22",
       "message_id": 1234
+    },
+    "prop_bdab8d8c64": {
+      "id": "prop_bdab8d8c64",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA",
+      "titulo": "Projeto de Lei  nº 010/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Dispõe sobre a proibição e as penalidades administrativas pelo abandono e maus-tratos a animais no Município de Junqueirópolis, institui a multa administrativa\n🗂️ Tipo: PL - Projetos de Lei | Número: 10L/2026\n👤 Autor: não informado na página\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "17/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Dispõe sobre a proibição e as penalidades administrativas pelo abandono e maus-tratos a animais no Município de Junqueirópolis, institui a multa administrativa",
+      "prop_explica": "",
+      "content_hash": "ee1dcf4a69dc",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 14:04",
+      "message_id": 1276
     }
   },
   "viagens_cache": {
@@ -2945,6 +2967,17 @@
         "Lucélia"
       ],
       "visto_em": "17/12/2026 13:41"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Bilhete de Lucélia ganha prêmio de R$ 500 mil na Loteria Federal",
+      "resumo": "",
+      "data": "17/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/bilhete-de-lucelia-ganha-premio-de-r-500-mil-na-loteria-federal/",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "17/12/2026 14:03"
     }
   ],
   "imprensa_descartados": [
@@ -3273,7 +3306,9 @@
     "https://altapaulistanews.com.br/saopaulo/migrantes-documentos/",
     "https://www.panoramadanoticia.com/raio-mata-trabalhador-de-26-anos-e-deixa-esposa-e-filha-feridas-na-zona-rural-de-novo-gama",
     "https://altapaulistanews.com.br/economia/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal/",
-    "https://www.panoramadanoticia.com/mulher-suspeita-de-matar-ex-namorado-com-15-facadas-e-presa-em-goias-estudante-ja-havia-denunciado-agressoes"
+    "https://www.panoramadanoticia.com/mulher-suspeita-de-matar-ex-namorado-com-15-facadas-e-presa-em-goias-estudante-ja-havia-denunciado-agressoes",
+    "https://altapaulistanews.com.br/geral/acordo-paulista-renegocia-r-70-bilhoes-em-dividas-e-beneficia-66-mil-contribuintes/",
+    "https://altapaulistanews.com.br/policia/cameras-corporais-registram-prisao-de-sete-criminosos-apos-roubo-a-residencia-em-ribeirao-pires/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7885,6 +7920,11 @@
       "situacao": "Encaminhado",
       "atualizado": "2026-01-04 10:47:39",
       "autor": ""
+    },
+    "PL:10L/2026:0a6cf2d2": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-17 13:57:13",
+      "autor": ""
     }
   },
   "proposicoes_pedidos": [],
@@ -7995,7 +8035,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1271,
+  "aviso_varredura_id": 1277,
   "audios_enviados": [
     {
       "id": 159,
@@ -8098,7 +8138,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 13:56",
+  "ultima_varredura": "2026-12-17 14:03",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8908,7 +8948,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1275
+    "-1005740504197": 1278
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
