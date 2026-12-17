@@ -176,8 +176,8 @@
     "2ce53288dc92"
   ],
   "cooldowns": {
-    "chuva:junqueiropolis": "2026-12-15T17:25:17.670882-03:00",
-    "chuva:dracena": "2026-12-15T15:28:34.035105-03:00",
+    "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
+    "chuva:dracena": "2026-12-17T13:19:32.610983-03:00",
     "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
     "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00"
   },
@@ -3247,7 +3247,8 @@
     "https://altapaulistanews.com.br/policia/contra-a-forca-da-correnteza-veja-como-pms-salvaram-homem-que-caiu-em-rio-em-itapevi/",
     "https://altapaulistanews.com.br/brasil/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-abre-inscricoes-para-o-creativesp-2027-com-11-missoes-internacionais-previstas/",
-    "https://altapaulistanews.com.br/saopaulo/migrantes-documentos/"
+    "https://altapaulistanews.com.br/saopaulo/migrantes-documentos/",
+    "https://www.panoramadanoticia.com/raio-mata-trabalhador-de-26-anos-e-deixa-esposa-e-filha-feridas-na-zona-rural-de-novo-gama"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7969,7 +7970,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1265,
+  "aviso_varredura_id": 1267,
   "audios_enviados": [
     {
       "id": 159,
@@ -8072,7 +8073,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 13:11",
+  "ultima_varredura": "2026-12-17 13:19",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8882,7 +8883,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1266
+    "-1005740504197": 1268
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
