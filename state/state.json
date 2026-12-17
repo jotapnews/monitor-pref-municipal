@@ -3248,7 +3248,8 @@
     "https://altapaulistanews.com.br/brasil/policia-de-sao-paulo-faz-operacoes-contra-lavagem-de-dinheiro/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-abre-inscricoes-para-o-creativesp-2027-com-11-missoes-internacionais-previstas/",
     "https://altapaulistanews.com.br/saopaulo/migrantes-documentos/",
-    "https://www.panoramadanoticia.com/raio-mata-trabalhador-de-26-anos-e-deixa-esposa-e-filha-feridas-na-zona-rural-de-novo-gama"
+    "https://www.panoramadanoticia.com/raio-mata-trabalhador-de-26-anos-e-deixa-esposa-e-filha-feridas-na-zona-rural-de-novo-gama",
+    "https://altapaulistanews.com.br/economia/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7970,7 +7971,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1269,
+  "aviso_varredura_id": 1271,
   "audios_enviados": [
     {
       "id": 159,
@@ -8073,7 +8074,7 @@
       "em": "2026-12-17 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-17 13:26",
+  "ultima_varredura": "2026-12-17 13:34",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8883,7 +8884,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1270
+    "-1005740504197": 1272
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
