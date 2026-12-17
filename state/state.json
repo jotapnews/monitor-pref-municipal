@@ -3141,7 +3141,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-presidente-prudente-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/17/video-grupo-de-calangos-fiscaliza-treinamento-de-bombeiros-e-registro-diverte-a-web.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/17/video-grupo-de-calangos-fiscaliza-treinamento-de-bombeiros-e-registro-diverte-a-web.ghtml",
+    "https://altapaulistanews.com.br/policia/operacao-da-policia-de-sp-mira-grupo-que-desviou-r-8-milhoes-de-fundos-de-investimento-e-lavou-dinheiro-em-criptoativos/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7863,7 +7864,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1158,
+  "aviso_varredura_id": 1160,
   "audios_enviados": [
     {
       "id": 159,
@@ -7961,7 +7962,7 @@
       "em": "2026-12-16 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-17 07:40",
+  "ultima_varredura": "2026-12-17 07:47",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8696,7 +8697,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1159
+    "-1005740504197": 1161
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
