@@ -103,7 +103,10 @@
     "cv_377274414_",
     "cv_377428340_2021-04-29",
     "cv_377567286_2026-01-29",
-    "cv_378715244_2026-09-01"
+    "cv_378715244_2026-09-01",
+    "fed_202610_31_3730136",
+    "fed_202611_17_1393050",
+    "fed_202612_12_989926"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -179,7 +182,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2026-12-16"
+    "tentou_em": "2026-12-17"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -1198,6 +1201,48 @@
       "status": "AUTOMÁTICO",
       "created_at": "16/12/2026 17:16",
       "message_id": 1104
+    },
+    "fed_202610_31_3730136": {
+      "id": "fed_202610_31_3730136",
+      "priority": 2,
+      "etiqueta": "💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💸 DINHEIRO FEDERAL NOVO (Portal da Transparência)",
+      "titulo": "31 repasse(s) federal(is) novo(s) para Junqueirópolis — 10/2026: R$ 3.730.136,58",
+      "resumo": "💰 O que entrou:\n• R$ 2.034.370,02 — Transferencia ao fundo de participacao dos municipios - fpm (cf, art.159) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 391.164,54 — Transferencia do imposto territorial rural - itr (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 251.393,40 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 203.992,00 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 169.694,91 — Transferencia ao fundo de manutencao e desenvolvimento da educacao basica e de valorizacao dos profissionais da educacao (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 152.374,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 127.461,62 — Complementacao da uniao ao fundo de manutencao e desenvolvimento da educacao basica e de valorizacao dos profissionais d (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 96.566,21 — Transferencia das quotas estadual e municipal do salario-educacao (Fundo Nacional de Desenvolvimento da Educação; repasse federal; para: DIRETORIA DE EDUCACAO, CULTURA, ESPORTE, LAZER E T)\n• R$ 78.867,60 — Transferencias das participacoes pela producao de petroleo e gas natural (lei n. 9.478, de 1997) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 76.304,94 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• … e mais 21 repasses\n\nℹ️ 'Repasse automático' = previsto em lei (FPM, royalties etc.). Os outros vêm de programas federais (saúde, educação, assistência).",
+      "fonte": "Portal da Transparência do Governo Federal (API oficial)",
+      "link": "https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis",
+      "data_dado": "10/2026",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 06:05",
+      "message_id": 1127
+    },
+    "fed_202611_17_1393050": {
+      "id": "fed_202611_17_1393050",
+      "priority": 2,
+      "etiqueta": "💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💸 DINHEIRO FEDERAL NOVO (Portal da Transparência)",
+      "titulo": "17 repasse(s) federal(is) novo(s) para Junqueirópolis — 11/2026: R$ 1.393.050,75",
+      "resumo": "💰 O que entrou:\n• R$ 398.000,00 — Transferencias especiais (Ministério da Gestão e da Inovação em Serviços Públicos - Un; repasse federal; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 251.393,40 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 217.928,37 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 152.374,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 104.028,13 — Transferencia das quotas estadual e municipal do salario-educacao (Fundo Nacional de Desenvolvimento da Educação; repasse federal; para: DIRETORIA DE EDUCACAO, CULTURA, ESPORTE, LAZER E T)\n• R$ 99.530,35 — Transferencias das participacoes pela producao de petroleo e gas natural (lei n. 9.478, de 1997) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 76.304,94 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 32.500,00 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 19.452,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes de combate as endemias (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 11.697,21 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• … e mais 7 repasses\n\nℹ️ 'Repasse automático' = previsto em lei (FPM, royalties etc.). Os outros vêm de programas federais (saúde, educação, assistência).",
+      "fonte": "Portal da Transparência do Governo Federal (API oficial)",
+      "link": "https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis",
+      "data_dado": "11/2026",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 06:05",
+      "message_id": 1128
+    },
+    "fed_202612_12_989926": {
+      "id": "fed_202612_12_989926",
+      "priority": 2,
+      "etiqueta": "💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💸 DINHEIRO FEDERAL NOVO (Portal da Transparência)",
+      "titulo": "12 repasse(s) federal(is) novo(s) para Junqueirópolis — 12/2026: R$ 989.926,77",
+      "resumo": "💰 O que entrou:\n• R$ 298.264,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 251.393,40 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 220.078,37 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 75.304,94 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 38.904,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes de combate as endemias (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 36.788,36 — Assistencia financeira complementar aos estados, ao distrito federal e aos municipios para o pagamento do piso salarial  (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 32.500,00 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 17.902,79 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 10.382,25 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 4.000,00 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• … e mais 2 repasses\n\nℹ️ 'Repasse automático' = previsto em lei (FPM, royalties etc.). Os outros vêm de programas federais (saúde, educação, assistência).",
+      "fonte": "Portal da Transparência do Governo Federal (API oficial)",
+      "link": "https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis",
+      "data_dado": "12/2026",
+      "status": "AUTOMÁTICO",
+      "created_at": "17/12/2026 06:05",
+      "message_id": 1129
     }
   },
   "viagens_cache": {
@@ -2752,6 +2797,50 @@
         "Flórida Paulista"
       ],
       "visto_em": "16/12/2026 17:31"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (17): máxima de 30°C, mínima de 22°C e 93% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "17/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "17/12/2026 06:04"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "17/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "17/12/2026 06:04"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (17): máxima de 30°C, mínima de 23°C e 91% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "17/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "17/12/2026 06:04"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Sagres (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "resumo": "Previsão do tempo em Sagres (SP) hoje (17): máxima de 30°C, mínima de 22°C e 91% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "17/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sagres-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "cidades": [
+        "Sagres"
+      ],
+      "visto_em": "17/12/2026 06:04"
     }
   ],
   "imprensa_descartados": [
@@ -3036,7 +3125,22 @@
     "https://altapaulistanews.com.br/economia/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias-3/",
     "https://altapaulistanews.com.br/geral/fundo-social-de-sp-e-defesa-civil-destinam-ajuda-humanitaria-a-familias-atingidas-por-chuvas-em-caieiras/",
     "https://altapaulistanews.com.br/saopaulo/previsao-do-tempo-para-quinta-feira-17-em-sp-tempo-continua-bastante-instavel/",
-    "https://altapaulistanews.com.br/brasil/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas/"
+    "https://altapaulistanews.com.br/brasil/tarifas-de-preservativos-femininos-e-simuladores-medicos-sao-zeradas/",
+    "https://altapaulistanews.com.br/brasil/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras/",
+    "https://altapaulistanews.com.br/brasil/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao/",
+    "https://altapaulistanews.com.br/brasil/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar/",
+    "https://altapaulistanews.com.br/brasil/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos/",
+    "https://altapaulistanews.com.br/brasil/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro/",
+    "https://altapaulistanews.com.br/geral/sp-recebe-pela-primeira-vez-etapa-da-elite-mundial-do-surfe-em-2027/",
+    "https://altapaulistanews.com.br/saopaulo/orcamento-do-governo-de-sao-paulo-para-2027-e-aprovado-pela-assembleia-legislativa-com-maior-valor-da-historia/",
+    "https://altapaulistanews.com.br/brasil/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio/",
+    "https://altapaulistanews.com.br/geral/governo-de-sao-paulo-mobiliza-acoes-de-monitoramento-desassoreamento-de-rios-e-novos-piscinoes-diante-de-volume-historico-de-chuvas/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-taciba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-presidente-prudente-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -7752,13 +7856,13 @@
       }
     ]
   },
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (5 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 15/12/2026 10:50 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  Complementar nº 071/2026 — Aprovado\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 5 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional suplementar\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 063/2026 — Aprovado\n   📅 Publicado: 10/12/2026 (quinta-feira — aconteceu há 5 dias)\n   📝 📌 O que propõe (linguagem simples): Dispõe sobre autorização para venda de bens que discrimina\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 062/2026 — Aprovado\n   📅 Publicado: 08/12/2026 (terça-feira — aconteceu há 7 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a repassar recurso financeiro ao Consórcio Público Intermunicipal de Saúde da\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  Complementar nº 072/2026 — Aprovado\n   📅 Publicado: 11/12/2026 (sexta-feira — aconteceu há 4 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional especial\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — DECISÃO: APROVADO</b>: Projeto de Lei  nº 061/2026 — Aprovado\n   📅 Publicado: 08/12/2026 (terça-feira — aconteceu há 7 dias)\n   📝 📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Convênio com a Entidade que especifica\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 17/12/2026 06:05 — cada item mostra a data oficial de publicação</i>\n\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 31 repasse(s) federal(is) novo(s) para Junqueirópolis — 10/2026: <b>R$ 3.730.136,58</b> | Valores: <b>R$ 3.730.136,58</b>, <b>R$ 2.034.370,02</b>, <b>R$ 391.164,54</b>\n   📅 Publicado: 10/2026\n   📝 Resumo: <b>• R$ 2.034.370,02 — Transferencia ao fundo de participacao dos municipios - fpm (cf, art.159) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 17 repasse(s) federal(is) novo(s) para Junqueirópolis — 11/2026: <b>R$ 1.393.050,75</b> | Valores: <b>R$ 1.393.050,75</b>, <b>R$ 398.000,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 11/2026\n   📝 Resumo: <b>• R$ 398.000,00 — Transferencias especiais (Ministério da Gestão e da Inovação em Serviços Públicos - Un; repasse federal; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 12 repasse(s) federal(is) novo(s) para Junqueirópolis — 12/2026: <b>R$ 989.926,77</b> | Valores: <b>R$ 989.926,77</b>, <b>R$ 298.264,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 12/2026\n   📝 Resumo: <b>• R$ 298.264,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-16",
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1117,
+  "aviso_varredura_id": 1126,
   "audios_enviados": [
     {
       "id": 159,
@@ -7856,7 +7960,7 @@
       "em": "2026-12-16 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-16 21:53",
+  "ultima_varredura": "2026-12-17 06:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8071,7 +8175,67 @@
     "cv:377274414::0.0",
     "cv:377428340:2021-04-29:299910.0",
     "cv:377567286:2026-01-29:250965.0",
-    "cv:378715244:2026-09-01:1568000.0"
+    "cv:378715244:2026-09-01:1568000.0",
+    "tf:1108580228",
+    "tf:1108572676",
+    "tf:1108570756",
+    "tf:1108568068",
+    "tf:1108566148",
+    "tf:1108559556",
+    "tf:1108552388",
+    "tf:1108551620",
+    "tf:1108545156",
+    "tf:1108543684",
+    "tf:1108542212",
+    "tf:1108529028",
+    "tf:1171931072",
+    "tf:1139061303",
+    "tf:1134224162",
+    "tf:1132585970",
+    "tf:1108588228",
+    "tf:1108576644",
+    "tf:1108570948",
+    "tf:1108569476",
+    "tf:1108565508",
+    "tf:1108561668",
+    "tf:1108555268",
+    "tf:1108553028",
+    "tf:1108550788",
+    "tf:1108542340",
+    "tf:1108541380",
+    "tf:1108538052",
+    "tf:1108536644",
+    "tf:1186565637",
+    "tf:1175273237",
+    "tf:1167371599",
+    "tf:1157191284",
+    "tf:1139061559",
+    "tf:1136487019",
+    "tf:1133886292",
+    "tf:1132601714",
+    "tf:1132592626",
+    "tf:1132590386",
+    "tf:1108619140",
+    "tf:1108610116",
+    "tf:1108597700",
+    "tf:1108595268",
+    "tf:1108587396",
+    "tf:1108566020",
+    "tf:1108560580",
+    "tf:1108559428",
+    "tf:1108558276",
+    "tf:1108558084",
+    "tf:1108547908",
+    "tf:1108541892",
+    "tf:1108541636",
+    "tf:1108541572",
+    "tf:1100114854",
+    "tf:1098546919",
+    "tf:1093559745",
+    "tf:1090928904",
+    "tf:1090382495",
+    "tf:1081052797",
+    "tf:1047330439"
   ],
   "chuva_horas": {
     "junqueiropolis": {
@@ -8506,7 +8670,7 @@
         "em": "2026-12-16T06:00"
       }
     },
-    "ultima_analise": "2026-12-16T21:45",
+    "ultima_analise": "2026-12-17T06:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12151500": "🗞️ <b>JUNQUEIRÓPOLIS, 15h00</b> — Chuva deve chegar a Junqueirópolis por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 9,8 mm, pico às 19h (4,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 15,4 mm, pico às 20h (10,7 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 64% às 19h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 15h00</b> — Chuva deve chegar a Dracena por volta das 17h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 10,3 mm, pico às 15h (3,1 mm)\n🌧️ Americano (NOAA): 8,2 mm, pico às 19h (3,1 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 29,5 mm, pico às 20h (21,1 mm)\n🌧️ Francês (Météo-France): 4,1 mm, pico às 18h (2,4 mm)\n🌧️ Britânico (Met Office): 35,1 mm, pico às 16h (14,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 64% às 19h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuvas isoladas.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -8518,7 +8682,7 @@
     }
   },
   "srag": {
-    "checado_em": "2026-12-16"
+    "checado_em": "2026-12-17"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
@@ -8531,7 +8695,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1125
+    "-1005740504197": 1131
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
