@@ -2852,6 +2852,17 @@
         "Adamantina"
       ],
       "visto_em": "17/12/2026 08:24"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "PACAEMBU: AIR FLYING VIAGENS inaugura loja física",
+      "resumo": "",
+      "data": "17/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/pacaembu-air-flying-viagens-inaugura-loja-fisica/",
+      "cidades": [
+        "Pacaembu"
+      ],
+      "visto_em": "17/12/2026 08:31"
     }
   ],
   "imprensa_descartados": [
@@ -7878,7 +7889,7 @@
     "tarde": "2026-12-16",
     "noite": "2026-12-16"
   },
-  "aviso_varredura_id": 1172,
+  "aviso_varredura_id": 1176,
   "audios_enviados": [
     {
       "id": 159,
@@ -7976,7 +7987,7 @@
       "em": "2026-12-16 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-17 08:23",
+  "ultima_varredura": "2026-12-17 08:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -8749,7 +8760,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1173
+    "-1005740504197": 1177
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
