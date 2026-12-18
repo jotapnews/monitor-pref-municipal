@@ -3758,7 +3758,12 @@
     "https://altapaulistanews.com.br/saopaulo/biblioteca-parque-villa-lobos-e-eleita-a-32a-melhor-do-planeta-em-ranking-internacional/",
     "https://altapaulistanews.com.br/brasil/procon-rj-encontra-irregularidades-na-venda-de-bacalhau/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/camara-aprova-cassacao-de-vereador-de-pirapozinho-por-suspeita-de-quebra-de-decoro-parlamentar.ghtml",
-    "https://altapaulistanews.com.br/policia/fiscalizacao-de-criadouro-de-aves-silvestres-termina-com-apreensao-de-armas-e-materiais-de-caca-em-macatuba/"
+    "https://altapaulistanews.com.br/policia/fiscalizacao-de-criadouro-de-aves-silvestres-termina-com-apreensao-de-armas-e-materiais-de-caca-em-macatuba/",
+    "https://altapaulistanews.com.br/saopaulo/governo-de-sp-investe-r-143-milhao-e-sao-luiz-do-paraitinga-ganha-casa-da-cultura/",
+    "https://altapaulistanews.com.br/brasil/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa/",
+    "https://altapaulistanews.com.br/capital/forcas-de-seguranca-de-sp-realizam-595-operacoes-integradas-de-combate-ao-crime-organizado-no-estado/",
+    "https://altapaulistanews.com.br/geral/roubos-caem-ao-menor-patamar-desde-2001-na-regiao-da-antiga-cracolandia-no-centro-de-sao-paulo/",
+    "https://altapaulistanews.com.br/policia/1o-baep-desarticula-central-de-distribuicao-de-drogas-em-campinas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8415,6 +8420,11 @@
       "situacao": "Em tramitação",
       "atualizado": "2026-12-18 10:34:15",
       "autor": "Adriano de Marcos Lopes"
+    },
+    "REQ:85/2026:3d37298f": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 10:39:20",
+      "autor": "Bruno Herreira"
     }
   },
   "proposicoes_pedidos": [
@@ -8423,6 +8433,13 @@
       "numero": "176/2026",
       "autor": "Adriano de Marcos Lopes",
       "assunto": "pede à Prefeitura: implantar uma faixa elevada de pedestres ou adotar outra medida de sinalização e acessibilidade adequada em frente à Igreja Matriz, com o objetivo de melhorar e tornar mais segura a travessia de pedestres naquele local de grande circulação, …",
+      "data": "17/12/2026"
+    },
+    {
+      "tipo": "REQ",
+      "numero": "85/2026",
+      "autor": "Bruno Herreira",
+      "assunto": "pede ofício à Diretoria de Agronegócio, Indústria e Comércio, Meio Ambiente e Gestão de Resíduos Sólidos, no sentido de fornecer a esta Casa de Leis, dentro do prazo legal, informações e esclarecimentos sobre a destinação ambiental da Área Verde do Bairro Pion…",
       "data": "17/12/2026"
     }
   ],
@@ -8604,7 +8621,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 10:38",
+  "ultima_varredura": "2026-12-18 10:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
