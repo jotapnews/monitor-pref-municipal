@@ -3355,6 +3355,15 @@
       "link": "https://folharegionalnet.com.br/manchetes/florida-cruzeiro-do-sul-e-eleito-escritorio-contabil-destaque-no-melhores-do-ano/",
       "cidades": [],
       "visto_em": "18/12/2026 08:19"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Inscrições para Residência Multiprofissional da FAI seguem abertas até 3 de janeiro",
+      "resumo": "",
+      "data": "18/12/2026",
+      "link": "https://folharegionalnet.com.br/cidades/inscricoes-para-residencia-multiprofissional-da-fai-seguem-abertas-ate-3-de-janeiro/",
+      "cidades": [],
+      "visto_em": "18/12/2026 11:02"
     }
   ],
   "imprensa_descartados": [
@@ -8621,7 +8630,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 10:53",
+  "ultima_varredura": "2026-12-18 11:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9752,5 +9761,8 @@
     "fed_202612_12_992076"
   ],
   "report_tce_hash": "c90d21415f17",
-  "report_viagens_hash": "b13bc18e6763"
+  "report_viagens_hash": "b13bc18e6763",
+  "diario_tentativas": {
+    "do_ae44534f50": 1
+  }
 }
