@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799435,
+  "last_update_id": 972799441,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -4016,7 +4016,8 @@
     "https://altapaulistanews.com.br/economia/dolar-cai-031-e-fecha-a-semana-cotado-a-r-565/",
     "https://altapaulistanews.com.br/policia/desaparecido-desde-domingo-homem-e-resgatado-de-telhado-pela-pm-e-reencontra-os-pais-em-sp/",
     "https://altapaulistanews.com.br/geral/feirao-casa-paulista-disponibiliza-mais-de-r-67-milhoes-em-subsidios-para-apoiar-familias-na-compra-do-primeiro-imovel-em-mais-de-dez-municipios/",
-    "https://altapaulistanews.com.br/brasil/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio/"
+    "https://altapaulistanews.com.br/brasil/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio/",
+    "https://altapaulistanews.com.br/economia/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8896,7 +8897,7 @@
       "em": "2026-12-18 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-18 20:29",
+  "ultima_varredura": "2026-12-18 20:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9871,7 +9872,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12180915",
@@ -9890,7 +9892,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12181100",
@@ -9909,7 +9912,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "junq12181200",
@@ -9928,7 +9932,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12181400",
@@ -9947,7 +9952,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "junq12181445",
@@ -9966,7 +9972,8 @@
           "MSN Clima (Microsoft)": true
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12181700",
@@ -10045,36 +10052,36 @@
     ],
     "placar": {
       "Europeu (ECMWF)": [
-        11,
-        24
+        13,
+        30
       ],
       "Americano (NOAA)": [
-        11,
-        24
+        14,
+        30
       ],
       "Alemão (DWD)": [
         19,
-        24
+        30
       ],
       "Canadense (GEM)": [
-        18,
-        24
+        24,
+        30
       ],
       "Francês (Météo-France)": [
-        15,
-        24
+        21,
+        30
       ],
       "Britânico (Met Office)": [
-        8,
-        24
+        11,
+        30
       ],
       "INMET (oficial)": [
         2,
-        23
+        29
       ],
       "MSN Clima (Microsoft)": [
-        13,
-        22
+        18,
+        28
       ]
     },
     "ultimo": {
