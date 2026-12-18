@@ -3364,6 +3364,17 @@
       "link": "https://folharegionalnet.com.br/cidades/inscricoes-para-residencia-multiprofissional-da-fai-seguem-abertas-ate-3-de-janeiro/",
       "cidades": [],
       "visto_em": "18/12/2026 11:02"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "ADAMANTINA: Prefeitura investe na aquisição de novos brinquedos para a Educação Infantil",
+      "resumo": "",
+      "data": "18/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/adamantina-prefeitura-investe-na-aquisicao-de-novos-brinquedos-para-a-educacao-infantil/",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "18/12/2026 11:17"
     }
   ],
   "imprensa_descartados": [
@@ -3773,7 +3784,8 @@
     "https://altapaulistanews.com.br/capital/forcas-de-seguranca-de-sp-realizam-595-operacoes-integradas-de-combate-ao-crime-organizado-no-estado/",
     "https://altapaulistanews.com.br/geral/roubos-caem-ao-menor-patamar-desde-2001-na-regiao-da-antiga-cracolandia-no-centro-de-sao-paulo/",
     "https://altapaulistanews.com.br/policia/1o-baep-desarticula-central-de-distribuicao-de-drogas-em-campinas/",
-    "https://altapaulistanews.com.br/policia/mulher-denunciada-por-delivery-de-drogas-e-presa-em-ibirarema/"
+    "https://altapaulistanews.com.br/policia/mulher-denunciada-por-delivery-de-drogas-e-presa-em-ibirarema/",
+    "https://altapaulistanews.com.br/economia/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8631,7 +8643,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 11:08",
+  "ultima_varredura": "2026-12-18 11:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9764,6 +9776,6 @@
   "report_tce_hash": "c90d21415f17",
   "report_viagens_hash": "b13bc18e6763",
   "diario_tentativas": {
-    "do_ae44534f50": 2
+    "do_ae44534f50": 3
   }
 }
