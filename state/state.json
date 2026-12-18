@@ -3772,7 +3772,8 @@
     "https://altapaulistanews.com.br/brasil/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa/",
     "https://altapaulistanews.com.br/capital/forcas-de-seguranca-de-sp-realizam-595-operacoes-integradas-de-combate-ao-crime-organizado-no-estado/",
     "https://altapaulistanews.com.br/geral/roubos-caem-ao-menor-patamar-desde-2001-na-regiao-da-antiga-cracolandia-no-centro-de-sao-paulo/",
-    "https://altapaulistanews.com.br/policia/1o-baep-desarticula-central-de-distribuicao-de-drogas-em-campinas/"
+    "https://altapaulistanews.com.br/policia/1o-baep-desarticula-central-de-distribuicao-de-drogas-em-campinas/",
+    "https://altapaulistanews.com.br/policia/mulher-denunciada-por-delivery-de-drogas-e-presa-em-ibirarema/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8630,7 +8631,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 11:01",
+  "ultima_varredura": "2026-12-18 11:08",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9690,7 +9691,7 @@
         "em": "2026-12-18T11:00"
       }
     },
-    "ultima_analise": "2026-12-18T11:00",
+    "ultima_analise": "2026-12-18T11:15",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12172030": "🗞️ <b>JUNQUEIRÓPOLIS, 20h30</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 2,3 mm, pico às 23h (1,6 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 22% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 20h30</b> — Pode chover em Dracena a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 4,0 mm, pico às 21h (2,3 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 22% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -9763,6 +9764,6 @@
   "report_tce_hash": "c90d21415f17",
   "report_viagens_hash": "b13bc18e6763",
   "diario_tentativas": {
-    "do_ae44534f50": 1
+    "do_ae44534f50": 2
   }
 }
