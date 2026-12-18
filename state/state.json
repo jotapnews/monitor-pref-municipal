@@ -8557,6 +8557,11 @@
       "situacao": "Em tramitação",
       "atualizado": "2026-12-18 13:18:54",
       "autor": "Bruno Herreira"
+    },
+    "MOC:16/2026:0c5b6d73": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 13:39:48",
+      "autor": "Teresinha de Lourdes Freitas Regodanso"
     }
   },
   "proposicoes_pedidos": [
@@ -8573,6 +8578,13 @@
       "autor": "Bruno Herreira",
       "assunto": "pede ofício à Diretoria de Agronegócio, Indústria e Comércio, Meio Ambiente e Gestão de Resíduos Sólidos, no sentido de fornecer a esta Casa de Leis, dentro do prazo legal, informações e esclarecimentos sobre a destinação ambiental da Área Verde do Bairro Pion…",
       "data": "17/12/2026"
+    },
+    {
+      "tipo": "MOC",
+      "numero": "16/2026",
+      "autor": "Teresinha de Lourdes Freitas Regodanso",
+      "assunto": "A Câmara Municipal de Junqueirópolis, por iniciativa dos vereadores abaixo subscritos, apresenta a presente Moção de Aplausos e Reconhecimento à Escola 13 de Junho – Colégio Objetivo, em celebração aos seus trinta anos de fundação, completados neste ano de 202…",
+      "data": "21/12/2026"
     }
   ],
   "contratos_prorrogados": {
@@ -8753,7 +8765,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 13:38",
+  "ultima_varredura": "2026-12-18 13:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
