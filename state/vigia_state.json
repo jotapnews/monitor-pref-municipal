@@ -17,7 +17,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "f82c35878d55337e3c4215a8f520b39ff83bb315",
+          "sig": "2a109d21d090847dd8ea9fe4f459ef9e9bcfec8c",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1350,7 +1350,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "16e67ab061ed657d859d7abc960fd1d105fb0ffd",
+          "sig": "17d2575fdf9fada81db2ebb3b3f660fa7e388c42",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1475,7 +1475,7 @@
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
           "criado": "16/12 09:45",
           "vistos": [],
-          "sig": "8f669cce484b49eb2010510736178b50b07a84d3",
+          "sig": "79fa6a263b737379adad28273157d226d8a03dd6",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -1487,7 +1487,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
-            "https://g1.globo.com/sp/presidente-prudente-e-regiao"
+            "https://g1.globo.com/sp/presidente-prudente-e-regiao",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml"
           ],
           "links": {}
         },
@@ -1782,7 +1783,8 @@
         "www.dracena.sp.gov.br:1891",
         "www.junqueiropolis.sp.gov.br:1813",
         "www.junqueiropolis.sp.gov.br:1815",
-        "www.dracena.sp.gov.br:1892"
+        "www.dracena.sp.gov.br:1892",
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1796,7 +1798,8 @@
         "ce235923f15a",
         "b971212ba054",
         "a29af259e5ef",
-        "161d4516a9d6"
+        "161d4516a9d6",
+        "a8fbce402543"
       ]
     },
     "551453458": {
@@ -1806,7 +1809,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "86ddd606595d72522d153de9f3aa9310902bb460",
+          "sig": "8bd43e4208acc7c84e12132919f62137d13a3ab9",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2798,7 +2801,7 @@
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
           "criado": "16/12 09:44",
           "vistos": [],
-          "sig": "8f669cce484b49eb2010510736178b50b07a84d3",
+          "sig": "79fa6a263b737379adad28273157d226d8a03dd6",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5143,7 +5146,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "009107738ed3c5bf051b7e2166a86db6e92f4d09",
+          "sig": "a32d1a9c06fb5a1a9d8fcbe27eed53e2ed2afb55",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5653,7 +5656,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "bdeb0d7cf2279a0b5f535aadc8cb4e8a287c2358",
+          "sig": "2dddfa05b9b96b86ba0181352ca2a6c5e1df83b6",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6147,7 +6150,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "29a7a1e7ea2efe4e7a5f02fef83426ba43116fcf",
+          "sig": "5f342b0f1677f2babe3bbeb2852ca8e783edbb25",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8694,7 +8697,7 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1382,
+    "-1005740504197": 1392,
     "-5550199099": 552,
     "551453458": 560,
     "-5429060426": 553
