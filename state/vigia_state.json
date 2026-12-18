@@ -16,7 +16,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "3e1f3002b840b4444a0468eeecaad0f9c6f35e3e",
+          "sig": "140770c48348a41425dbe5f25baea0f82d8f2734",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1102,8 +1102,8 @@
           "res_f19b75e10f83",
           "ff92e3e3f2b1"
         ],
-        "dia": "2026-12-17",
-        "n_dia": 2,
+        "dia": "2026-12-18",
+        "n_dia": 0,
         "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
@@ -1522,8 +1522,8 @@
           "res_f19b75e10f83",
           "ff92e3e3f2b1"
         ],
-        "dia": "2026-12-17",
-        "n_dia": 2,
+        "dia": "2026-12-18",
+        "n_dia": 0,
         "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
@@ -1786,7 +1786,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "b04082b9fbfa15516c8341e97a682c10c89c8132",
+          "sig": "3db014730cc8e38751bea06f9c47eca3e3af5cee",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2822,8 +2822,8 @@
           "res_f19b75e10f83",
           "ff92e3e3f2b1"
         ],
-        "dia": "2026-12-17",
-        "n_dia": 2,
+        "dia": "2026-12-18",
+        "n_dia": 0,
         "ultimo": "2026-12-17T17:09:48.007078-03:00",
         "casos": {
           "vitoriaalime": {
@@ -5103,7 +5103,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "15b23d1e85e73f4175716738d67134bdd95eea9d",
+          "sig": "0e435debcd22fd0fdc83842674faf0fa312bde75",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5611,7 +5611,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "3d495d081b836ea631a90844b45b3cbf5aaef635",
+          "sig": "40bec760b0da58d4441a5a47961020fa6ca20907",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6103,7 +6103,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "83a4cb8fc855f34b3ce6aefe1d108399b2ebb5df",
+          "sig": "7f415f73617bf9b67ea593ecac31d97708d401e8",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6670,11 +6670,12 @@
           "c44e5d37013a",
           "339a15028243",
           "944a676c42ff",
-          "res_f19b75e10f83"
+          "res_f19b75e10f83",
+          "ff92e3e3f2b1"
         ],
-        "dia": "2026-12-17",
-        "n_dia": 8,
-        "ultimo": "2026-12-17T11:15:33.783752-03:00",
+        "dia": "2026-12-18",
+        "n_dia": 1,
+        "ultimo": "2026-12-18T00:03:24.807826-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6895,6 +6896,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 52860.0,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1810"
+              }
+            ]
+          },
+          "flexxlimp": {
+            "empresa": "FLEXXLIMP COMERCIAL LTDA",
+            "primeira_vez": "18/12/2026",
+            "vezes": 1,
+            "total_acumulado": 124474.0,
+            "ultimos": [
+              {
+                "data": "18/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 124474.0,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
               }
             ]
           }
@@ -8586,6 +8601,6 @@
     "-1005740504197": 1303,
     "-5550199099": 523,
     "551453458": 521,
-    "-5429060426": 520
+    "-5429060426": 525
   }
 }
