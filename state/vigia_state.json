@@ -16,7 +16,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "13dd3ba1c4196f2958fdbab7d958f08cd991f4d6",
+          "sig": "84c27c222c3c9828679ed9064cf91e754096af6a",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1339,7 +1339,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "13e2fd77f517e133b4c13ac00282550ba491df96",
+          "sig": "e9ee65028abd3d6c3c88f43fdab02cd5b47c3e06",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1789,7 +1789,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "f86c0209f1795913d2d68b6f0d943a62b82f7761",
+          "sig": "fe5a1285d0e2db5be8b71202a1be2df4550f466f",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -3051,7 +3051,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "052a85213250d9d92df638ffdfb6576cf9d1cabb",
+          "sig": "5a8892bf9217eecea8e45d6b1f7c4037f3a755a3",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5062,7 +5062,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "6a7a9e8267fdfd803f3de713bf6cc613da23e7c2",
+          "sig": "9c0e0b5a342cd78a0bc00a2db431fd4baec48d18",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5109,7 +5109,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "0afc55cc97ac3efd07d9ac5202cb4a0c983f40a7",
+          "sig": "8fffdc0c5fcaf5a0932642f9fd0ea21eb48666cd",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5617,7 +5617,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "0eef22a5cc2e3460be5a774fab945b0590f488e7",
+          "sig": "9e8b87116c30f2cb42ee4ee9b8fb4d0b3a730281",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6109,7 +6109,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "95467c47efb5ad3f8c485294a26f025f3872f5ed",
+          "sig": "e607fb64d328d070e9958e8585c3c31bc4a1658d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8602,6 +8602,18 @@
           "R$ 1.316,00 — do o prazo de vigência do contrato nº 099/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
           "R$ 124.474,00 — do o prazo de vigência do contrato nº 153/2026, bem como dos seus quantitativos, até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
         ]
+      },
+      "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1814": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1814",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_20260218105464384ce38246af9d891a28da732ed0e5.pdf",
+      "data": "",
+      "edicao": "1708",
+      "valores": [],
+      "resumo": {
+        "atos": [],
+        "valores": []
       },
       "v": 5
     }
