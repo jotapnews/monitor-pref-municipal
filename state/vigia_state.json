@@ -16,7 +16,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "1604e57e08340e6e667da480f25ed9ab8d51fcd6",
+          "sig": "195dbc0133bfc5e9d0e73285fa58c3964080838f",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1101,11 +1101,12 @@
           "944a676c42ff",
           "d01d7196a19d",
           "res_f19b75e10f83",
-          "ff92e3e3f2b1"
+          "ff92e3e3f2b1",
+          "res_110e95c5cc63"
         ],
         "dia": "2026-12-18",
-        "n_dia": 0,
-        "ultimo": "2026-12-17T17:09:48.007078-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-18T12:15:49.181965-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1339,7 +1340,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "aa6e56c92be301b2d7420456b63390085f22561b",
+          "sig": "7a26e8e76228db9e0e3a43a655b0718b8a14c43e",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1523,11 +1524,12 @@
           "944a676c42ff",
           "d01d7196a19d",
           "res_f19b75e10f83",
-          "ff92e3e3f2b1"
+          "ff92e3e3f2b1",
+          "res_110e95c5cc63"
         ],
         "dia": "2026-12-18",
-        "n_dia": 0,
-        "ultimo": "2026-12-17T17:09:48.007078-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-18T12:15:49.181965-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1789,7 +1791,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "746f17bd70f015eb275f52e492d17b986220645c",
+          "sig": "49db3ca022daea0d34977f89f898de3ebebb15d1",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2824,11 +2826,12 @@
           "944a676c42ff",
           "d01d7196a19d",
           "res_f19b75e10f83",
-          "ff92e3e3f2b1"
+          "ff92e3e3f2b1",
+          "res_110e95c5cc63"
         ],
         "dia": "2026-12-18",
-        "n_dia": 0,
-        "ultimo": "2026-12-17T17:09:48.007078-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-18T12:15:49.181965-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -3051,7 +3054,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "8b61329b1cd6d45eb3247642547a11d15a042786",
+          "sig": "2fa4ad33528955e4f2e2820086b08a9c9eccc765",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5062,7 +5065,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "e2114cd20687ff55bb22cd0d8499375f4d1264e0",
+          "sig": "4d9dedd0d456adaf96c4c93be8264ab590e294bf",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5109,7 +5112,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "863bba0a0b507024a28c7efaa32161c208cc17e9",
+          "sig": "f29add537b68356ed36f935c7b165ce7f5eb408e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5610,7 +5613,8 @@
             "www.junqueiropolis.sp.gov.br:1811",
             "www.junqueiropolis.sp.gov.br:1812",
             "www.junqueiropolis.sp.gov.br:1813",
-            "www.junqueiropolis.sp.gov.br:1814"
+            "www.junqueiropolis.sp.gov.br:1814",
+            "www.junqueiropolis.sp.gov.br:1815"
           ],
           "links": {}
         },
@@ -5618,7 +5622,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "00c6c0853b42887c100c41958416eadf4a167a66",
+          "sig": "be3c7fc3bf5cab7a975449f54b5a6325f27d4a82",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6103,7 +6107,8 @@
             "www.junqueiropolis.sp.gov.br:1811",
             "www.junqueiropolis.sp.gov.br:1812",
             "www.junqueiropolis.sp.gov.br:1813",
-            "www.junqueiropolis.sp.gov.br:1814"
+            "www.junqueiropolis.sp.gov.br:1814",
+            "www.junqueiropolis.sp.gov.br:1815"
           ],
           "links": {}
         },
@@ -6111,7 +6116,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "5b6f8d2e775be47f1c78456692e2c4e278d0864d",
+          "sig": "38eab06bdcbbd360d466299436351b3818c7349e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6680,11 +6685,12 @@
           "339a15028243",
           "944a676c42ff",
           "res_f19b75e10f83",
-          "ff92e3e3f2b1"
+          "ff92e3e3f2b1",
+          "res_110e95c5cc63"
         ],
         "dia": "2026-12-18",
-        "n_dia": 1,
-        "ultimo": "2026-12-18T00:03:24.807826-03:00",
+        "n_dia": 2,
+        "ultimo": "2026-12-18T12:15:49.181965-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -6955,7 +6961,8 @@
         "www.dracena.sp.gov.br:1891",
         "www.junqueiropolis.sp.gov.br:1813",
         "www.dracena.sp.gov.br:113840",
-        "www.junqueiropolis.sp.gov.br:1814"
+        "www.junqueiropolis.sp.gov.br:1814",
+        "www.junqueiropolis.sp.gov.br:1815"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -6976,7 +6983,8 @@
         "c64711fcb7bc",
         "ef01a36c8b52",
         "6be3b7add525",
-        "54e625634c5c"
+        "54e625634c5c",
+        "91487dca99fa"
       ]
     },
     "531564959": {
@@ -8620,12 +8628,38 @@
         "valores": []
       },
       "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1815": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1815",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202633181211ba7cae2bed10f76431228958dfd3eb2c.pdf",
+      "data": "",
+      "edicao": "1709",
+      "valores": [],
+      "resumo": {
+        "atos": [
+          "Contratos Extrato De Adjudicação E Homologação Pregão Eletrônico Nº 110/2026: – PROCESSO Nº 147/2026 DECLARAÇÃO DE PUBLICAÇÃO ATOS DE ADJUDICAÇÃO E HOMOLOGAÇÃO PARCIAL LETICIA GONÇALVES ORTOLANI AGUSTINI, Diretora de Saúde, em conformidade com os d",
+          "Adjudicação E Homologação Parcial Leticia Gonçalves Ortolani Agustini,: Diretora de Saúde, em conformidade com os dispositivos contidos na Lei Federal nº 14.133/2021, DECLARA, e tornam públicos os atos de ADJUDICAÇÃO e HOMOLOGAÇÃO ao PREGÃO E",
+          "Atacadista Ltda -: Assis Chateaubriand/PR, CONQUISTA DISTRIBUIDORA DE MEDICAMENTOS E PRODUTOS HOSPITALARES EIRELI - Camboriú/SC, DAKFILM COMERCIAL LTDA - São Paulo/SP, DIMEVA DISTRIBUIDORA ",
+          "Decretos Decreto N.º 8209, De 16 De Dezembro De 2026: Dispõe sobre o valor venal por metro quadrado de terreno e construção para efeito do cálculo do lançamento do IPTU para o Exercício de 2027, e dá outras providências",
+          "Decreto N.º 8210, De 16 De Dezembro De 2026: Abre crédito adicional suplementar e dá outras providências",
+          "Portarias Portaria N.º 12308, De 18 De Dezembro De 2026: Nomeia Conselheira Tutelar em caráter de substituição e dá outras providências"
+        ],
+        "valores": [
+          "R$ 3,40 — valores por metro quadrado de terrenos e edificações, de acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01",
+          "R$ 4,33 —  metro quadrado de terrenos e edificações, de acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01 R$ 3,40 02",
+          "R$ 6,53 — rado de terrenos e edificações, de acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01 R$ 3,40 02 R$ 4,33 03",
+          "R$ 8,66 — renos e edificações, de acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01 R$ 3,40 02 R$ 4,33 03 R$ 6,53 04",
+          "R$ 9,94 — ficações, de acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01 R$ 3,40 02 R$ 4,33 03 R$ 6,53 04 R$ 8,66 05",
+          "R$ 11,94 — e acordo com cada setor do perímetro urbano, para a apuração de valor venal SETOR VALOR (R$) 01 R$ 3,40 02 R$ 4,33 03 R$ 6,53 04 R$ 8,66 05 R$ 9,94 06"
+        ]
+      },
+      "v": 5
     }
   },
   "menu_ids": {
-    "-1005740504197": 1303,
-    "-5550199099": 531,
-    "551453458": 530,
-    "-5429060426": 533
+    "-1005740504197": 1363,
+    "-5550199099": 538,
+    "551453458": 539,
+    "-5429060426": 540
   }
 }
