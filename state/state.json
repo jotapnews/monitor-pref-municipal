@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799430,
+  "last_update_id": 972799431,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -9139,7 +9139,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12171730",
@@ -9157,7 +9157,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true,
+        "resposta": "pingou"
       },
       {
         "id": "junq12172030",
@@ -9200,28 +9201,28 @@
     ],
     "placar": {
       "Europeu (ECMWF)": [
-        8,
-        19
+        9,
+        20
       ],
       "Americano (NOAA)": [
-        10,
-        19
+        11,
+        20
       ],
       "Alemão (DWD)": [
-        16,
-        19
+        17,
+        20
       ],
       "Canadense (GEM)": [
         16,
-        19
+        20
       ],
       "Francês (Météo-France)": [
-        12,
-        19
+        13,
+        20
       ],
       "Britânico (Met Office)": [
         6,
-        19
+        20
       ],
       "INMET (oficial)": [
         2,
@@ -9229,7 +9230,7 @@
       ],
       "MSN Clima (Microsoft)": [
         9,
-        17
+        18
       ]
     },
     "ultimo": {
@@ -9267,7 +9268,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1316
+    "-1005740504197": 1319
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
