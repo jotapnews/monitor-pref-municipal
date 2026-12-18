@@ -119,7 +119,8 @@
     "prop_5c94d2c262",
     "prop_fa15c82c33",
     "prop_2257225d5c",
-    "prop_99220361f2"
+    "prop_99220361f2",
+    "do_ae44534f50"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -194,7 +195,8 @@
     "ca29e854f651",
     "ba314cf4ccb7",
     "988960246ea2",
-    "2bde17fba335"
+    "2bde17fba335",
+    "75396d7e1b61"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
@@ -1518,6 +1520,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "18/12/2026 09:27",
       "message_id": 1350
+    },
+    "do_ae44534f50": {
+      "id": "do_ae44534f50",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1708 — Junqueirópolis",
+      "resumo": "Nova edição publicada no Diário Oficial Eletrônico de Junqueirópolis.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1814",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_20260218105464384ce38246af9d891a28da732ed0e5.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "18/12/2026 às 11h00",
+      "aviso": "",
+      "content_hash": "75396d7e1b61",
+      "status": "AUTOMÁTICO",
+      "created_at": "18/12/2026 11:39",
+      "message_id": 1355
     }
   },
   "viagens_cache": {
@@ -3384,6 +3405,17 @@
       "link": "https://folharegionalnet.com.br/manchetes/idosa-morre-apos-carro-atingir-barranco-e-tombar-em-estrada-rural/",
       "cidades": [],
       "visto_em": "18/12/2026 11:24"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "IRAPURU: Márcia Oliveira é eleita presidente da Câmara Municipal para o biênio 2027/2028",
+      "resumo": "",
+      "data": "18/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/irapuru-marcia-oliveira-e-eleita-presidente-da-camara-municipal-para-o-bienio-2027-2028/",
+      "cidades": [
+        "Irapuru"
+      ],
+      "visto_em": "18/12/2026 11:39"
     }
   ],
   "imprensa_descartados": [
@@ -8599,7 +8631,7 @@
     "tarde": "2026-12-17",
     "noite": "2026-12-17"
   },
-  "aviso_varredura_id": 1351,
+  "aviso_varredura_id": 1356,
   "audios_enviados": [
     {
       "id": 561,
@@ -8652,7 +8684,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 11:31",
+  "ultima_varredura": "2026-12-18 11:38",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9712,7 +9744,7 @@
         "em": "2026-12-18T11:00"
       }
     },
-    "ultima_analise": "2026-12-18T11:30",
+    "ultima_analise": "2026-12-18T11:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12172030": "🗞️ <b>JUNQUEIRÓPOLIS, 20h30</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 2,3 mm, pico às 23h (1,6 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 22% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 20h30</b> — Pode chover em Dracena a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 4,0 mm, pico às 21h (2,3 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 22% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -9737,7 +9769,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1354
+    "-1005740504197": 1357
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
@@ -9785,6 +9817,6 @@
   "report_tce_hash": "c90d21415f17",
   "report_viagens_hash": "b13bc18e6763",
   "diario_tentativas": {
-    "do_ae44534f50": 5
+    "do_ae44534f50": 6
   }
 }
