@@ -17,7 +17,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "069a71447253cb96c34f3ecb22008f326c70d670",
+          "sig": "f82c35878d55337e3c4215a8f520b39ff83bb315",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1350,7 +1350,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "287fddae19a9d5a69eab019a38c92b8d6eb22684",
+          "sig": "16e67ab061ed657d859d7abc960fd1d105fb0ffd",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1806,7 +1806,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "fb226ac610917f131a6ebfa1de591ae8d58f7cad",
+          "sig": "86ddd606595d72522d153de9f3aa9310902bb460",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2810,7 +2810,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/10/video-motociclista-fica-ferido-apos-colidir-contra-carro-em-cruzamento-de-avenida-no-interior-de-sp.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
-            "https://g1.globo.com/sp/presidente-prudente-e-regiao"
+            "https://g1.globo.com/sp/presidente-prudente-e-regiao",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml"
           ],
           "links": {}
         }
@@ -3051,7 +3052,8 @@
         "www.dracena.sp.gov.br:113841",
         "www.dracena.sp.gov.br:1892",
         "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGYwRDZzMlIzUV9XNEZxanNlMHVmMEVnbG1faVMtNWstRkV6MW1HcHlONXR6UFYzMURfMkR3SGp5YWZZWlFwVjZVcEtNd2JJdFV2WnRuVzdVdXhVMWRzcWdCZHBvdTYzQXJHakV5ZDk2Y1kydkFyWGlCMnpoeTc3dHhnWUZKSkZSclZKdGlmLTBsQTNFcXVmenlpc1VfZWN0ZnBxY0Q1Y0hYY01GNUJHTkplSVFhdWxiMktZa013?oc=5",
-        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFN6akQwX0xqWG4tNlBmenVRbEQxeHRDdEE2MzlNam1UMXNwVjZrOUd0ZUw3ay00eml5UjdMaURsTkVBSndhaTRIaEo1T0k5Y3dQNC1kR0Nzc1pPWkkyNnl4UDlmcGlQeWlZM29Ba0RQdUloNUF1VXlkMjE5SlIyU3NURDhWazlaUm9BeW5vb3FEb25ONVMyQ2FJZnQyaV9UU3ZJSTg1Z0lLQ0hVelBmVjlIaWdrTy1WbFRUbzdjUVA0azdrOVUyREpxeENLN3li0gHfAUFVX3lxTE5GZmd6SjJCcktlU3MyMUFleVIzMnU0emJpOGx1bFV6M3BmSndRX2JxWklRelo1ZXNmZTZhS1JYR29TcFY5ZFFDeHVIcUc3eVVtYXNqWFZvTW5Zdk1UcC12RUVFRVEybEg0M0pQbDlBRU1zSlV3bVNnbE5MSmY2Z2E2U1dGeG1FbmJwTGphd3FXZ0NNdHRnUWFDbVQyQ3R6ZEt3S21ScS1tYzc3Y0EyS09samt6S2V0NUk2S2c1anZ4Q2VQcnBTbUQtT1FXTWJmUGJGZE9ZM1JqVi1ZSndKSlE?oc=5"
+        "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFN6akQwX0xqWG4tNlBmenVRbEQxeHRDdEE2MzlNam1UMXNwVjZrOUd0ZUw3ay00eml5UjdMaURsTkVBSndhaTRIaEo1T0k5Y3dQNC1kR0Nzc1pPWkkyNnl4UDlmcGlQeWlZM29Ba0RQdUloNUF1VXlkMjE5SlIyU3NURDhWazlaUm9BeW5vb3FEb25ONVMyQ2FJZnQyaV9UU3ZJSTg1Z0lLQ0hVelBmVjlIaWdrTy1WbFRUbzdjUVA0azdrOVUyREpxeENLN3li0gHfAUFVX3lxTE5GZmd6SjJCcktlU3MyMUFleVIzMnU0emJpOGx1bFV6M3BmSndRX2JxWklRelo1ZXNmZTZhS1JYR29TcFY5ZFFDeHVIcUc3eVVtYXNqWFZvTW5Zdk1UcC12RUVFRVEybEg0M0pQbDlBRU1zSlV3bVNnbE5MSmY2Z2E2U1dGeG1FbmJwTGphd3FXZ0NNdHRnUWFDbVQyQ3R6ZEt3S21ScS1tYzc3Y0EyS09samt6S2V0NUk2S2c1anZ4Q2VQcnBTbUQtT1FXTWJmUGJGZE9ZM1JqVi1ZSndKSlE?oc=5",
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3072,7 +3074,8 @@
         "c68274db6a42",
         "161d4516a9d6",
         "1dbbb0dca9e9",
-        "f2a2331f3ef3"
+        "f2a2331f3ef3",
+        "a8fbce402543"
       ]
     },
     "-5429060426": {
@@ -5140,7 +5143,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "94789aac2f6dc444195879d2ce75028c64b4fec0",
+          "sig": "009107738ed3c5bf051b7e2166a86db6e92f4d09",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5650,7 +5653,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "1d55c5d13dca03d8fb92c2e1547558582973da9b",
+          "sig": "bdeb0d7cf2279a0b5f535aadc8cb4e8a287c2358",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6144,7 +6147,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "f9b3a420ee6dd76d39698828516fcb2f7bac08fa",
+          "sig": "29a7a1e7ea2efe4e7a5f02fef83426ba43116fcf",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8693,7 +8696,7 @@
   "menu_ids": {
     "-1005740504197": 1382,
     "-5550199099": 552,
-    "551453458": 558,
+    "551453458": 560,
     "-5429060426": 553
   }
 }
