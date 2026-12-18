@@ -120,7 +120,8 @@
     "prop_fa15c82c33",
     "prop_2257225d5c",
     "prop_99220361f2",
-    "do_ae44534f50"
+    "do_ae44534f50",
+    "do_4d9aaaca05"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -196,7 +197,8 @@
     "ba314cf4ccb7",
     "988960246ea2",
     "2bde17fba335",
-    "75396d7e1b61"
+    "75396d7e1b61",
+    "d0541ab31b0d"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
@@ -1539,6 +1541,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "18/12/2026 11:39",
       "message_id": 1355
+    },
+    "do_4d9aaaca05": {
+      "id": "do_4d9aaaca05",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1709 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (5 páginas — não precisa abrir para entender):\n• PREGÃO ELETRÔNICO Nº 110/2026 – PROCESSO Nº 147/2026 — DECLARAÇÃO DE PUBLICAÇÃO\n• DECRETO N.º 8209, DE 16 DE DEZEMBRO DE 2026 — Dispõe sobre o valor venal por metro quadrado de terreno e\n• DECRETO N.º 8210, DE 16 DE DEZEMBRO DE 2026 — Abre crédito adicional suplementar e dá outras providências.\n• PORTARIA N.º 12308, DE 18 DE DEZEMBRO DE 2026 — Nomeia Conselheira Tutelar em caráter de substituição e dá outras\n💰 Valores citados (o texto não diz claramente para quê — ver PDF): R$ 3,40, R$ 4,33, R$ 6,53, R$ 8,66\n👤 Nomes citados no PDF: Neto Furini (Elio Furini Neto)\n📌 Em linguagem simples: Compra pública por disputa de menor preço pela internet. Cancela ou retira de vigor uma norma anterior.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1815",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_202633181211ba7cae2bed10f76431228958dfd3eb2c.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "18/12/2026 às 12h15",
+      "aviso": "",
+      "content_hash": "d0541ab31b0d",
+      "status": "AUTOMÁTICO",
+      "created_at": "18/12/2026 12:16",
+      "message_id": 1364
     }
   },
   "viagens_cache": {
@@ -3841,7 +3862,8 @@
     "https://altapaulistanews.com.br/saopaulo/defesa-civil-alerta-para-elevacao-das-temperaturas-e-pancadas-de-chuva-durante-o-fim-de-semana-em-sao-paulo/",
     "https://altapaulistanews.com.br/brasil/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil/",
     "https://altapaulistanews.com.br/geral/dia-do-museologo-veja-museus-paulistas-que-reunem-ciencia-historia-e-cultura/",
-    "https://altapaulistanews.com.br/policia/passageiro-de-onibus-e-preso-com-r-100-mil-em-drogas-durante-fiscalizacao-em-penapolis/"
+    "https://altapaulistanews.com.br/policia/passageiro-de-onibus-e-preso-com-r-100-mil-em-drogas-durante-fiscalizacao-em-penapolis/",
+    "https://altapaulistanews.com.br/policia/operacao-da-pm-retira-mais-de-13-kg-de-drogas-de-circulacao-em-guaruja/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8646,7 +8668,7 @@
     "tarde": "2026-12-17",
     "noite": "2026-12-17"
   },
-  "aviso_varredura_id": 1356,
+  "aviso_varredura_id": 1365,
   "audios_enviados": [
     {
       "id": 561,
@@ -8699,7 +8721,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 12:08",
+  "ultima_varredura": "2026-12-18 12:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9803,7 +9825,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1361
+    "-1005740504197": 1366
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
