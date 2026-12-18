@@ -114,7 +114,10 @@
     "do_723010bacb",
     "fed_202612_12_992076",
     "prop_a2fb2d7257",
-    "prop_b76b4a6922"
+    "prop_b76b4a6922",
+    "prop_1733016ef0",
+    "prop_5c94d2c262",
+    "prop_fa15c82c33"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -184,7 +187,10 @@
     "bb5a52f21ac5",
     "06c79eb83731",
     "be5aec39a243",
-    "a5401b8d0491"
+    "a5401b8d0491",
+    "56a3845f1495",
+    "ca29e854f651",
+    "ba314cf4ccb7"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-17T13:19:32.458921-03:00",
@@ -1408,6 +1414,66 @@
       "status": "AUTOMÁTICO",
       "created_at": "18/12/2026 09:11",
       "message_id": 1338
+    },
+    "prop_1733016ef0": {
+      "id": "prop_1733016ef0",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 066/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica\n📖 O que isso significa: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)\n🗂️ Tipo: PL - Projetos de Lei | Número: 66/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "14/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica",
+      "prop_explica": "o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)",
+      "content_hash": "56a3845f1495",
+      "status": "AUTOMÁTICO",
+      "created_at": "18/12/2026 09:18",
+      "message_id": 1343
+    },
+    "prop_5c94d2c262": {
+      "id": "prop_5c94d2c262",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 067/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica\n📖 O que isso significa: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)\n🗂️ Tipo: PL - Projetos de Lei | Número: 67/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "14/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica",
+      "prop_explica": "o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)",
+      "content_hash": "ca29e854f651",
+      "status": "AUTOMÁTICO",
+      "created_at": "18/12/2026 09:18",
+      "message_id": 1344
+    },
+    "prop_fa15c82c33": {
+      "id": "prop_fa15c82c33",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 068/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica\n📖 O que isso significa: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)\n🗂️ Tipo: PL - Projetos de Lei | Número: 68/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "14/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica",
+      "prop_explica": "o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara ou ver no Diário Oficial)",
+      "content_hash": "ba314cf4ccb7",
+      "status": "AUTOMÁTICO",
+      "created_at": "18/12/2026 09:18",
+      "message_id": 1345
     }
   },
   "viagens_cache": {
@@ -8269,6 +8335,21 @@
       "situacao": "Em tramitação",
       "atualizado": "2026-12-18 09:06:41",
       "autor": "Executivo"
+    },
+    "PL:68/2026:77ef9f43": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 09:16:52",
+      "autor": "Executivo"
+    },
+    "PL:67/2026:77ef9f43": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 09:15:02",
+      "autor": "Executivo"
+    },
+    "PL:66/2026:77ef9f43": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 09:13:25",
+      "autor": "Executivo"
     }
   },
   "proposicoes_pedidos": [],
@@ -8391,13 +8472,13 @@
       }
     ]
   },
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 17/12/2026 06:05 — cada item mostra a data oficial de publicação</i>\n\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 31 repasse(s) federal(is) novo(s) para Junqueirópolis — 10/2026: <b>R$ 3.730.136,58</b> | Valores: <b>R$ 3.730.136,58</b>, <b>R$ 2.034.370,02</b>, <b>R$ 391.164,54</b>\n   📅 Publicado: 10/2026\n   📝 Resumo: <b>• R$ 2.034.370,02 — Transferencia ao fundo de participacao dos municipios - fpm (cf, art.159) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 17 repasse(s) federal(is) novo(s) para Junqueirópolis — 11/2026: <b>R$ 1.393.050,75</b> | Valores: <b>R$ 1.393.050,75</b>, <b>R$ 398.000,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 11/2026\n   📝 Resumo: <b>• R$ 398.000,00 — Transferencias especiais (Ministério da Gestão e da Inovação em Serviços Públicos - Un; repasse federal; para: MUNICIPIO DE JUNQUEIROPOLIS)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n🟢 <b>💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS</b>: 12 repasse(s) federal(is) novo(s) para Junqueirópolis — 12/2026: <b>R$ 989.926,77</b> | Valores: <b>R$ 989.926,77</b>, <b>R$ 298.264,00</b>, <b>R$ 251.393,40</b>\n   📅 Publicado: 12/2026\n   📝 Resumo: <b>• R$ 298.264,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)</b>\n   🔗 <a href=\"https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 18/12/2026 09:18 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 066/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 067/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 068/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-18",
     "tarde": "2026-12-17",
     "noite": "2026-12-17"
   },
-  "aviso_varredura_id": 1339,
+  "aviso_varredura_id": 1347,
   "audios_enviados": [
     {
       "id": 561,
@@ -8450,7 +8531,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 09:10",
+  "ultima_varredura": "2026-12-18 09:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9516,7 +9597,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1342
+    "-1005740504197": 1348
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
