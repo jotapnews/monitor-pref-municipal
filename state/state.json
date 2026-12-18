@@ -2248,6 +2248,14 @@
       "data": "18/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7520/atencao/",
       "visto_em": "18/12/2026 17:11"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Trecho liberado",
+      "resumo": "Ponte sobre o córrego Tupi tem tráfego liberado após conclusão dos serviços de...",
+      "data": "18/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7521/trecho-liberado/",
+      "visto_em": "18/12/2026 17:32"
     }
   ],
   "imprensa_news": [
@@ -3502,6 +3510,17 @@
       "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/08/passou-na-tv-bauru-em-dezembro-de-2026.ghtml",
       "cidades": [],
       "visto_em": "18/12/2026 12:56"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Deolane Bezerra é levada a pronto-socorro após ventilador pegar fogo na Penitenciária de Tupi Paulista",
+      "resumo": "Deolane Bezerra recebeu atendimento médico após um ventilador pegar fogo na Penitenciária de Tupi Paulista, onde a influenciadora está presa no interior de SP.",
+      "data": "18/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/deolane-pronto-socorro-tupi-paulista.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "18/12/2026 17:33"
     }
   ],
   "imprensa_descartados": [
@@ -8819,7 +8838,7 @@
       "em": "2026-12-18 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-18 17:24",
+  "ultima_varredura": "2026-12-18 17:32",
   "instagram": {
     "vistos": [
       "18091356485703234",
