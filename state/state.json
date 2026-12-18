@@ -8410,9 +8410,22 @@
       "situacao": "Em tramitação",
       "atualizado": "2026-12-18 09:19:57",
       "autor": "Executivo"
+    },
+    "IND:176/2026:f64498f9": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-18 10:34:15",
+      "autor": "Adriano de Marcos Lopes"
     }
   },
-  "proposicoes_pedidos": [],
+  "proposicoes_pedidos": [
+    {
+      "tipo": "IND",
+      "numero": "176/2026",
+      "autor": "Adriano de Marcos Lopes",
+      "assunto": "pede à Prefeitura: implantar uma faixa elevada de pedestres ou adotar outra medida de sinalização e acessibilidade adequada em frente à Igreja Matriz, com o objetivo de melhorar e tornar mais segura a travessia de pedestres naquele local de grande circulação, …",
+      "data": "17/12/2026"
+    }
+  ],
   "contratos_prorrogados": {
     "066/2026": [
       {
@@ -8591,7 +8604,7 @@
       "em": "2026-12-18 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-18 10:31",
+  "ultima_varredura": "2026-12-18 10:38",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -9632,7 +9645,7 @@
         "em": "2026-12-18T09:15"
       }
     },
-    "ultima_analise": "2026-12-18T10:30",
+    "ultima_analise": "2026-12-18T10:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12171730": "🗞️ <b>JUNQUEIRÓPOLIS, 17h30</b> — Chuva deve chegar a Junqueirópolis por volta das 18h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 7 fontes preveem chuva entre 17h e 22h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 1,9 mm, pico às 17h (0,9 mm)\n🌧️ Americano (NOAA): 4,7 mm, pico às 19h (2,9 mm)\n🌧️ Alemão (DWD): 2,9 mm, pico às 18h (1,7 mm)\n🌤️ Canadense (GEM): sem chuva\n🌧️ Francês (Météo-France): 3,0 mm, pico às 17h (1,5 mm)\n🌤️ Britânico (Met Office): sem chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 50% às 17h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 17h30</b> — Chuva deve chegar a Dracena por volta das 18h.\n<b>Veredito: chuva PROVÁVEL</b> (4 de 7 fontes preveem chuva entre 17h e 22h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 1,9 mm, pico às 17h (0,9 mm)\n🌧️ Americano (NOAA): 4,5 mm, pico às 18h (2,5 mm)\n🌧️ Alemão (DWD): 3,2 mm, pico às 18h (1,6 mm)\n🌤️ Canadense (GEM): sem chuva\n🌧️ Francês (Météo-France): 3,0 mm, pico às 17h (1,5 mm)\n🌤️ Britânico (Met Office): sem chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 50% às 17h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
