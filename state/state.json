@@ -1,5 +1,5 @@
 {
-  "last_update_id": 972799431,
+  "last_update_id": 972799435,
   "seen_ids": [
     "ac_8317a3917a",
     "do_525d8d317c",
@@ -9036,7 +9036,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12171430",
@@ -9055,7 +9056,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "junq12171715",
@@ -9112,7 +9114,8 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       },
       {
         "id": "drac12172030",
@@ -9131,41 +9134,42 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": true
+        "conferida": true,
+        "resposta": "nada"
       }
     ],
     "placar": {
       "Europeu (ECMWF)": [
-        9,
-        20
+        11,
+        24
       ],
       "Americano (NOAA)": [
         11,
-        20
+        24
       ],
       "Alemão (DWD)": [
-        17,
-        20
+        19,
+        24
       ],
       "Canadense (GEM)": [
-        16,
-        20
+        18,
+        24
       ],
       "Francês (Météo-France)": [
-        13,
-        20
+        15,
+        24
       ],
       "Britânico (Met Office)": [
-        6,
-        20
+        8,
+        24
       ],
       "INMET (oficial)": [
         2,
-        19
+        23
       ],
       "MSN Clima (Microsoft)": [
-        9,
-        18
+        13,
+        22
       ]
     },
     "ultimo": {
