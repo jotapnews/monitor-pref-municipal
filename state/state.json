@@ -10020,7 +10020,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12182015",
@@ -10039,7 +10039,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "junq12182045",
@@ -10058,7 +10058,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       }
     ],
     "placar": {
@@ -10130,7 +10130,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1408
+    "-1005740504197": 1412
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
