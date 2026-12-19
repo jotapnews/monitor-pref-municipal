@@ -4160,7 +4160,20 @@
     "https://altapaulistanews.com.br/saopaulo/agencia-sp-verifica-barragem-da-penha-integra-sistema-de-controle-de-cheias-da-capital-e-nao-e-responsavel-pela-inundacao-de-bairros-como-o-jardim-pantanal/",
     "https://altapaulistanews.com.br/brasil/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-anuncia-pacote-de-r-230-milhoes-para-recuperar-cidades-do-alto-tiete-atingidas-pelas-chuvas/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/enamed-2026-regiao-de-presidente-prudente-tem-dois-cursos-de-medicina-com-nota-3-e-um-em-supervisao-confira.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/enamed-2026-regiao-de-presidente-prudente-tem-dois-cursos-de-medicina-com-nota-3-e-um-em-supervisao-confira.ghtml",
+    "https://altapaulistanews.com.br/economia/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
+    "https://altapaulistanews.com.br/brasil/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
+    "https://altapaulistanews.com.br/policia/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/",
+    "https://altapaulistanews.com.br/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo/",
+    "https://altapaulistanews.com.br/brasil/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-anuncia-2-700-moradias-para-familias-de-areas-de-varzea-em-itaquaquecetuba/",
+    "https://altapaulistanews.com.br/policia/pm-apreende-41-quilos-de-metanfetamina-avaliados-em-mais-de-r-1-milhao-na-zona-sul-de-sao-paulo/",
+    "https://altapaulistanews.com.br/economia/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria/",
+    "https://altapaulistanews.com.br/brasil/brasil-adere-carta-internacional-de-dados-abertos/",
+    "https://altapaulistanews.com.br/geral/governo-de-sp-detalha-por-que-a-barragem-da-penha-nao-provoca-os-alagamentos-no-alto-tiete-e-no-jardim-pantanal/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/dezembro-supera-maio-e-e-o-mes-preferido-para-casamentos-em-presidente-prudente.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/tres-animais-soltos-sao-apreendidos-em-primeiro-dia-do-novo-protocolo-de-recolhimento-em-presidente-prudente.ghtml",
+    "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/sesc-verao-2027-anuncia-programacao-esportiva-para-o-interior-de-sp.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -8975,7 +8988,7 @@
   "resumos_enviados": {
     "manha": "2026-12-19",
     "tarde": "2026-12-19",
-    "noite": "2026-12-18"
+    "noite": "2026-12-19"
   },
   "aviso_varredura_id": 1381,
   "audios_enviados": [
@@ -9033,9 +9046,14 @@
       "id": 1421,
       "chat": "-1005740504197",
       "em": "2026-12-19 15:01"
+    },
+    {
+      "id": 1430,
+      "chat": "-1005740504197",
+      "em": "2026-12-19 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-19 17:00",
+  "ultima_varredura": "2026-12-19 20:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -10314,7 +10332,7 @@
         "em": "2026-12-19T10:45"
       }
     },
-    "ultima_analise": "2026-12-19T19:45",
+    "ultima_analise": "2026-12-19T20:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12181745": "🗞️ <b>JUNQUEIRÓPOLIS, 17h45</b> — Chuva deve chegar a Junqueirópolis por volta das 18h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 17h e 22h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 8,0 mm, pico às 19h (1,7 mm)\n🌧️ Americano (NOAA): 2,1 mm, pico às 21h (0,7 mm)\n🌧️ Alemão (DWD): 3,5 mm, pico às 17h (3,4 mm)\n🌧️ Canadense (GEM): 16,9 mm, pico às 21h (8,3 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 7,6 mm, pico às 18h (3,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com chuva isolada\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 43% às 17h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 17h45</b> — Chuva deve chegar a Dracena por volta das 18h.\n<b>Veredito: chuva PROVÁVEL</b> (6 de 8 fontes preveem chuva entre 17h e 22h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 8,0 mm, pico às 19h (1,7 mm)\n🌧️ Americano (NOAA): 3,1 mm, pico às 21h (1,1 mm)\n🌧️ Alemão (DWD): 2,1 mm, pico às 17h (2,1 mm)\n🌧️ Canadense (GEM): 23,4 mm, pico às 20h (10,1 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 7,6 mm, pico às 18h (3,7 mm)\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com chuva isolada\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 43% às 17h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -10339,7 +10357,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1426
+    "-1005740504197": 1432
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
@@ -10404,7 +10422,7 @@
     "do_c9454a380f"
   ],
   "report_tce_hash": "c90d21415f17",
-  "report_viagens_hash": "9497d24a1eb3",
+  "report_viagens_hash": "1fd59f833d7d",
   "diario_tentativas": {
     "do_ae44534f50": 6
   }
