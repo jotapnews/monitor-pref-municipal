@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236621,
+  "last_update_id": 416236623,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -17,7 +17,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "35a5d963e433b28cd39d9118532d3c65f8d4586e",
+          "sig": "64b3d10d675575a3bf72509046379df42096af34",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1105,11 +1105,12 @@
           "d01d7196a19d",
           "res_f19b75e10f83",
           "ff92e3e3f2b1",
-          "res_110e95c5cc63"
+          "res_110e95c5cc63",
+          "pub_8b99dd44c3c9"
         ],
         "dia": "2026-12-20",
         "n_dia": 0,
-        "ultimo": "2026-12-18T12:15:49.181965-03:00",
+        "ultimo": "2026-12-20T03:02:14.104495-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1809,7 +1810,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "093d0d0d857bb45a6df2fd26acb7644b89b3b03a",
+          "sig": "a1267843c6ddc14883ad27a85f083df8be7e4bb7",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5161,7 +5162,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "16883feec3c15e692cd21d28d5370ed17d2d9b94",
+          "sig": "1a870c548439e2a6dab08256f72190a5bba21dc6",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5671,7 +5672,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "cb8df1590958e11c40ca0a41b47502375e1e67f7",
+          "sig": "f2d556ce266fedd8510ce76f0a3378ff8005454a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6165,7 +6166,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "c9eaf790553377e2225768ca22c55243962361e7",
+          "sig": "65ace1cc581935490eaed6334599f3686ce63a1b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8715,7 +8716,7 @@
   },
   "menu_ids": {
     "-1005740504197": 1392,
-    "-5550199099": 552,
+    "-5550199099": 577,
     "551453458": 570,
     "-5429060426": 572
   }
