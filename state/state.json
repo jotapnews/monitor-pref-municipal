@@ -9035,7 +9035,7 @@
   "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 18/12/2026 09:18 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 066/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 067/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 068/2026 — Em tramitação\n   📅 Publicado: 14/12/2026 (segunda-feira — aconteceu há 4 dias)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-20",
-    "tarde": "2026-12-19",
+    "tarde": "2026-12-20",
     "noite": "2026-12-19"
   },
   "aviso_varredura_id": 1381,
@@ -9094,6 +9094,11 @@
       "id": 1452,
       "chat": "-1005740504197",
       "em": "2026-12-20 12:34"
+    },
+    {
+      "id": 1460,
+      "chat": "-1005740504197",
+      "em": "2026-12-20 15:00"
     }
   ],
   "ultima_varredura": "2026-12-20 14:00",
@@ -10514,7 +10519,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1457
+    "-1005740504197": 1461
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
