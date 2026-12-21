@@ -3870,7 +3870,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/goias-fortalece-infraestrutura-rodoviaria-para-reduzir-impactos-do-periodo-chuvoso",
     "https://www.panoramadanoticia.com/homem-preso-por-assassinar-pastor-em-cidade-ocidental-afirma-ter-agido-por-inveja-e-ambicao-pela-lideranca-da-igreja",
     "https://www.panoramadanoticia.com/projeto-construindo-campeoes-realiza-entrega-de-materiais-esportivos-para-200-alunos-em-formosa",
     "https://www.panoramadanoticia.com/governo-de-goias-antecipa-acoes-para-enfrentar-chuvas-intensas-e-efeitos-do-super-el-nino",
@@ -4469,7 +4468,8 @@
     "https://www.panoramadanoticia.com/agrodefesa-prorroga-prazo-da-segunda-etapa-da-declaracao-de-rebanho-ate-6-de-dezembro",
     "https://www.panoramadanoticia.com/governo-de-goias-leva-cine-leitura-do-bem-a-planaltina-nova-roma-minacu-e-santa-terezinha",
     "https://www.panoramadanoticia.com/campeonato-de-robotica-reune-estudantes-da-rede-estadual-no-entorno-do-df",
-    "https://altapaulistanews.com.br/brasil/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais/"
+    "https://altapaulistanews.com.br/brasil/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais/",
+    "https://altapaulistanews.com.br/economia/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-as-esferas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9378,7 +9378,7 @@
       "em": "2026-12-21 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 20:12",
+  "ultima_varredura": "2026-12-21 20:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
