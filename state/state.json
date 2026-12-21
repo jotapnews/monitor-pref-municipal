@@ -3870,9 +3870,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/produtor-rural-pessoa-fisica-que-atua-em-goias-ja-pode-emitir-cnpj",
-    "https://www.panoramadanoticia.com/daniel-vilela-reforca-parceria-com-municipios-durante-encontro-de-gestores-em-goiania",
-    "https://www.panoramadanoticia.com/estudantes-de-aguas-lindas-de-goias-conquistam-ouro-e-bronze-na-olimpiada-brasileira-de-geografia",
     "https://www.panoramadanoticia.com/governo-de-goias-intensifica-acoes-de-prevencao-e-diagnostico-do-hiv",
     "https://www.panoramadanoticia.com/governo-de-goias-lanca-edital-de-r-2-milhoes-para-incubacao-de-startups-de-inteligencia-artificial",
     "https://www.panoramadanoticia.com/contribuinte-goiano-tera-desconto-de-8-para-pagamento-a-vista-do-ipva-2027",
@@ -4469,7 +4466,10 @@
     "https://www.panoramadanoticia.com/ex-prefeito-de-formosa-e-investigado-por-suspeita-de-esquema-que-pode-causar-prejuizo-de-r-40-milhoes",
     "https://altapaulistanews.com.br/brasil/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado/",
     "https://www.panoramadanoticia.com/suspeita-de-bomba-mobiliza-forcas-de-seguranca-em-brasilia-itamaraty-e-evacuado-e-esplanada-tem-transito-interditado",
-    "https://www.panoramadanoticia.com/goias-produz-456-toneladas-de-mel-e-conta-com-11-entrepostos-com-inspecao-estadual"
+    "https://www.panoramadanoticia.com/goias-produz-456-toneladas-de-mel-e-conta-com-11-entrepostos-com-inspecao-estadual",
+    "https://www.panoramadanoticia.com/pista-do-autodromo-de-goiania-e-reaberta-para-motovelocidade-com-aprovacao-de-pilotos",
+    "https://www.panoramadanoticia.com/goia-fest-reune-12-mil-pessoas-e-impulsiona-inovacao-em-goias",
+    "https://www.panoramadanoticia.com/goias-registra-89-mil-ocorrencias-de-resgate-de-animais-silvestres-em-2026"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9373,7 +9373,7 @@
       "em": "2026-12-21 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 19:13",
+  "ultima_varredura": "2026-12-21 19:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
