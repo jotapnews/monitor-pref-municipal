@@ -3870,7 +3870,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/forcas-de-seguranca-de-goias-concluem-transferencia-de-traficante-internacional-para-presidio-federal",
     "https://www.panoramadanoticia.com/governo-de-goias-atualiza-guia-de-acesso-a-caneta-emagrecedora-pelo-sus",
     "https://www.panoramadanoticia.com/comercio-varejista-de-goias-registra-em-outubro-maior-crescimento-dos-ultimos-oito-meses",
     "https://www.panoramadanoticia.com/ex-prefeito-de-formosa-e-investigado-por-suspeita-de-esquema-que-pode-causar-prejuizo-de-r-40-milhoes",
@@ -4469,7 +4468,8 @@
     "https://altapaulistanews.com.br/geral/governo-de-sp-vai-ampliar-controle-de-cheias-no-rio-tiete-com-sistema-de-bombas-na-barragem-do-retiro/",
     "https://altapaulistanews.com.br/saopaulo/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/",
     "https://altapaulistanews.com.br/brasil/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/apos-bater-em-viatura-e-ferir-policial-militar-motorista-sem-cnh-e-preso-com-arma-e-droga-em-presidente-prudente.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/apos-bater-em-viatura-e-ferir-policial-militar-motorista-sem-cnh-e-preso-com-arma-e-droga-em-presidente-prudente.ghtml",
+    "https://altapaulistanews.com.br/policia/pm-apreende-625-porcoes-de-drogas-na-zona-sul-de-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9373,7 +9373,7 @@
       "em": "2026-12-21 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 18:30",
+  "ultima_varredura": "2026-12-21 18:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
