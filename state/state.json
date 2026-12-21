@@ -123,7 +123,8 @@
     "do_ae44534f50",
     "do_4d9aaaca05",
     "do_c9454a380f",
-    "ac_56d26c5243"
+    "ac_56d26c5243",
+    "do_fdf41d1c4b"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -202,7 +203,8 @@
     "75396d7e1b61",
     "d0541ab31b0d",
     "b6bbebd7e5b9",
-    "a60d9dd8feee"
+    "a60d9dd8feee",
+    "1b1a4bebbac5"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -1599,6 +1601,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "21/12/2026 10:02",
       "message_id": 1503
+    },
+    "do_fdf41d1c4b": {
+      "id": "do_fdf41d1c4b",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1440 — Dracena",
+      "resumo": "Resumo automático do PDF (3 páginas — não precisa abrir para entender):\n• Termo de Colaboração nº 033/2026 que entre si celebram o Município — de Dracena/SP e INSTITUIÇÃO SOLIDÁRIA CARLOS PEGORARO,\n• PREGÃO ELETRÔNICO Nº 142/2026 – PROC. 321/2026 – AVISO DE\n• PREGÃO ELETRÔNICO Nº 140/2026 – PROC. 315/2026 – AVISO DE\n• Lei nº 14.133/2021, adjudico e homologo o procedimento licitatório a — favor da proponente: 1. MIX AUTOMOTIVE AUTOPEÇAS LTDA,\n• PORTARIA Nº 6.211/2026\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 33.333,33 — para: serviço de Acolhimento Institucional – República para Jovens, de forma regionalizada, nas modalidades masculina e feminina, destinado a jovens de 18 a 21 anos, conforme P\n• R$ 28.000,00 — para: contratação de empresa especializada para Manutenção Corretiva do Motor da Ambulância Renault Master, Frota Nº 243, Placa Bxz4238, Ano 2019, com fornecimento de Peças e E\n   📄 Lei Nº 14.133/2021\n📌 Em linguagem simples: Repasse de verba pública para parceria com entidade/instituição. Compra pública por disputa de menor preço pela internet.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1893",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026062113475386051cca0a0f6e8cd281b965914235.pdf",
+      "valor_fmt": "R$ 33.333,33",
+      "valor_para": "serviço de Acolhimento Institucional – República para Jovens, de forma regionalizada, nas modalidades masculina e feminina, destinado a jovens de 18 a 21 anos, conforme P",
+      "data_dado": "21/12/2026 às 13h47",
+      "aviso": "",
+      "content_hash": "1b1a4bebbac5",
+      "status": "AUTOMÁTICO",
+      "created_at": "21/12/2026 13:51",
+      "message_id": 1508
     }
   },
   "viagens_cache": {
@@ -8999,7 +9020,7 @@
     },
     "PL:10L/2026:0a6cf2d2": {
       "situacao": "Em tramitação",
-      "atualizado": "2026-12-17 13:57:13",
+      "atualizado": "2026-12-21 13:45:12",
       "autor": ""
     },
     "PL:64/2026:1a420e31": {
@@ -9201,7 +9222,7 @@
     "tarde": "2026-12-20",
     "noite": "2026-12-20"
   },
-  "aviso_varredura_id": 1504,
+  "aviso_varredura_id": 1509,
   "audios_enviados": [
     {
       "id": 1331,
@@ -9274,7 +9295,7 @@
       "em": "2026-12-21 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-21 13:43",
+  "ultima_varredura": "2026-12-21 13:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -10751,7 +10772,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1505
+    "-1005740504197": 1510
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
