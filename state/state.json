@@ -2319,6 +2319,14 @@
       "data": "21/12/2026",
       "link": "https://www.tupipaulista.sp.gov.br/portal/noticias/0/3/2465/atencao-a-coleta-de-lixo-organico/",
       "visto_em": "21/12/2026 10:53"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Capacitação",
+      "resumo": "Fundo Social de Adamantina certifica participantes de curso de Auxiliar de Cozinha e incentiva...",
+      "data": "21/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7523/capacitacao/",
+      "visto_em": "21/12/2026 14:20"
     }
   ],
   "imprensa_news": [
@@ -4407,7 +4415,8 @@
     "https://altapaulistanews.com.br/geral/governo-de-sp-monta-grande-operacao-para-instalar-bombas-e-escoar-agua-das-enchentes-em-mogi-das-cruzes/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/policia-civil-identifica-quinta-crianca-em-investigacao-sobre-aliciamento-virtual-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/policia/drones-reforcam-policiamento-no-litoral-norte-de-sp-e-primeiro-dia-de-operacao-ja-registra-prisao-por-trafico/",
-    "https://altapaulistanews.com.br/brasil/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano/"
+    "https://altapaulistanews.com.br/brasil/mortes-violentas-intencionais-caem-94-nos-11-primeiros-meses-do-ano/",
+    "https://altapaulistanews.com.br/economia/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9297,7 +9306,7 @@
       "em": "2026-12-21 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-21 14:12",
+  "ultima_varredura": "2026-12-21 14:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
