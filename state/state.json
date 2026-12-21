@@ -124,7 +124,8 @@
     "do_4d9aaaca05",
     "do_c9454a380f",
     "ac_56d26c5243",
-    "do_fdf41d1c4b"
+    "do_fdf41d1c4b",
+    "do_f1039c937b"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -204,7 +205,8 @@
     "d0541ab31b0d",
     "b6bbebd7e5b9",
     "a60d9dd8feee",
-    "1b1a4bebbac5"
+    "1b1a4bebbac5",
+    "ce2751651419"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -1620,6 +1622,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "21/12/2026 13:51",
       "message_id": 1508
+    },
+    "do_f1039c937b": {
+      "id": "do_f1039c937b",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1710 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (1 páginas — não precisa abrir para entender):\n• PREGÃO PRESENCIAL Nº 001/2023 – PROCESSO Nº 001/2023 — Prefeitura Municipal de Junqueirópolis/SP\n• EXTRATO DO TERMO ADITIVO N° 244/2026\n• LEILÃO ELETRÔNICO N° 001/2026 – PROCESSO Nº 154/2026 - — RETIFICADO\n• Decreto Municipal nº 7.421/2024, torna público, que realizará Leilão — Eletrônico no dia 22 de janeiro de 2027, às 08h30min, visando a\n• Lei nº 3913 de 16 de dezembro de 2026. O Edital está — disponibilizado, na íntegra, no endereço eletrônico www.bll.org.br, no\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 3.905,27 — para: prorrogar o contrato nº 023/2023 até 19 de janeiro de 2027\n   📄 Extrato Do Termo Aditivo N° 244/2026\n📌 Em linguagem simples: Prorrogação de prazo ou ajuste de valor em um contrato já existente.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1816",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_20260121172965b2e1bb691e0c5804934cc31cd117d6.pdf",
+      "valor_fmt": "R$ 3.905,27",
+      "valor_para": "prorrogar o contrato nº 023/2023 até 19 de janeiro de 2027",
+      "data_dado": "21/12/2026 às 17h30",
+      "aviso": "",
+      "content_hash": "ce2751651419",
+      "status": "AUTOMÁTICO",
+      "created_at": "21/12/2026 17:32",
+      "message_id": 1515
     }
   },
   "viagens_cache": {
@@ -2335,6 +2356,14 @@
       "data": "21/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7524/fique-atento/",
       "visto_em": "21/12/2026 15:26"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Força tarefa",
+      "resumo": "Prefeitura inicia recuperação da vicinal Doutor Plácido Rocha e pede atenção redobrada aos...",
+      "data": "21/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7525/forca-tarefa/",
+      "visto_em": "21/12/2026 17:31"
     }
   ],
   "imprensa_news": [
@@ -9249,7 +9278,7 @@
     "tarde": "2026-12-21",
     "noite": "2026-12-20"
   },
-  "aviso_varredura_id": 1509,
+  "aviso_varredura_id": 1516,
   "audios_enviados": [
     {
       "id": 1331,
@@ -9327,7 +9356,7 @@
       "em": "2026-12-21 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 17:23",
+  "ultima_varredura": "2026-12-21 17:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -10806,7 +10835,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1514
+    "-1005740504197": 1517
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
