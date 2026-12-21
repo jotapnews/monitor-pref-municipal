@@ -10502,7 +10502,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12201809",
@@ -10612,7 +10612,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1492
+    "-1005740504197": 1494
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
