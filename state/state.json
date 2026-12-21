@@ -3870,9 +3870,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/agrodefesa-alerta-para-importancia-da-destruicao-de-restos-culturais-e-tigueras",
-    "https://www.panoramadanoticia.com/daniel-vilela-envia-modernizacao-da-estrutura-administrativa-do-estado-a-alego",
-    "https://www.panoramadanoticia.com/goias-investira-r-1087-milhoes-em-projetos-de-acesso-a-ciencia",
     "https://www.panoramadanoticia.com/agrodefesa-prorroga-prazo-da-segunda-etapa-da-declaracao-de-rebanho-ate-6-de-dezembro",
     "https://www.panoramadanoticia.com/governo-de-goias-leva-cine-leitura-do-bem-a-planaltina-nova-roma-minacu-e-santa-terezinha",
     "https://www.panoramadanoticia.com/campeonato-de-robotica-reune-estudantes-da-rede-estadual-no-entorno-do-df",
@@ -4469,7 +4466,10 @@
     "https://www.panoramadanoticia.com/estudantes-de-aguas-lindas-de-goias-conquistam-ouro-e-bronze-na-olimpiada-brasileira-de-geografia",
     "https://www.panoramadanoticia.com/governo-de-goias-intensifica-acoes-de-prevencao-e-diagnostico-do-hiv",
     "https://www.panoramadanoticia.com/governo-de-goias-lanca-edital-de-r-2-milhoes-para-incubacao-de-startups-de-inteligencia-artificial",
-    "https://www.panoramadanoticia.com/contribuinte-goiano-tera-desconto-de-8-para-pagamento-a-vista-do-ipva-2027"
+    "https://www.panoramadanoticia.com/contribuinte-goiano-tera-desconto-de-8-para-pagamento-a-vista-do-ipva-2027",
+    "https://www.panoramadanoticia.com/governo-de-goias-disponibiliza-servicos-da-detran-e-saneago-pelo-whatsapp",
+    "https://www.panoramadanoticia.com/governo-de-goias-premia-100-municipios-pelos-avancos-na-imunizacao",
+    "https://www.panoramadanoticia.com/taxa-de-informalidade-em-goias-e-menor-que-a-media-nacional-pelo-5o-ano-consecutivo"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9373,7 +9373,7 @@
       "em": "2026-12-21 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 19:43",
+  "ultima_varredura": "2026-12-21 19:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
