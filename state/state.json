@@ -3870,9 +3870,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/estudantes-tem-ate-segunda-feira-para-solicitar-vagas-na-rede-estadual-de-ensino",
-    "https://www.panoramadanoticia.com/governo-de-goias-disponibiliza-caneta-emagrecedora-pelo-sus-saiba-como-solicitar",
-    "https://www.panoramadanoticia.com/goias-aprova-incentivo-fiscal-para-atrair-investimentos-em-energia-renovavel",
     "https://www.panoramadanoticia.com/governo-de-goias-lanca-plataforma-pioneira-para-aprendizado-e-difusao-de-sinais-regionais-em-libras",
     "https://www.panoramadanoticia.com/goias-fortalece-infraestrutura-rodoviaria-para-reduzir-impactos-do-periodo-chuvoso",
     "https://www.panoramadanoticia.com/homem-preso-por-assassinar-pastor-em-cidade-ocidental-afirma-ter-agido-por-inveja-e-ambicao-pela-lideranca-da-igreja",
@@ -4469,7 +4466,10 @@
     "https://www.panoramadanoticia.com/taxa-de-informalidade-em-goias-e-menor-que-a-media-nacional-pelo-5o-ano-consecutivo",
     "https://www.panoramadanoticia.com/agrodefesa-alerta-para-importancia-da-destruicao-de-restos-culturais-e-tigueras",
     "https://www.panoramadanoticia.com/daniel-vilela-envia-modernizacao-da-estrutura-administrativa-do-estado-a-alego",
-    "https://www.panoramadanoticia.com/goias-investira-r-1087-milhoes-em-projetos-de-acesso-a-ciencia"
+    "https://www.panoramadanoticia.com/goias-investira-r-1087-milhoes-em-projetos-de-acesso-a-ciencia",
+    "https://www.panoramadanoticia.com/agrodefesa-prorroga-prazo-da-segunda-etapa-da-declaracao-de-rebanho-ate-6-de-dezembro",
+    "https://www.panoramadanoticia.com/governo-de-goias-leva-cine-leitura-do-bem-a-planaltina-nova-roma-minacu-e-santa-terezinha",
+    "https://www.panoramadanoticia.com/campeonato-de-robotica-reune-estudantes-da-rede-estadual-no-entorno-do-df"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9378,7 +9378,7 @@
       "em": "2026-12-21 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 19:58",
+  "ultima_varredura": "2026-12-21 20:05",
   "instagram": {
     "vistos": [
       "18091356485703234",
