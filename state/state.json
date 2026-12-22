@@ -3941,8 +3941,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/pedregulho-recebe-onibus-sp-por-todas-e-carreta-da-mamografia-com-servicos-de-saude-e-protecao-as-mulheres/",
-    "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente",
     "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo",
     "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro",
     "https://altapaulistanews.com.br/geral/parques-estaduais-de-sp-terao-programacao-gratuita-sobre-mudancas-climaticas/",
@@ -4540,7 +4538,9 @@
     "https://altapaulistanews.com.br/saopaulo/contribuintes-tem-ate-31-de-dezembro-para-regularizar-pendencias-no-cadin-e-manter-isencao-do-ipva-2027/",
     "https://altapaulistanews.com.br/brasil/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano/",
     "https://altapaulistanews.com.br/geral/uma-obra-a-cada-4-horas-sp-investe-cerca-de-r-4-bilhoes-e-entrega-seis-obras-por-dia-em-escolas-e-creches/",
-    "https://altapaulistanews.com.br/policia/pm-e-mp-de-sp-prendem-21-pessoas-em-operacao-contra-o-crime-organizado-na-regiao-de-franca/"
+    "https://altapaulistanews.com.br/policia/pm-e-mp-de-sp-prendem-21-pessoas-em-operacao-contra-o-crime-organizado-na-regiao-de-franca/",
+    "https://altapaulistanews.com.br/saopaulo/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/",
+    "https://altapaulistanews.com.br/brasil/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9404,7 +9404,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 10:38",
+  "ultima_varredura": "2026-12-22 10:45",
   "instagram": {
     "vistos": [
       "18091356485703234",
