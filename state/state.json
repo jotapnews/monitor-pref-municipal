@@ -2656,6 +2656,14 @@
       "data": "22/12/2026",
       "link": "https://www.dracena.sp.gov.br/portal/noticias/0/3/113843/prefeitura-divulga-horarios-de-atendimento-e-servicos-no-fim-de-ano/",
       "visto_em": "22/12/2026 08:54"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Fique atento",
+      "resumo": "Prefeitura de Adamantina divulga calendário especial da coleta de resíduos durante as festas de fim...",
+      "data": "22/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7528/fique-atento/",
+      "visto_em": "22/12/2026 14:50"
     }
   ],
   "imprensa_news": [
@@ -4229,7 +4237,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/homem-procurado-por-roubo-na-paraiba-e-capturado-em-rodovia-de-avare/",
     "https://altapaulistanews.com.br/brasil/enade-prazo-para-preencher-questionario-do-coordenador-termina-hoje/",
     "https://altapaulistanews.com.br/policia/policia-rodoviaria-prende-homem-por-importunacao-sexual-dentro-de-onibus-na-marechal-rondon/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/nova-lei-muda-regras-para-criacao-e-apreensao-de-animais-em-presidente-prudente-entenda.ghtml",
@@ -4828,7 +4835,8 @@
     "https://altapaulistanews.com.br/geral/casa-paulista-150-aracatuba/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/suspeito-de-matar-a-facadas-homem-em-situacao-de-rua-perto-do-terminal-rodoviario-e-preso-em-presidente-prudente.ghtml",
     "https://altapaulistanews.com.br/brasil/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso/",
-    "https://altapaulistanews.com.br/policia/homem-e-preso-e-adolescente-apreendido-apos-tentativa-de-furto-de-motocicleta-em-barueri/"
+    "https://altapaulistanews.com.br/policia/homem-e-preso-e-adolescente-apreendido-apos-tentativa-de-furto-de-motocicleta-em-barueri/",
+    "https://altapaulistanews.com.br/brasil/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9737,7 +9745,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 14:43",
+  "ultima_varredura": "2026-12-22 14:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
