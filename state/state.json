@@ -133,7 +133,11 @@
     "prop_4d76240944",
     "prop_696f078492",
     "prop_7701ef4d68",
-    "prop_dfe27fc8f7"
+    "prop_dfe27fc8f7",
+    "prop_20506299e9",
+    "prop_428eaa5b7a",
+    "prop_359ca50a88",
+    "prop_adb077face"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -221,7 +225,9 @@
     "7ce22638740a",
     "7e922611767e",
     "f31130fc5132",
-    "ba4b75eb0b67"
+    "ba4b75eb0b67",
+    "b2a4fb2fbdc9",
+    "486be4948773"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -1796,6 +1802,46 @@
       "status": "AUTOMÁTICO",
       "created_at": "22/12/2026 11:31",
       "message_id": 1542
+    },
+    "prop_359ca50a88": {
+      "id": "prop_359ca50a88",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO",
+      "titulo": "Projeto de Lei  nº 010/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Dispõe sobre a proibição e as penalidades administrativas pelo abandono e maus-tratos a animais no Município de Junqueirópolis, institui a multa administrativa\n🗂️ Tipo: PL - Projetos de Lei | Número: 10L/2026\n👤 Autor: não informado na página\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "22/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Dispõe sobre a proibição e as penalidades administrativas pelo abandono e maus-tratos a animais no Município de Junqueirópolis, institui a multa administrativa",
+      "prop_explica": "",
+      "content_hash": "b2a4fb2fbdc9",
+      "status": "AUTOMÁTICO",
+      "created_at": "22/12/2026 13:23",
+      "message_id": 1549
+    },
+    "prop_adb077face": {
+      "id": "prop_adb077face",
+      "priority": 2,
+      "etiqueta": "CÂMARA — DECISÃO: APROVADO",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ DECISÃO: APROVADO — 👤 Executivo",
+      "titulo": "Projeto de Lei  nº 046/2026 — Aprovado",
+      "resumo": "📌 O que propõe (linguagem simples): Institui o Código Municipal de Resíduos Sólidos e a Política Municipal de Gestão Integrada de Resíduos Sólidos de Junqueirópolis, disciplina o gerenciamento dos resíduos, a prestação dos serviços públicos correlatos, a fiscalização e as sanções administrativas…\n🗂️ Tipo: PL - Projetos de Lei | Número: 46/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Aprovado (antes: Em tramitação)\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "22/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Aprovado",
+      "prop_assunto": "Institui o Código Municipal de Resíduos Sólidos e a Política Municipal de Gestão Integrada de Resíduos Sólidos de Junqueirópolis, disciplina o gerenciamento dos resíduos, a prestação dos serviços públicos correlatos, a fiscalização e as sanções administrativas…",
+      "prop_explica": "",
+      "content_hash": "486be4948773",
+      "status": "AUTOMÁTICO",
+      "created_at": "22/12/2026 13:23",
+      "message_id": 1550
     }
   },
   "viagens_cache": {
@@ -4870,8 +4916,8 @@
       "autor": "Executivo"
     },
     "PL:46/2026:08b92eb7": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-04 13:56:23",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-22 13:22:08",
       "autor": "Executivo"
     },
     "PL:45/2026:ac9be399": {
@@ -9320,8 +9366,8 @@
       "autor": ""
     },
     "PL:10L/2026:0a6cf2d2": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-21 13:45:12",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-22 13:21:27",
       "autor": ""
     },
     "PL:64/2026:1a420e31": {
@@ -9330,8 +9376,8 @@
       "autor": "Executivo"
     },
     "PL:65/2026:77ef9f43": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 09:06:41",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-22 13:22:31",
       "autor": "Executivo"
     },
     "PL:68/2026:77ef9f43": {
@@ -9341,12 +9387,12 @@
     },
     "PL:67/2026:77ef9f43": {
       "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 09:15:02",
+      "atualizado": "2026-12-22 13:23:19",
       "autor": "Executivo"
     },
     "PL:66/2026:77ef9f43": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 09:13:25",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-22 13:22:52",
       "autor": "Executivo"
     },
     "PLC:73/2026:6c8f61b6": {
@@ -9577,7 +9623,7 @@
     "tarde": "2026-12-21",
     "noite": "2026-12-21"
   },
-  "aviso_varredura_id": 1543,
+  "aviso_varredura_id": 1551,
   "audios_enviados": [
     {
       "id": 1415,
@@ -9615,7 +9661,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 13:13",
+  "ultima_varredura": "2026-12-22 13:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11094,7 +11140,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1544
+    "-1005740504197": 1552
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
