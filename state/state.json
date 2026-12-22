@@ -4412,8 +4412,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/natal-santos-vale-ribeira/",
-    "https://altapaulistanews.com.br/brasil/bolsas-de-mestrado-e-doutorado-cresceram-quatro-vezes-desde-2002/",
     "https://altapaulistanews.com.br/geral/policia-civil-e-mp-realizam-operacao-contra-grupo-investigado-por-sequestro-de-empresas-em-sp/",
     "https://altapaulistanews.com.br/policia/placa-clonada-leva-pm-a-recuperacao-de-carro-furtado-em-sp/",
     "https://altapaulistanews.com.br/policia/policia-militar-forma-491-profissionais-em-curso-superior-de-tecnologo-de-policia/",
@@ -5011,7 +5009,9 @@
     "https://altapaulistanews.com.br/brasil/anvisa-proibe-venda-de-incensos-cosmeticos-e-produto-medico/",
     "https://altapaulistanews.com.br/social/fundo-social-de-sp-e-policia-militar-distribuem-5-mil-cestas-basicas-durante-a-operacao-verao-integrada/",
     "https://altapaulistanews.com.br/geral/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c/",
-    "https://altapaulistanews.com.br/geral/governo-de-sao-paulo-entrega-espaco-prevenir-a-mogi-mirim/"
+    "https://altapaulistanews.com.br/geral/governo-de-sao-paulo-entrega-espaco-prevenir-a-mogi-mirim/",
+    "https://altapaulistanews.com.br/saopaulo/previsao-do-tempo-para-quarta-feira-23-em-sp-calor-e-sensacao-de-abafamento/",
+    "https://altapaulistanews.com.br/brasil/policiais-sao-denunciados-por-obstruir-cameras-na-operacao-contencao/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9925,7 +9925,7 @@
       "em": "2026-12-22 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-22 18:54",
+  "ultima_varredura": "2026-12-22 19:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
