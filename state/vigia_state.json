@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236623,
+  "last_update_id": 416236625,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -17,7 +17,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "22a86f3527706998eb3bce0663994f280dda8cf5",
+          "sig": "23a20516473b92f5e259e75e4374acba23a94394",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1358,7 +1358,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "143b9d27e723f228535be87134bb2686de0b695d",
+          "sig": "4e8d6a6eb472793a9fc5a4d580e8008c0d9c2471",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1821,7 +1821,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "879c09f1f2cde55f9c1bc20c14d6af408640cf28",
+          "sig": "1c3fe3b0f3f36d9bb4044c65817e6495a0d27d2b",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2802,7 +2802,7 @@
           "termo": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
           "criado": "16/12 09:42",
           "vistos": [],
-          "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+          "sig": "87cba65ae6d63aabde9d739fa575a2a1a638259e",
           "chave_v": 3,
           "urls_vistas": [
             "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGYwRDZzMlIzUV9XNEZxanNlMHVmMEVnbG1faVMtNWstRkV6MW1HcHlONXR6UFYzMURfMkR3SGp5YWZZWlFwVjZVcEtNd2JJdFV2WnRuVzdVdXhVMWRzcWdCZHBvdTYzQXJHakV5ZDk2Y1kydkFyWGlCMnpoeTc3dHhnWUZKSkZSclZKdGlmLTBsQTNFcXVmenlpc1VfZWN0ZnBxY0Q1Y0hYY01GNUJHTkplSVFhdWxiMktZa013?oc=5",
@@ -2813,7 +2813,9 @@
             "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmJxOVluRkNmRzhUc3FoeHJSaDRTNjdBLVJ0d1BVYlh3VFpjYV9yVDR1cGhEelpZNG05ajBPWVhMeXBWU1FJdk9mTldEV2xUYUxiTzJlS0NabjFrVEU2RFRaMFZCWHhPdGNucW1HV0RyV3hJcHdrMDlDQ3JRRG5DUDN2R3BJRUhueFlpMDMyZlc0aHcySGlXRmFrNGxlQ1ZfS1hWa0FlaEkxX1FUS3dILTlVUkp3bGtEdm1nX2R5eDNfYmxfaEVaZFZvMFJKaFFGOWc?oc=5",
             "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdHpUR0EwR2NleGFIN3JDWnJ0LV9aQ1FjS3BMQnBmdW1CUUtPSWpsWHFjNGp6eTZBOU1DQXhVbHNMUmdZaXpxUHV4OTFRbGduSzkxamVUek9DOUNUMlROendDNlhXcU1vbmNNaXF2b0k5U2dia0hEZVlwMDhBNFNzaXA0VnNYZlNOMXlXVmln?oc=5",
             "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTBjRmE0bUpRbU1maWstSmlyZnJzYkh4VkEwMU43Z1Vjc2VFdHJPQ0xwenFCTHlkT2hFRWdoczlnOE5hemhGVUhyQWdxaHlRRUhCSHpKUDF4X3kyVzJ6UlE5akxuaUgzQlFsVnZScEZNVW5sYnRxYkZIaXdmaWUzSGxKZTd4d2JYT3Vrel8zM2VJZTNPU0NTUnBmbFpXLXhIaGlEQ0sySFhOSW1DYmI2Q09CMnhnTGIwa3F1My1TWUJPUQ?oc=5",
-            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDVVTDhlRDFOVndvOGlFVjVpRElrZ3dYa041MHFQUnhmbVZoQmJlZU5ZV2xoZE1MSWViX1VGSjNmVmloeEI5LXhzTEFHUkxHUmNEd1lWRWNyMHk0UVlNZjFuNzAxOWdpZ2d0Y2hsRXRwaWxOeXlVeWU2M2lLZUdsOWxqSGRhZVhmNFhLMQ?oc=5"
+            "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDVVTDhlRDFOVndvOGlFVjVpRElrZ3dYa041MHFQUnhmbVZoQmJlZU5ZV2xoZE1MSWViX1VGSjNmVmloeEI5LXhzTEFHUkxHUmNEd1lWRWNyMHk0UVlNZjFuNzAxOWdpZ2d0Y2hsRXRwaWxOeXlVeWU2M2lLZUdsOWxqSGRhZVhmNFhLMQ?oc=5",
+            "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXVPWjZ3WDZYbWNFcWRycjZVUGRIenJxc3dma0thMmprcm9NV2pRaDdDZ3lxbUx5cmJYdzVudjhOS2JnMmRnZlE3UnBIaDFtTkhybm1URUJmYnFYYU5kYzdzMy00bGhvb2FMeklCb3hpR25oQ2hFSTBZMXJkUG9HZWQ0RWR4QlR2aUxWbXliN3p5WUQ0aEN4UjFUbVd0bFl4a21CT3hhUjFjYzhOU2FzTHR3?oc=5",
+            "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYy1HeEJPTFBNWnBod2h1anUycVFpTENsSjlic1MzTVVqTWRsS3B2ZzJjTXVaMlQwOUJaQksya2RCMzltX0hPMkxVQU9lSUlZTVhkZ2lkUWt1U09Kd0NHeWRvNlJnaS05NWNJQXlQSHFObDZlY01LVE9yZ0lCUE5DWEJ0dmdSWTF1Ukt5Mm5lRWtmV2paX3JQRF9UZ0tJOE8zNkNqTXZLZm5mdzF0?oc=5"
           ],
           "ja_vistos": [],
           "links": {}
@@ -3087,7 +3089,9 @@
         "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTBjRmE0bUpRbU1maWstSmlyZnJzYkh4VkEwMU43Z1Vjc2VFdHJPQ0xwenFCTHlkT2hFRWdoczlnOE5hemhGVUhyQWdxaHlRRUhCSHpKUDF4X3kyVzJ6UlE5akxuaUgzQlFsVnZScEZNVW5sYnRxYkZIaXdmaWUzSGxKZTd4d2JYT3Vrel8zM2VJZTNPU0NTUnBmbFpXLXhIaGlEQ0sySFhOSW1DYmI2Q09CMnhnTGIwa3F1My1TWUJPUQ?oc=5",
         "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDVVTDhlRDFOVndvOGlFVjVpRElrZ3dYa041MHFQUnhmbVZoQmJlZU5ZV2xoZE1MSWViX1VGSjNmVmloeEI5LXhzTEFHUkxHUmNEd1lWRWNyMHk0UVlNZjFuNzAxOWdpZ2d0Y2hsRXRwaWxOeXlVeWU2M2lLZUdsOWxqSGRhZVhmNFhLMQ?oc=5",
         "www.dracena.sp.gov.br:1893",
-        "www.dracena.sp.gov.br:113843"
+        "www.dracena.sp.gov.br:113843",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXVPWjZ3WDZYbWNFcWRycjZVUGRIenJxc3dma0thMmprcm9NV2pRaDdDZ3lxbUx5cmJYdzVudjhOS2JnMmRnZlE3UnBIaDFtTkhybm1URUJmYnFYYU5kYzdzMy00bGhvb2FMeklCb3hpR25oQ2hFSTBZMXJkUG9HZWQ0RWR4QlR2aUxWbXliN3p5WUQ0aEN4UjFUbVd0bFl4a21CT3hhUjFjYzhOU2FzTHR3?oc=5",
+        "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYy1HeEJPTFBNWnBod2h1anUycVFpTENsSjlic1MzTVVqTWRsS3B2ZzJjTXVaMlQwOUJaQksya2RCMzltX0hPMkxVQU9lSUlZTVhkZ2lkUWt1U09Kd0NHeWRvNlJnaS05NWNJQXlQSHFObDZlY01LVE9yZ0lCUE5DWEJ0dmdSWTF1Ukt5Mm5lRWtmV2paX3JQRF9UZ0tJOE8zNkNqTXZLZm5mdzF0?oc=5"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3118,7 +3122,9 @@
         "1be2923a4cf9",
         "adf3dfa7b86b",
         "0cb1b00bbe0f",
-        "af01154df2f0"
+        "af01154df2f0",
+        "7f5bf7787d16",
+        "4e1749ed3650"
       ]
     },
     "-5429060426": {
@@ -5186,7 +5192,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "bf29af964092e29815367e373f07040cc29609c6",
+          "sig": "618b87e010f090747e7e0480120856ce1aa27f6c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5697,7 +5703,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "4e3a98d4f2fd26ec495254b586b3d05ccad03b27",
+          "sig": "07a1ac100fa31f2965f49b228c0243267c817ebd",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6192,7 +6198,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "c2cae3df383eb41b25a3403bb5cca5e2eaaaf84e",
+          "sig": "ba86db20f6e0c3f2b70dd093e867292ca450d189",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8784,7 +8790,7 @@
   "menu_ids": {
     "-1005740504197": 1519,
     "-5550199099": 598,
-    "551453458": 600,
+    "551453458": 604,
     "-5429060426": 599
   }
 }
