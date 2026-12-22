@@ -219,7 +219,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2026-12-21"
+    "tentou_em": "2026-12-22"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -3867,23 +3867,42 @@
         "Adamantina"
       ],
       "visto_em": "21/12/2026 13:44"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (22): máxima de 35°C, mínima de 25°C e 41% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "22/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "22/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "22/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "22/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (22): máxima de 36°C, mínima de 25°C e 39% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "22/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "22/12/2026 06:02"
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/governo-de-goias-antecipa-acoes-para-enfrentar-chuvas-intensas-e-efeitos-do-super-el-nino",
-    "https://www.panoramadanoticia.com/ultimos-dias-para-garantir-desconto-de-ate-10-no-ipva-2027",
-    "https://www.panoramadanoticia.com/daniel-vilela-lanca-operacao-goias-alerta-e-solidario-com-foco-em-29-municipios-de-alto-risco",
-    "https://www.panoramadanoticia.com/goias-registra-desemprego-de-45-e-mantem-indice-abaixo-da-media-nacional",
-    "https://www.panoramadanoticia.com/colisao-entre-tres-carretas-deixa-mais-uma-vitima-fatal-na-br-020-proximo-ao-trevo-de-flores",
-    "https://www.panoramadanoticia.com/incendio-de-grandes-proporcoes-atinge-estabelecimento-comercial-no-centro-de-formosa",
-    "https://www.panoramadanoticia.com/motociclista-e-arrastado-por-enxurrada-por-cerca-de-160-metros-e-resgatado-pelos-bombeiros-em-formosa",
-    "https://www.panoramadanoticia.com/goias-registra-aumento-de-40-na-captacao-de-orgaos-e-tecidos-para-transplantes-em-2026",
-    "https://www.panoramadanoticia.com/goias-e-pioneiro-na-oferta-de-canetas-emagrecedoras-pelo-sus-para-adolescentes-e-jovens-com-obesidade",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/nova-ferramenta-permite-monitorar-reservatorios-de-hidreletricas-e-vazao-dos-rios-no-interior-de-sp-confira.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/prefeitura-de-presidente-prudente-e-autorizada-a-repassar-r-260-mil-para-o-carnaval-de-2027.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/bafometro-coletes-e-habilitacao-marinha-reforca-blitz-nos-rios-parana-e-paranapanema-no-verao.ghtml",
-    "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
-    "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
     "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/justica-ordena-que-homem-replante-mais-de-500-arvores-nativas-apos-causar-incendio-com-bituca-de-cigarro.ghtml",
     "https://altapaulistanews.com.br/brasil/titulo-da-copinha-coroa-ano-historico-da-ferroviaria-na-base-feminina/",
@@ -4469,7 +4488,21 @@
     "https://altapaulistanews.com.br/brasil/numero-de-identidades-digitais-de-criancas-chega-2-milhoes-no-pais/",
     "https://altapaulistanews.com.br/economia/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-as-esferas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/corpo-de-homem-e-encontrado-em-estado-de-decomposicao-em-prudente-policia-investiga.ghtml",
-    "https://altapaulistanews.com.br/brasil/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao/"
+    "https://altapaulistanews.com.br/brasil/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao/",
+    "https://altapaulistanews.com.br/brasil/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj/",
+    "https://altapaulistanews.com.br/brasil/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria/",
+    "https://altapaulistanews.com.br/brasil/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online/",
+    "https://altapaulistanews.com.br/brasil/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico/",
+    "https://altapaulistanews.com.br/brasil/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes/",
+    "https://altapaulistanews.com.br/brasil/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta/",
+    "https://altapaulistanews.com.br/brasil/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-tarabai-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-taciba-sp-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sandovalina-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-presidente-epitacio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9123,18 +9156,18 @@
       "autor": "Executivo"
     },
     "IND:176/2026:f64498f9": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 10:34:15",
+      "situacao": "Encaminhado",
+      "atualizado": "2026-12-21 22:40:41",
       "autor": "Adriano de Marcos Lopes"
     },
     "REQ:85/2026:3d37298f": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 13:18:54",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-21 22:40:59",
       "autor": "Bruno Herreira"
     },
     "MOC:16/2026:0c5b6d73": {
-      "situacao": "Em tramitação",
-      "atualizado": "2026-12-18 13:39:48",
+      "situacao": "Aprovado",
+      "atualizado": "2026-12-21 22:41:22",
       "autor": "Teresinha de Lourdes Freitas Regodanso"
     }
   },
@@ -9328,7 +9361,7 @@
       "em": "2026-12-21 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-21 21:55",
+  "ultima_varredura": "2026-12-22 06:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -10782,7 +10815,7 @@
         "em": "2026-12-20T18:09"
       }
     },
-    "ultima_analise": "2026-12-21T21:45",
+    "ultima_analise": "2026-12-22T06:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12201045": "🗞️ <b>JUNQUEIRÓPOLIS, 10h45</b> — Pode chover em Junqueirópolis a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 10h e 15h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 5,4 mm, pico às 13h (1,8 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 0,9 mm, pico às 15h (0,8 mm)\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; tarde: Nublado com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 6% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 10h45</b> — Pode chover em Dracena a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 10h e 15h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 5,4 mm, pico às 13h (1,8 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 0,9 mm, pico às 15h (0,8 mm)\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; tarde: Nublado com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 6% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -10794,7 +10827,7 @@
     }
   },
   "srag": {
-    "checado_em": "2026-12-21"
+    "checado_em": "2026-12-22"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
