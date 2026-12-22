@@ -4199,7 +4199,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/novo-terminal-luz/",
     "https://altapaulistanews.com.br/brasil/peru-declara-emergencia-sanitaria-por-90-dias/",
     "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-roubada-e-apreende-mais-de-19-kg-de-drogas-na-zona-norte-de-sao-paulo/",
     "https://altapaulistanews.com.br/economia/mercado-financeiro-eleva-previsao-da-inflacao-para-52-este-ano/",
@@ -4798,7 +4797,8 @@
     "https://altapaulistanews.com.br/saopaulo/metro-natal-ano-novo/",
     "https://altapaulistanews.com.br/brasil/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe/",
     "https://altapaulistanews.com.br/geral/tarcisio-de-freitas-anuncia-mudancas-na-prodesp-e-no-detran-sp-e-mantem-dirigentes-do-metro-cdhu-butantan-e-fde/",
-    "https://altapaulistanews.com.br/policia/operacao-argos-prende-21-pessoas-e-apreende-armas-celulares-e-dinheiro-em-franca-e-regiao/"
+    "https://altapaulistanews.com.br/policia/operacao-argos-prende-21-pessoas-e-apreende-armas-celulares-e-dinheiro-em-franca-e-regiao/",
+    "https://altapaulistanews.com.br/policia/pm-prende-seis-homens-por-trafico-de-drogas-na-zona-leste-de-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9707,7 +9707,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 13:29",
+  "ultima_varredura": "2026-12-22 13:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
