@@ -4353,7 +4353,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/policia-militar-recupera-motocicleta-furtada-e-prende-homem-por-receptacao-em-barueri/",
     "https://altapaulistanews.com.br/saopaulo/regiao-de-sorocaba-ganha-513-leitos-e-tera-novo-hospital-estadual-com-240-leitos-em-itapetininga/",
     "https://altapaulistanews.com.br/policia/policia-militar-prende-tres-colombianos-por-furto-e-receptacao-na-regiao-central-de-sao-paulo/",
     "https://altapaulistanews.com.br/economia/instituto-nacional-de-ia-comeca-a-funcionar-em-janeiro-no-recife/",
@@ -4952,7 +4951,8 @@
     "https://altapaulistanews.com.br/geral/centro-paula-souza-divulga-lista-de-aprovados-para-o-intercambio-cultural-2027/",
     "https://www.panoramadanoticia.com/pesquisa-quaest-confirma-daniel-vilela-como-segundo-governador-mais-bem-avaliado-do-brasil",
     "https://altapaulistanews.com.br/brasil/semana-de-natal-tera-grande-volume-de-chuva-no-sul-e-seca-no-nordeste/",
-    "https://www.panoramadanoticia.com/goias-registra-155-mil-novos-negocios-entre-as-20-principais-cidades-em-2026"
+    "https://www.panoramadanoticia.com/goias-registra-155-mil-novos-negocios-entre-as-20-principais-cidades-em-2026",
+    "https://altapaulistanews.com.br/policia/disparos-de-arma-de-fogo-levam-pm-a-intervir-em-tentativa-de-roubo-de-moto-na-zona-norte/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9866,7 +9866,7 @@
       "em": "2026-12-22 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-22 17:10",
+  "ultima_varredura": "2026-12-22 17:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
