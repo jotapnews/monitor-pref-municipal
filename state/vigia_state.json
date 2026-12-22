@@ -10,14 +10,15 @@
           "vistos": [
             "do_7865df7da0",
             "do_723010bacb",
-            "do_4d9aaaca05"
+            "do_4d9aaaca05",
+            "do_e1b9955d62"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "976473931daad7e89df4564a8f197a488d37b5f8",
+          "sig": "d16056cae22f644d88c909af1581b6c3fe29985e",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1321,7 +1322,8 @@
         "www.dracena.sp.gov.br:1893",
         "www.dracena.sp.gov.br:113843",
         "www.dracena.sp.gov.br:1894",
-        "www.dracena.sp.gov.br:113844"
+        "www.dracena.sp.gov.br:113844",
+        "www.junqueiropolis.sp.gov.br:1817"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1346,7 +1348,8 @@
         "0cb1b00bbe0f",
         "af01154df2f0",
         "f12b9b40bab9",
-        "72010daae050"
+        "72010daae050",
+        "de27f05e8e22"
       ]
     },
     "-1005740504197": {
@@ -1358,14 +1361,15 @@
           "vistos": [
             "do_7865df7da0",
             "do_723010bacb",
-            "do_4d9aaaca05"
+            "do_4d9aaaca05",
+            "do_e1b9955d62"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "46a096a2e0e4be4cd59f9fc45cfbfbdf2e64b141",
+          "sig": "e3740449c5e95dd34c82c353e83c9eae78222a94",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1807,7 +1811,8 @@
         "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml",
         "www.dracena.sp.gov.br:1893",
         "www.dracena.sp.gov.br:1894",
-        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml"
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml",
+        "www.junqueiropolis.sp.gov.br:1817"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1825,7 +1830,8 @@
         "a8fbce402543",
         "0cb1b00bbe0f",
         "f12b9b40bab9",
-        "35c1d3652983"
+        "35c1d3652983",
+        "de27f05e8e22"
       ]
     },
     "551453458": {
@@ -1835,7 +1841,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "2747ef5dc424b6a7098349272ad21ac85c5587cb",
+          "sig": "5a16abaa4920d2606ebcc293c3c2167fd174e085",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2818,7 +2824,7 @@
           "termo": "https://news.google.com/search?q=Junqueir%C3%B3polis%20when%3A1h&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
           "criado": "16/12 09:42",
           "vistos": [],
-          "sig": "e15ead04218ccbdf2ade8ccbfa7ac676d4a1bbd7",
+          "sig": "3310df30d5d50d3f1642f6f4e756e85599ab602b",
           "chave_v": 3,
           "urls_vistas": [
             "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGYwRDZzMlIzUV9XNEZxanNlMHVmMEVnbG1faVMtNWstRkV6MW1HcHlONXR6UFYzMURfMkR3SGp5YWZZWlFwVjZVcEtNd2JJdFV2WnRuVzdVdXhVMWRzcWdCZHBvdTYzQXJHakV5ZDk2Y1kydkFyWGlCMnpoeTc3dHhnWUZKSkZSclZKdGlmLTBsQTNFcXVmenlpc1VfZWN0ZnBxY0Q1Y0hYY01GNUJHTkplSVFhdWxiMktZa013?oc=5",
@@ -2838,7 +2844,8 @@
             "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSXA4b1NhLXVRQUxCeno3RVUxZEFEWnZoNXFubDNPRWFBa1hCbkx0QjNCbl8zVm9fb2k2WjZsOUJrMlc0NTJrb09VM3J2b1pieDZ0eHQ2a285Zml2RXl2Z0htdldCYjJMaFZNY1FjaDNoaE5WVWE1M0FQQWIzcjVDV1ZjMG9NanJtTUN4U2pSQ0cyYkZyWFA4Sk92TzNDWmhhMDlWUnV3S2Q2MlZCaDMzS3JZVHQ3WWoyVnJNN25ic3V4M1BscDVyNFlaSVc4UWN3bEhRYWVzOWQ2alctM2YxWHJCOUZnc1VU0gH3AUFVX3lxTE54MkVjZEU2aVVOOXFUaDRtam1GWU96ZUtGWHUxWVZYTWFRcUMxbHd0QkZzSlRMWTlzZ25CeUYtOVB6VE9wYThKQ2Y0NXN1Mjg4UUtLUGlQT0JfTUo1R00zQWpGUHkxTkprbUhtbWtTNktWQjFRdFBLVm9jMl83S0MxNTcxNUZyWlZXNGdSR1hodWxEQlZaQUVoMU5va3FyTGxWN0swS0gxWHVXaUhoa1NZMXExM19jaDlXOEI3dTFmZTlOU3JoY0FSLXgxRU5qWHM4WXFQQ2dPQ0VkaTQxTzJqaUprc3dHUU5Cb0kwcVd3QnR1a1M1QTQ?oc=5",
             "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVJ3R2l3X0dpeUVtZUNYaHRmdkZlTHU2Wkw1QmgzZnVrOGJ6QmZpdjAxSDlvRTZvY0U2Uy0tUm83a0tGNmZnbE1XZ1BodW5fd1JaZEtpNjNQeVJWMk1Qd1g5NmtNOU5tLU5FZDltM1VUSC1pblAtTzF2akpfc2p5Slp2ZnJhQW5jZV84VVhoRGY2d1l5azdnWWx0eVFfQVM1emVhOXZB?oc=5",
             "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN1hmVnU4Z3ZOUHdQazRXSHl1VXZOOGhNZ0J0N04tTkRpa0V3OTgzc01Hb1l1NndjNEtXaVA0bVNvalJsQkQ2eXpvRzA0ckpYcmREUmZQRnlCRlZMdGo1VVN1R2dzZS1lZ1QyUVhTYTZ2bER6TmZLNGpQcXJUYnF3OFVR?oc=5",
-            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLXBpRExSNWtJQ0dwS2FkTkwtbHNLYjBhaXVsMWRCYmlsb29nTUJzR0dpbXhRZ2FCUzVtbUF2SDRfMFdNXzZ1VVJ3bkdURm1EVk56REhOYzh0UTJGQ3pPcHhHUEdYMnczemctemFYX2JPVFExY2pVMkR5YTNpYl82SGxjWnE3YVZEWmNXZGdPUk5JdzRzSGFrUnp1YV91V0NOVFlweG1OVkZYQmZObXNUZHhfalR4ejNfUmtlZHBNLUlzLVB1cmNJR09vYnBDeFhITFow?oc=5"
+            "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLXBpRExSNWtJQ0dwS2FkTkwtbHNLYjBhaXVsMWRCYmlsb29nTUJzR0dpbXhRZ2FCUzVtbUF2SDRfMFdNXzZ1VVJ3bkdURm1EVk56REhOYzh0UTJGQ3pPcHhHUEdYMnczemctemFYX2JPVFExY2pVMkR5YTNpYl82SGxjWnE3YVZEWmNXZGdPUk5JdzRzSGFrUnp1YV91V0NOVFlweG1OVkZYQmZObXNUZHhfalR4ejNfUmtlZHBNLUlzLVB1cmNJR09vYnBDeFhITFow?oc=5",
+            "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDRUT1UwZlRFeW5mUF82SDFqa0dLdWtzWGFGdHhTS1VJYUQxMmljWVIzQThBdmhqcFFQR3hTOEoyNWJEUVNFUURuQWU5RHpiTndrM3kxeGlXWVR2ZkU2Qms3MVkwdHY2bF9DeWVzRXhJa3k1TkhVTzkwSzlXbVB1UElXOWpMbkUxWUlYSVpXUXJ1aGJzeTdBNjMzNGxqYmhDWHJrYU9vTkFEVGRmNmVXVUY5TmlwVXc0TWFjekk5V2Q1RmpINEZmcFZoNA?oc=5"
           ],
           "ja_vistos": [],
           "links": {}
@@ -3125,7 +3132,8 @@
         "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSXA4b1NhLXVRQUxCeno3RVUxZEFEWnZoNXFubDNPRWFBa1hCbkx0QjNCbl8zVm9fb2k2WjZsOUJrMlc0NTJrb09VM3J2b1pieDZ0eHQ2a285Zml2RXl2Z0htdldCYjJMaFZNY1FjaDNoaE5WVWE1M0FQQWIzcjVDV1ZjMG9NanJtTUN4U2pSQ0cyYkZyWFA4Sk92TzNDWmhhMDlWUnV3S2Q2MlZCaDMzS3JZVHQ3WWoyVnJNN25ic3V4M1BscDVyNFlaSVc4UWN3bEhRYWVzOWQ2alctM2YxWHJCOUZnc1VU?oc=5",
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVJ3R2l3X0dpeUVtZUNYaHRmdkZlTHU2Wkw1QmgzZnVrOGJ6QmZpdjAxSDlvRTZvY0U2Uy0tUm83a0tGNmZnbE1XZ1BodW5fd1JaZEtpNjNQeVJWMk1Qd1g5NmtNOU5tLU5FZDltM1VUSC1pblAtTzF2akpfc2p5Slp2ZnJhQW5jZV84VVhoRGY2d1l5azdnWWx0eVFfQVM1emVhOXZB?oc=5",
         "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN1hmVnU4Z3ZOUHdQazRXSHl1VXZOOGhNZ0J0N04tTkRpa0V3OTgzc01Hb1l1NndjNEtXaVA0bVNvalJsQkQ2eXpvRzA0ckpYcmREUmZQRnlCRlZMdGo1VVN1R2dzZS1lZ1QyUVhTYTZ2bER6TmZLNGpQcXJUYnF3OFVR?oc=5",
-        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLXBpRExSNWtJQ0dwS2FkTkwtbHNLYjBhaXVsMWRCYmlsb29nTUJzR0dpbXhRZ2FCUzVtbUF2SDRfMFdNXzZ1VVJ3bkdURm1EVk56REhOYzh0UTJGQ3pPcHhHUEdYMnczemctemFYX2JPVFExY2pVMkR5YTNpYl82SGxjWnE3YVZEWmNXZGdPUk5JdzRzSGFrUnp1YV91V0NOVFlweG1OVkZYQmZObXNUZHhfalR4ejNfUmtlZHBNLUlzLVB1cmNJR09vYnBDeFhITFow?oc=5"
+        "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLXBpRExSNWtJQ0dwS2FkTkwtbHNLYjBhaXVsMWRCYmlsb29nTUJzR0dpbXhRZ2FCUzVtbUF2SDRfMFdNXzZ1VVJ3bkdURm1EVk56REhOYzh0UTJGQ3pPcHhHUEdYMnczemctemFYX2JPVFExY2pVMkR5YTNpYl82SGxjWnE3YVZEWmNXZGdPUk5JdzRzSGFrUnp1YV91V0NOVFlweG1OVkZYQmZObXNUZHhfalR4ejNfUmtlZHBNLUlzLVB1cmNJR09vYnBDeFhITFow?oc=5",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxONDRUT1UwZlRFeW5mUF82SDFqa0dLdWtzWGFGdHhTS1VJYUQxMmljWVIzQThBdmhqcFFQR3hTOEoyNWJEUVNFUURuQWU5RHpiTndrM3kxeGlXWVR2ZkU2Qms3MVkwdHY2bF9DeWVzRXhJa3k1TkhVTzkwSzlXbVB1UElXOWpMbkUxWUlYSVpXUXJ1aGJzeTdBNjMzNGxqYmhDWHJrYU9vTkFEVGRmNmVXVUY5TmlwVXc0TWFjekk5V2Q1RmpINEZmcFZoNA?oc=5"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3167,7 +3175,8 @@
         "f276d830884d",
         "df8896feb0cf",
         "ced3bf4ab53e",
-        "f167a5faa25e"
+        "f167a5faa25e",
+        "3c6bec920319"
       ]
     },
     "-5429060426": {
@@ -5236,7 +5245,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "99d8702330fda0cfa216a52d6c131fd4ba9a18bb",
+          "sig": "4f7a70baccbf0a8211d40a32e29973dd37bb5f6a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5749,7 +5758,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "4796f94ba813d603545b946fffac3ffa68643d98",
+          "sig": "ac90776ec9825b72fce68a2a7ad88374c051be36",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6246,7 +6255,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "37ca5859d36bc000bc01026d45f37e21f50c464d",
+          "sig": "04e901b728957cb0587a63c4b586cc41cfa26e09",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8869,9 +8878,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1575,
-    "-5550199099": 629,
-    "551453458": 630,
+    "-1005740504197": 1577,
+    "-5550199099": 633,
+    "551453458": 634,
     "-5429060426": 612
   }
 }
