@@ -129,7 +129,10 @@
     "prop_bf391599fc",
     "prop_918230ff57",
     "prop_a72b72287d",
-    "prop_db3c1e4863"
+    "prop_db3c1e4863",
+    "prop_4d76240944",
+    "prop_696f078492",
+    "prop_7701ef4d68"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -213,7 +216,10 @@
     "ce2751651419",
     "8dba995d24f0",
     "aafd15d6853f",
-    "b4896baf4150"
+    "b4896baf4150",
+    "7ce22638740a",
+    "7e922611767e",
+    "f31130fc5132"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -1708,6 +1714,66 @@
       "status": "AUTOMÁTICO",
       "created_at": "22/12/2026 11:08",
       "message_id": 1532
+    },
+    "prop_4d76240944": {
+      "id": "prop_4d76240944",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  Complementar nº 077/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional especial\n📖 O que isso significa: dinheiro extra no orçamento para uma despesa que não estava prevista\n🗂️ Tipo: PLC - Projetos de Lei Complementar | Número: 77/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "21/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Autoriza a abertura de crédito adicional especial",
+      "prop_explica": "dinheiro extra no orçamento para uma despesa que não estava prevista",
+      "content_hash": "7ce22638740a",
+      "status": "AUTOMÁTICO",
+      "created_at": "22/12/2026 11:23",
+      "message_id": 1536
+    },
+    "prop_696f078492": {
+      "id": "prop_696f078492",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  Complementar nº 075/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Dispõe sobre a alteração do perímetro urbano do Município de Junqueirópolis, para fins de exclusão de imóvel atualmente classificado como urbano, incorporando-o ao perímetro rural,\n🗂️ Tipo: PLC - Projetos de Lei Complementar | Número: 75/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "21/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Dispõe sobre a alteração do perímetro urbano do Município de Junqueirópolis, para fins de exclusão de imóvel atualmente classificado como urbano, incorporando-o ao perímetro rural,",
+      "prop_explica": "",
+      "content_hash": "7e922611767e",
+      "status": "AUTOMÁTICO",
+      "created_at": "22/12/2026 11:23",
+      "message_id": 1537
+    },
+    "prop_7701ef4d68": {
+      "id": "prop_7701ef4d68",
+      "priority": 2,
+      "etiqueta": "CÂMARA — NOVO PROJETO NA CÂMARA",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 🗳️ NOVO PROJETO NA CÂMARA — 👤 Executivo",
+      "titulo": "Projeto de Lei  Complementar nº 076/2026 — Em tramitação",
+      "resumo": "📌 O que propõe (linguagem simples): Autoriza a abertura de crédito adicional especial\n📖 O que isso significa: dinheiro extra no orçamento para uma despesa que não estava prevista\n🗂️ Tipo: PLC - Projetos de Lei Complementar | Número: 76/2026\n👤 Autor: Executivo\n⚖️ Situação oficial: Em tramitação\nℹ️ A Câmara não publica o voto de cada vereador (só informa se foi votado).",
+      "fonte": "Câmara Municipal de Junqueirópolis — Dados Abertos de Proposições",
+      "link": "https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes",
+      "data_dado": "21/12/2026",
+      "aviso": "Confira a proposição na página oficial (busque pelo número).",
+      "prop_autor": "Executivo",
+      "prop_situacao": "Em tramitação",
+      "prop_assunto": "Autoriza a abertura de crédito adicional especial",
+      "prop_explica": "dinheiro extra no orçamento para uma despesa que não estava prevista",
+      "content_hash": "f31130fc5132",
+      "status": "AUTOMÁTICO",
+      "created_at": "22/12/2026 11:23",
+      "message_id": 1538
     }
   },
   "viagens_cache": {
@@ -4005,6 +4071,17 @@
         "Adamantina"
       ],
       "visto_em": "22/12/2026 09:46"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "MARIÁPOLIS: “Morcegos Vampiros” são encontrados e prefeito aciona Defesa Agropecuária",
+      "resumo": "",
+      "data": "22/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/morcegos-vampiros-sao-encontrados-mariapolis/",
+      "cidades": [
+        "Mariápolis"
+      ],
+      "visto_em": "22/12/2026 11:23"
     }
   ],
   "imprensa_descartados": [
@@ -9299,6 +9376,21 @@
       "situacao": "Em tramitação",
       "atualizado": "2026-12-22 11:07:18",
       "autor": "Executivo"
+    },
+    "PLC:77/2026:b37d7f06": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-22 11:23:13",
+      "autor": "Executivo"
+    },
+    "PLC:76/2026:fa00fe4f": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-22 11:20:28",
+      "autor": "Executivo"
+    },
+    "PLC:75/2026:8658b3c0": {
+      "situacao": "Em tramitação",
+      "atualizado": "2026-12-22 11:19:22",
+      "autor": "Executivo"
     }
   },
   "proposicoes_pedidos": [
@@ -9452,13 +9544,13 @@
       }
     ]
   },
-  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 22/12/2026 11:08 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 071/2026 — Em tramitação\n   📅 Publicado: 22/12/2026 (terça-feira — aconteceu hoje)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 070/2026 — Em tramitação\n   📅 Publicado: 22/12/2026 (terça-feira — aconteceu hoje)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Aditamento ao Termo de Colaboração celebrado com a Associação Agrícola de Junqueirópolis — na prática: parceria em que a Prefeitura repassa dinheiro público a uma entidade (ONG, associação,…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  nº 072/2026 — Em tramitação\n   📅 Publicado: 22/12/2026 (terça-feira — aconteceu hoje)\n   📝 Propõe: <b>Autoriza o Poder Executivo a celebrar Termo de Colaboração com a Entidade que especifica — na prática: o resumo oficial da Câmara NÃO informa o nome da entidade nem o valor (isso fica no texto completo do projeto/lei — vale pedir à Câmara…</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
+  "ultimo_resumo": "<b>📌 RESUMO DA ATUALIZAÇÃO (3 novo(s) item(ns))</b>\n<i>🤖 Atualizado em: 22/12/2026 11:23 — cada item mostra a data oficial de publicação</i>\n\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  Complementar nº 077/2026 — Em tramitação\n   📅 Publicado: 21/12/2026 (segunda-feira — aconteceu ontem (há 1 dia))\n   📝 Propõe: <b>Autoriza a abertura de crédito adicional especial — na prática: dinheiro extra no orçamento para uma despesa que não estava prevista</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  Complementar nº 075/2026 — Em tramitação\n   📅 Publicado: 21/12/2026 (segunda-feira — aconteceu ontem (há 1 dia))\n   📝 Propõe: <b>Dispõe sobre a alteração do perímetro urbano do Município de Junqueirópolis, para fins de exclusão de imóvel atualmente classificado como urbano, incorporando-o ao perímetro rural,</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n⚪ <b>CÂMARA — NOVO PROJETO NA CÂMARA</b>: Projeto de Lei  Complementar nº 076/2026 — Em tramitação\n   📅 Publicado: 21/12/2026 (segunda-feira — aconteceu ontem (há 1 dia))\n   📝 Propõe: <b>Autoriza a abertura de crédito adicional especial — na prática: dinheiro extra no orçamento para uma despesa que não estava prevista</b>\n   🔗 <a href=\"https://www.cmjunqueiropolis.sp.gov.br/portal/proposicoes\">Abrir no site oficial</a>\n\n<i>Resumo automático do lote — enviado sozinho, só com fontes oficiais.</i>",
   "resumos_enviados": {
     "manha": "2026-12-22",
     "tarde": "2026-12-21",
     "noite": "2026-12-21"
   },
-  "aviso_varredura_id": 1534,
+  "aviso_varredura_id": 1540,
   "audios_enviados": [
     {
       "id": 1415,
@@ -9496,7 +9588,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 11:15",
+  "ultima_varredura": "2026-12-22 11:22",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -10975,7 +11067,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1535
+    "-1005740504197": 1541
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
