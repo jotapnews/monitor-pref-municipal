@@ -4290,11 +4290,18 @@
         "Dracena"
       ],
       "visto_em": "22/12/2026 15:27"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Colisão entre carro e caminhonete deixa uma pessoa ferida na região",
+      "resumo": "",
+      "data": "22/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/colisao-entre-carro-e-caminhonete-deixa-uma-pessoa-ferida-na-regiao/",
+      "cidades": [],
+      "visto_em": "22/12/2026 15:50"
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/nova-lei-muda-regras-para-criacao-e-apreensao-de-animais-em-presidente-prudente-entenda.ghtml",
-    "https://altapaulistanews.com.br/geral/grande-sp-r-4-bi-tabela-sus-paulista/",
     "https://altapaulistanews.com.br/policia/drones-e-helicopteros-reforcam-a-seguranca-no-litoral-durante-a-operacao-verao-integrada/",
     "https://altapaulistanews.com.br/saopaulo/tabela-sus-paulista-investe-r-3267-milhoes-em-57-hospitais-da-baixada-santista-e-registro/",
     "https://altapaulistanews.com.br/brasil/defesa-civil-de-sp-comeca-avaliar-imoveis-afetados-por-incendio/",
@@ -4892,7 +4899,9 @@
     "https://altapaulistanews.com.br/policia/homem-e-preso-e-adolescente-apreendido-apos-tentativa-de-furto-de-motocicleta-em-barueri/",
     "https://altapaulistanews.com.br/brasil/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo/",
     "https://altapaulistanews.com.br/geral/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/",
-    "https://altapaulistanews.com.br/policia/acoes-da-pm-apreendem-mais-de-2-mil-porcoes-de-drogas-no-jardim-cacique-em-suzano/"
+    "https://altapaulistanews.com.br/policia/acoes-da-pm-apreendem-mais-de-2-mil-porcoes-de-drogas-no-jardim-cacique-em-suzano/",
+    "https://altapaulistanews.com.br/brasil/brasil-com-3379-casos-de-mpox-em-2026-brasil-reforca-importancia-vacinacao/",
+    "https://altapaulistanews.com.br/social/de-bombas-para-reduzir-enchentes-a-pacote-de-r-230-milhoes-veja-as-acoes-do-governo-de-sp-para-apoiar-municipios-e-familias-afetados-por-fortes-chuvas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9806,7 +9815,7 @@
       "em": "2026-12-22 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-22 15:42",
+  "ultima_varredura": "2026-12-22 15:49",
   "instagram": {
     "vistos": [
       "18091356485703234",
