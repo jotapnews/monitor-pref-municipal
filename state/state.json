@@ -4107,7 +4107,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/rotas-do-cafe-de-sao-paulo-regiao-vulcanica-ganha-cinco-novos-empreendimentos-na-segunda-edicao-do-guia/",
     "https://altapaulistanews.com.br/saopaulo/sud-mennucci-amplia-rede-de-agua-e-esgoto-e-leva-mais-qualidade-de-vida-a-centenas-de-familias/",
     "https://altapaulistanews.com.br/policia/homem-e-preso-e-revolver-calibre-32-e-apreendido-durante-acao-policial-em-sao-paulo/",
     "https://altapaulistanews.com.br/geral/dia-combate-pobreza-sp/",
@@ -4706,7 +4705,8 @@
     "https://altapaulistanews.com.br/geral/sp-610-mi-icms-terca-22/",
     "https://altapaulistanews.com.br/policia/produtos-agricolas-avaliados-em-r-500-mil-sao-localizados-em-area-rural-de-altair/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/vespera-e-feriado-de-natal-mudam-horarios-de-servicos-e-comercio-em-presidente-prudente-confira.ghtml",
-    "https://altapaulistanews.com.br/policia/80-mil-macos-de-cigarros-contrabandeados-sao-apreendidos-em-guapiacu/"
+    "https://altapaulistanews.com.br/policia/80-mil-macos-de-cigarros-contrabandeados-sao-apreendidos-em-guapiacu/",
+    "https://altapaulistanews.com.br/policia/tor-apreende-mais-de-11-kg-de-droga-e-26-garrafas-de-whisky-em-rodovia-de-santa-cruz-do-rio-pardo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -9615,7 +9615,7 @@
       "em": "2026-12-22 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-22 12:29",
+  "ultima_varredura": "2026-12-22 12:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
