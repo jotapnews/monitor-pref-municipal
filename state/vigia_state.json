@@ -17,7 +17,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "51e5fb964451770a926e3df318b296d59042ad28",
+          "sig": "16221d548f5028a1731ccaf9ca4ae9114d5d94e3",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -988,7 +988,8 @@
             "www.dracena.sp.gov.br:113841",
             "www.dracena.sp.gov.br:1892",
             "www.dracena.sp.gov.br:1893",
-            "www.dracena.sp.gov.br:113843"
+            "www.dracena.sp.gov.br:113843",
+            "www.dracena.sp.gov.br:1894"
           ],
           "chave_v": 3
         },
@@ -1316,7 +1317,8 @@
         "www.dracena.sp.gov.br:113841",
         "www.dracena.sp.gov.br:1892",
         "www.dracena.sp.gov.br:1893",
-        "www.dracena.sp.gov.br:113843"
+        "www.dracena.sp.gov.br:113843",
+        "www.dracena.sp.gov.br:1894"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1339,7 +1341,8 @@
         "c68274db6a42",
         "161d4516a9d6",
         "0cb1b00bbe0f",
-        "af01154df2f0"
+        "af01154df2f0",
+        "f12b9b40bab9"
       ]
     },
     "-1005740504197": {
@@ -1358,7 +1361,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "fcd6183d9c2d11eb192ddb7e0b6801ec7d45180f",
+          "sig": "7e04213f521e55ca3c7d9ddbac22a79f77d06df6",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1475,7 +1478,8 @@
             "www.dracena.sp.gov.br:1890",
             "www.dracena.sp.gov.br:1891",
             "www.dracena.sp.gov.br:1892",
-            "www.dracena.sp.gov.br:1893"
+            "www.dracena.sp.gov.br:1893",
+            "www.dracena.sp.gov.br:1894"
           ],
           "links": {},
           "chave_v": 3
@@ -1795,7 +1799,8 @@
         "www.junqueiropolis.sp.gov.br:1815",
         "www.dracena.sp.gov.br:1892",
         "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml",
-        "www.dracena.sp.gov.br:1893"
+        "www.dracena.sp.gov.br:1893",
+        "www.dracena.sp.gov.br:1894"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1811,7 +1816,8 @@
         "a29af259e5ef",
         "161d4516a9d6",
         "a8fbce402543",
-        "0cb1b00bbe0f"
+        "0cb1b00bbe0f",
+        "f12b9b40bab9"
       ]
     },
     "551453458": {
@@ -1821,7 +1827,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "ba5cf6f1dc2b31db5a503cbaea43d24ca20f55cf",
+          "sig": "53cd489d998f31205694c03cd51948cadac42fe4",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2793,7 +2799,8 @@
             "www.dracena.sp.gov.br:113841",
             "www.dracena.sp.gov.br:1892",
             "www.dracena.sp.gov.br:1893",
-            "www.dracena.sp.gov.br:113843"
+            "www.dracena.sp.gov.br:113843",
+            "www.dracena.sp.gov.br:1894"
           ],
           "links": {},
           "chave_v": 3
@@ -3095,7 +3102,8 @@
         "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXVPWjZ3WDZYbWNFcWRycjZVUGRIenJxc3dma0thMmprcm9NV2pRaDdDZ3lxbUx5cmJYdzVudjhOS2JnMmRnZlE3UnBIaDFtTkhybm1URUJmYnFYYU5kYzdzMy00bGhvb2FMeklCb3hpR25oQ2hFSTBZMXJkUG9HZWQ0RWR4QlR2aUxWbXliN3p5WUQ0aEN4UjFUbVd0bFl4a21CT3hhUjFjYzhOU2FzTHR3?oc=5",
         "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYy1HeEJPTFBNWnBod2h1anUycVFpTENsSjlic1MzTVVqTWRsS3B2ZzJjTXVaMlQwOUJaQksya2RCMzltX0hPMkxVQU9lSUlZTVhkZ2lkUWt1U09Kd0NHeWRvNlJnaS05NWNJQXlQSHFObDZlY01LVE9yZ0lCUE5DWEJ0dmdSWTF1Ukt5Mm5lRWtmV2paX3JQRF9UZ0tJOE8zNkNqTXZLZm5mdzF0?oc=5",
         "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNHcyaFgxMHA1MHlJZVFCX3F1ZllqY1dXQWlYb01yUnFRMTNjeEp4YW1JOXA1RUcxbk9GbXByZm1vQ0FvcHNUNTdLT0N3OG1BYXgzVGdiVmFzSjNaRjg4U1FzYks3SGtaRmh2UU5TX0RtZ1hfalE0Y3lJc0tRbDdMVjJJaWo1NXFpT3ExcE92STdlR2xtbUpuREE2VFJ3aGlzaFlLckZ5TTUxRHNaTjFKRmlHeXVOc1JfMjltUWx6MHJBS1FjUXo3ZTlYb1hqMkFmUDRubQ?oc=5",
-        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQblpvWl9OQ2l1UUdUSF8teUY2TUx0LUpKQjdKdkpWVVpOQ3JFSHAtdDJvYUYzR21feE5IcjRsdlpsMnZOQjEta0RpTnpBaU04RXpHei15d2tsLWxuZmc0UEJvZ0paNEQxd21tS18zQlRGMlVVdXRWTFVOS3ZobE9Kbi16SVhHclBwSEJMdjJIXy1BM1Vhb0Z4TGlaY21vMGhwQjlPdjYxUEdIV2J1OE5xSEtPY2pDb0tKaWNkSjBZVUxrYy03OElnOWtlVUhyQlFQei1uMXJ6YmxOZnBo?oc=5"
+        "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQblpvWl9OQ2l1UUdUSF8teUY2TUx0LUpKQjdKdkpWVVpOQ3JFSHAtdDJvYUYzR21feE5IcjRsdlpsMnZOQjEta0RpTnpBaU04RXpHei15d2tsLWxuZmc0UEJvZ0paNEQxd21tS18zQlRGMlVVdXRWTFVOS3ZobE9Kbi16SVhHclBwSEJMdjJIXy1BM1Vhb0Z4TGlaY21vMGhwQjlPdjYxUEdIV2J1OE5xSEtPY2pDb0tKaWNkSjBZVUxrYy03OElnOWtlVUhyQlFQei1uMXJ6YmxOZnBo?oc=5",
+        "www.dracena.sp.gov.br:1894"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3130,7 +3138,8 @@
         "7f5bf7787d16",
         "4e1749ed3650",
         "60584638f2c7",
-        "3531ca87eb83"
+        "3531ca87eb83",
+        "f12b9b40bab9"
       ]
     },
     "-5429060426": {
@@ -3140,7 +3149,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "b6a1560ccc08e2576186c24e1148e9ea923edc42",
+          "sig": "d2eefd6cb0ecc49d52385e25ce3eb0174e81011e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5151,7 +5160,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "f242c5d2ea6ad888a2d3c7ff46f08768a1da6eb8",
+          "sig": "ea3d7a812685faf299dc7d01b3374fe3ee6d9aa9",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5198,7 +5207,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "d52059645dea1b72c43a66af5ac0d0c859120cd0",
+          "sig": "871c0a5df6f45d5ee5ab52a5d89ab8e7e8d4c81e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5709,7 +5718,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "3279e39a1f8632c5288e35547b8ab0aa819143d4",
+          "sig": "074f2cdff86a067e9081fb21da5ec49647fd1078",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6204,7 +6213,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "1cd7f1fc70c0901812b6b7e3deddad1c24e2a8a8",
+          "sig": "c5f0beccaba252eb0830ef8364f8c5c05531ef1c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6741,7 +6750,8 @@
             "www.dracena.sp.gov.br:113841",
             "www.dracena.sp.gov.br:1892",
             "www.dracena.sp.gov.br:1893",
-            "www.dracena.sp.gov.br:113843"
+            "www.dracena.sp.gov.br:113843",
+            "www.dracena.sp.gov.br:1894"
           ],
           "links": {}
         }
@@ -7062,7 +7072,8 @@
         "www.dracena.sp.gov.br:1892",
         "www.dracena.sp.gov.br:1893",
         "www.junqueiropolis.sp.gov.br:1816",
-        "www.dracena.sp.gov.br:113843"
+        "www.dracena.sp.gov.br:113843",
+        "www.dracena.sp.gov.br:1894"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -7089,7 +7100,8 @@
         "161d4516a9d6",
         "0cb1b00bbe0f",
         "9d32cd10be2b",
-        "af01154df2f0"
+        "af01154df2f0",
+        "f12b9b40bab9"
       ]
     },
     "531564959": {
@@ -8794,9 +8806,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1519,
-    "-5550199099": 598,
-    "551453458": 608,
-    "-5429060426": 599
+    "-1005740504197": 1558,
+    "-5550199099": 614,
+    "551453458": 613,
+    "-5429060426": 612
   }
 }
