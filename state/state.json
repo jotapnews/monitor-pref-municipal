@@ -153,7 +153,8 @@
     "prop_ae420c6a5d",
     "prop_f67a01168b",
     "ac_5a8f258aab",
-    "do_35da554345"
+    "do_35da554345",
+    "do_53f831e0dd"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -257,7 +258,8 @@
     "596777aa2a26",
     "9c8d2269410b",
     "64e71039ed44",
-    "50dd21a54385"
+    "50dd21a54385",
+    "7d6e73cf2cd9"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2143,6 +2145,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "23/12/2026 10:54",
       "message_id": 1605
+    },
+    "do_53f831e0dd": {
+      "id": "do_53f831e0dd",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1442-A — Dracena",
+      "resumo": "Resumo automático do PDF (1 páginas — não precisa abrir para entender):\n• CHAMAMENTO PÚBLICO Nº 003/2026 – PROC. 309/2026 – AVISO — DE LICITAÇÃO – EDITAL ALTERADO\n• Edital na íntegra: https://www.dracena.sp.gov.br e PNCP. Dracena, 23 — de dezembro de 2026. Carlos Henrique dos Santos Telles - Secretário\n• TERMO DE CONTRATO 237/2026 – Data da assinatura: 21 de — dezembro de 2026 – Contratante: PREFEITURA MUNICIPAL DE\n• TERMO DE CONTRATO 238/2026 – Data da assinatura: 21 de — dezembro de 2026 – Contratante: PREFEITURA MUNICIPAL DE\n• TERMO DE CONTRATO 239/2026 – Data da assinatura: 21 de — dezembro de 2026 – Contratante: PREFEITURA MUNICIPAL DE\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 316.990,00 — para: aquisição de Pá Carregadeira por meio de Adesão à Ata de Registro de Preços DA n° 06/2026 (Pregão Eletrônico n° 900012/2025 - Processo Administrativo SEI n° ***.***.***-**/\n   🏢 XCMG BRASIL INDÚSTRIA LTDA | 📄 Inexigibilidade N. 040/2026\n• R$ 180.000,00 — para: contratação de Serviços Técnicos Especializados de Consultoria em Gestão Pública, especificamente nas áreas de Recursos Humanos, Compras, Licitações, Contratos, fiscaliza\n   🏢 GEPAM – GESTÃO PÚBLICA, AUDITORIA CONTÁBIL, ASSESSORIA E CONSULTORIA EM ADMINISTRAÇÃO MUNI\n• R$ 80,00 — para: contratação de Empresa Especializada para o Planejamento, Organização e Execução de Concurso Público para a Prefeitura Municipal de Dracena/SP. Valor:\n   🏢 GL – CONSULTORIA EM DESENVOLVIMENTO SOCIAL E AÇÃO EDUCATIVA S/S LTDA | 📄 Lei Nº 14.133/2021\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Compra pública por disputa de menor preço pela internet.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1896",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026072311226c4e3094c9117a08d6697433b385f419.pdf",
+      "valor_fmt": "R$ 316.990,00",
+      "valor_para": "aquisição de Pá Carregadeira por meio de Adesão à Ata de Registro de Preços DA n° 06/2026 (Pregão Eletrônico n° 900012/2025 - Processo Administrativo SEI n° 007.00029518/ — XCMG BRASIL INDÚSTRIA LTDA",
+      "data_dado": "23/12/2026 às 11h21",
+      "aviso": "",
+      "content_hash": "7d6e73cf2cd9",
+      "status": "AUTOMÁTICO",
+      "created_at": "23/12/2026 11:23",
+      "message_id": 1609
     }
   },
   "viagens_cache": {
@@ -4732,7 +4753,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/calderano-encerra-2026-com-titulo-inedito-para-o-pais-no-wtt-finals/",
     "https://altapaulistanews.com.br/brasil/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor/",
     "https://altapaulistanews.com.br/brasil/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao/",
     "https://altapaulistanews.com.br/economia/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi/",
@@ -5331,7 +5351,8 @@
     "https://altapaulistanews.com.br/brasil/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo/",
     "https://altapaulistanews.com.br/geral/corpo-de-bombeiros-de-sp-resgata-duas-vitimas-e-mantem-buscas-em-desabamento-em-franco-da-rocha/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/bom-prato-de-presidente-prudente-celebra-5-anos-com-lombo-suino-e-bolo-no-pote-em-almoco-especial-de-natal.ghtml",
-    "https://altapaulistanews.com.br/brasil/operacao-busca-prevenir-ataques-durante-posse-presidencial/"
+    "https://altapaulistanews.com.br/brasil/operacao-busca-prevenir-ataques-durante-posse-presidencial/",
+    "https://altapaulistanews.com.br/geral/verao-orientacoes-praia/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10202,7 +10223,7 @@
     "tarde": "2026-12-22",
     "noite": "2026-12-22"
   },
-  "aviso_varredura_id": 1606,
+  "aviso_varredura_id": 1610,
   "audios_enviados": [
     {
       "id": 1528,
@@ -10225,7 +10246,7 @@
       "em": "2026-12-23 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-23 11:15",
+  "ultima_varredura": "2026-12-23 11:23",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11679,7 +11700,7 @@
         "em": "2026-12-20T18:09"
       }
     },
-    "ultima_analise": "2026-12-23T11:15",
+    "ultima_analise": "2026-12-23T11:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12201045": "🗞️ <b>JUNQUEIRÓPOLIS, 10h45</b> — Pode chover em Junqueirópolis a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 10h e 15h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 5,4 mm, pico às 13h (1,8 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 0,9 mm, pico às 15h (0,8 mm)\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; tarde: Nublado com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 6% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 10h45</b> — Pode chover em Dracena a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 10h e 15h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 5,4 mm, pico às 13h (1,8 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌧️ Britânico (Met Office): 0,9 mm, pico às 15h (0,8 mm)\n🌧️ INMET (oficial): manha: Muitas nuvens com pancadas de chuva e trovoadas isoladas; tarde: Nublado com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 6% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): chuva.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -11704,7 +11725,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1607
+    "-1005740504197": 1612
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
