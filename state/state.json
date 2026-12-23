@@ -4802,11 +4802,18 @@
         "Junqueirópolis"
       ],
       "visto_em": "23/12/2026 14:25"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "FLÓRIDA: Homenagem eterniza o nome de “Murilo Pipoqueiro” na praça central",
+      "resumo": "",
+      "data": "23/12/2026",
+      "link": "https://folharegionalnet.com.br/cidades/florida-homenagem-eterniza-o-nome-de-murilo-pipoqueiro-na-praca-central/",
+      "cidades": [],
+      "visto_em": "23/12/2026 14:32"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/homem-que-matou-prefeito-de-rio-bonito-tem-prisao-preventiva-decretada/",
-    "https://altapaulistanews.com.br/capital/policia-civil-mira-quadrilha-que-roubava-canetas-emagrecedoras-e-causou-prejuizo-de-r-1-milhao-em-sorocaba/",
     "https://altapaulistanews.com.br/geral/der-sp-mobiliza-14-mil-colaboradores-e-323-veiculos-para-a-operacao-verao-nas-rodovias-estaduais/",
     "https://altapaulistanews.com.br/saopaulo/trampolim-2027-trabalho-novo/",
     "https://altapaulistanews.com.br/geral/cic-ferraz-dividas/",
@@ -5404,7 +5411,9 @@
     "https://altapaulistanews.com.br/economia/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/homem-morre-apos-bater-carro-na-traseira-de-caminhao-estacionado-em-teodoro-sampaio.ghtml",
     "https://altapaulistanews.com.br/brasil/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida/",
-    "https://altapaulistanews.com.br/economia/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade/"
+    "https://altapaulistanews.com.br/economia/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade/",
+    "https://altapaulistanews.com.br/policia/crianca-autista-desaparecida-reencontra-a-familia-com-apoio-da-pm-em-taboao-da-serra/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/acidente-envolvendo-empilhadeira-em-supermercado-no-interior-de-sp.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10298,7 +10307,7 @@
       "em": "2026-12-23 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-23 14:23",
+  "ultima_varredura": "2026-12-23 14:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
