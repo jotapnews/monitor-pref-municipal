@@ -4822,7 +4822,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/cic-ferraz-dividas/",
     "https://altapaulistanews.com.br/brasil/sao-paulo-tem-primeira-morte-por-mpox-em-2026/",
     "https://altapaulistanews.com.br/policia/policia-militar-do-estado-de-sao-paulo-195-anos-de-historia-e-compromisso-com-a-sociedade/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/carreta-com-sucata-tomba-em-alca-de-acesso-da-assis-chateaubriand-e-interdita-trecho-por-mais-de-3-horas-em-martinopolis.ghtml",
@@ -5421,7 +5420,8 @@
     "https://altapaulistanews.com.br/policia/crianca-autista-desaparecida-reencontra-a-familia-com-apoio-da-pm-em-taboao-da-serra/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/acidente-envolvendo-empilhadeira-em-supermercado-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/brasil/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp/",
-    "https://altapaulistanews.com.br/policia/10o-baep-apreende-mais-de-10-kg-de-drogas-em-santa-barbara-doeste/"
+    "https://altapaulistanews.com.br/policia/10o-baep-apreende-mais-de-10-kg-de-drogas-em-santa-barbara-doeste/",
+    "https://altapaulistanews.com.br/policia/pm-detem-seis-envolvidos-em-tentativa-de-furto-de-motocicleta-em-maua/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10320,7 +10320,7 @@
       "em": "2026-12-23 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-23 15:24",
+  "ultima_varredura": "2026-12-23 15:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
