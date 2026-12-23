@@ -18,7 +18,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "ff31f6b349bcb7c5474a07eba74ae534b6e1dc2a",
+          "sig": "0412c48ac902394a77b4c4d9f6d41d854c8692ee",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1380,7 +1380,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "9999a53728b9501e137ea2396e307887035d6972",
+          "sig": "ea2405b45b8407a4af9465fb13544e2affedebef",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1858,7 +1858,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "c50be57fee743f5e2aac308cb5f63633403e00eb",
+          "sig": "cf31e9ec6328bfa9f6e60510cfdc14a45241bfe5",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5310,7 +5310,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "593a882dd41ae0cacd8eb8b80e4cff61b0a490b5",
+          "sig": "f2bdab9a4c15c31cc92e458e61c31b3a3682347c",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5823,7 +5823,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "c47a77fcd64c83bcb507f580ce8a92ad3c323704",
+          "sig": "0a5ea2f3472b5057c92345cf7a5955da7c4e3866",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6320,7 +6320,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "b0b9b6bc6ca226a5f5fed6332d3f1997f928fe05",
+          "sig": "81caa66937e90e004b6da53f443d7b2e0915096e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8952,9 +8952,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1611,
-    "-5550199099": 681,
-    "551453458": 682,
+    "-1005740504197": 1614,
+    "-5550199099": 685,
+    "551453458": 686,
     "-5429060426": 612
   }
 }
