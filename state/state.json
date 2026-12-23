@@ -151,7 +151,8 @@
     "prop_891a71ffd6",
     "prop_972f7e8af8",
     "prop_ae420c6a5d",
-    "prop_f67a01168b"
+    "prop_f67a01168b",
+    "ac_5a8f258aab"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -253,7 +254,8 @@
     "da750c21d14a",
     "0459262a11db",
     "596777aa2a26",
-    "9c8d2269410b"
+    "9c8d2269410b",
+    "64e71039ed44"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2104,6 +2106,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "23/12/2026 08:48",
       "message_id": 1596
+    },
+    "ac_5a8f258aab": {
+      "id": "ac_5a8f258aab",
+      "priority": 1,
+      "etiqueta": "ALERTA CIVIL — JUNQUEIRÓPOLIS",
+      "tag_header": "🚨🚨 [ALERTA CIVIL — TOPO DA FILA] (JUNQUEIRÓPOLIS)",
+      "titulo": "Onda de Calor (Junqueirópolis)",
+      "resumo": "Onda de Calor (Grande Perigo) para Junqueirópolis.\nVigência oficial: 2026-12-23 09:00 até 2026-12-28 23:59\nRiscos: Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.\nOrientação Defesa Civil/INMET: Contate a Defesa Civil (telefone: 199).",
+      "fonte": "INMET / Defesa Civil (Alerta Oficial)",
+      "link": "https://alertas2.inmet.gov.br/28959",
+      "data_dado": "2026-12-23 09:00",
+      "aviso": "Alerta oficial de órgão competente. Sempre verificar atualização antes de publicar.",
+      "content_hash": "64e71039ed44",
+      "status": "AUTOMÁTICO",
+      "created_at": "23/12/2026 09:47",
+      "message_id": 1600
     }
   },
   "viagens_cache": {
@@ -10155,7 +10173,7 @@
     "tarde": "2026-12-22",
     "noite": "2026-12-22"
   },
-  "aviso_varredura_id": 1598,
+  "aviso_varredura_id": 1601,
   "audios_enviados": [
     {
       "id": 1528,
@@ -10178,7 +10196,7 @@
       "em": "2026-12-23 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-23 09:39",
+  "ultima_varredura": "2026-12-23 09:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11657,7 +11675,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1599
+    "-1005740504197": 1602
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
