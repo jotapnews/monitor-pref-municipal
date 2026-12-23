@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236630,
+  "last_update_id": 416236631,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -18,7 +18,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "2c246429d17978debb4a18bbb6c047bf2fccf993",
+          "sig": "cfb3b11b047a686f4f5295b2af7548e5fbaff627",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1383,7 +1383,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "361f9fdb293f470531b5ce659aaaab8f1e4a2a5e",
+          "sig": "4f663ab84b93e1d4c7e080ba564796addd8ae2ff",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1864,7 +1864,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "3b3b1942dbecbf9188de700a1afe696d65c2e897",
+          "sig": "998b7a2c6143bd73102430220899ff167a3b87cf",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -3272,7 +3272,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "a39d822bf6c484de027892eb68e5afed8af721c5",
+          "sig": "2002b724a380a479392b02a85b4c9263a6cf2d7e",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5283,7 +5283,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "800abeef8f5ad47d6303453c13553580c1354fad",
+          "sig": "51fc85c775e378972ca3dada89456f4f1edbd321",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5331,7 +5331,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "ad91cf7b86b88c2a6c09596bc63772764ee0dc4a",
+          "sig": "d1c7f95272f2284e4394cc56f859d09c996dc5cc",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5844,7 +5844,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b4689048786330d56a9688ede3f857c66b4ca4b5",
+          "sig": "c60a69558cd6b78801a7f41c4cc1aa8d416bfd99",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6341,7 +6341,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "08dcd664007865444133d31bd7748aef5e9eda7c",
+          "sig": "725a215842078c3b418e0676e94594c21cfa48b3",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -8978,7 +8978,7 @@
   "menu_ids": {
     "-1005740504197": 1619,
     "-5550199099": 690,
-    "551453458": 696,
+    "551453458": 698,
     "-5429060426": 612
   }
 }
