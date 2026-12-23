@@ -154,7 +154,8 @@
     "prop_f67a01168b",
     "ac_5a8f258aab",
     "do_35da554345",
-    "do_53f831e0dd"
+    "do_53f831e0dd",
+    "do_5d3e3fd611"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -259,7 +260,8 @@
     "9c8d2269410b",
     "64e71039ed44",
     "50dd21a54385",
-    "7d6e73cf2cd9"
+    "7d6e73cf2cd9",
+    "530e9f61c645"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2164,6 +2166,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "23/12/2026 11:23",
       "message_id": 1609
+    },
+    "do_5d3e3fd611": {
+      "id": "do_5d3e3fd611",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1442-B — Dracena",
+      "resumo": "Resumo automático do PDF (2 páginas — não precisa abrir para entender):\n• Termo de Colaboração nº 037/2026 que entre si celebram o Município — de Dracena/SP e ASSOCIAÇÃO DE VALORIZAÇÃO HUMANA –\n• PORTARIA Nº 6.214/2026\n• PORTARIA Nº 6.214 – DE 22 DE DEZEMBRO DE 2026. — Instaura Processo Administrativo Disciplinar nº 025/26 e nomeia\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 542.812,00 — para: execução de ações e serviços de saúde voltados à habilitação e reabilitação de pessoas com deficiência, com atendimento multiprofissional, por meio de fisioterapia conven\n• R$ 37.629,28 — para: pRESTAÇÃO DE SERVIÇOS BANCÁRIOS DE ARRECADAÇÃO DE TARIFAS DE ÁGUA E ESGOTO, EM PADRÃO FEBRABAN, POR INTERMÉDIO DE SUAS AGÊNCIAS, COM PRESTAÇÃO DE CONTAS POR MEIO MAGNÉTIC\n   🏢 BANCO BRADESCO S/A\n• R$ 3.135,77 — para: pRESTAÇÃO DE SERVIÇOS BANCÁRIOS DE ARRECADAÇÃO DE TARIFAS DE ÁGUA E ESGOTO, EM PADRÃO FEBRABAN, POR INTERMÉDIO DE SUAS AGÊNCIAS, COM PRESTAÇÃO DE CONTAS POR MEIO MAGNÉTIC\n   🏢 BANCO BRADESCO S/A\n📌 Em linguagem simples: Contratação direta sem licitação dentro das hipóteses permitidas por lei. Repasse de verba pública para parceria com entidade/instituição.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1897",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_202651231230058e4b0f7ab1ba3490c06f006acfaf71.pdf",
+      "valor_fmt": "R$ 542.812,00",
+      "valor_para": "execução de ações e serviços de saúde voltados à habilitação e reabilitação de pessoas com deficiência, com atendimento multiprofissional, por meio de fisioterapia conven",
+      "data_dado": "23/12/2026 às 12h30",
+      "aviso": "",
+      "content_hash": "530e9f61c645",
+      "status": "AUTOMÁTICO",
+      "created_at": "23/12/2026 12:33",
+      "message_id": 1615
     }
   },
   "viagens_cache": {
@@ -4753,7 +4774,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/assassinatos-de-criancas-superam-media-global-na-america-latina/",
     "https://altapaulistanews.com.br/geral/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/historias-de-familias-mostram-diferentes-formas-de-amar-cuidar-e-construir-lacos-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/policia/operacao-da-policia-de-sp-realiza-bloqueio-de-ate-r-46-milhoes-e-sequestro-de-59-imoveis-por-fraudes-na-compra-de-medicamentos/",
@@ -5352,7 +5372,8 @@
     "https://altapaulistanews.com.br/brasil/ibge-previa-da-inflacao-sobe-067-em-dezembro/",
     "https://altapaulistanews.com.br/social/disciplina-paulista-de-acessibilidade-e-inclusao-alcanca-30-mil-estudantes-aprovados/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/coleta-de-lixo-tem-horario-alterado-no-fim-de-ano-e-contratacao-de-nova-equipe-para-escala-5x2-em-prudente.ghtml",
-    "https://altapaulistanews.com.br/geral/projeto-do-governo-de-sp-leva-conectividade-e-melhorias-na-infraestrutura-rodoviaria-ao-sudoeste-paulista/"
+    "https://altapaulistanews.com.br/geral/projeto-do-governo-de-sp-leva-conectividade-e-melhorias-na-infraestrutura-rodoviaria-ao-sudoeste-paulista/",
+    "https://altapaulistanews.com.br/brasil/paraguai-declara-catastrofe-climatica-em-todo-o-pais/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10223,7 +10244,7 @@
     "tarde": "2026-12-22",
     "noite": "2026-12-22"
   },
-  "aviso_varredura_id": 1610,
+  "aviso_varredura_id": 1616,
   "audios_enviados": [
     {
       "id": 1528,
@@ -10246,7 +10267,7 @@
       "em": "2026-12-23 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-23 12:23",
+  "ultima_varredura": "2026-12-23 12:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11725,7 +11746,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1612
+    "-1005740504197": 1617
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
