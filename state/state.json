@@ -4889,8 +4889,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina/",
-    "https://altapaulistanews.com.br/policia/apos-sete-horas-de-buscas-em-area-de-mata-pm-localiza-mulher-desaparecida-em-sao-bernardo-do-campo/",
     "https://altapaulistanews.com.br/economia/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar/",
     "https://altapaulistanews.com.br/policia/pm-formacao-sargentos/",
     "https://altapaulistanews.com.br/brasil/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal/",
@@ -5488,7 +5486,9 @@
     "https://altapaulistanews.com.br/policia/homem-e-preso-pela-pm-apos-ameacar-incendiar-a-casa-da-ex-companheira-na-grande-sp/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/segundo-suspeito-por-duplo-homicidio-motivado-por-vinganca-e-preso-em-presidente-prudente.ghtml",
     "https://altapaulistanews.com.br/geral/litoral-paulista-chega-ao-natal-com-121-pontos-proprios-para-banho/",
-    "https://altapaulistanews.com.br/policia/forca-tatica-apreende-182-porcoes-de-maconha-escondidas-em-residencia-em-candido-mota/"
+    "https://altapaulistanews.com.br/policia/forca-tatica-apreende-182-porcoes-de-maconha-escondidas-em-residencia-em-candido-mota/",
+    "https://altapaulistanews.com.br/brasil/remedio-de-alto-custo-contra-5-tipos-de-cancer-pode-chegar-ao-sus/",
+    "https://altapaulistanews.com.br/social/fundo-social-de-sp-e-defesa-civil-realizam-terceiro-atendimento-de-ajuda-humanitaria-a-suzano/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10387,7 +10387,7 @@
       "em": "2026-12-23 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-23 17:38",
+  "ultima_varredura": "2026-12-23 17:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
