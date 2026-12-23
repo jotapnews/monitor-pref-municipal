@@ -4889,8 +4889,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/governo-de-sp-paga-r-1715-milhoes-em-bonus-para-606-mil-profissionais-na-rmsp-e-capital/",
-    "https://altapaulistanews.com.br/policia/70-autoridades-civis-e-militares-recebem-mais-alta-honraria-da-pm/",
     "https://altapaulistanews.com.br/saopaulo/do-talento-a-profissao-cultsp-pro-registra-mais-de-18-mil-alunos-em-dois-anos-de-atuacao/",
     "https://altapaulistanews.com.br/brasil/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
@@ -5488,7 +5486,9 @@
     "https://www.panoramadanoticia.com/governo-de-goias-mantem-servicos-de-urgencia-e-emergencia-durante-feriados-de-natal-e-ano-novo",
     "https://www.panoramadanoticia.com/daniel-vilela-antecipa-pagamento-dos-salarios-de-dezembro-e-injeta-r-14-bilhao-na-economia",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/video-mostra-batida-entre-carro-e-caminhao-que-matou-motorista-em-teodoro-sampaio.ghtml",
-    "https://www.panoramadanoticia.com/daniel-vilela-anuncia-equipe-que-vai-integrar-nova-gestao-do-governo-de-goias"
+    "https://www.panoramadanoticia.com/daniel-vilela-anuncia-equipe-que-vai-integrar-nova-gestao-do-governo-de-goias",
+    "https://altapaulistanews.com.br/brasil/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado/",
+    "https://www.panoramadanoticia.com/governo-de-goias-facilita-perdao-de-dividas-de-icms-a-produtores-rurais"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10392,7 +10392,7 @@
       "em": "2026-12-23 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-23 20:38",
+  "ultima_varredura": "2026-12-23 20:45",
   "instagram": {
     "vistos": [
       "18091356485703234",
