@@ -4753,8 +4753,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/raoni-ensinou-que-alegria-tambem-e-forma-de-resistencia-diz-professor/",
-    "https://altapaulistanews.com.br/brasil/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao/",
     "https://altapaulistanews.com.br/economia/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi/",
     "https://altapaulistanews.com.br/saopaulo/mpox-sp-confirma-primeira-morte-do-ano-e-orienta-populacao-sobre-prevencao/",
     "https://altapaulistanews.com.br/brasil/assassinatos-de-criancas-superam-media-global-na-america-latina/",
@@ -5352,7 +5350,9 @@
     "https://altapaulistanews.com.br/geral/corpo-de-bombeiros-de-sp-resgata-duas-vitimas-e-mantem-buscas-em-desabamento-em-franco-da-rocha/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/bom-prato-de-presidente-prudente-celebra-5-anos-com-lombo-suino-e-bolo-no-pote-em-almoco-especial-de-natal.ghtml",
     "https://altapaulistanews.com.br/brasil/operacao-busca-prevenir-ataques-durante-posse-presidencial/",
-    "https://altapaulistanews.com.br/geral/verao-orientacoes-praia/"
+    "https://altapaulistanews.com.br/geral/verao-orientacoes-praia/",
+    "https://altapaulistanews.com.br/brasil/ibge-previa-da-inflacao-sobe-067-em-dezembro/",
+    "https://altapaulistanews.com.br/social/disciplina-paulista-de-acessibilidade-e-inclusao-alcanca-30-mil-estudantes-aprovados/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10246,7 +10246,7 @@
       "em": "2026-12-23 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-23 11:23",
+  "ultima_varredura": "2026-12-23 11:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
