@@ -4961,9 +4961,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/quem-pode-se-vacinar-contra-mpox-governo-de-sp-mantem-monitoramento-continuo-da-doenca/",
-    "https://altapaulistanews.com.br/brasil/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca/",
-    "https://altapaulistanews.com.br/economia/a-um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2/",
     "https://altapaulistanews.com.br/geral/previsao-do-tempo-para-quarta-feira-16-em-sp-tempo-permanece-instavel/",
     "https://altapaulistanews.com.br/saopaulo/tarcisio-anuncia-ricardo-cavalli-como-novo-secretario-da-saude-adriana-liporoni-e-afif-domingos-seguem-no-secretariado/",
     "https://altapaulistanews.com.br/brasil/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3/",
@@ -5560,7 +5557,10 @@
     "https://altapaulistanews.com.br/geral/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/",
     "https://altapaulistanews.com.br/saopaulo/agenda-viva-sp-cultura/",
     "https://altapaulistanews.com.br/brasil/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina/",
-    "https://altapaulistanews.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/"
+    "https://altapaulistanews.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/",
+    "https://altapaulistanews.com.br/brasil/calor-deve-predominar-na-maior-parte-do-pais/",
+    "https://altapaulistanews.com.br/geral/corpo-de-bombeiros-de-sp-encerra-buscas-apos-desabamento-em-franco-da-rocha/",
+    "https://altapaulistanews.com.br/policia/forca-tatica-prende-homem-apos-roubo-e-tentativa-de-assalto-em-presidente-prudente/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10469,7 +10469,7 @@
       "em": "2026-12-24 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-24 12:08",
+  "ultima_varredura": "2026-12-24 12:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
