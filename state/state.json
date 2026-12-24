@@ -11848,7 +11848,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       }
     ],
     "placar": {
@@ -11920,7 +11920,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1645
+    "-1005740504197": 1647
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
