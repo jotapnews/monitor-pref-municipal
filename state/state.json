@@ -4941,10 +4941,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/educacao-de-sp-paga-r-127-milhoes-em-bonus-para-3-638-profissionais-na-regiao-central/",
-    "https://altapaulistanews.com.br/policia/pmesp-celebra-195-anos-com-solenidade-de-outorga-da-medalha-brigadeiro-tobias/",
-    "https://www.panoramadanoticia.com/daniel-vilela-anuncia-bonus-para-cerca-de-43-mil-profissionais-da-educacao-em-goias",
-    "https://altapaulistanews.com.br/saopaulo/regiao-de-campinas-educacao-de-sp-paga-r-567-milhoes-em-bonus-para-181-mil-profissionais/",
     "https://altapaulistanews.com.br/brasil/lei-promove-acesso-de-idosos-a-tecnologias-voltadas-a-saude-mental/",
     "https://www.panoramadanoticia.com/exportacoes-de-goias-crescem-425-no-ano-e-garantem-superavit-de-us-752-bilhoes-de-janeiro-a-novembro",
     "https://www.panoramadanoticia.com/governo-de-goias-alerta-para-prazo-de-confirmacao-de-matriculas-na-rede-estadual",
@@ -5540,7 +5536,11 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rinopolis-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rosana-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rosana-sp-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+    "https://www.panoramadanoticia.com/governo-de-goias-beneficia-mais-de-275-mil-estudantes-com-o-bolsa-estudo",
+    "https://www.panoramadanoticia.com/daniel-vilela-reconhece-importancia-da-imprensa-para-levar-informacao-aos-goianos",
+    "https://www.panoramadanoticia.com/novo-complexo-da-policia-civil-sera-o-maior-e-melhor-do-brasil-afirma-daniel-vilela",
+    "https://www.panoramadanoticia.com/prazo-para-cadastro-de-eventos-agropecuarios-do-proximo-ano-termina-em-31-de-dezembro"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10444,7 +10444,7 @@
       "em": "2026-12-23 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-24 06:00",
+  "ultima_varredura": "2026-12-24 06:04",
   "instagram": {
     "vistos": [
       "18091356485703234",
