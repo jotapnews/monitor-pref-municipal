@@ -4977,7 +4977,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba/",
     "https://altapaulistanews.com.br/capital/pm-interrompe-roubo-a-residencia-e-prende-quatro-homens-na-zona-norte-de-sp/",
     "https://altapaulistanews.com.br/policia/policia-civil-de-sp-investiga-rede-suspeita-de-movimentar-r-261-milhoes-em-fraudes-eletronicas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/motociclista-se-recupera-apos-ser-atingido-por-placas-de-metal-durante-ventania-no-interior-de-sp-foi-um-susto.ghtml",
@@ -5576,7 +5575,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/24/homem-e-preso-com-15-mil-macos-de-cigarros-contrabandeados-apos-perseguicao-policial-em-rodovia.ghtml",
     "https://altapaulistanews.com.br/brasil/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos/",
     "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/24/onda-de-calor-cidades-no-interior-de-sp-registram-recordes-de-temperatura-no-ano-com-ate-39c.ghtml",
-    "https://www.panoramadanoticia.com/nota-fiscal-goiana-garante-desconto-no-ipva-2027-a-mais-de-700-mil-consumidores"
+    "https://www.panoramadanoticia.com/nota-fiscal-goiana-garante-desconto-no-ipva-2027-a-mais-de-700-mil-consumidores",
+    "https://www.panoramadanoticia.com/goias-segue-sempre-a-frente-afirma-daniel-vilela-em-mensagem-de-natal"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10495,7 +10495,7 @@
       "em": "2026-12-24 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-24 19:53",
+  "ultima_varredura": "2026-12-24 20:02",
   "instagram": {
     "vistos": [
       "18091356485703234",
