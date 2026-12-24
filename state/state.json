@@ -4952,8 +4952,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/homem-e-preso-suspeito-de-agredir-mulher-e-mante-la-inconsciente-em-quarto-por-dois-dias-no-interior-de-sp.ghtml",
-    "https://altapaulistanews.com.br/economia/bolsa-volta-a-cair-e-fecha-no-menor-nivel-desde-janeiro/",
     "https://altapaulistanews.com.br/geral/defesa-civil-do-estado-e-fundo-social-encaminharao-ajuda-humanitaria-a-ipero-e-ribeirao-preto/",
     "https://altapaulistanews.com.br/saopaulo/quem-pode-se-vacinar-contra-mpox-governo-de-sp-mantem-monitoramento-continuo-da-doenca/",
     "https://altapaulistanews.com.br/brasil/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca/",
@@ -5551,7 +5549,9 @@
     "https://altapaulistanews.com.br/policia/operacao-policial-prende-quatro-pessoas-e-apreende-mais-de-25-kg-de-drogas-em-pereira-barreto/",
     "https://altapaulistanews.com.br/brasil/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo/",
     "https://altapaulistanews.com.br/policia/forca-tatica-apreende-133-kg-de-drogas-em-area-de-mata-em-agudos/",
-    "https://altapaulistanews.com.br/geral/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/"
+    "https://altapaulistanews.com.br/geral/com-9-mil-leitos-reabertos-em-4-anos-sp-amplia-atendimento-equivalente-a-45-novos-hospitais-70-estao-no-interior-e-litoral/",
+    "https://altapaulistanews.com.br/saopaulo/agenda-viva-sp-cultura/",
+    "https://altapaulistanews.com.br/brasil/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10460,7 +10460,7 @@
       "em": "2026-12-24 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-24 11:08",
+  "ultima_varredura": "2026-12-24 11:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
