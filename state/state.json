@@ -4900,7 +4900,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
     "https://altapaulistanews.com.br/policia/gate-resgata-refem-mantido-sob-ameaca-de-faca-em-apartamento-na-zona-oeste-de-sp/",
     "https://altapaulistanews.com.br/economia/fundo-amazonia-destina-r-96-milhoes-para-projetos-sustentaveis/",
@@ -5499,7 +5498,8 @@
     "https://www.panoramadanoticia.com/daniel-vilela-anuncia-equipe-que-vai-integrar-nova-gestao-do-governo-de-goias",
     "https://altapaulistanews.com.br/brasil/wellington-dias-deixara-ministerio-para-ser-lider-do-governo-no-senado/",
     "https://www.panoramadanoticia.com/governo-de-goias-facilita-perdao-de-dividas-de-icms-a-produtores-rurais",
-    "https://altapaulistanews.com.br/economia/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica/"
+    "https://altapaulistanews.com.br/economia/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica/",
+    "https://altapaulistanews.com.br/brasil/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10403,7 +10403,7 @@
       "em": "2026-12-23 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-23 21:46",
+  "ultima_varredura": "2026-12-23 21:53",
   "instagram": {
     "vistos": [
       "18091356485703234",
