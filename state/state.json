@@ -5029,8 +5029,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/governo-de-sp-formaliza-intervencao-nas-linhas-8-diamante-e-9-esmeralda-de-trens-metropolitanos/",
-    "https://altapaulistanews.com.br/economia/luiz-marinho-critica-resistencia-empresarial-a-reducao-da-jornada/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/comerciante-e-indiciado-por-venda-irregular-de-cigarros-eletronicos-no-interior-de-sp-apos-apreensao-de-centenas-de-produtos.ghtml",
     "https://altapaulistanews.com.br/geral/sete-homens-sao-presos-pela-pm-por-roubo-a-residencia-em-ribeirao-pires/",
     "https://altapaulistanews.com.br/saopaulo/governo-de-sao-paulo-destina-mais-de-r-77-milhoes-para-atender-167-mil-atingidos-pelas-chuvas-em-11-cidades/",
@@ -5628,7 +5626,9 @@
     "https://altapaulistanews.com.br/geral/sp-acidentes-com-criancas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/onibus-e-carro-pegam-fogo-na-madrugada-de-natal-em-martinopolis-chamas-atingem-fiacao-eletrica.ghtml",
     "https://altapaulistanews.com.br/economia/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas/",
-    "https://altapaulistanews.com.br/brasil/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora/"
+    "https://altapaulistanews.com.br/brasil/brincar-com-criancas-pode-ser-o-melhor-presente-diz-pesquisadora/",
+    "https://altapaulistanews.com.br/brasil/nigeria-tumulto-mata-19-apos-boato-sobre-distribuicao-de-comida/",
+    "https://altapaulistanews.com.br/geral/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10552,7 +10552,7 @@
       "em": "2026-12-25 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-25 12:58",
+  "ultima_varredura": "2026-12-25 13:05",
   "instagram": {
     "vistos": [
       "18091356485703234",
