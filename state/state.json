@@ -5059,8 +5059,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/daniel-vilela-e-homenageado-pelo-tjgo-com-medalha-do-merito-judiciario",
-    "https://www.panoramadanoticia.com/nota-fiscal-goiana-sorteia-r-17-milhao-em-premios-nesta-quinta-feira-1712",
     "https://www.panoramadanoticia.com/governo-de-goias-orienta-estudantes-a-utilizar-saldo-do-bolsa-estudo-ate-31-de-dezembro",
     "https://altapaulistanews.com.br/economia/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas/",
     "https://altapaulistanews.com.br/brasil/estado-brasileiro-e-condenado-por-falhas-em-caso-da-morte-de-bebes/",
@@ -5658,7 +5656,9 @@
     "https://altapaulistanews.com.br/brasil/banco-do-brasil-passa-vender-esim-dos-correios-por-aplicativo/",
     "https://altapaulistanews.com.br/economia/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/mae-da-a-luz-bebe-no-dia-de-natal-dentro-de-ambulancia-em-presidente-prudente.ghtml",
-    "https://altapaulistanews.com.br/brasil/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao/"
+    "https://altapaulistanews.com.br/brasil/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao/",
+    "https://www.panoramadanoticia.com/governo-de-goias-registra-mais-de-251-mil-atendimentos-pelo-whatsapp-em-quatro-meses",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/farofa-azeitonas-e-carnes-precos-de-produtos-da-ceia-de-natal-variam-ate-157percent-em-supermercados-do-interior-de-sp-aponta-procon.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10587,7 +10587,7 @@
       "em": "2026-12-25 15:00"
     }
   ],
-  "ultima_varredura": "2026-12-25 18:09",
+  "ultima_varredura": "2026-12-25 18:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
