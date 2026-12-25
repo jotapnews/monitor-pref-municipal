@@ -19,7 +19,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "2f8ce4c1245c0ad4380befc801e8827b2c75c59d",
+          "sig": "0003b691f1eec45a7b6862f1c5762cfc860efae8",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1004,7 +1004,7 @@
           "termo": "https://www.pesmodding.com/search/label/SP%20Football%20Life",
           "criado": "14/12 17:35",
           "vistos": [],
-          "sig": "197918881f9386ba131b75d4d25f0ecbdf919d45",
+          "sig": "fee830d13ee720fb93b132f9ee0f073d1b45ed95",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -1078,7 +1078,8 @@
             "https://modsfire.com/P6Kd7B4GwHuXs76",
             "https://modsfire.com/8tgwKD8mADcXXlf",
             "https://www.mediafire.com/file/n8no6r9ltsyhwhx/Ryan_Naderi_by_stoo.rar/file",
-            "https://modsfire.com/83W1GvMWwMuz84L"
+            "https://modsfire.com/83W1GvMWwMuz84L",
+            "www.pesmodding.com/2026/12/sp-football-life-2027-evolve-gk-mod-v1.html"
           ],
           "links": {}
         }
@@ -1336,7 +1337,8 @@
         "www.dracena.sp.gov.br:1895",
         "www.dracena.sp.gov.br:1896",
         "www.dracena.sp.gov.br:1897",
-        "www.junqueiropolis.sp.gov.br:1818"
+        "www.junqueiropolis.sp.gov.br:1818",
+        "www.pesmodding.com/2026/12/sp-football-life-2027-evolve-gk-mod-v1.html"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1367,7 +1369,8 @@
         "6289c9cf0655",
         "a1bc22cca2cd",
         "100ad38f3dc7",
-        "ee655f533240"
+        "ee655f533240",
+        "3e7cd89ca886"
       ]
     },
     "-1005740504197": {
@@ -1872,7 +1875,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "83faaf3c53ecc4ba3294c84de3f57773c8f5406f",
+          "sig": "c45d0971349ac756d5daeaa8c760424f0947b6ed",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5349,7 +5352,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "c13bce1732709a056c4f0768da384837cc6aa31a",
+          "sig": "fc965c947bb0d30ad217be5989241da9deb45e95",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5863,7 +5866,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "330413ac5c0f17a4f5f2fc1eafa75e604cefe831",
+          "sig": "9a315290bb8c0fa6d161cb9a03f5f663e186253b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6361,7 +6364,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "3406cd0ef5d3c9f91512999ae9bfdfc04f8bc2bf",
+          "sig": "ebb04bf613073fbb5fd04a8025bccb213b1d1e98",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -9023,7 +9026,7 @@
   },
   "menu_ids": {
     "-1005740504197": 1634,
-    "-5550199099": 707,
+    "-5550199099": 713,
     "551453458": 711,
     "-5429060426": 612
   }
