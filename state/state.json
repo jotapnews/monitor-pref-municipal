@@ -157,7 +157,8 @@
     "do_53f831e0dd",
     "do_5d3e3fd611",
     "pncp_f4d2c27652",
-    "do_cce87b1256"
+    "do_cce87b1256",
+    "vt_6154a94fd4"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -265,13 +266,15 @@
     "7d6e73cf2cd9",
     "530e9f61c645",
     "bd1d8fcab2b0",
-    "894b21e775fd"
+    "894b21e775fd",
+    "6cf14764b80d"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
     "chuva:dracena": "2026-12-17T13:19:32.610983-03:00",
     "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
-    "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00"
+    "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00",
+    "vento:junqueiropolis": "2026-12-25T14:34:00.963064-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -2226,6 +2229,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "23/12/2026 17:17",
       "message_id": 1628
+    },
+    "vt_6154a94fd4": {
+      "id": "vt_6154a94fd4",
+      "priority": 2,
+      "etiqueta": "VENTO CHEGANDO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💨 VENTO CHEGANDO",
+      "titulo": "Previsão de vento forte em Junqueirópolis (24 km/h)",
+      "resumo": "Previsão de vento para Junqueirópolis por volta de 25/12/2026 15:30: velocidade prevista de 24 km/h, com rajadas previstas de até 50 km/h.",
+      "fonte": "Open-Meteo (Modelo Meteorológico Oficial)",
+      "link": "https://open-meteo.com/",
+      "data_dado": "25/12/2026 14:34",
+      "aviso": "Previsão meteorológica — pode errar ou mudar.",
+      "content_hash": "6cf14764b80d",
+      "status": "AUTOMÁTICO",
+      "created_at": "25/12/2026 14:34",
+      "message_id": 1674
     }
   },
   "viagens_cache": {
@@ -10499,7 +10518,7 @@
     "tarde": "2026-12-24",
     "noite": "2026-12-24"
   },
-  "aviso_varredura_id": 1629,
+  "aviso_varredura_id": 1675,
   "audios_enviados": [
     {
       "id": 1528,
@@ -10552,7 +10571,7 @@
       "em": "2026-12-25 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-25 14:26",
+  "ultima_varredura": "2026-12-25 14:33",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12147,7 +12166,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1673
+    "-1005740504197": 1676
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
