@@ -5015,10 +5015,20 @@
         "Santa Mercedes"
       ],
       "visto_em": "25/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Visita ao filho internado transforma morador em Papai Noel por 40 anos no interior de SP: 'Muito emocionado'",
+      "resumo": "O Papai Noel de Adamantina, Jair Pini, iniciou sua trajetória em 1986 no hospital e hoje realiza ações voluntárias e profissionais para ajudar entidades carentes.",
+      "data": "25/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/visita-ao-filho-internado-transforma-morador-em-papai-noel-por-40-anos-no-interior-de-sp-muito-emocionado.ghtml",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "25/12/2026 08:20"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/sp-dobra-repasses-saude/",
     "https://altapaulistanews.com.br/saopaulo/rotas-do-cafe-regiao-itaqueri/",
     "https://altapaulistanews.com.br/esportes/atleta-do-time-sao-paulo-cristian-ribera-e-campeao-na-copa-do-mundo-de-esqui-cross-country/",
     "https://altapaulistanews.com.br/geral/defesa-civil-envia-alerta-extremo-para-chuva-cidade-de-sp-registrou-em-72h-o-equivalente-ao-acumulado-de-20-dias-do-mes-de-dezembro/",
@@ -5617,7 +5627,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-rosana-sp-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sandovalina-sp-sol-com-aumento-de-nuvens-a-tarde-muitas-nuvens-a-noite-mas-nao-chove.ghtml",
-    "https://altapaulistanews.com.br/policia/policia-rodoviaria-apreende-arma-artesanal-e-39-municoes-no-rodoanel/"
+    "https://altapaulistanews.com.br/policia/policia-rodoviaria-apreende-arma-artesanal-e-39-municoes-no-rodoanel/",
+    "https://altapaulistanews.com.br/policia/policia-militar-apreende-mais-de-11-quilos-de-drogas-em-area-de-mata-em-ubatuba/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10536,7 +10547,7 @@
       "em": "2026-12-24 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-25 08:10",
+  "ultima_varredura": "2026-12-25 08:18",
   "instagram": {
     "vistos": [
       "18091356485703234",
