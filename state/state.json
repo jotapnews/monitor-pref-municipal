@@ -281,7 +281,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2026-12-25"
+    "tentou_em": "2026-12-26"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -5056,15 +5056,53 @@
         "Adamantina"
       ],
       "visto_em": "25/12/2026 16:19"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (26): máxima de 39°C, mínima de 25°C e 75% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "26/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "26/12/2026 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "26/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "26/12/2026 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (26): máxima de 39°C, mínima de 26°C e 75% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "26/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "26/12/2026 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Salmourão (SP): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+      "resumo": "Previsão do tempo em Salmourão (SP) hoje (26): máxima de 39°C, mínima de 25°C e 71% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "26/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-salmourao-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Salmourão"
+      ],
+      "visto_em": "26/12/2026 08:02"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/professor-andre-aires-espancado-no-rio-recebe-alta-hospitalar/",
-    "https://altapaulistanews.com.br/brasil/camara-aprova-pl-que-proibe-recusa-de-abertura-de-conta-politicos/",
-    "https://altapaulistanews.com.br/brasil/medicos-do-sus-poderao-usar-receitas-com-desenhos-partir-de-janeiro/",
-    "https://altapaulistanews.com.br/geral/sp-recebe-pela-primeira-vez-etapa-da-elite-mundial-do-surfe-em-2027/",
-    "https://altapaulistanews.com.br/saopaulo/orcamento-do-governo-de-sao-paulo-para-2027-e-aprovado-pela-assembleia-legislativa-com-maior-valor-da-historia/",
-    "https://altapaulistanews.com.br/brasil/chuva-e-ventos-fortes-provocam-transtornos-em-municipios-do-rio/",
     "https://altapaulistanews.com.br/geral/governo-de-sao-paulo-mobiliza-acoes-de-monitoramento-desassoreamento-de-rios-e-novos-piscinoes-diante-de-volume-historico-de-chuvas/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
@@ -5658,7 +5696,13 @@
     "https://altapaulistanews.com.br/brasil/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc/",
     "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/25/calor-em-excesso-moradores-de-cidades-no-interior-de-sp-sofrem-com-falta-de-agua-e-risco-de-desabastecimento.ghtml",
     "https://altapaulistanews.com.br/brasil/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais/",
-    "https://altapaulistanews.com.br/brasil/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira/"
+    "https://altapaulistanews.com.br/brasil/triplice-fronteira-recebe-unidade-da-casa-da-mulher-brasileira/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-taciba-sp-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sandovalina-sp-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10577,7 +10621,7 @@
       "em": "2026-12-25 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-25 21:53",
+  "ultima_varredura": "2026-12-26 08:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12147,7 +12191,7 @@
         "em": "2026-12-25T13:30"
       }
     },
-    "ultima_analise": "2026-12-26T07:45",
+    "ultima_analise": "2026-12-26T08:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12231815": "🗞️ <b>JUNQUEIRÓPOLIS, 18h15</b> — Pode chover em Junqueirópolis a partir das 18h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 18h e 23h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 8,5 mm, pico às 18h (3,2 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): noite: Muitas nuvens com possibilidade de chuva isolada\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 1% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 18h15</b> — Sem chuva prevista para Dracena nas próximas horas.\n<b>Veredito: chuva IMPROVÁVEL</b> (1 de 8 fontes preveem chuva entre 18h e 23h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): noite: Muitas nuvens com possibilidade de chuva isolada\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 1% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -12159,7 +12203,7 @@
     }
   },
   "srag": {
-    "checado_em": "2026-12-25"
+    "checado_em": "2026-12-26"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
