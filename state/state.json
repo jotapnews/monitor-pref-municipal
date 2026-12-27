@@ -5185,15 +5185,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/interior-litoral-agenda-sp/",
-    "https://altapaulistanews.com.br/brasil/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta/",
-    "https://altapaulistanews.com.br/geral/sp-e-o-estado-com-mais-medalhistas-de-ouro-na-olimpiada-brasileira-de-matematica-das-escolas-publicas/",
-    "https://altapaulistanews.com.br/economia/inframerica-mantem-aeroporto-de-brasilia-em-leilao-sem-concorrentes/",
-    "https://altapaulistanews.com.br/geral/sabesp-reforca-operacao-na-baixada-santista-para-a-temporada-e-avanca-em-solucoes-para-desafios-historicos-do-saneamento/",
-    "https://altapaulistanews.com.br/policia/motos-roubadas-sao-recuperadas-pela-pm-em-itaquaquecetuba/",
-    "https://altapaulistanews.com.br/saopaulo/vencedores-premio-literatura/",
-    "https://altapaulistanews.com.br/brasil/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina/",
-    "https://altapaulistanews.com.br/policia/mala-de-viagem-e-sacolas-com-drogas-sao-apreendidas-pela-pm-na-zona-norte-de-sp/",
     "https://altapaulistanews.com.br/economia/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida/",
     "https://altapaulistanews.com.br/policia/tor-apreende-r-165-mil-em-mercadorias-irregulares-durante-fiscalizacao-de-onibus-em-floreal/",
     "https://altapaulistanews.com.br/saopaulo/agencia-sp-verifica-governo-de-sp-cortou-verba-contra-enchentes-%f0%9f%98%b1-falso-%e2%9d%8c-entenda-as-acoes/",
@@ -5784,7 +5775,16 @@
     "https://altapaulistanews.com.br/policia/motociclista-e-preso-com-10-mil-papelotes-de-cocaina-na-rodovia-dos-imigrantes/",
     "https://www.panoramadanoticia.com/mulher-suspeita-de-matar-ex-namorado-com-15-facadas-e-presa-em-goias-estudante-ja-havia-denunciado-agressoes",
     "https://www.panoramadanoticia.com/raio-mata-trabalhador-de-26-anos-e-deixa-esposa-e-filha-feridas-na-zona-rural-de-novo-gama",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/27/do-interior-de-sp-para-a-italia-cabo-negro-que-lutou-na-2a-guerra-com-castello-branco-foi-condecorado-pelos-eua-por-bravura.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/27/do-interior-de-sp-para-a-italia-cabo-negro-que-lutou-na-2a-guerra-com-castello-branco-foi-condecorado-pelos-eua-por-bravura.ghtml",
+    "https://altapaulistanews.com.br/brasil/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade/",
+    "https://altapaulistanews.com.br/brasil/rio-enfrenta-neste-domingo-o-quinto-dia-em-alerta-maximo-de-calor/",
+    "https://altapaulistanews.com.br/geral/sp-12-centros-desenvolvimento/",
+    "https://altapaulistanews.com.br/policia/tor-apreende-117-celulares-avaliados-em-r-900-mil-escondidos-em-tanque-de-combustivel/",
+    "https://altapaulistanews.com.br/economia/banco-do-brasil-anuncia-pacote-de-apoio-a-vitimas-das-chuvas-em-ms/",
+    "https://altapaulistanews.com.br/policia/forca-tatica-prende-dupla-por-trafico-de-drogas-e-apreende-motocicleta-furtada-em-assis/",
+    "https://altapaulistanews.com.br/brasil/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula/",
+    "https://altapaulistanews.com.br/policia/padrasto-e-preso-apos-agredir-enteado-de-17-anos-ate-a-morte-na-zona-sul-de-sao-paulo/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/27/presidente-prudente-divulga-calendario-escolar-de-2027-da-rede-municipal-aulas-comecam-em-11-de-fevereiro.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10708,7 +10708,7 @@
       "em": "2026-12-27 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-27 11:00",
+  "ultima_varredura": "2026-12-27 14:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11057,26 +11057,6 @@
   },
   "tempo": {
     "previsoes": [
-      {
-        "id": "junq12150900",
-        "cidade": "Junqueirópolis",
-        "inicio": "09h",
-        "fim": "2026-12-15T15:00:00",
-        "hora": "12h",
-        "votos": {
-          "Europeu (ECMWF)": true,
-          "Americano (NOAA)": false,
-          "Alemão (DWD)": false,
-          "Canadense (GEM)": false,
-          "Francês (Météo-France)": false,
-          "Britânico (Met Office)": true,
-          "INMET (oficial)": true,
-          "MSN Clima (Microsoft)": true
-        },
-        "nivel": "provável",
-        "conferida": true,
-        "resposta": "nada"
-      },
       {
         "id": "drac12150900",
         "cidade": "Dracena",
@@ -12228,6 +12208,25 @@
         },
         "nivel": "possível",
         "conferida": false
+      },
+      {
+        "id": "drac12271400",
+        "cidade": "Dracena",
+        "inicio": "14h",
+        "fim": "2026-12-27T20:00:00",
+        "hora": "17h",
+        "votos": {
+          "Europeu (ECMWF)": false,
+          "Americano (NOAA)": true,
+          "Alemão (DWD)": false,
+          "Canadense (GEM)": true,
+          "Francês (Météo-France)": false,
+          "Britânico (Met Office)": false,
+          "INMET (oficial)": true,
+          "MSN Clima (Microsoft)": false
+        },
+        "nivel": "possível",
+        "conferida": false
       }
     ],
     "placar": {
@@ -12271,18 +12270,18 @@
       },
       "Dracena": {
         "nivel": "possível",
-        "em": "2026-12-27T11:00"
+        "em": "2026-12-27T14:00"
       }
     },
-    "ultima_analise": "2026-12-27T13:45",
+    "ultima_analise": "2026-12-27T14:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
-      "12251330": "🗞️ <b>JUNQUEIRÓPOLIS, 13h30</b> — Pode chover em Junqueirópolis a partir das 15h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 13h e 18h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 4,1 mm, pico às 13h (1,1 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 2,6 mm, pico às 15h (2,2 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 7% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 13h30</b> — Pode chover em Dracena a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 13h e 18h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 4,1 mm, pico às 13h (1,1 mm)\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 2,1 mm, pico às 16h (2,1 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 7% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
       "12251600": "🗞️ <b>JUNQUEIRÓPOLIS, 16h00</b> — Pode chover em Junqueirópolis a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 3,3 mm, pico às 16h (3,3 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 7% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 16h00</b> — Pode chover em Dracena a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 16h e 21h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 1,1 mm, pico às 16h (1,1 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 7% às 20h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
       "12261500": "🗞️ <b>JUNQUEIRÓPOLIS, 15h00</b> — Pode chover em Junqueirópolis a partir das 19h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 3,8 mm, pico às 20h (2,8 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 23% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 15h00</b> — Pode chover em Dracena a partir das 20h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 15h e 20h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 2,4 mm, pico às 20h (2,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 23% às 15h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
       "12261800": "🗞️ <b>JUNQUEIRÓPOLIS, 18h00</b> — Pode chover em Junqueirópolis a partir das 19h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 18h e 23h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 15,7 mm, pico às 23h (4,3 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 23% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 18h00</b> — Pode chover em Dracena a partir das 20h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 18h e 23h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 13,0 mm, pico às 21h (3,7 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 23% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
       "12262100": "🗞️ <b>JUNQUEIRÓPOLIS, 21h00</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 21h e 02h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 24,2 mm, pico às 00h (4,5 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com chuva isolada; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 20% às 21h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 21h00</b> — Pode chover em Dracena a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 21h e 02h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 10,6 mm, pico às 21h (3,7 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com chuva isolada; noite: Muitas nuvens com pancadas de chuva isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 20% às 21h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
-      "12271100": "🗞️ <b>JUNQUEIRÓPOLIS, 11h00</b> — Sem chuva prevista para Junqueirópolis nas próximas horas.\n<b>Veredito: chuva IMPROVÁVEL</b> (1 de 8 fontes preveem chuva entre 11h e 16h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; tarde: Muitas nuvens com pancadas de chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 17% às 16h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 11h00</b> — Pode chover em Dracena a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 11h e 16h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 1,4 mm, pico às 16h (1,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; tarde: Muitas nuvens com pancadas de chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 17% às 16h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>"
+      "12271100": "🗞️ <b>JUNQUEIRÓPOLIS, 11h00</b> — Sem chuva prevista para Junqueirópolis nas próximas horas.\n<b>Veredito: chuva IMPROVÁVEL</b> (1 de 8 fontes preveem chuva entre 11h e 16h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; tarde: Muitas nuvens com pancadas de chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 17% às 16h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 11h00</b> — Pode chover em Dracena a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 11h e 16h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 1,4 mm, pico às 16h (1,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; tarde: Muitas nuvens com pancadas de chuva\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 17% às 16h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
+      "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>"
     }
   },
   "srag": {
@@ -12299,7 +12298,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1730
+    "-1005740504197": 1732
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
