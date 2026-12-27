@@ -12151,7 +12151,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac12262100",
@@ -12170,7 +12170,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       }
     ],
     "placar": {
@@ -12242,7 +12242,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1719
+    "-1005740504197": 1722
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
