@@ -3186,6 +3186,14 @@
       "data": "28/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7543/feira-do-produtor-rural/",
       "visto_em": "28/12/2026 09:40"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Não descuide",
+      "resumo": "Após período sem novos casos de dengue, Adamantina reforça alerta para água acumulada da...",
+      "data": "28/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7544/nao-descuide/",
+      "visto_em": "28/12/2026 10:47"
     }
   ],
   "imprensa_news": [
@@ -5261,7 +5269,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/social/governo-de-sp-chega-a-200-mil-carteiras-gratuitas-emitidas-para-pessoas-autistas/",
     "https://altapaulistanews.com.br/geral/sorocaba-conquista-o-tetracampeonato-estadual-dos-jogos-regionais-do-idoso/",
     "https://altapaulistanews.com.br/saopaulo/ipva-2027-sp-divulga-tabela-de-valores-dos-veiculos-para-calculo-do-imposto/",
     "https://altapaulistanews.com.br/brasil/crea-rj-fiscaliza-preparativos-do-reveillon-na-praia-de-copacabana/",
@@ -5860,7 +5867,8 @@
     "https://altapaulistanews.com.br/geral/lei-paulista-de-incentivo-ao-esporte-alcancou-64-dos-municipios-de-sp-e-beneficiou-mais-de-403-mil-pessoas-em-quatro-anos/",
     "https://altapaulistanews.com.br/policia/policiais-militares-auxiliam-gestante-em-trabalho-de-parto-em-paraisopolis/",
     "https://altapaulistanews.com.br/geral/ipva-2027-estado-de-sp-disponibiliza-qr-code-pix-para-pagamento/",
-    "https://altapaulistanews.com.br/policia/policia-militar-prende-suspeito-de-envolvimento-em-tentativa-de-roubo-que-deixou-policial-de-folga-gravemente-ferido/"
+    "https://altapaulistanews.com.br/policia/policia-militar-prende-suspeito-de-envolvimento-em-tentativa-de-roubo-que-deixou-policial-de-folga-gravemente-ferido/",
+    "https://altapaulistanews.com.br/brasil/sp-soma-23-mortes-em-decorrencia-das-chuvas-desde-setembro/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10779,7 +10787,7 @@
       "em": "2026-12-28 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-28 10:38",
+  "ultima_varredura": "2026-12-28 10:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
