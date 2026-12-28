@@ -5345,8 +5345,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil/",
-    "https://altapaulistanews.com.br/geral/dia-do-museologo-veja-museus-paulistas-que-reunem-ciencia-historia-e-cultura/",
     "https://altapaulistanews.com.br/policia/passageiro-de-onibus-e-preso-com-r-100-mil-em-drogas-durante-fiscalizacao-em-penapolis/",
     "https://altapaulistanews.com.br/policia/operacao-da-pm-retira-mais-de-13-kg-de-drogas-de-circulacao-em-guaruja/",
     "https://altapaulistanews.com.br/economia/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro/",
@@ -5944,7 +5942,9 @@
     "https://altapaulistanews.com.br/policia/aguia-e-guarda-vidas-atuam-no-resgate-de-vitima-de-afogamento-em-ubatuba/",
     "https://altapaulistanews.com.br/geral/saude-digital-paulista-resolve-mais-de-80-dos-casos-na-atencao-basica-e-supera-213-mil-atendimentos/",
     "https://altapaulistanews.com.br/saopaulo/o-que-acontece-com-seu-corpo-nos-dias-de-calor-extremo-veja-sinais-de-alerta-e-saiba-como-se-proteger/",
-    "https://altapaulistanews.com.br/brasil/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos/"
+    "https://altapaulistanews.com.br/brasil/cubanos-tentam-manter-rotina-apos-ataque-do-estados-unidos/",
+    "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-estupro-de-vulneravel-contra-crianca-de-5-anos-em-itaquaquecetuba/",
+    "https://g1.globo.com/mundo/noticia/2026/12/28/com-familiares-em-cuba-medicos-cubanos-no-brasil-relatam-preocupacao-apos-ataque-dos-eua.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10868,7 +10868,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 16:08",
+  "ultima_varredura": "2026-12-28 16:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
