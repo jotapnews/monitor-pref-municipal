@@ -159,7 +159,8 @@
     "pncp_f4d2c27652",
     "do_cce87b1256",
     "vt_6154a94fd4",
-    "ac_b5cacfb171"
+    "ac_b5cacfb171",
+    "do_cf960cd0c4"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -269,7 +270,8 @@
     "bd1d8fcab2b0",
     "894b21e775fd",
     "6cf14764b80d",
-    "ce605ca6a847"
+    "ce605ca6a847",
+    "d8c6ea5753ba"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2263,6 +2265,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "27/12/2026 11:01",
       "message_id": 1728
+    },
+    "do_cf960cd0c4": {
+      "id": "do_cf960cd0c4",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1443 — Dracena",
+      "resumo": "Resumo automático do PDF (1 páginas — não precisa abrir para entender):\n• Lei nº 14.133/2021, adjudico e homologo o procedimento licitatório a — favor da proponente: 1. R. SERVIÇOS LTDA, CNPJ:\n• EXTRATO DO SEGUNDO TERMO ADITIVO AO CONTRATO — ADMINISTRATIVO Nº 001, de 13/01/2025.\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 25.500,00 — para: contratação de Empresa Especializada em Prestação de Serviços de Instalação e Manutenção de Calhas e Rufos Para Executar Reparos no Telhado/Cobertura do C.C.I. – Centro d\n   📄 Lei Nº 14.133/2021\n• R$ 14.659,53 — para: gerenciamento do Abastecimento de combustíveis de veículos e outros serviços prestados por postos credenciados, por meio de implantação e operação de um sistema informati\n   🏢 LIND CARD ADMINISTRADORA DE BENEFÍCIOS LTDA OBJETO: Gerenciamento do Abastecimento de comb | 📄 Lei Nº 14.133/2021\n📌 Em linguagem simples: Prorrogação de prazo ou ajuste de valor em um contrato já existente. Compra pública por disputa de menor preço pela internet.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1898",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_202605281437e41ea52203a0c455602e1a522b7d7ea8.pdf",
+      "valor_fmt": "R$ 25.500,00",
+      "valor_para": "contratação de Empresa Especializada em Prestação de Serviços de Instalação e Manutenção de Calhas e Rufos Para Executar Reparos no Telhado/Cobertura do C.C.I. – Centro d",
+      "data_dado": "28/12/2026 às 14h37",
+      "aviso": "",
+      "content_hash": "d8c6ea5753ba",
+      "status": "AUTOMÁTICO",
+      "created_at": "28/12/2026 14:38",
+      "message_id": 1765
     }
   },
   "viagens_cache": {
@@ -10786,7 +10807,7 @@
     "tarde": "2026-12-27",
     "noite": "2026-12-27"
   },
-  "aviso_varredura_id": 1729,
+  "aviso_varredura_id": 1766,
   "audios_enviados": [
     {
       "id": 1664,
@@ -10834,7 +10855,7 @@
       "em": "2026-12-28 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-28 14:30",
+  "ultima_varredura": "2026-12-28 14:38",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12398,7 +12419,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-28T14:30",
+    "ultima_analise": "2026-12-28T14:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -12423,7 +12444,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1764
+    "-1005740504197": 1768
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
