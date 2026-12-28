@@ -5305,8 +5305,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/procon-rj-encontra-irregularidades-na-venda-de-bacalhau/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/camara-aprova-cassacao-de-vereador-de-pirapozinho-por-suspeita-de-quebra-de-decoro-parlamentar.ghtml",
     "https://altapaulistanews.com.br/policia/fiscalizacao-de-criadouro-de-aves-silvestres-termina-com-apreensao-de-armas-e-materiais-de-caca-em-macatuba/",
     "https://altapaulistanews.com.br/saopaulo/governo-de-sp-investe-r-143-milhao-e-sao-luiz-do-paraitinga-ganha-casa-da-cultura/",
     "https://altapaulistanews.com.br/brasil/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa/",
@@ -5904,7 +5902,9 @@
     "https://altapaulistanews.com.br/brasil/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf/",
     "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-trafico-de-drogas-em-martinopolis/",
     "https://altapaulistanews.com.br/economia/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria/",
-    "https://altapaulistanews.com.br/policia/policia-rodoviaria-apreende-359-frascos-de-perfumes-avaliados-em-r-50-mil-em-barretos/"
+    "https://altapaulistanews.com.br/policia/policia-rodoviaria-apreende-359-frascos-de-perfumes-avaliados-em-r-50-mil-em-barretos/",
+    "https://altapaulistanews.com.br/brasil/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes/",
+    "https://altapaulistanews.com.br/geral/sp-global-tech-soma-r-1464-milhoes-em-negocios-projetados-e-conecta-startups-paulistas-a-mais-de-35-paises/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10823,7 +10823,7 @@
       "em": "2026-12-28 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-28 13:38",
+  "ultima_varredura": "2026-12-28 13:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
