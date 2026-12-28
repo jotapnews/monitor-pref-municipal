@@ -162,7 +162,8 @@
     "ac_b5cacfb171",
     "do_cf960cd0c4",
     "pncp_f937d90eec",
-    "covnot_idosode83anosmorrevítimadecomplicaçõesda"
+    "covnot_idosode83anosmorrevítimadecomplicaçõesda",
+    "do_e714751dea"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -275,7 +276,8 @@
     "ce605ca6a847",
     "d8c6ea5753ba",
     "293874aa1eaf",
-    "a69b43d73c49"
+    "a69b43d73c49",
+    "39b94a45abff"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2321,6 +2323,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "28/12/2026 17:24",
       "message_id": 1777
+    },
+    "do_e714751dea": {
+      "id": "do_e714751dea",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1713 — Junqueirópolis",
+      "resumo": "Resumo automático do PDF (2 páginas — não precisa abrir para entender):\n• TERMO DE COLABORAÇÃO\n• TERMO DE ADITAMENTO\n• TERMO DE ADITAMENTO N.º 001/2026 AO TERMO DE — COLABORAÇÃO N.º 020/2026\n• TERMO DE ADITAMENTO N.º 002/2026 AO TERMO DE — COLABORAÇÃO N.º 009/2026\n• EXTRATO DO TERMO ADITIVO Nº 250/2026\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 104.575,20 — para: prorrogar o contrato nº 032/2026 até 31 de dezembro de 2027\n   🏢 CONNECTA TELECOM INTERNET LTDA (Dracena/SP) | 📄 Extrato Do Termo Aditivo Nº 249/2026\n• R$ 30.119,04 — para: prorrogar o contrato nº 046/2026 até 31 de dezembro de 2027\n   🏢 CONNECTA TELECOM INTERNET LTDA (Dracena/SP) | 📄 Contrato Nº 046/2026\n👤 Nomes citados no PDF: Neto Furini (Elio Furini Neto)\n📌 Em linguagem simples: Contratação direta sem licitação dentro das hipóteses permitidas por lei. Prorrogação de prazo ou ajuste de valor em um contrato já existente.",
+      "fonte": "Diário Oficial de Junqueirópolis (Site Oficial)",
+      "link": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_2026372817265aab4fadfaa073258c3c479555388168.pdf",
+      "valor_fmt": "R$ 104.575,20",
+      "valor_para": "prorrogar o contrato nº 032/2026 até 31 de dezembro de 2027 — CONNECTA TELECOM INTERNET LTDA (Dracena/SP)",
+      "data_dado": "28/12/2026 às 17h30",
+      "aviso": "",
+      "content_hash": "39b94a45abff",
+      "status": "AUTOMÁTICO",
+      "created_at": "28/12/2026 17:31",
+      "message_id": 1780
     }
   },
   "viagens_cache": {
@@ -10852,7 +10873,7 @@
     "tarde": "2026-12-28",
     "noite": "2026-12-27"
   },
-  "aviso_varredura_id": 1778,
+  "aviso_varredura_id": 1781,
   "audios_enviados": [
     {
       "id": 1664,
@@ -10905,7 +10926,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 17:23",
+  "ultima_varredura": "2026-12-28 17:31",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12495,7 +12516,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1779
+    "-1005740504197": 1782
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
