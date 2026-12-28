@@ -3215,6 +3215,14 @@
       "data": "28/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7544/nao-descuide/",
       "visto_em": "28/12/2026 10:47"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Área rural",
+      "resumo": "Prefeitura intensifica recuperação de estradas rurais após período de chuvas em...",
+      "data": "28/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7545/area-rural/",
+      "visto_em": "28/12/2026 14:46"
     }
   ],
   "imprensa_news": [
@@ -5337,8 +5345,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/mulheres-de-15-49-anos-avaliam-saude-fisica-e-mental-como-muito-boa/",
-    "https://altapaulistanews.com.br/capital/forcas-de-seguranca-de-sp-realizam-595-operacoes-integradas-de-combate-ao-crime-organizado-no-estado/",
     "https://altapaulistanews.com.br/geral/roubos-caem-ao-menor-patamar-desde-2001-na-regiao-da-antiga-cracolandia-no-centro-de-sao-paulo/",
     "https://altapaulistanews.com.br/policia/1o-baep-desarticula-central-de-distribuicao-de-drogas-em-campinas/",
     "https://altapaulistanews.com.br/policia/mulher-denunciada-por-delivery-de-drogas-e-presa-em-ibirarema/",
@@ -5936,7 +5942,9 @@
     "https://altapaulistanews.com.br/brasil/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes/",
     "https://altapaulistanews.com.br/geral/sp-global-tech-soma-r-1464-milhoes-em-negocios-projetados-e-conecta-startups-paulistas-a-mais-de-35-paises/",
     "https://altapaulistanews.com.br/saopaulo/passageiros-da-cptm-tem-ate-31-de-dezembro-para-utilizar-bilhetes-magneticos/",
-    "https://altapaulistanews.com.br/policia/gate-resgata-gestante-e-filha-de-um-ano-mantidas-refens-pelo-marido-na-zona-sul-de-sao-paulo/"
+    "https://altapaulistanews.com.br/policia/gate-resgata-gestante-e-filha-de-um-ano-mantidas-refens-pelo-marido-na-zona-sul-de-sao-paulo/",
+    "https://altapaulistanews.com.br/geral/caminho-da-capacitacao-abre-inscricoes-para-mais-de-400-vagas-em-seis-municipios-na-grande-sp/",
+    "https://altapaulistanews.com.br/policia/policia-civil-prende-quatro-pessoas-em-operacao-contra-lavagem-de-dinheiro-do-trafico-no-interior-de-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10855,7 +10863,7 @@
       "em": "2026-12-28 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-28 14:38",
+  "ultima_varredura": "2026-12-28 14:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
