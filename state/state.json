@@ -5437,8 +5437,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/estrategia-de-resiliencia-climatica-de-sp-reune-r-29-bilhoes-em-investimentos-ate-2029/",
-    "https://altapaulistanews.com.br/policia/nota-de-pesar-cb-pm-divino/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/coleta-de-lixo-tem-alteracao-no-cronograma-devido-ao-fim-da-escala-6x1-em-presidente-epitacio-confira-mudanca.ghtml",
     "https://altapaulistanews.com.br/geral/sp-vacina-primeira-vez-mico/",
     "https://altapaulistanews.com.br/saopaulo/governo-de-sp-vai-ampliar-vacinacao-contra-a-mpox-apos-receber-3-mil-frascos-do-imunizante/",
@@ -6036,7 +6034,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/28/policia-investiga-denuncia-de-injuria-racial-sofrida-por-tecnico-de-enfermagem-na-santa-casa-de-prudente.ghtml",
     "https://altapaulistanews.com.br/geral/com-novos-radares-e-painel-integrado-tempo-para-defesa-civil-de-sp-decidir-alertas-cai-de-4-minutos-para-menos-de-1/",
     "https://altapaulistanews.com.br/brasil/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba/",
-    "https://altapaulistanews.com.br/economia/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos/"
+    "https://altapaulistanews.com.br/economia/aeroporto-campo-de-marte-retoma-voos-comerciais-apos-90-anos/",
+    "https://altapaulistanews.com.br/policia/pm-de-sp-resgata-familia-e-cachorro-ilhados-em-alagamento-na-zona-norte-da-capital/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/28/homem-e-preso-suspeito-de-usar-fotos-de-familiares-para-cobrar-falsa-divida-de-r-43-milhoes-no-interior-de-sp.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10978,7 +10978,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 19:43",
+  "ultima_varredura": "2026-12-28 19:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
