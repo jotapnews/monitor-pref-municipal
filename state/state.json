@@ -5305,7 +5305,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/pm-prende-traficante-com-mais-de-120-porcoes-de-drogas-em-barueri/",
     "https://altapaulistanews.com.br/saopaulo/biblioteca-parque-villa-lobos-e-eleita-a-32a-melhor-do-planeta-em-ranking-internacional/",
     "https://altapaulistanews.com.br/brasil/procon-rj-encontra-irregularidades-na-venda-de-bacalhau/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/camara-aprova-cassacao-de-vereador-de-pirapozinho-por-suspeita-de-quebra-de-decoro-parlamentar.ghtml",
@@ -5904,7 +5903,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/28/video-mau-tempo-altera-rota-de-aviao-e-forca-o-pouso-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/brasil/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba/",
     "https://altapaulistanews.com.br/brasil/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf/",
-    "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-trafico-de-drogas-em-martinopolis/"
+    "https://altapaulistanews.com.br/policia/policia-militar-prende-homem-por-trafico-de-drogas-em-martinopolis/",
+    "https://altapaulistanews.com.br/economia/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10823,7 +10823,7 @@
       "em": "2026-12-28 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-28 13:08",
+  "ultima_varredura": "2026-12-28 13:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
