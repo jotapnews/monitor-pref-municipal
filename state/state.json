@@ -5365,7 +5365,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/policia-prende-mais-quatro-suspeitos-de-sequestro-de-homem-colocado-em-porta-malas-em-mogi-das-cruzes/",
     "https://altapaulistanews.com.br/saopaulo/curso-qualifica-estetica/",
     "https://altapaulistanews.com.br/brasil/caso-master-pf-prende-empresario-ligado-ibaneis-e-vorcaro/",
     "https://altapaulistanews.com.br/social/bom-prato-oferece-almoco-especial-de-natal-por-r-1-em-todas-as-unidades-fixas/",
@@ -5964,7 +5963,8 @@
     "https://altapaulistanews.com.br/economia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economico/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-entrega-condominio-para-idosos-em-situacao-de-vulnerabilidade-em-rio-claro/",
     "https://altapaulistanews.com.br/brasil/anvisa-proibe-bioestimulador-de-colageno-falsificado/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/28/corpo-de-morador-de-santo-anastacio-e-encontrado-apos-barco-virar-em-rio-de-bataguassu.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/28/corpo-de-morador-de-santo-anastacio-e-encontrado-apos-barco-virar-em-rio-de-bataguassu.ghtml",
+    "https://altapaulistanews.com.br/policia/policiais-militares-resgatam-mae-filha-e-cachorro-ilhados-durante-alagamento-na-zona-norte-de-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -10888,7 +10888,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 17:08",
+  "ultima_varredura": "2026-12-28 17:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
