@@ -161,7 +161,8 @@
     "vt_6154a94fd4",
     "ac_b5cacfb171",
     "do_cf960cd0c4",
-    "pncp_f937d90eec"
+    "pncp_f937d90eec",
+    "covnot_idosode83anosmorrevítimadecomplicaçõesda"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -273,7 +274,8 @@
     "6cf14764b80d",
     "ce605ca6a847",
     "d8c6ea5753ba",
-    "293874aa1eaf"
+    "293874aa1eaf",
+    "a69b43d73c49"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2304,6 +2306,21 @@
       "status": "AUTOMÁTICO",
       "created_at": "28/12/2026 16:32",
       "message_id": 1774
+    },
+    "covnot_idosode83anosmorrevítimadecomplicaçõesda": {
+      "id": "covnot_idosode83anosmorrevítimadecomplicaçõesda",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (Ifronteira)",
+      "titulo": "Idoso de 83 anos morre vítima de complicações da Covid-19 em Dracena",
+      "resumo": "📰 Segundo Ifronteira: Idoso de 83 anos morre vítima de complicações da Covid-19 em Dracena\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "Ifronteira (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEMxa29UbVlqWVVzNTBhMk9TZlViOEY5VWcwRmtCUWctMzVtMDAyWWFjd0N2bEMtSFhWU0kyd0MzM3B3YWd1SkkzenEtb1ZiZnZYNUk1bHEtMExnZzhLUndjQ3AxZmpJbU1JWGhUV1lGVXIzRWZlRGlPOFBYSjViWHk2Tmk0bEhaNkZqbDBJNjljU2RoekZMdFRESmJNeWsyUWtwanVn?oc=5",
+      "data_dado": "28/12/2026 17:12",
+      "content_hash": "a69b43d73c49",
+      "status": "AUTOMÁTICO",
+      "created_at": "28/12/2026 17:24",
+      "message_id": 1777
     }
   },
   "viagens_cache": {
@@ -10835,7 +10852,7 @@
     "tarde": "2026-12-28",
     "noite": "2026-12-27"
   },
-  "aviso_varredura_id": 1775,
+  "aviso_varredura_id": 1778,
   "audios_enviados": [
     {
       "id": 1664,
@@ -10888,7 +10905,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 17:16",
+  "ultima_varredura": "2026-12-28 17:23",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12452,7 +12469,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-28T17:15",
+    "ultima_analise": "2026-12-28T17:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -12469,7 +12486,8 @@
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
     "dracenaconfirmamorteporcovid19ministériodasaúdereforçavacinaçãosaúdenotícias",
-    "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina"
+    "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina",
+    "idosode83anosmorrevítimadecomplicaçõesdacovid19emdracena"
   ],
   "covid_noticias_iniciado": true,
   "concursos_vistos": [
@@ -12477,7 +12495,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1776
+    "-1005740504197": 1779
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
