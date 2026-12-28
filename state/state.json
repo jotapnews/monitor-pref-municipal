@@ -163,7 +163,8 @@
     "do_cf960cd0c4",
     "pncp_f937d90eec",
     "covnot_idosode83anosmorrevítimadecomplicaçõesda",
-    "do_e714751dea"
+    "do_e714751dea",
+    "covnot_osvaldocruzconfirmatrêsmortesporcovid19e"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -277,7 +278,8 @@
     "d8c6ea5753ba",
     "293874aa1eaf",
     "a69b43d73c49",
-    "39b94a45abff"
+    "39b94a45abff",
+    "3435dc6cbec8"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2342,6 +2344,21 @@
       "status": "AUTOMÁTICO",
       "created_at": "28/12/2026 17:31",
       "message_id": 1780
+    },
+    "covnot_osvaldocruzconfirmatrêsmortesporcovid19e": {
+      "id": "covnot_osvaldocruzconfirmatrêsmortesporcovid19e",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (Siga Mais)",
+      "titulo": "Osvaldo Cruz confirma três mortes por Covid-19 em dez dias; Dracena também registra óbito",
+      "resumo": "📰 Segundo Siga Mais: Osvaldo Cruz confirma três mortes por Covid-19 em dez dias; Dracena também registra óbito\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "Siga Mais (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGNha1FxVGVGc3NGU0ZoQVZlS0xzdFNBaDA2eXZmRThGeC1kbnRfWXVCMmRzMS1wdHhQamZ2Q0xqNnhaTnduaGI4NWlyVGpkUnc2RW5iVTdhdDJ6MXFEQ1VDb3I0Qm5CY0ZKeVdRSC1qX3VuVTFxcWJBcUZIWkdRejRHbDlmWl9nOFRReWZRQ0dNT2RnM1ROQmhyQWx1X3Z0VXJrV21lU1FUakJvdC1UY0kybEFtU1NhUE5sNktSOU9vMmhVd0tv?oc=5",
+      "data_dado": "28/12/2026 18:12",
+      "content_hash": "3435dc6cbec8",
+      "status": "AUTOMÁTICO",
+      "created_at": "28/12/2026 18:16",
+      "message_id": 1787
     }
   },
   "viagens_cache": {
@@ -10891,7 +10908,7 @@
     "tarde": "2026-12-28",
     "noite": "2026-12-27"
   },
-  "aviso_varredura_id": 1781,
+  "aviso_varredura_id": 1788,
   "audios_enviados": [
     {
       "id": 1664,
@@ -10944,7 +10961,7 @@
       "em": "2026-12-28 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-28 18:08",
+  "ultima_varredura": "2026-12-28 18:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12526,7 +12543,8 @@
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
     "dracenaconfirmamorteporcovid19ministériodasaúdereforçavacinaçãosaúdenotícias",
     "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina",
-    "idosode83anosmorrevítimadecomplicaçõesdacovid19emdracena"
+    "idosode83anosmorrevítimadecomplicaçõesdacovid19emdracena",
+    "osvaldocruzconfirmatrêsmortesporcovid19emdezdiasdracenatambémregistraóbito"
   ],
   "covid_noticias_iniciado": true,
   "concursos_vistos": [
@@ -12534,7 +12552,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1782
+    "-1005740504197": 1789
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
