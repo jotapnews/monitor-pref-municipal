@@ -12,14 +12,15 @@
             "do_723010bacb",
             "do_4d9aaaca05",
             "do_e1b9955d62",
-            "do_cce87b1256"
+            "do_cce87b1256",
+            "do_e714751dea"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "40e88df621104b23ed9b5131162b76ad77ebb410",
+          "sig": "372839e66cb64e8bfdc3f33f84e604842fb34cdd",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1126,11 +1127,12 @@
           "pub_8b99dd44c3c9",
           "res_bdc5425d1090",
           "res_ca5e23162192",
-          "res_7fe24b58f804"
+          "res_7fe24b58f804",
+          "27e8e6c98502"
         ],
         "dia": "2026-12-28",
-        "n_dia": 0,
-        "ultimo": "2026-12-23T17:17:22.615559-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-28T17:33:49.534042-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1299,6 +1301,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
               }
             ]
+          },
+          "connectatele": {
+            "empresa": "CONNECTA TELECOM INTERNET LTDA",
+            "primeira_vez": "28/12/2026",
+            "vezes": 1,
+            "total_acumulado": 134694.24,
+            "ultimos": [
+              {
+                "data": "28/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 134694.24,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819"
+              }
+            ]
           }
         }
       },
@@ -1346,7 +1362,8 @@
         "www.pesmodding.com/2026/12/sp-football-life-2027-evolve-shooting.html",
         "https://sharemods.com/28r6qjhyahkn/Evolve_Shooting_Mod_V1.zip.html",
         "https://ko-fi.com/s/30cdebd0e0",
-        "www.dracena.sp.gov.br:1898"
+        "www.dracena.sp.gov.br:1898",
+        "www.junqueiropolis.sp.gov.br:1819"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1382,7 +1399,8 @@
         "b7489cd42afe",
         "3b6b3839205a",
         "b054ffbc4e43",
-        "bff4501357bc"
+        "bff4501357bc",
+        "982b6107cb85"
       ]
     },
     "-1005740504197": {
@@ -1396,14 +1414,15 @@
             "do_723010bacb",
             "do_4d9aaaca05",
             "do_e1b9955d62",
-            "do_cce87b1256"
+            "do_cce87b1256",
+            "do_e714751dea"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "0e5151b34e2a89a597340e18b9214af3350dcd69",
+          "sig": "ae4327c5cc6241d0bb2be3ceedf49486725ea607",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1600,11 +1619,12 @@
           "res_110e95c5cc63",
           "res_bdc5425d1090",
           "res_ca5e23162192",
-          "res_7fe24b58f804"
+          "res_7fe24b58f804",
+          "27e8e6c98502"
         ],
         "dia": "2026-12-28",
-        "n_dia": 0,
-        "ultimo": "2026-12-23T17:17:22.615559-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-28T17:33:49.534042-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1773,6 +1793,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
               }
             ]
+          },
+          "connectatele": {
+            "empresa": "CONNECTA TELECOM INTERNET LTDA",
+            "primeira_vez": "28/12/2026",
+            "vezes": 1,
+            "total_acumulado": 134694.24,
+            "ultimos": [
+              {
+                "data": "28/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 134694.24,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819"
+              }
+            ]
           }
         },
         "limite_dia": 30
@@ -1856,7 +1890,8 @@
         "www.dracena.sp.gov.br:1896",
         "www.dracena.sp.gov.br:1897",
         "www.junqueiropolis.sp.gov.br:1818",
-        "www.dracena.sp.gov.br:1898"
+        "www.dracena.sp.gov.br:1898",
+        "www.junqueiropolis.sp.gov.br:1819"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1880,7 +1915,8 @@
         "0b008493fd8d",
         "9b0a144c68a0",
         "ee655f533240",
-        "bff4501357bc"
+        "bff4501357bc",
+        "982b6107cb85"
       ]
     },
     "551453458": {
@@ -1890,7 +1926,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "fe0e0a61b7295f4b0f1ac6d4755f10f4d9f1e5ba",
+          "sig": "2ca78f295be6c288276f36d0fe094280808d5709",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2984,11 +3020,12 @@
           "res_110e95c5cc63",
           "res_bdc5425d1090",
           "res_ca5e23162192",
-          "res_7fe24b58f804"
+          "res_7fe24b58f804",
+          "27e8e6c98502"
         ],
         "dia": "2026-12-28",
-        "n_dia": 0,
-        "ultimo": "2026-12-23T17:17:22.615559-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-28T17:33:49.534042-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -3155,6 +3192,20 @@
                 "cidade": "junqueiropolis",
                 "valor": 124474.0,
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
+              }
+            ]
+          },
+          "connectatele": {
+            "empresa": "CONNECTA TELECOM INTERNET LTDA",
+            "primeira_vez": "28/12/2026",
+            "vezes": 1,
+            "total_acumulado": 134694.24,
+            "ultimos": [
+              {
+                "data": "28/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 134694.24,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819"
               }
             ]
           }
@@ -5376,7 +5427,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "8793019ae0bb7b804ad712f3df1426e4c8d2dadf",
+          "sig": "79658c3d616092b8056426e48e8fca3fcd7dbbdf",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5882,7 +5933,8 @@
             "www.junqueiropolis.sp.gov.br:1816",
             "www.junqueiropolis.sp.gov.br:2176",
             "www.junqueiropolis.sp.gov.br:1817",
-            "www.junqueiropolis.sp.gov.br:1818"
+            "www.junqueiropolis.sp.gov.br:1818",
+            "www.junqueiropolis.sp.gov.br:1819"
           ],
           "links": {}
         },
@@ -5890,7 +5942,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "ba73d46606a201cda2777fee6b10a0e94380c8ad",
+          "sig": "6b7de03bd4d40c1c38cba3adabf26342a3bbaf3a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6380,7 +6432,8 @@
             "www.junqueiropolis.sp.gov.br:1816",
             "www.junqueiropolis.sp.gov.br:2176",
             "www.junqueiropolis.sp.gov.br:1817",
-            "www.junqueiropolis.sp.gov.br:1818"
+            "www.junqueiropolis.sp.gov.br:1818",
+            "www.junqueiropolis.sp.gov.br:1819"
           ],
           "links": {}
         },
@@ -6388,7 +6441,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "a05c84fab4535316e27d44a464be1a3f5ab38d34",
+          "sig": "65dc000cbaf33911f2605cfe9b55b5a70a4e719a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6974,11 +7027,12 @@
           "res_110e95c5cc63",
           "res_bdc5425d1090",
           "res_ca5e23162192",
-          "res_7fe24b58f804"
+          "res_7fe24b58f804",
+          "27e8e6c98502"
         ],
         "dia": "2026-12-28",
-        "n_dia": 0,
-        "ultimo": "2026-12-23T17:17:22.615559-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-28T17:33:49.534042-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -7215,6 +7269,20 @@
                 "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1813"
               }
             ]
+          },
+          "connectatele": {
+            "empresa": "CONNECTA TELECOM INTERNET LTDA",
+            "primeira_vez": "28/12/2026",
+            "vezes": 1,
+            "total_acumulado": 134694.24,
+            "ultimos": [
+              {
+                "data": "28/12/2026",
+                "cidade": "junqueiropolis",
+                "valor": 134694.24,
+                "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819"
+              }
+            ]
           }
         }
       },
@@ -7265,7 +7333,8 @@
         "www.dracena.sp.gov.br:1896",
         "www.dracena.sp.gov.br:1897",
         "www.junqueiropolis.sp.gov.br:1818",
-        "www.dracena.sp.gov.br:1898"
+        "www.dracena.sp.gov.br:1898",
+        "www.junqueiropolis.sp.gov.br:1819"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -7302,7 +7371,8 @@
         "a1bc22cca2cd",
         "100ad38f3dc7",
         "7d7ee01eb07b",
-        "bff4501357bc"
+        "bff4501357bc",
+        "49092aca58bd"
       ]
     },
     "531564959": {
@@ -9049,12 +9119,73 @@
         ]
       },
       "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1819",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_2026372817265aab4fadfaa073258c3c479555388168.pdf",
+      "data": "",
+      "edicao": "1713",
+      "valores": [
+        {
+          "valor": "R$ 104.575,20",
+          "valor_num": 104575.2,
+          "para": "prorrogar o contrato nº 032/2026 até 31 de dezembro de 2027",
+          "empresa": "CONNECTA TELECOM INTERNET LTDA (Dracena/SP)",
+          "ato": "Extrato Do Termo Aditivo Nº 249/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 032/2026 até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 155/2025",
+            "reajuste": "4,58% pelo IPCA (inflação)",
+            "assinatura": "23/12/2026",
+            "setor": "Diretor Administrativo"
+          }
+        },
+        {
+          "valor": "R$ 30.119,04",
+          "valor_num": 30119.04,
+          "para": "prorrogar o contrato nº 046/2026 até 31 de dezembro de 2027",
+          "empresa": "CONNECTA TELECOM INTERNET LTDA (Dracena/SP)",
+          "ato": "Contrato Nº 046/2026",
+          "objeto": "Fica alterada a Cláusula Décima do Termo de Colaboração n.º 020/2026, de 14 de julho de 2026. Assinatura: 28/12/2026. ELIO FURINI NETO Prefeito Municipal TERMO DE ADITAMENTO N.º 002/2026 AO TERMO DE COLABORAÇÃO N.º 009/2026 Concedente: Prefeitura Municipal de Junqueirópolis - CNPJ: 44.881.449/0001-8",
+          "extrato": {
+            "reajuste": "4,58% pelo IPCA (inflação)",
+            "itens_det": [
+              {
+                "qtd": "12",
+                "un": "meses",
+                "produto": "serviço de disponibilização",
+                "marca": "",
+                "preco_antes": "550,00",
+                "preco_novo": "575,19"
+              }
+            ],
+            "itens": "serviço de disponibilização",
+            "assinatura": "23/12/2026",
+            "setor": "Diretor Administrativo"
+          }
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Termo De Colaboração Termo De Aditamento Termo De Aditamento N.º 001/2026 Ao Termo De Cola: Concedente: Prefeitura Municipal de Junqueirópolis - CNPJ: 44.881.449/0001-81",
+          "Termo De Aditamento N.º 002/2026 Ao Termo De Colaboração N.º 009/2026: Concedente: Prefeitura Municipal de Junqueirópolis - CNPJ: 44.881.449/0001-81",
+          "Contratos Extrato De Termo Aditivo Extrato Do Termo Aditivo Nº 250/2026 Pregão Eletrônico : – PROCESSO Nº 211/2025 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo Nº 249/2026 Pregão Eletrônico Nº 155/2025: – PROCESSO Nº 212/2025 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Contrato Dispensa De Licitação Nº 3628/2026 - Processo Nº 155/2026 Resumo De Contrato Nº 3: Contratante: Prefeitura Municipal de Junqueirópolis/SP Contratada: 52.205.113 RENAN VINICIUS TOMAZ MONTEIRO- Junqueirópolis/SP. Valor Total (R$): 13.000,00 Objeto: presta",
+          "Edital De Convocação Nº 06/2026 Edital De Convocação Nº 06/2026 A: Prefeitura Municipal do Município de Junqueirópolis CONVOCA os candidatos aprovados no Concurso Público 01/2026, realizado nos dias 23 e 30 de agosto de 2026 e 06 de sete"
+        ],
+        "valores": [
+          "R$ 30.119,04 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 046/2026 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 104.575,20 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 032/2026 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de"
+        ]
+      },
+      "v": 5
     }
   },
   "menu_ids": {
-    "-1005740504197": 1769,
-    "-5550199099": 724,
-    "551453458": 723,
+    "-1005740504197": 1786,
+    "-5550199099": 730,
+    "551453458": 728,
     "-5429060426": 612
   }
 }
