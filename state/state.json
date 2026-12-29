@@ -165,7 +165,8 @@
     "covnot_idosode83anosmorrevítimadecomplicaçõesda",
     "do_e714751dea",
     "covnot_osvaldocruzconfirmatrêsmortesporcovid19e",
-    "covnot_dracenachegaa446casosdecovid19econfirmas"
+    "covnot_dracenachegaa446casosdecovid19econfirmas",
+    "covnot_covid19avançaemosvaldocruzemortestambéms"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -281,7 +282,8 @@
     "a69b43d73c49",
     "39b94a45abff",
     "3435dc6cbec8",
-    "62433d64d638"
+    "62433d64d638",
+    "573f2d51c73a"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2376,6 +2378,21 @@
       "status": "AUTOMÁTICO",
       "created_at": "28/12/2026 19:07",
       "message_id": 1790
+    },
+    "covnot_covid19avançaemosvaldocruzemortestambéms": {
+      "id": "covnot_covid19avançaemosvaldocruzemortestambéms",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (Impacto Notícias)",
+      "titulo": "Covid-19 avança em Osvaldo Cruz e mortes também são confirmadas em Dracena",
+      "resumo": "📰 Segundo Impacto Notícias: Covid-19 avança em Osvaldo Cruz e mortes também são confirmadas em Dracena\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "Impacto Notícias (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3g0b1lSTmo0c3RoZHE4c2JwdVdrQ1EtdUVld25sV1l3N2VRZ1psU0VNMnZnQlI4dmJ5XzU4UEtLMHpVMzYxUk5FRmlVNjBpQ2RXclJUQTYwZDNNVjlkaVpONGsxU0NRbXZRNzliajBsaDhQTjB3QVV0ZU1NU0ZBek9Wc2ZwbFpjbnoyZnBMenBTd2Vqb05OM0EtbktLU3pFMEtSN3dYWnEyRDlFc3RGNnhfOFJ0WjBiRFE?oc=5",
+      "data_dado": "29/12/2026 08:39",
+      "content_hash": "573f2d51c73a",
+      "status": "AUTOMÁTICO",
+      "created_at": "29/12/2026 08:47",
+      "message_id": 1803
     }
   },
   "viagens_cache": {
@@ -11043,7 +11060,7 @@
     "tarde": "2026-12-28",
     "noite": "2026-12-28"
   },
-  "aviso_varredura_id": 1791,
+  "aviso_varredura_id": 1804,
   "audios_enviados": [
     {
       "id": 1698,
@@ -11091,7 +11108,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 08:39",
+  "ultima_varredura": "2026-12-29 08:47",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12675,7 +12692,8 @@
     "oestepaulistaregistranovasmortesporcovid19emdracenaeadamantina",
     "idosode83anosmorrevítimadecomplicaçõesdacovid19emdracena",
     "osvaldocruzconfirmatrêsmortesporcovid19emdezdiasdracenatambémregistraóbito",
-    "dracenachegaa446casosdecovid19econfirmasegundamortepeladoençaem2026"
+    "dracenachegaa446casosdecovid19econfirmasegundamortepeladoençaem2026",
+    "covid19avançaemosvaldocruzemortestambémsãoconfirmadasemdracena"
   ],
   "covid_noticias_iniciado": true,
   "concursos_vistos": [
@@ -12683,7 +12701,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1802
+    "-1005740504197": 1805
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
