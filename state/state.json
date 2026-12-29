@@ -5825,9 +5825,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/",
-    "https://altapaulistanews.com.br/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo/",
-    "https://altapaulistanews.com.br/brasil/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-anuncia-2-700-moradias-para-familias-de-areas-de-varzea-em-itaquaquecetuba/",
     "https://altapaulistanews.com.br/policia/pm-apreende-41-quilos-de-metanfetamina-avaliados-em-mais-de-r-1-milhao-na-zona-sul-de-sao-paulo/",
     "https://altapaulistanews.com.br/economia/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria/",
@@ -6424,7 +6421,10 @@
     "https://www.panoramadanoticia.com/goias-amplia-participacao-de-estudantes-em-olimpiadas-cientificas-e-concursos-em-2026",
     "https://www.panoramadanoticia.com/governo-de-goias-entrega-mais-de-31-mil-oculos-a-estudantes-da-rede-publica",
     "https://www.panoramadanoticia.com/governo-de-goias-fortalece-rede-de-hemocentros-com-mais-de-r-17-milhoes-em-investimentos",
-    "https://www.panoramadanoticia.com/governo-de-goias-qualifica-mais-de-29-mil-pessoas-para-fortalecer-o-sus"
+    "https://www.panoramadanoticia.com/governo-de-goias-qualifica-mais-de-29-mil-pessoas-para-fortalecer-o-sus",
+    "https://altapaulistanews.com.br/saopaulo/defesa-civil-de-sp-monitora-onda-de-calor-e-alerta-para-possibilidade-de-novo-recorde-historico-de-temperatura-na-capital/",
+    "https://altapaulistanews.com.br/brasil/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina/",
+    "https://www.panoramadanoticia.com/governo-de-goias-promove-leilao-de-193-veiculos-da-frota-estadual"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11370,7 +11370,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 18:22",
+  "ultima_varredura": "2026-12-29 18:29",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12934,7 +12934,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-29T18:17",
+    "ultima_analise": "2026-12-29T18:32",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
