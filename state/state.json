@@ -5547,8 +5547,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/desaparecido-desde-domingo-homem-e-resgatado-de-telhado-pela-pm-e-reencontra-os-pais-em-sp/",
-    "https://altapaulistanews.com.br/geral/feirao-casa-paulista-disponibiliza-mais-de-r-67-milhoes-em-subsidios-para-apoiar-familias-na-compra-do-primeiro-imovel-em-mais-de-dez-municipios/",
     "https://altapaulistanews.com.br/brasil/homicidio-e-feminicidio-registram-queda-em-2026-aponta-ministerio/",
     "https://altapaulistanews.com.br/economia/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas/",
     "https://altapaulistanews.com.br/brasil/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets/",
@@ -6146,7 +6144,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-taciba-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rosana-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rosana-sp-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ribeirao-dos-indios-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rancharia-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11078,7 +11078,7 @@
       "em": "2026-12-28 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-29 06:32",
+  "ultima_varredura": "2026-12-29 06:39",
   "instagram": {
     "vistos": [
       "18091356485703234",
