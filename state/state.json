@@ -5677,8 +5677,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-taciba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rinopolis-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sandovalina-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
@@ -6276,7 +6274,9 @@
     "https://altapaulistanews.com.br/geral/agenda-viva-sp-destaca-oficinas-espetaculos-games-e-atracoes-culturais-para-toda-a-familia-nesta-semana/",
     "https://altapaulistanews.com.br/saopaulo/sp-lanca-portal-gratuito-com-curso-e-ferramentas-para-adequar-o-agro-a-lei-antidesmatamento-da-uniao-europeia/",
     "https://altapaulistanews.com.br/brasil/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno/",
-    "https://altapaulistanews.com.br/policia/pm-de-sp-prorroga-inscricoes-para-concurso-com-2-mil-vagas-de-soldado/"
+    "https://altapaulistanews.com.br/policia/pm-de-sp-prorroga-inscricoes-para-concurso-com-2-mil-vagas-de-soldado/",
+    "https://altapaulistanews.com.br/brasil/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana/",
+    "https://altapaulistanews.com.br/geral/registros-de-produtores-artesanais-crescem-quase-sete-vezes-em-quatro-anos-em-sao-paulo/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11213,7 +11213,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 10:08",
+  "ultima_varredura": "2026-12-29 10:15",
   "instagram": {
     "vistos": [
       "18091356485703234",
