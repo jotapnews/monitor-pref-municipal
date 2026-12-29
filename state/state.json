@@ -167,7 +167,8 @@
     "covnot_osvaldocruzconfirmatrêsmortesporcovid19e",
     "covnot_dracenachegaa446casosdecovid19econfirmas",
     "covnot_covid19avançaemosvaldocruzemortestambéms",
-    "ac_d740ae7f4b"
+    "ac_d740ae7f4b",
+    "covnot_oestepaulistaconfirmaquatromortesporcovi"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -285,7 +286,8 @@
     "3435dc6cbec8",
     "62433d64d638",
     "573f2d51c73a",
-    "dcb528bb65a7"
+    "dcb528bb65a7",
+    "5e27d38f65f4"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2411,6 +2413,21 @@
       "status": "AUTOMÁTICO",
       "created_at": "29/12/2026 09:02",
       "message_id": 1806
+    },
+    "covnot_oestepaulistaconfirmaquatromortesporcovi": {
+      "id": "covnot_oestepaulistaconfirmaquatromortesporcovi",
+      "priority": 2,
+      "etiqueta": "🦠 COVID — DRACENA — NA IMPRENSA",
+      "tag_header": "🔵 [DRACENA] 🦠 COVID — NOTÍCIA (G1)",
+      "titulo": "Oeste Paulista confirma quatro mortes por Covid-19 em Dracena e Osvaldo Cruz",
+      "resumo": "📰 Segundo G1: Oeste Paulista confirma quatro mortes por Covid-19 em Dracena e Osvaldo Cruz\n🩺 Com sintomas: máscara perto de outras pessoas, procure a unidade de saúde e mantenha a vacina em dia.",
+      "fonte": "G1 (imprensa)",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTGViekkwN2ZxNjdiNkd5U1R6NmVBT1VsQktZZWc2N09sdXhidjVVWThMajZ2UE9SNG1PWlFIeTljTVN1N2Q0ZllHNktZekwtUW9Jb1ZfN0xTSHdiNGd4ZFYtLTZIcEMxTWZqbUxXQnJIeVpUWjR1MjV0Y0JpbnpHcDVDcmVwQUp2a2MyOXhSMVpVeDcwQ28zazhOUFlicmVZdjVSTGN0bmUza3N3bkUzcjBjeEYxNGkzc2QxZno1NEdvb3BrN2YxeWktS29uY29TcUNJRmpfRW5waHRkbDZpdGwwNndzRkc4enhqZ1V30gH8AUFVX3lxTFBhc3FiMndHdzJ4N25qYkUzNTJwOENIZ3A4QmxENHltZGV2UExPbDlIczBTbjBZTmtkYnVuM2preElYX2RnMkwzeG1nWHRRX3VYWFl2emxzY24zYnk5MFk0OGJ4QmY3aW51dlFjRDVWbDdxdzk2and4dHU2ZjhzVW90dTUwcEJ5T1I3STNodS1YZmVIbUNTTU9OYzEwd0JUcHNEVkZNaEhUV3Z3cWc5bGpmNU9Gb1RKQ1ZOUGhrdkNMRVJCeGMyM0xLNHViSmRZOXdYYWJOUG4zZEZRWXN4dUhFSjFobzVqbTBaaE5Bb3ljR1Jac2V0anJ2MGIzRg?oc=5",
+      "data_dado": "29/12/2026 08:39",
+      "content_hash": "5e27d38f65f4",
+      "status": "AUTOMÁTICO",
+      "created_at": "29/12/2026 09:17",
+      "message_id": 1809
     }
   },
   "viagens_cache": {
@@ -5590,8 +5607,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-taciba-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
@@ -6189,7 +6204,9 @@
     "https://altapaulistanews.com.br/saopaulo/siga-facil-saiba-como-pagar-as-tarifas-dos-porticos-eletronicos-das-rodovias-de-sp-com-seguranca/",
     "https://altapaulistanews.com.br/brasil/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim/",
     "https://altapaulistanews.com.br/policia/policia-ambiental-prende-homem-por-posse-ilegal-de-arma-de-fogo-em-paranapua/",
-    "https://altapaulistanews.com.br/geral/agenda-viva-sp-destaca-oficinas-espetaculos-games-e-atracoes-culturais-para-toda-a-familia-nesta-semana/"
+    "https://altapaulistanews.com.br/geral/agenda-viva-sp-destaca-oficinas-espetaculos-games-e-atracoes-culturais-para-toda-a-familia-nesta-semana/",
+    "https://altapaulistanews.com.br/saopaulo/sp-lanca-portal-gratuito-com-curso-e-ferramentas-para-adequar-o-agro-a-lei-antidesmatamento-da-uniao-europeia/",
+    "https://altapaulistanews.com.br/brasil/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11078,7 +11095,7 @@
     "tarde": "2026-12-28",
     "noite": "2026-12-28"
   },
-  "aviso_varredura_id": 1807,
+  "aviso_varredura_id": 1810,
   "audios_enviados": [
     {
       "id": 1698,
@@ -11126,7 +11143,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 09:09",
+  "ultima_varredura": "2026-12-29 09:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12711,7 +12728,8 @@
     "idosode83anosmorrevítimadecomplicaçõesdacovid19emdracena",
     "osvaldocruzconfirmatrêsmortesporcovid19emdezdiasdracenatambémregistraóbito",
     "dracenachegaa446casosdecovid19econfirmasegundamortepeladoençaem2026",
-    "covid19avançaemosvaldocruzemortestambémsãoconfirmadasemdracena"
+    "covid19avançaemosvaldocruzemortestambémsãoconfirmadasemdracena",
+    "oestepaulistaconfirmaquatromortesporcovid19emdracenaeosvaldocruz"
   ],
   "covid_noticias_iniciado": true,
   "concursos_vistos": [
@@ -12719,7 +12737,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1808
+    "-1005740504197": 1811
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
