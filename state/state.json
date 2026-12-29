@@ -5547,8 +5547,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares/",
-    "https://altapaulistanews.com.br/brasil/novas-manchas-de-oleo-devem-chegar-ao-litoral-da-paraiba/",
     "https://altapaulistanews.com.br/brasil/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz/",
     "https://altapaulistanews.com.br/brasil/inscricoes-para-o-sisu-2027-estarao-abertas-de-19-23-de-janeiro/",
     "https://altapaulistanews.com.br/brasil/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox/",
@@ -6146,7 +6144,9 @@
     "https://altapaulistanews.com.br/agronegocio/com-apoio-do-governo-de-sp-produtores-rurais-realizam-mais-de-7-mil-analises-de-solo-para-elevar-a-produtividade-no-campo/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/29/estudantes-do-interior-de-sp-descobrem-tres-novos-asteroides-e-sao-premiados-resultado-dos-nossos-esforcos.ghtml",
     "https://altapaulistanews.com.br/policia/policia-militar-apreende-mais-de-550-porcoes-de-drogas-durante-operacao-na-zona-oeste-da-capital/",
-    "https://altapaulistanews.com.br/geral/policia-militar-recaptura-121-beneficiados-pela-saida-temporaria-de-fim-de-ano-em-sp/"
+    "https://altapaulistanews.com.br/geral/policia-militar-recaptura-121-beneficiados-pela-saida-temporaria-de-fim-de-ano-em-sp/",
+    "https://altapaulistanews.com.br/saopaulo/siga-facil-saiba-como-pagar-as-tarifas-dos-porticos-eletronicos-das-rodovias-de-sp-com-seguranca/",
+    "https://altapaulistanews.com.br/brasil/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11078,7 +11078,7 @@
       "em": "2026-12-28 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-29 08:10",
+  "ultima_varredura": "2026-12-29 08:17",
   "instagram": {
     "vistos": [
       "18091356485703234",
