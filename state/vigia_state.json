@@ -15,14 +15,15 @@
             "do_cce87b1256",
             "do_e714751dea",
             "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil/",
-            "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5"
+            "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
+            "do_f96d0764a7"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "b8db9b8608fc229f7a3865fbcd24291ba9197ecf",
+          "sig": "44fdfb0a2d31bb2c8a8294f92dcb901b57efca18",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1374,7 +1375,8 @@
         "www.pesmodding.com/2026/12/controller-overlay-for-pes-2021-and-sp.html",
         "https://github.com/KillianTR/controller-overlay-pes2021",
         "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
-        "www.dracena.sp.gov.br:1899"
+        "www.dracena.sp.gov.br:1899",
+        "www.junqueiropolis.sp.gov.br:1820"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1416,7 +1418,8 @@
         "77fef1bf15b3",
         "7bde39fa606b",
         "9bc9f65550d5",
-        "7330e547585d"
+        "7330e547585d",
+        "db0aa5003366"
       ]
     },
     "-1005740504197": {
@@ -1433,14 +1436,15 @@
             "do_cce87b1256",
             "do_e714751dea",
             "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil/",
-            "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5"
+            "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
+            "do_f96d0764a7"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "9d6b510956c1a5b93dd34865297c68391ab66c23",
+          "sig": "9b0f15359e6115ccd77a162bd00885768d072a3c",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1914,7 +1918,8 @@
         "www.junqueiropolis.sp.gov.br:1819",
         "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil",
         "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
-        "www.dracena.sp.gov.br:1899"
+        "www.dracena.sp.gov.br:1899",
+        "www.junqueiropolis.sp.gov.br:1820"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1942,7 +1947,8 @@
         "982b6107cb85",
         "26791039b04b",
         "9bc9f65550d5",
-        "7330e547585d"
+        "7330e547585d",
+        "db0aa5003366"
       ]
     },
     "551453458": {
@@ -1952,7 +1958,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "9be7ec676469a68849fa208846568e82224d130e",
+          "sig": "d6be914f669e07e4740392905389354ae81d666d",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5464,7 +5470,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "6ac2096f834ebf2d2e37bbb80b671721b6feb8cf",
+          "sig": "b2f0eb9c62faed33f0a20a38a28edcec082e25de",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5981,7 +5987,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "70adf2b093d449573022533715727771cc8ac6a3",
+          "sig": "b6b248480f3a07eb98e3110d7863cac297f1adee",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6482,7 +6488,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "0d920db116e3bbbc1504492ab39ad3f88e499255",
+          "sig": "0a486c3f868c2122e943a25c8aeb92fa9d301fd1",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -9277,8 +9283,8 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1831,
-    "-5550199099": 747,
+    "-1005740504197": 1834,
+    "-5550199099": 750,
     "551453458": 748,
     "-5429060426": 612
   }
