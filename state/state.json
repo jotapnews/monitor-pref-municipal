@@ -5825,8 +5825,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/economia/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
-    "https://altapaulistanews.com.br/brasil/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
     "https://altapaulistanews.com.br/policia/pm-de-sp-emprega-drones-para-reforcar-seguranca-na-baixada-santista-neste-fim-de-semana/",
     "https://altapaulistanews.com.br/economia/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo/",
     "https://altapaulistanews.com.br/brasil/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital/",
@@ -6424,7 +6422,9 @@
     "https://altapaulistanews.com.br/economia/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro/",
     "https://www.panoramadanoticia.com/governo-de-goias-amplia-em-575-numero-de-pacientes-atendidos-pelo-cemac-juarez-barbosa",
     "https://www.panoramadanoticia.com/goias-amplia-participacao-de-estudantes-em-olimpiadas-cientificas-e-concursos-em-2026",
-    "https://www.panoramadanoticia.com/governo-de-goias-entrega-mais-de-31-mil-oculos-a-estudantes-da-rede-publica"
+    "https://www.panoramadanoticia.com/governo-de-goias-entrega-mais-de-31-mil-oculos-a-estudantes-da-rede-publica",
+    "https://www.panoramadanoticia.com/governo-de-goias-fortalece-rede-de-hemocentros-com-mais-de-r-17-milhoes-em-investimentos",
+    "https://www.panoramadanoticia.com/governo-de-goias-qualifica-mais-de-29-mil-pessoas-para-fortalecer-o-sus"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11370,7 +11370,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 18:15",
+  "ultima_varredura": "2026-12-29 18:22",
   "instagram": {
     "vistos": [
       "18091356485703234",
