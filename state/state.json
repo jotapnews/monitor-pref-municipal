@@ -5825,7 +5825,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/brasil-adere-carta-internacional-de-dados-abertos/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-detalha-por-que-a-barragem-da-penha-nao-provoca-os-alagamentos-no-alto-tiete-e-no-jardim-pantanal/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/dezembro-supera-maio-e-e-o-mes-preferido-para-casamentos-em-presidente-prudente.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/19/tres-animais-soltos-sao-apreendidos-em-primeiro-dia-do-novo-protocolo-de-recolhimento-em-presidente-prudente.ghtml",
@@ -6424,7 +6423,8 @@
     "https://www.panoramadanoticia.com/governo-de-goias-promove-leilao-de-193-veiculos-da-frota-estadual",
     "https://www.panoramadanoticia.com/economia-divulga-guia-sobre-inscricao-no-cnpj-para-produtor-rural-pessoa-fisica",
     "https://altapaulistanews.com.br/economia/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-a-presidencia/",
-    "https://altapaulistanews.com.br/policia/policia-civil-prende-suspeito-de-matar-comerciante-durante-assalto-a-hamburgueria-em-taboao-da-serra/"
+    "https://altapaulistanews.com.br/policia/policia-civil-prende-suspeito-de-matar-comerciante-durante-assalto-a-hamburgueria-em-taboao-da-serra/",
+    "https://altapaulistanews.com.br/policia/acoes-de-combate-ao-trafico-de-drogas-resultam-em-prisoes-na-zona-sul-de-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11370,7 +11370,7 @@
       "em": "2026-12-29 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-29 19:13",
+  "ultima_varredura": "2026-12-29 19:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
