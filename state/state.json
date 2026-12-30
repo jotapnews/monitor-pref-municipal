@@ -176,7 +176,36 @@
     "pncp_4c34e7383b",
     "pncp_c40ca1fb19",
     "ac_e0801a081e",
-    "do_9f8356c8c5"
+    "do_9f8356c8c5",
+    "cv_357193491_2020-04-29",
+    "cv_357199635_2025-11-24",
+    "cv_357226326_2019-09-23",
+    "cv_357226390_2020-07-24",
+    "cv_357502736_2018-06-26",
+    "cv_357502800_2012-10-26",
+    "cv_361278297_2020-12-08",
+    "cv_363244174_2018-03-09",
+    "cv_365275594_2012-11-13",
+    "cv_366117321_2026-09-01",
+    "cv_366185740_2012-03-09",
+    "cv_366973853_2018-04-05",
+    "cv_367001504_2017-05-10",
+    "cv_367001820_2025-11-24",
+    "cv_367001885_2025-12-30",
+    "cv_367032221_2015-02-12",
+    "cv_367066780_2019-05-17",
+    "cv_370016099_2002-07-03",
+    "cv_370168357_",
+    "cv_370171812_2021-04-29",
+    "cv_372620583_2019-09-23",
+    "cv_372764264_2026-01-29",
+    "cv_375420847_2010-08-24",
+    "cv_377235637_",
+    "cv_377253307_2014-07-25",
+    "cv_377579765_2020-11-23",
+    "cv_377601333_2024-03-13",
+    "cv_377901940_2020-11-23",
+    "cv_378129400_"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -3581,6 +3610,14 @@
       "data": "30/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7550/atencao/",
       "visto_em": "30/12/2026 11:08"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Fique atento",
+      "resumo": "Prefeitura realiza vistorias e programa poda preventiva e substituição de árvores em escolas de...",
+      "data": "30/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7551/fique-atento/",
+      "visto_em": "30/12/2026 12:08"
     }
   ],
   "imprensa_news": [
@@ -6034,6 +6071,17 @@
         "Pacaembu"
       ],
       "visto_em": "30/12/2026 09:26"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Chuva provoca estragos na região de Presidente Prudente, que segue sob alerta para calor intenso",
+      "resumo": "Chuva em Presidente Prudente e região causa queda de árvores e granizo, enquanto Tupi Paulista atinge 41,3°C sob alerta de emergência da Defesa Civil estadual.",
+      "data": "30/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/30/chuva-provoca-estragos-na-regiao-de-presidente-prudente-que-segue-sob-alerta-para-calor-intenso.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "30/12/2026 12:08"
     }
   ],
   "imprensa_descartados": [
@@ -11577,7 +11625,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 12:00",
+  "ultima_varredura": "2026-12-30 12:08",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -11912,7 +11960,44 @@
     "tf:1115135688",
     "tf:1113351711",
     "tf:1111147965",
-    "tf:1069865415"
+    "tf:1069865415",
+    "cv:357193491:2020-04-29:222857.14",
+    "cv:357199635:2025-11-24:384205.0",
+    "cv:357226326:2019-09-23:245850.0",
+    "cv:357226390:2020-07-24:222857.14",
+    "cv:357502736:2018-06-26:245850.0",
+    "cv:357502800:2012-10-26:97500.0",
+    "cv:361278297:2020-12-08:96715.0",
+    "cv:363244174:2018-03-09:245850.0",
+    "cv:365275594:2012-11-13:136500.0",
+    "cv:366117321:2026-09-01:1568000.0",
+    "cv:366185740:2012-03-09:146250.0",
+    "cv:366973853:2018-04-05:146250.0",
+    "cv:367001504:2017-05-10:99800.0",
+    "cv:367001820:2025-11-24:385293.0",
+    "cv:367001885:2025-12-30:384205.0",
+    "cv:367032221:2015-02-12:121875.0",
+    "cv:367066780:2019-05-17:278950.0",
+    "cv:370016099:2002-07-03:1000000.0",
+    "cv:370168357::0.0",
+    "cv:370171812:2021-04-29:299910.0",
+    "cv:372570344:2000-06-30:50000.0",
+    "cv:372620583:2019-09-23:245850.0",
+    "cv:372764264:2026-01-29:250965.0",
+    "cv:375398320:2001-12-18:50000.0",
+    "cv:375420847:2010-08-24:940695.76",
+    "cv:377197178::0.0",
+    "cv:377235637::0.0",
+    "cv:377253307:2014-07-25:146250.0",
+    "cv:377579701::0.0",
+    "cv:377579765:2020-11-23:238750.0",
+    "cv:377601333:2024-03-13:287306.0",
+    "cv:377615221::0.0",
+    "cv:377714999::0.0",
+    "cv:377901940:2020-11-23:955000.0",
+    "cv:378129400::0.0",
+    "cv:378171512:2012-04-02:130680.0",
+    "cv:379602156::0.0"
   ],
   "chuva_horas": {
     "junqueiropolis": {
@@ -13141,7 +13226,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-30T12:00",
+    "ultima_analise": "2026-12-30T12:15",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
