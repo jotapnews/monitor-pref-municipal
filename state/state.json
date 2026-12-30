@@ -3506,6 +3506,14 @@
       "data": "29/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7548/fique-atento/",
       "visto_em": "29/12/2026 17:45"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Feira do Produtor Rural",
+      "resumo": "Feira do Produtor Rural encerra programação de 2026 com grande participação e já tem data para...",
+      "data": "30/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7549/feira-do-produtor-rural/",
+      "visto_em": "30/12/2026 08:34"
     }
   ],
   "imprensa_news": [
@@ -5909,7 +5917,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/social/r-230-milhoes-moradias-e-ajuda-humanitaria-veja-o-apoio-do-governo-de-sp-as-cidades-atingidas-pelas-chuvas/",
     "https://altapaulistanews.com.br/tecnologia/centro-apoiado-pela-fapesp-vai-usar-ia-na-busca-por-novos-medicamentos/",
     "https://altapaulistanews.com.br/geral/uso-de-anabolizante-dobrado/",
     "https://altapaulistanews.com.br/brasil/sonoridades-de-brasilia-embalam-programa-meu-pedaco-do-brasil/",
@@ -6508,7 +6515,8 @@
     "https://altapaulistanews.com.br/saopaulo/estoque-da-fundacao-pro-sangue-cai-no-periodo-de-festas-e-ferias-veja-como-doar-neste-final-de-ano/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/30/golpes-por-aplicativos-de-mensagens-disparam-1585percent-em-presidente-prudente-e-ja-incluem-vozes-clonadas-por-ia.ghtml",
     "https://altapaulistanews.com.br/economia/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira/",
-    "https://altapaulistanews.com.br/policia/pm-prende-dupla-em-carro-duble-com-ferramentas-para-arrombamento-na-vila-leopoldina/"
+    "https://altapaulistanews.com.br/policia/pm-prende-dupla-em-carro-duble-com-ferramentas-para-arrombamento-na-vila-leopoldina/",
+    "https://altapaulistanews.com.br/geral/turismo-de-verao-deve-movimentar-r-452-bilhoes-em-sao-paulo-e-atrair-173-milhoes-de-visitantes/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11444,7 +11452,7 @@
       "em": "2026-12-29 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-30 08:26",
+  "ultima_varredura": "2026-12-30 08:33",
   "instagram": {
     "vistos": [
       "18091356485703234",
