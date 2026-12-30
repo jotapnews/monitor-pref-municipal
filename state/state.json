@@ -205,7 +205,8 @@
     "cv_377579765_2020-11-23",
     "cv_377601333_2024-03-13",
     "cv_377901940_2020-11-23",
-    "cv_378129400_"
+    "cv_378129400_",
+    "do_a33bb7ba3f"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -332,7 +333,8 @@
     "ec3e05e58b60",
     "ff171aa167ed",
     "17088e6b41ab",
-    "27af4207ec19"
+    "27af4207ec19",
+    "e1e8f89d1403"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2615,6 +2617,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "30/12/2026 11:54",
       "message_id": 1857
+    },
+    "do_a33bb7ba3f": {
+      "id": "do_a33bb7ba3f",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição extra Edição nº 1445-A — Dracena",
+      "resumo": "Resumo automático do PDF (1 páginas — não precisa abrir para entender):\n• DECRETO Nº 8.267/2026\n• DECRETO Nº 8.267 - DE 30 DE DEZEMBRO DE 2026. — ===========================================\n📌 Em linguagem simples: Ato oficial publicado — consulte o resumo e o link oficial abaixo para os detalhes completos.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1901",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026533012430ae4e8f74716e09f7e1492aefbd9b001.pdf",
+      "valor_fmt": "",
+      "valor_para": "",
+      "data_dado": "30/12/2026 às 12h43",
+      "aviso": "",
+      "content_hash": "e1e8f89d1403",
+      "status": "AUTOMÁTICO",
+      "created_at": "30/12/2026 12:46",
+      "message_id": 1863
     }
   },
   "viagens_cache": {
@@ -6085,8 +6106,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/20/centro-de-emergencias-multiagencias-de-presidente-prudente-atende-quase-9-mil-pacientes-em-2026.ghtml",
-    "https://altapaulistanews.com.br/policia/haxixe-escondido-em-fundo-falso-de-veiculo-e-apreendido-em-pirapozinho/",
     "https://altapaulistanews.com.br/brasil/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula/",
     "https://altapaulistanews.com.br/brasil/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas/",
     "https://altapaulistanews.com.br/brasil/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional/",
@@ -6684,7 +6703,9 @@
     "https://altapaulistanews.com.br/geral/sp-quase-triplica-inovacao/",
     "https://altapaulistanews.com.br/saopaulo/tabela-sus-paulista-13-bi/",
     "https://altapaulistanews.com.br/brasil/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio/",
-    "https://altapaulistanews.com.br/geral/cptm-tera-operacao-especial-na-linha-10-turquesa-na-virada-do-ano-e-no-domingo-3/"
+    "https://altapaulistanews.com.br/geral/cptm-tera-operacao-especial-na-linha-10-turquesa-na-virada-do-ano-e-no-domingo-3/",
+    "https://altapaulistanews.com.br/saopaulo/em-quatro-anos-governo-de-sp-entrega-63-obras-no-estado-com-investimento-de-r-50-milhoes-do-fid/",
+    "https://altapaulistanews.com.br/brasil/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11582,7 +11603,7 @@
     "tarde": "2026-12-29",
     "noite": "2026-12-29"
   },
-  "aviso_varredura_id": 1858,
+  "aviso_varredura_id": 1864,
   "audios_enviados": [
     {
       "id": 1725,
@@ -11625,7 +11646,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 12:38",
+  "ultima_varredura": "2026-12-30 12:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13257,7 +13278,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1859
+    "-1005740504197": 1866
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
