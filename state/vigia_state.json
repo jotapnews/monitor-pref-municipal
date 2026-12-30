@@ -23,7 +23,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "7d7648e9e805056056c419a4ef61ab833fc3fbe5",
+          "sig": "483818f7f2b61c68604dedd3546fd8a25d4fa95e",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1447,7 +1447,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "e1b89306bed2c4aaab82107210a7382477932418",
+          "sig": "e50f81580167a202065803c7ae8e4f3a43db3371",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1580,7 +1580,7 @@
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
           "criado": "16/12 09:45",
           "vistos": [],
-          "sig": "bece053a230711c145b0b15d7d5e430046336fbf",
+          "sig": "5baf0e83d8805bbee7fe2bc933d198480156203d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -1594,7 +1594,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
             "https://g1.globo.com/sp/presidente-prudente-e-regiao",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml",
-            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml"
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml"
           ],
           "links": {}
         },
@@ -1924,7 +1925,8 @@
         "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
-        "www.dracena.sp.gov.br:1900"
+        "www.dracena.sp.gov.br:1900",
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1954,7 +1956,8 @@
         "9bc9f65550d5",
         "7330e547585d",
         "db0aa5003366",
-        "6682e509f8fc"
+        "6682e509f8fc",
+        "2f2d9ec593c9"
       ]
     },
     "551453458": {
@@ -1964,7 +1967,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "26e2683f04c289a17b07eb222e11390f80592fd9",
+          "sig": "392ef529ef1013ecffc3185ef30a00c77a3540d9",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5482,7 +5485,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "c074f2164f2e44ea28863e4d01dfd6e5a48966a7",
+          "sig": "04f64daa5cba5425b6831dace9b8b92628ca3368",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5999,7 +6002,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "83bdc042bbda1dce35479f0108117c35206cdf25",
+          "sig": "4ee5fb43dc0065ac74ef5d96dc3c124005e88382",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6500,7 +6503,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "95642d98cef0f8030bf4f433408c56f8ee27e0b8",
+          "sig": "8395ac4e5cbad8611588bcc21012bf8b4934f93f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -9298,7 +9301,7 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1856,
+    "-1005740504197": 1861,
     "-5550199099": 756,
     "551453458": 754,
     "-5429060426": 612
