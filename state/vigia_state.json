@@ -23,7 +23,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "483818f7f2b61c68604dedd3546fd8a25d4fa95e",
+          "sig": "d57203f7bb845909dbb85808047802dd51f86807",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1003,7 +1003,8 @@
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
             "www.dracena.sp.gov.br:1899",
-            "www.dracena.sp.gov.br:1900"
+            "www.dracena.sp.gov.br:1900",
+            "www.dracena.sp.gov.br:1901"
           ],
           "chave_v": 3
         },
@@ -1378,7 +1379,8 @@
         "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
-        "www.dracena.sp.gov.br:1900"
+        "www.dracena.sp.gov.br:1900",
+        "www.dracena.sp.gov.br:1901"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1422,7 +1424,8 @@
         "9bc9f65550d5",
         "7330e547585d",
         "db0aa5003366",
-        "6682e509f8fc"
+        "6682e509f8fc",
+        "4ba31774a413"
       ]
     },
     "-1005740504197": {
@@ -1447,7 +1450,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "e50f81580167a202065803c7ae8e4f3a43db3371",
+          "sig": "986e3a8c1c91bc24cd4594f11b27750a0ef5d467",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1571,7 +1574,8 @@
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
             "www.dracena.sp.gov.br:1899",
-            "www.dracena.sp.gov.br:1900"
+            "www.dracena.sp.gov.br:1900",
+            "www.dracena.sp.gov.br:1901"
           ],
           "links": {},
           "chave_v": 3
@@ -1926,7 +1930,8 @@
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
         "www.dracena.sp.gov.br:1900",
-        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml"
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml",
+        "www.dracena.sp.gov.br:1901"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1957,7 +1962,8 @@
         "7330e547585d",
         "db0aa5003366",
         "6682e509f8fc",
-        "2f2d9ec593c9"
+        "2f2d9ec593c9",
+        "f0674c4d9c14"
       ]
     },
     "551453458": {
@@ -1967,7 +1973,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "392ef529ef1013ecffc3185ef30a00c77a3540d9",
+          "sig": "688b25e83e574f077a4e9e921a47040aae1147e3",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2948,7 +2954,8 @@
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
             "www.dracena.sp.gov.br:1899",
-            "www.dracena.sp.gov.br:1900"
+            "www.dracena.sp.gov.br:1900",
+            "www.dracena.sp.gov.br:1901"
           ],
           "links": {},
           "chave_v": 3
@@ -3012,7 +3019,7 @@
           "termo": "https://g1.globo.com/sp/presidente-prudente-e-regiao/cidade/junqueiropolis/",
           "criado": "16/12 09:44",
           "vistos": [],
-          "sig": "bece053a230711c145b0b15d7d5e430046336fbf",
+          "sig": "5baf0e83d8805bbee7fe2bc933d198480156203d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -3026,7 +3033,8 @@
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
             "https://g1.globo.com/sp/presidente-prudente-e-regiao",
             "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/de-junqueiropolis-ao-ratinho-amigo-relembra-os-sonhos-de-aviacao-e-o-inicio-da-carreira-de-sombra-que-morreu-aos-69-anos.ghtml",
-            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml"
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml",
+            "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml"
           ],
           "links": {}
         }
@@ -3340,7 +3348,9 @@
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSGlfYzlPZkJLREV1TVhXdW8wZFdtWjM4VGgteER4QjZ3ZzlScmFDdkxCd2tUc0VaWV9aV2JwQnZRQVR6alhaODZHT0hlWTJ1V05pckNzNndscnhQLW12OHczY3A3eTBEZThBclpYbWhFbW5icXlNd3JQOVpFUF9xeEtGZk9zZ2l3dXhsYm01WHJPYXlYd1MxTGtZLUg3ZmFBOUtWekVHU3lzTEZ6dzViODd5b2lkcTdhMVJROTIyWldyM0dqa1plR2RhN18?oc=5",
         "www.dracena.sp.gov.br:1899",
         "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1d6c2dGS2hCcEI0d2tTYjIyR0VHQ01FOXVNQ0JoZUwwRXIzM3BCdTcyMjdhclN4Y3lndDEzWEJEYll2azJyX0VLWjluY3ZQNWZpLUJGSlUtMmFsSFB6SmFVZnpPbVhhTUZESmt0RFo3ZEFsN0tmU2h0SWExX2gtSUtYNFkzWGZXTEtqRmxiUmgwTzVOQnIwMENpRlA4WXl5aEMwNVZ6NnZmcFpvRzBCUm9mNE95SVNMUE1TS3VHMVNfdw?oc=5",
-        "www.dracena.sp.gov.br:1900"
+        "www.dracena.sp.gov.br:1900",
+        "www.dracena.sp.gov.br:1901",
+        "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3415,7 +3425,9 @@
         "5929ce47d96d",
         "7330e547585d",
         "e227c5df42af",
-        "6682e509f8fc"
+        "6682e509f8fc",
+        "4ba31774a413",
+        "2f2d9ec593c9"
       ]
     },
     "-5429060426": {
@@ -5485,7 +5497,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "04f64daa5cba5425b6831dace9b8b92628ca3368",
+          "sig": "353b24c19d6b522577f03eb9053ee98023be5f9b",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6002,7 +6014,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "4ee5fb43dc0065ac74ef5d96dc3c124005e88382",
+          "sig": "1dd50201166efadb24e1335bdea44cb5b4d835b2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6503,7 +6515,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "8395ac4e5cbad8611588bcc21012bf8b4934f93f",
+          "sig": "ece468f401662a69eb13932b1e44cc4add2cc878",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -7049,7 +7061,8 @@
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
             "www.dracena.sp.gov.br:1899",
-            "www.dracena.sp.gov.br:1900"
+            "www.dracena.sp.gov.br:1900",
+            "www.dracena.sp.gov.br:1901"
           ],
           "links": {}
         }
@@ -7403,7 +7416,8 @@
         "www.junqueiropolis.sp.gov.br:2177",
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
-        "www.dracena.sp.gov.br:1900"
+        "www.dracena.sp.gov.br:1900",
+        "www.dracena.sp.gov.br:1901"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -7445,7 +7459,8 @@
         "8ca6ae35c729",
         "7330e547585d",
         "48cf4eea9eb9",
-        "6682e509f8fc"
+        "6682e509f8fc",
+        "4ba31774a413"
       ]
     },
     "531564959": {
@@ -9301,9 +9316,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1861,
-    "-5550199099": 756,
-    "551453458": 754,
+    "-1005740504197": 1865,
+    "-5550199099": 760,
+    "551453458": 761,
     "-5429060426": 612
   }
 }
