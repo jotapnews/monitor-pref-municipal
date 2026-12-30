@@ -23,7 +23,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "28ada76e9f9318df1b618b58df7ccc40a47da484",
+          "sig": "9576414d1e50ab6e0eaa5342b43c40650a4318f3",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1444,7 +1444,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "8ec87e8fbae147c65d3a3b29785730962aff92a9",
+          "sig": "fa64ea4dcae5a39778dcf314d248f670f9cf6ce2",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1567,7 +1567,8 @@
             "www.dracena.sp.gov.br:1896",
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
-            "www.dracena.sp.gov.br:1899"
+            "www.dracena.sp.gov.br:1899",
+            "www.dracena.sp.gov.br:1900"
           ],
           "links": {},
           "chave_v": 3
@@ -1919,7 +1920,8 @@
         "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil",
         "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
         "www.dracena.sp.gov.br:1899",
-        "www.junqueiropolis.sp.gov.br:1820"
+        "www.junqueiropolis.sp.gov.br:1820",
+        "www.dracena.sp.gov.br:1900"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1948,7 +1950,8 @@
         "26791039b04b",
         "9bc9f65550d5",
         "7330e547585d",
-        "db0aa5003366"
+        "db0aa5003366",
+        "6682e509f8fc"
       ]
     },
     "551453458": {
@@ -1958,7 +1961,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "a7e4cef3924caeaee329567d03b1d9c28a8e6186",
+          "sig": "c1f675c440ee1681aad01ec00770e5ac50b3e03e",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -2938,7 +2941,8 @@
             "www.dracena.sp.gov.br:1896",
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
-            "www.dracena.sp.gov.br:1899"
+            "www.dracena.sp.gov.br:1899",
+            "www.dracena.sp.gov.br:1900"
           ],
           "links": {},
           "chave_v": 3
@@ -3329,7 +3333,8 @@
         "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmdwT0VzU0szTVFQdkhPRHN6bC1sUE9Va0RUUk9jYnJGV19ydnVQRTFMTVE1QnZBbUxuN1BLNE9SbkdWd3c1cHVCM19nS1NZQkczZVhzQThrTUJOYkJHbHZ0MjFrNVRxQjlTRXAxSm14cjRxR1ZHcnBnaUNSUW1oOGxIX21FSVNjVW1yYUtEUFc4UkxUZWM4bW1UNE9Jc0FOVkt0WjN6MzZ1cUZYWEtvVFdXc0JMNmpqNmdWUlItc0NMZUV4U3hkTFJJYWhjSXM?oc=5",
         "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSGlfYzlPZkJLREV1TVhXdW8wZFdtWjM4VGgteER4QjZ3ZzlScmFDdkxCd2tUc0VaWV9aV2JwQnZRQVR6alhaODZHT0hlWTJ1V05pckNzNndscnhQLW12OHczY3A3eTBEZThBclpYbWhFbW5icXlNd3JQOVpFUF9xeEtGZk9zZ2l3dXhsYm01WHJPYXlYd1MxTGtZLUg3ZmFBOUtWekVHU3lzTEZ6dzViODd5b2lkcTdhMVJROTIyWldyM0dqa1plR2RhN18?oc=5",
         "www.dracena.sp.gov.br:1899",
-        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1d6c2dGS2hCcEI0d2tTYjIyR0VHQ01FOXVNQ0JoZUwwRXIzM3BCdTcyMjdhclN4Y3lndDEzWEJEYll2azJyX0VLWjluY3ZQNWZpLUJGSlUtMmFsSFB6SmFVZnpPbVhhTUZESmt0RFo3ZEFsN0tmU2h0SWExX2gtSUtYNFkzWGZXTEtqRmxiUmgwTzVOQnIwMENpRlA4WXl5aEMwNVZ6NnZmcFpvRzBCUm9mNE95SVNMUE1TS3VHMVNfdw?oc=5"
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU1d6c2dGS2hCcEI0d2tTYjIyR0VHQ01FOXVNQ0JoZUwwRXIzM3BCdTcyMjdhclN4Y3lndDEzWEJEYll2azJyX0VLWjluY3ZQNWZpLUJGSlUtMmFsSFB6SmFVZnpPbVhhTUZESmt0RFo3ZEFsN0tmU2h0SWExX2gtSUtYNFkzWGZXTEtqRmxiUmgwTzVOQnIwMENpRlA4WXl5aEMwNVZ6NnZmcFpvRzBCUm9mNE95SVNMUE1TS3VHMVNfdw?oc=5",
+        "www.dracena.sp.gov.br:1900"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -3403,7 +3408,8 @@
         "1e8fe4827029",
         "5929ce47d96d",
         "7330e547585d",
-        "e227c5df42af"
+        "e227c5df42af",
+        "6682e509f8fc"
       ]
     },
     "-5429060426": {
@@ -5473,7 +5479,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "b2267e3e78f3c906df6a24d453d1f66a7836cc10",
+          "sig": "17d92012938a01bb6a52f4d216182a6fb8444d06",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5990,7 +5996,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "0a84fe95ffdae2451aad7d39feeebb5efd347e9d",
+          "sig": "dce56d66aee9a0d26e1044e25c619611fbad668d",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6491,7 +6497,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "1152d58c05724cb8f2290760e1f384d5c1ecc211",
+          "sig": "4714c507691de34908b11fee739988de635673f2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -7036,7 +7042,8 @@
             "www.dracena.sp.gov.br:1896",
             "www.dracena.sp.gov.br:1897",
             "www.dracena.sp.gov.br:1898",
-            "www.dracena.sp.gov.br:1899"
+            "www.dracena.sp.gov.br:1899",
+            "www.dracena.sp.gov.br:1900"
           ],
           "links": {}
         }
@@ -7389,7 +7396,8 @@
         "www.junqueiropolis.sp.gov.br:1819",
         "www.junqueiropolis.sp.gov.br:2177",
         "www.dracena.sp.gov.br:1899",
-        "www.junqueiropolis.sp.gov.br:1820"
+        "www.junqueiropolis.sp.gov.br:1820",
+        "www.dracena.sp.gov.br:1900"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -7430,7 +7438,8 @@
         "49092aca58bd",
         "8ca6ae35c729",
         "7330e547585d",
-        "48cf4eea9eb9"
+        "48cf4eea9eb9",
+        "6682e509f8fc"
       ]
     },
     "531564959": {
@@ -9286,9 +9295,9 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1834,
+    "-1005740504197": 1856,
     "-5550199099": 750,
-    "551453458": 752,
+    "551453458": 754,
     "-5429060426": 612
   }
 }
