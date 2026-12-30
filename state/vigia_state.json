@@ -23,7 +23,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "2734336a4a44d6babd8ed3418c3189741a4c29de",
+          "sig": "4a29969250057891729d8f9080c2128d5dee7a6a",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1137,11 +1137,12 @@
           "res_ca5e23162192",
           "res_7fe24b58f804",
           "27e8e6c98502",
-          "res_b17d90f3e5cd"
+          "res_b17d90f3e5cd",
+          "res_e803e1ea331a"
         ],
         "dia": "2026-12-30",
-        "n_dia": 0,
-        "ultimo": "2026-12-29T17:16:42.588072-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-30T17:45:25.757467-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1450,7 +1451,7 @@
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "c3ae8e21642ee26618b0ac52b4a841f8619cd634",
+          "sig": "204b1ec74d1ea9059b6fba29f216ce8787c7aa09",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1653,11 +1654,12 @@
           "res_ca5e23162192",
           "res_7fe24b58f804",
           "27e8e6c98502",
-          "res_b17d90f3e5cd"
+          "res_b17d90f3e5cd",
+          "res_e803e1ea331a"
         ],
         "dia": "2026-12-30",
-        "n_dia": 0,
-        "ultimo": "2026-12-29T17:16:42.588072-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-30T17:45:25.757467-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -1973,7 +1975,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "1cdca449211b19d366ad2a9401279d72ba1c60dc",
+          "sig": "671d118d8132777b30416677c98b0f53acc8eeda",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -3077,11 +3079,12 @@
           "res_ca5e23162192",
           "res_7fe24b58f804",
           "27e8e6c98502",
-          "res_b17d90f3e5cd"
+          "res_b17d90f3e5cd",
+          "res_e803e1ea331a"
         ],
         "dia": "2026-12-30",
-        "n_dia": 0,
-        "ultimo": "2026-12-29T17:16:42.588072-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-30T17:45:25.757467-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -3440,7 +3443,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/leis_decretos/",
           "criado": "14/12 23:02",
           "vistos": [],
-          "sig": "c94d7995a34c67dcea7d4d4ea54252c4ff4fc0da",
+          "sig": "5cce6ab8ab6f67353caa3ac1e628f7dfeb307a1a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5451,7 +5454,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/portal/noticias/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "8a7274bc7ac3b8f1be9da8bd025948d3a9fa7f00",
+          "sig": "ab79ab8e57d30464f1b707e8ce6f193c79f14e61",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -5500,7 +5503,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "c5dd4224f995ef6aa977027c061d686835432bca",
+          "sig": "f8bb8fbf2dd9bba5758a52234daa94478464c2d9",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6009,7 +6012,8 @@
             "www.junqueiropolis.sp.gov.br:1818",
             "www.junqueiropolis.sp.gov.br:1819",
             "www.junqueiropolis.sp.gov.br:2177",
-            "www.junqueiropolis.sp.gov.br:1820"
+            "www.junqueiropolis.sp.gov.br:1820",
+            "www.junqueiropolis.sp.gov.br:1821"
           ],
           "links": {}
         },
@@ -6017,7 +6021,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "899053edd73227728b4168352dfce81b76d5f21a",
+          "sig": "dbc8ee3a0defb97139c06d9d573173dfd923a9df",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6510,7 +6514,8 @@
             "www.junqueiropolis.sp.gov.br:1818",
             "www.junqueiropolis.sp.gov.br:1819",
             "www.junqueiropolis.sp.gov.br:2177",
-            "www.junqueiropolis.sp.gov.br:1820"
+            "www.junqueiropolis.sp.gov.br:1820",
+            "www.junqueiropolis.sp.gov.br:1821"
           ],
           "links": {}
         },
@@ -6518,7 +6523,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "dd2e3d503ba5f5129a884da8ca1880a164f58f33",
+          "sig": "ca501d864af5916b297153240acd3ce33de438eb",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -7109,11 +7114,12 @@
           "res_ca5e23162192",
           "res_7fe24b58f804",
           "27e8e6c98502",
-          "res_b17d90f3e5cd"
+          "res_b17d90f3e5cd",
+          "res_e803e1ea331a"
         ],
         "dia": "2026-12-30",
-        "n_dia": 0,
-        "ultimo": "2026-12-29T17:16:42.588072-03:00",
+        "n_dia": 1,
+        "ultimo": "2026-12-30T17:45:25.757467-03:00",
         "casos": {
           "vitoriaalime": {
             "empresa": "VITÓRIA COMERCIAL DE ALIMENTOS LTDA",
@@ -7420,7 +7426,8 @@
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
         "www.dracena.sp.gov.br:1900",
-        "www.dracena.sp.gov.br:1901"
+        "www.dracena.sp.gov.br:1901",
+        "www.junqueiropolis.sp.gov.br:1821"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -7463,7 +7470,8 @@
         "7330e547585d",
         "48cf4eea9eb9",
         "6682e509f8fc",
-        "4ba31774a413"
+        "4ba31774a413",
+        "6de093bcc760"
       ]
     },
     "531564959": {
@@ -9316,12 +9324,63 @@
         ]
       },
       "v": 5
+    },
+    "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1821": {
+      "url": "https://www.junqueiropolis.sp.gov.br/portal/diario-oficial/ver/1821",
+      "pdf": "https://www.junqueiropolis.sp.gov.br/uploads/diario_2026553017392e277cd8f1dbd1c7d9707d17920ecf98.pdf",
+      "data": "",
+      "edicao": "1715",
+      "valores": [
+        {
+          "valor": "R$ 16.530,00",
+          "valor_num": 16530.0,
+          "para": "prorrogar o contrato nº 142/2026 até 31 de dezembro de 2027",
+          "empresa": "PRO SOLUTION LIMITADA (Salvador/BA)",
+          "ato": "Extrato Do Termo Aditivo Nº 251/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 142/2026 até o dia 31 de dezembro de 2027",
+          "extrato": {
+            "licitacao": "Pregão Eletrônico nº 032/2026",
+            "assinatura": "30/12/2026"
+          }
+        },
+        {
+          "valor": "R$ 15.105,40",
+          "valor_num": 15105.4,
+          "para": "prorrogar o contrato nº 098/2023 até 27 de março de 2027",
+          "empresa": "",
+          "ato": "Extrato Do Termo Aditivo N° 252/2026",
+          "objeto": "Fica prorrogado o prazo de vigência do contrato nº 098/2023 até o dia 27 de março de 2027",
+          "extrato": {
+            "licitacao": "Pregão Presencial nº 015/2023",
+            "assinatura": "30/12/2026"
+          }
+        }
+      ],
+      "resumo": {
+        "atos": [
+          "Termo De Colaboração Homologação De Inexigibilidade Homologação De Inexigibilidade 023/202: OMOLOGO a inexigibilidade de chamamento público para celebração de parceria com a Irmandade de Santa Casa de Misericórdia de Junqueirópolis, Inscrita no CNPJ: nº 51.274.8",
+          "Homologação De Inexigibilidade 024/2026: OMOLOGO a inexigibilidade de chamamento público para celebração de parceria com a Irmandade de Santa Casa de Misericórdia de Junqueirópolis, Inscrita no CNPJ: nº 51.274.8",
+          "Contratos Extrato De Termo Aditivo Pregão Eletrônico Nº 032/2026 Extrato Do Termo Aditivo : O Nº 032/2026 – PROCESSO Nº 035/2026 Contratante: Prefeitura Municipal de Junqueirópolis",
+          "Extrato Do Termo Aditivo N° 252/2026 Pregão Presencial Nº 015/2023: – PROCESSO Nº 035/2023 Contratante: PREFEITURA MUNICIPAL DE JUNQUEIRÓPOLIS. Contratada PONTUAL SISTEMAS DE INFORMATICA LTDA – Junqueirópolis/SP. Objeto: Fica prorrogado o",
+          "Extrato De Adjudicação E Homologação Pregão Eletrônico Nº 113/2026: – PROCESSO Nº 152/2026 DECLARAÇÃO DE PUBLICAÇÃO ATOS DE ADJUDICAÇÃO E HOMOLOGAÇÃO EDSON TAKANORI KAWANO, Diretor de Agronegócio, Indústria e Comércio, Meio Ambiente e Ges",
+          "Adjudicação E Homologação Edson Takanori Kawano,: Diretor de Agronegócio, Indústria e Comércio, Meio Ambiente e Gestão de Resíduos Sólidos, em conformidade com os dispositivos contidos na Lei Federal nº 14.133/2021, DECL"
+        ],
+        "valores": [
+          "R$ 16.530,00 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 142/2026 até o dia 31 de dezembro de 2027, totalizando o aditamento o valor de",
+          "R$ 15.105,40 — Objeto: Fica prorrogado o prazo de vigência do contrato nº 098/2023 até o dia 27 de março de 2027, totalizando o aditamento o valor de",
+          "R$ 100.780,00 — Nos termos da Lei Complementar n.º 1258, de 14 de dezembro de 2025, fica aberto, na unidade abaixo, um crédito adicional suplementar no valor de",
+          "R$ 32,67 — RLOS BORTOLATTO BELOTI Diretor Administrativo ANEXO I Serviço de Abastecimento de Água Faixa de consumo Residencial Comercial Industrial Até 10 m³/mês",
+          "R$ 39,80 — TO BELOTI Diretor Administrativo ANEXO I Serviço de Abastecimento de Água Faixa de consumo Residencial Comercial Industrial Até 10 m³/mês R$ 32,67/mês",
+          "R$ 45,80 — etor Administrativo ANEXO I Serviço de Abastecimento de Água Faixa de consumo Residencial Comercial Industrial Até 10 m³/mês R$ 32,67/mês R$ 39,80/mês"
+        ]
+      },
+      "v": 5
     }
   },
   "menu_ids": {
-    "-1005740504197": 1865,
-    "-5550199099": 760,
-    "551453458": 763,
+    "-1005740504197": 1875,
+    "-5550199099": 766,
+    "551453458": 767,
     "-5429060426": 612
   }
 }
