@@ -6177,8 +6177,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/cerco-policial-intercepta-carregamento-de-mais-de-r-1-milhao-em-eletronicos-na-regiao-de-presidente-prudente/",
-    "https://altapaulistanews.com.br/economia/mercado-aumenta-expectativa-de-inflacao-em-2027-e-reduz-a-de-juros/",
     "https://altapaulistanews.com.br/geral/governo-de-sp-amplia-bombeamento-de-agua-e-define-novas-acoes-de-combate-as-enchentes-no-alto-tiete/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/imagens-de-satelite-identificam-desmatamento-em-sitio-e-dois-homens-sao-multados-em-mais-de-r-20-mil-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/saopaulo/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete-2/",
@@ -6776,7 +6774,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
     "https://altapaulistanews.com.br/brasil/ligue-180-orientacoes-contra-violencia-mais-que-dobram-em-dezembro/",
     "https://altapaulistanews.com.br/economia/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo/",
-    "https://altapaulistanews.com.br/policia/procurado-por-estupro-de-vulneravel-e-encontrado-escondido-no-bau-de-cama-box-em-atibaia/"
+    "https://altapaulistanews.com.br/policia/procurado-por-estupro-de-vulneravel-e-encontrado-escondido-no-bau-de-cama-box-em-atibaia/",
+    "https://altapaulistanews.com.br/brasil/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-algumas-nuvens-nao-chove.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11722,7 +11722,7 @@
       "em": "2026-12-30 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-30 16:41",
+  "ultima_varredura": "2026-12-30 16:48",
   "instagram": {
     "vistos": [
       "18091356485703234",
