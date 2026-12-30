@@ -16,14 +16,15 @@
             "do_e714751dea",
             "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil/",
             "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
-            "do_f96d0764a7"
+            "do_f96d0764a7",
+            "do_a80c96cab0"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "4a29969250057891729d8f9080c2128d5dee7a6a",
+          "sig": "47da62a1cdee7e85830d4f8128eb020a0bb3e499",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1381,7 +1382,8 @@
         "www.dracena.sp.gov.br:1899",
         "www.junqueiropolis.sp.gov.br:1820",
         "www.dracena.sp.gov.br:1900",
-        "www.dracena.sp.gov.br:1901"
+        "www.dracena.sp.gov.br:1901",
+        "www.junqueiropolis.sp.gov.br:1821"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1426,7 +1428,8 @@
         "7330e547585d",
         "db0aa5003366",
         "6682e509f8fc",
-        "4ba31774a413"
+        "4ba31774a413",
+        "aae5af3ec1d5"
       ]
     },
     "-1005740504197": {
@@ -1444,14 +1447,15 @@
             "do_e714751dea",
             "https://folharegionalnet.com.br/manchetes/junqueiropolis-prefeito-neto-furini-anuncia-mais-uma-etapa-de-recapeamento-asfaltico-no-valor-de-r-400-mil/",
             "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYnAzMjQ5QVp6WHQydGtjc1U5bzRZeWlvODlfc1JkNGp5MGo5Q081aFNEN3pYbzVzOHdKcWhzNmtCR3llaHhsNlU0OG5zdjU3aWZPbUtKd3BXbEV3X2x1YTVNSGNXdzZzbFFPVHJuZUtsNnFiNWJnRnpHLVMyNEpVb2JqNkREUm43clNBLTFpRngxYjR5R0pOSVoxcWNPZTlKTXdNaTVkYTZGUVowUHE4WGRvWjYtZ3MzejJFVURFem1yS2cweThaeXpIS1puWnR3ZzRWM3JNcS1faTZNR29XRFlhSQ?oc=5",
-            "do_f96d0764a7"
+            "do_f96d0764a7",
+            "do_a80c96cab0"
           ]
         },
         {
           "termo": "https://www.dracena.sp.gov.br/portal/diario-oficial",
           "criado": "14/12 16:22",
           "vistos": [],
-          "sig": "204b1ec74d1ea9059b6fba29f216ce8787c7aa09",
+          "sig": "6530001fb600b8a2de3af42e79c528d7ba89d257",
           "ja_vistos": [],
           "urls_vistas": [
             "www.dracena.sp.gov.br:1850",
@@ -1933,7 +1937,8 @@
         "www.junqueiropolis.sp.gov.br:1820",
         "www.dracena.sp.gov.br:1900",
         "g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/motociclista-bate-contra-carreta-parada-em-junqueiropolis.ghtml",
-        "www.dracena.sp.gov.br:1901"
+        "www.dracena.sp.gov.br:1901",
+        "www.junqueiropolis.sp.gov.br:1821"
       ],
       "materias_hashes": [
         "293787476e51",
@@ -1965,7 +1970,8 @@
         "db0aa5003366",
         "6682e509f8fc",
         "2f2d9ec593c9",
-        "f0674c4d9c14"
+        "f0674c4d9c14",
+        "aae5af3ec1d5"
       ]
     },
     "551453458": {
@@ -1975,7 +1981,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "671d118d8132777b30416677c98b0f53acc8eeda",
+          "sig": "a6416711f8f7aa13d1df44fdc8169b3827d55a54",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5503,7 +5509,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "f8bb8fbf2dd9bba5758a52234daa94478464c2d9",
+          "sig": "de6d3d3facb27841727f348b2fe8c9a4714b88a1",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6021,7 +6027,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "dbc8ee3a0defb97139c06d9d573173dfd923a9df",
+          "sig": "fd8fbce55214165c872a3c53f034dfa0b8e6c733",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6523,7 +6529,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "ca501d864af5916b297153240acd3ce33de438eb",
+          "sig": "7fb304eb976d2bb55953e0e7a2a1c58607d1cf6a",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -9378,8 +9384,8 @@
     }
   },
   "menu_ids": {
-    "-1005740504197": 1875,
-    "-5550199099": 766,
+    "-1005740504197": 1877,
+    "-5550199099": 769,
     "551453458": 767,
     "-5429060426": 612
   }
