@@ -6008,8 +6008,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/tecnologia/fapesp-23-incubadoras/",
-    "https://altapaulistanews.com.br/brasil/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento/",
     "https://altapaulistanews.com.br/geral/barragem-da-penha-inicia-abertura-gradual-das-comportas-apos-reducao-do-nivel-do-rio-tiete/",
     "https://altapaulistanews.com.br/brasil/arthur-sales-do-mamelodi-sundowns-e-internado-apos-pancada-na-cabeca/",
     "https://altapaulistanews.com.br/geral/banco-de-sangue-do-hospital-do-servidor-publico-estadual-funciona-com-menos-da-metade-do-estoque-ideal/",
@@ -6607,7 +6605,9 @@
     "https://altapaulistanews.com.br/geral/metas-de-saneamento-basico-sao-superadas-pelo-2o-ano-seguido-levando-esgoto-tratado-para-6-milhoes-de-pessoas-em-sp/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/30/nuvem-de-tempestade-ganha-tons-alaranjados-e-cria-espetaculo-no-ceu-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/economia/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta/",
-    "https://altapaulistanews.com.br/geral/apos-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda-governo-de-sp-define-integrantes-de-comissao-de-acompanhamento/"
+    "https://altapaulistanews.com.br/geral/apos-intervencao-em-concessao-das-linhas-8-diamante-e-9-esmeralda-governo-de-sp-define-integrantes-de-comissao-de-acompanhamento/",
+    "https://altapaulistanews.com.br/saopaulo/vai-viajar-no-ano-novo-confira-os-melhores-horarios-para-pegar-as-rodovias-de-sp-e-o-esquema-especial-para-os-motoristas/",
+    "https://altapaulistanews.com.br/brasil/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11548,7 +11548,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 10:39",
+  "ultima_varredura": "2026-12-30 10:46",
   "instagram": {
     "vistos": [
       "18091356485703234",
