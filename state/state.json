@@ -6139,8 +6139,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete/",
-    "https://altapaulistanews.com.br/saopaulo/onibus-sp-por-todas-leva-servicos-de-protecao-as-mulheres-a-ilhabela-durante-o-pacto-verao/",
     "https://altapaulistanews.com.br/brasil/carro-de-prefeita-de-aracaju-e-alvo-de-tiros/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/operacao-contra-suspeitos-de-duplo-homicidio-motivado-por-vinganca-prende-um-homem-em-presidente-prudente.ghtml",
     "https://altapaulistanews.com.br/brasil/entenda-o-solsticio-de-verao-fenomeno-que-marca-o-inicio-da-estacao/",
@@ -6738,7 +6736,9 @@
     "https://altapaulistanews.com.br/economia/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
     "https://altapaulistanews.com.br/policia/helicoptero-aguia-da-pm-salva-cinco-pessoas-em-duas-ocorrencias-no-litoral-de-sp/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/30/laudo-aponta-causa-indeterminada-para-morte-de-trabalhador-apos-vazamento-de-gas-em-usina-no-interior-de-sp.ghtml",
-    "https://altapaulistanews.com.br/geral/pm-de-sp-apreende-celulares-com-registro-de-roubo-e-furto-em-galeria-do-centro-da-capital/"
+    "https://altapaulistanews.com.br/geral/pm-de-sp-apreende-celulares-com-registro-de-roubo-e-furto-em-galeria-do-centro-da-capital/",
+    "https://altapaulistanews.com.br/saopaulo/baixada-santista-tem-abastecimento-de-agua-normalizado/",
+    "https://altapaulistanews.com.br/brasil/fecomercio-espera-solucao-para-falta-de-energia-no-rio/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11679,7 +11679,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 14:43",
+  "ultima_varredura": "2026-12-30 14:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
