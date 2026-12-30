@@ -175,7 +175,8 @@
     "pncp_0dd1180b89",
     "pncp_4c34e7383b",
     "pncp_c40ca1fb19",
-    "ac_e0801a081e"
+    "ac_e0801a081e",
+    "do_9f8356c8c5"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -301,7 +302,8 @@
     "0a7c85c2d1b0",
     "ec3e05e58b60",
     "ff171aa167ed",
-    "17088e6b41ab"
+    "17088e6b41ab",
+    "27af4207ec19"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
@@ -2565,6 +2567,25 @@
       "status": "AUTOMÁTICO",
       "created_at": "30/12/2026 09:26",
       "message_id": 1852
+    },
+    "do_9f8356c8c5": {
+      "id": "do_9f8356c8c5",
+      "priority": 2,
+      "etiqueta": "DIÁRIO OFICIAL — DRACENA",
+      "tag_header": "🔵 [DRACENA] 📄 DIÁRIO OFICIAL",
+      "titulo": "Edição nº 1445 — Dracena",
+      "resumo": "Resumo automático do PDF (3 páginas — não precisa abrir para entender):\n• DECRETO Nº 8.266/2026\n• DECRETO Nº 8.266 - DE 30 DE DEZEMBRO DE 2026. — ===========================================\n• INEXIGIBILIDADE Nº 042/2026 – PROC. 322/2026 - AVISO DE\n• EDITAL DE CREDENCIAMENTO — Encontra-se aberto o Edital da Inexigibilidade n° 042/2026, cujo objeto\n• TERMO DE CONTRATO 240/2026 – Data da assinatura: 22 de — dezembro de 2026 – Contratante: PREFEITURA MUNICIPAL DE\n💰 PARA ONDE VAI O DINHEIRO NESTA EDIÇÃO (do maior para o menor):\n• R$ 113.268,32 — para: não informado no texto do Diário\n   🏢 CAIXA ECONÔMICA FEDERAL\n• R$ 103.072,20 — para: não informado no texto do Diário\n   🏢 LUZ FORTE CONSTRUÇÕES ELÉTRICAS LTDA | 📄 Contrato N° 002/2024\n• R$ 61.900,00 — para: aquisição de mobiliário para o Plenário da Câmara Municipal de Dracena, correspondente ao Grupo 3 – TELÃO DE LED MODALIDADE: Pregão Eletrônico nº 55/2026 VALOR:\n   🏢 CELSO DA SILVA MIRANDA FILHO LTDA\n• R$ 28.000,00 — para: contratação de empresa especializada para Manutenção Corretiva do Motor da Ambulância Renault Master, Frota Nº 243, Placa Bxz4238, Ano 2019, com fornecimento de Peças e E\n   🏢 MIX AUTOMOTIVE AUTOPEÇAS LTDA\n• R$ 11.580,00 — para: não informado no texto do Diário\n   🏢 NP TECNOLOGIA E GESTÃO DE DADOS LTDA | 📄 Inexigibilidade Nº 004/2025\n• R$ 4.410,00 — para: prorrogação do prazo de vigência do Termo de Colaboração nº 018/2026, cujo objeto consiste na execução de serviço de acolhimento institucional para pessoas em situação de\n   🏢 FG GRECO COMÉRCIO E SERVIÇOS LTDA | 📄 Inexigibilidade N° 042/2026\n   (+ 4 valor(es) de itens/tabelas — ver PDF)\n📌 Em linguagem simples: Contratação direta sem licitação, justificada por fornecedor único ou lei específica. Prorrogação de prazo ou ajuste de valor em um contrato já existente.",
+      "fonte": "Diário Oficial de Dracena (Site Oficial)",
+      "link": "https://www.dracena.sp.gov.br/portal/diario-oficial/ver/1900",
+      "pdf": "https://www.dracena.sp.gov.br/uploads/diario_2026103011475aa71b9dfff4b04ca0540d600609ddfc.pdf",
+      "valor_fmt": "R$ 113.268,32",
+      "valor_para": "não informado no texto do Diário — CAIXA ECONÔMICA FEDERAL",
+      "data_dado": "30/12/2026 às 11h46",
+      "aviso": "",
+      "content_hash": "27af4207ec19",
+      "status": "AUTOMÁTICO",
+      "created_at": "30/12/2026 11:54",
+      "message_id": 1857
     }
   },
   "viagens_cache": {
@@ -11513,7 +11534,7 @@
     "tarde": "2026-12-29",
     "noite": "2026-12-29"
   },
-  "aviso_varredura_id": 1853,
+  "aviso_varredura_id": 1858,
   "audios_enviados": [
     {
       "id": 1725,
@@ -11556,7 +11577,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 11:45",
+  "ultima_varredura": "2026-12-30 11:53",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13120,7 +13141,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-30T11:45",
+    "ultima_analise": "2026-12-30T12:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -13151,7 +13172,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1854
+    "-1005740504197": 1859
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
