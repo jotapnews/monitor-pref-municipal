@@ -6139,8 +6139,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/verao-e-el-nino-regiao-de-prudente-tem-previsao-de-ate-30percent-de-chuva-acima-da-media-segundo-especialista.ghtml",
-    "https://altapaulistanews.com.br/saopaulo/abre-e-fecha-no-natal-confira-o-funcionamento-dos-servicos-estaduais-2/",
     "https://altapaulistanews.com.br/policia/homem-e-preso-por-trafico-de-drogas-apos-tentar-fugir-da-pm-em-assis/",
     "https://altapaulistanews.com.br/geral/governador-visita-barragem-do-retiro-e-anuncia-novas-medidas-contra-enchentes-em-sao-paulo-e-no-alto-tiete/",
     "https://altapaulistanews.com.br/saopaulo/onibus-sp-por-todas-leva-servicos-de-protecao-as-mulheres-a-ilhabela-durante-o-pacto-verao/",
@@ -6738,7 +6736,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rosana-sp-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-regente-feijo-sp-sol-com-algumas-nuvens-nao-chove.ghtml",
     "https://altapaulistanews.com.br/policia/aguia-ajuda-a-salvar-cinco-pessoas-em-uma-tarde-no-litoral-paulista/",
-    "https://altapaulistanews.com.br/economia/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/"
+    "https://altapaulistanews.com.br/economia/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil/",
+    "https://altapaulistanews.com.br/policia/helicoptero-aguia-da-pm-salva-cinco-pessoas-em-duas-ocorrencias-no-litoral-de-sp/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/30/laudo-aponta-causa-indeterminada-para-morte-de-trabalhador-apos-vazamento-de-gas-em-usina-no-interior-de-sp.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11679,7 +11679,7 @@
       "em": "2026-12-30 08:45"
     }
   ],
-  "ultima_varredura": "2026-12-30 14:28",
+  "ultima_varredura": "2026-12-30 14:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
