@@ -6272,8 +6272,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/comercio-varejista-de-goias-registra-em-outubro-maior-crescimento-dos-ultimos-oito-meses",
-    "https://altapaulistanews.com.br/geral/sao-paulo-distribui-3-mil-frascos-de-vacina-para-mpox-veja-quantas-doses-cada-regiao-recebeu/",
     "https://www.panoramadanoticia.com/ex-prefeito-de-formosa-e-investigado-por-suspeita-de-esquema-que-pode-causar-prejuizo-de-r-40-milhoes",
     "https://altapaulistanews.com.br/brasil/defesa-civil-do-rio-alerta-para-chuva-intensa-na-maior-parte-do-estado/",
     "https://www.panoramadanoticia.com/suspeita-de-bomba-mobiliza-forcas-de-seguranca-em-brasilia-itamaraty-e-evacuado-e-esplanada-tem-transito-interditado",
@@ -6871,7 +6869,9 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sandovalina-sp-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
     "https://altapaulistanews.com.br/saopaulo/medidas-gov-sp-reveillon/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/de-ogimi-a-sp-imigrante-que-sobreviveu-a-2a-guerra-celebra-100-anos-como-simbolo-de-forca.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/de-ogimi-a-sp-imigrante-que-sobreviveu-a-2a-guerra-celebra-100-anos-como-simbolo-de-forca.ghtml",
+    "https://www.panoramadanoticia.com/forcas-de-seguranca-de-goias-concluem-transferencia-de-traficante-internacional-para-presidio-federal",
+    "https://www.panoramadanoticia.com/governo-de-goias-atualiza-guia-de-acesso-a-caneta-emagrecedora-pelo-sus"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11830,7 +11830,7 @@
       "em": "2026-12-30 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-31 07:13",
+  "ultima_varredura": "2026-12-31 07:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
