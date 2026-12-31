@@ -207,7 +207,9 @@
     "cv_377901940_2020-11-23",
     "cv_378129400_",
     "do_a33bb7ba3f",
-    "do_a80c96cab0"
+    "do_a80c96cab0",
+    "fed_202611_21_4714118",
+    "fed_202612_20_1612823"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -350,7 +352,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2026-12-30"
+    "tentou_em": "2026-12-31"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -2657,6 +2659,34 @@
       "status": "AUTOMÁTICO",
       "created_at": "30/12/2026 17:41",
       "message_id": 1871
+    },
+    "fed_202611_21_4714118": {
+      "id": "fed_202611_21_4714118",
+      "priority": 2,
+      "etiqueta": "💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💸 DINHEIRO FEDERAL NOVO (Portal da Transparência)",
+      "titulo": "21 repasse(s) federal(is) novo(s) para Junqueirópolis — 11/2026: R$ 4.714.118,09",
+      "resumo": "💰 O que entrou:\n• R$ 2.930.538,74 — Transferencia ao fundo de participacao dos municipios - fpm (cf, art.159) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 398.000,00 — Transferencias especiais (Ministério da Gestão e da Inovação em Serviços Públicos - Un; repasse federal; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 251.393,40 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 217.928,37 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 214.348,37 — Transferencia ao fundo de manutencao e desenvolvimento da educacao basica e de valorizacao dos profissionais da educacao (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 152.374,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 127.461,62 — Complementacao da uniao ao fundo de manutencao e desenvolvimento da educacao basica e de valorizacao dos profissionais d (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 104.028,13 — Transferencia das quotas estadual e municipal do salario-educacao (Fundo Nacional de Desenvolvimento da Educação; repasse federal; para: DIRETORIA DE EDUCACAO, CULTURA, ESPORTE, LAZER E T)\n• R$ 99.530,35 — Transferencias das participacoes pela producao de petroleo e gas natural (lei n. 9.478, de 1997) (Sem informação; repasse automático; para: MUNICIPIO DE JUNQUEIROPOLIS)\n• R$ 76.304,94 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• … e mais 11 repasses\n\nℹ️ 'Repasse automático' = previsto em lei (FPM, royalties etc.). Os outros vêm de programas federais (saúde, educação, assistência).",
+      "fonte": "Portal da Transparência do Governo Federal (API oficial)",
+      "link": "https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis",
+      "data_dado": "11/2026",
+      "status": "AUTOMÁTICO",
+      "created_at": "31/12/2026 06:02",
+      "message_id": 1886
+    },
+    "fed_202612_20_1612823": {
+      "id": "fed_202612_20_1612823",
+      "priority": 2,
+      "etiqueta": "💸 DINHEIRO FEDERAL — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💸 DINHEIRO FEDERAL NOVO (Portal da Transparência)",
+      "titulo": "20 repasse(s) federal(is) novo(s) para Junqueirópolis — 12/2026: R$ 1.612.823,13",
+      "resumo": "💰 O que entrou:\n• R$ 304.600,00 — Estruturacao de unidades de atencao especializada em saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 298.264,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes comunitarios de saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 251.393,40 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 222.228,37 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 150.000,00 — Incremento temporario ao custeio dos servicos de assistencia hospitalar e ambulatorial para cumprimento de metas (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 107.792,31 — Transferencia das quotas estadual e municipal do salario-educacao (Fundo Nacional de Desenvolvimento da Educação; repasse federal; para: DIRETORIA DE EDUCACAO, CULTURA, ESPORTE, LAZER E T)\n• R$ 75.304,94 — Piso de atencao primaria a saude (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 38.904,00 — Transferencia aos entes federativos para o pagamento dos vencimentos dos agentes de combate as endemias (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 36.788,36 — Assistencia financeira complementar aos estados, ao distrito federal e aos municipios para o pagamento do piso salarial  (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• R$ 32.782,79 — Atencao a saude da populacao para procedimentos em media e alta complexidade (Ministério da Saúde - Unidades com vínculo direto; repasse federal; para: FUNDO MUNICIPAL DE SAUDE)\n• … e mais 10 repasses\n\nℹ️ 'Repasse automático' = previsto em lei (FPM, royalties etc.). Os outros vêm de programas federais (saúde, educação, assistência).",
+      "fonte": "Portal da Transparência do Governo Federal (API oficial)",
+      "link": "https://portaldatransparencia.gov.br/localidades/3526001-junqueiropolis",
+      "data_dado": "12/2026",
+      "status": "AUTOMÁTICO",
+      "created_at": "31/12/2026 06:02",
+      "message_id": 1887
     }
   },
   "viagens_cache": {
@@ -6195,21 +6225,53 @@
         "Tupi Paulista"
       ],
       "visto_em": "30/12/2026 15:43"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (31): máxima de 39°C, mínima de 26°C e 0% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "31/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "31/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "31/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "31/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (31): máxima de 38°C, mínima de 26°C e 0% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "31/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "31/12/2026 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Sagres (SP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "resumo": "Previsão do tempo em Sagres (SP) hoje (31): máxima de 39°C, mínima de 24°C e 0% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "31/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sagres-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+      "cidades": [
+        "Sagres"
+      ],
+      "visto_em": "31/12/2026 06:02"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro/",
-    "https://altapaulistanews.com.br/geral/poupatempo-jardim-pantanal/",
-    "https://altapaulistanews.com.br/policia/com-apoio-de-drones-pm-aborda-sete-pessoas-em-duas-ocorrencias-em-santos/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/helicoptero-aguia-registra-perseguicao-a-motorista-com-mais-de-450-eletronicos-sem-nota-fiscal-no-interior-de-sp.ghtml",
-    "https://altapaulistanews.com.br/brasil/camara-aprova-exigencia-de-educador-fisico-em-academias-veja-regras/",
-    "https://altapaulistanews.com.br/geral/previsao-do-tempo-para-terca-feira-22-em-sp-formacao-de-areas-de-instabilidade/",
-    "https://altapaulistanews.com.br/saopaulo/prontos-pro-mundo-2-500/",
-    "https://altapaulistanews.com.br/geral/governo-de-sp-vai-ampliar-controle-de-cheias-no-rio-tiete-com-sistema-de-bombas-na-barragem-do-retiro/",
-    "https://altapaulistanews.com.br/saopaulo/defesa-civil-e-fundo-social-destinam-mais-de-15-mil-litros-de-agua-e-42-mil-itens-de-ajuda-humanitaria-apos-as-fortes-chuvas/",
-    "https://altapaulistanews.com.br/brasil/governador-de-sergipe-presidira-o-consorcio-nordeste-em-2027/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/apos-bater-em-viatura-e-ferir-policial-militar-motorista-sem-cnh-e-preso-com-arma-e-droga-em-presidente-prudente.ghtml",
-    "https://altapaulistanews.com.br/policia/pm-apreende-625-porcoes-de-drogas-na-zona-sul-de-sao-paulo/",
     "https://www.panoramadanoticia.com/forcas-de-seguranca-de-goias-concluem-transferencia-de-traficante-internacional-para-presidio-federal",
     "https://www.panoramadanoticia.com/governo-de-goias-atualiza-guia-de-acesso-a-caneta-emagrecedora-pelo-sus",
     "https://www.panoramadanoticia.com/comercio-varejista-de-goias-registra-em-outubro-maior-crescimento-dos-ultimos-oito-meses",
@@ -6797,7 +6859,19 @@
     "https://altapaulistanews.com.br/economia/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
     "https://altapaulistanews.com.br/brasil/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/",
     "https://altapaulistanews.com.br/brasil/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios/",
-    "https://altapaulistanews.com.br/geral/secretaria-de-estado-da-saude-de-sp-estabelece-medidas-emergenciais-para-ampliar-climatizacao-em-hospitais-paulistas/"
+    "https://altapaulistanews.com.br/geral/secretaria-de-estado-da-saude-de-sp-estabelece-medidas-emergenciais-para-ampliar-climatizacao-em-hospitais-paulistas/",
+    "https://altapaulistanews.com.br/brasil/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos/",
+    "https://altapaulistanews.com.br/brasil/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional/",
+    "https://altapaulistanews.com.br/brasil/ministerio-da-cultura-destina-r-9-mi-16-organizacoes-sociais/",
+    "https://altapaulistanews.com.br/brasil/sancionada-lei-que-cria-cota-nacional-nos-streamings/",
+    "https://altapaulistanews.com.br/brasil/pf-prepara-esquema-de-seguranca-para-posse-de-lula/",
+    "https://altapaulistanews.com.br/economia/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-taciba-sp-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sandovalina-sp-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11756,7 +11830,7 @@
       "em": "2026-12-30 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-30 21:54",
+  "ultima_varredura": "2026-12-31 06:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -12128,7 +12202,79 @@
     "cv:377901940:2020-11-23:955000.0",
     "cv:378129400::0.0",
     "cv:378171512:2012-04-02:130680.0",
-    "cv:379602156::0.0"
+    "cv:379602156::0.0",
+    "tf:1186118647",
+    "tf:1179062386",
+    "tf:1179058098",
+    "tf:1179058034",
+    "tf:1154209412",
+    "tf:1154200388",
+    "tf:1154199748",
+    "tf:1154198596",
+    "tf:1154189252",
+    "tf:1154188932",
+    "tf:1154186372",
+    "tf:1154185732",
+    "tf:1154185412",
+    "tf:1154184580",
+    "tf:1154184516",
+    "tf:1154183428",
+    "tf:1154182660",
+    "tf:1154182148",
+    "tf:1154181444",
+    "tf:1154177668",
+    "tf:1220262016",
+    "tf:1212871578",
+    "tf:1186118519",
+    "tf:1179835426",
+    "tf:1179060786",
+    "tf:1164834482",
+    "tf:1154204548",
+    "tf:1154191428",
+    "tf:1154190020",
+    "tf:1154189380",
+    "tf:1154188420",
+    "tf:1154187716",
+    "tf:1154184900",
+    "tf:1154184708",
+    "tf:1154182852",
+    "tf:1154180164",
+    "tf:1154180036",
+    "tf:1154179780",
+    "tf:1154178820",
+    "tf:1141906982",
+    "tf:1123504186",
+    "tf:1236309829",
+    "tf:1225146389",
+    "tf:1216743631",
+    "tf:1206278068",
+    "tf:1186542379",
+    "tf:1186118839",
+    "tf:1180683988",
+    "tf:1179058738",
+    "tf:1179057650",
+    "tf:1179057138",
+    "tf:1154201988",
+    "tf:1154199172",
+    "tf:1154188804",
+    "tf:1154188484",
+    "tf:1154185540",
+    "tf:1154184772",
+    "tf:1154184388",
+    "tf:1154183684",
+    "tf:1154182596",
+    "tf:1154182532",
+    "tf:1154182212",
+    "tf:1154181572",
+    "tf:1154177924",
+    "tf:1154177476",
+    "tf:1145289127",
+    "tf:1144159910",
+    "tf:1141311809",
+    "tf:1137446216",
+    "tf:1136654943",
+    "tf:1128261373",
+    "tf:1090534727"
   ],
   "chuva_horas": {
     "junqueiropolis": {
@@ -13357,7 +13503,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-30T21:45",
+    "ultima_analise": "2026-12-31T06:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -13369,7 +13515,7 @@
     }
   },
   "srag": {
-    "checado_em": "2026-12-30"
+    "checado_em": "2026-12-31"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
@@ -13388,7 +13534,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1885
+    "-1005740504197": 1888
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
