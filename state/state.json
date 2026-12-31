@@ -6348,8 +6348,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/21/corpo-de-homem-e-encontrado-em-estado-de-decomposicao-em-prudente-policia-investiga.ghtml",
-    "https://altapaulistanews.com.br/brasil/tse-vai-apurar-reducao-na-frota-de-onibus-em-salvador-durante-eleicao/",
     "https://altapaulistanews.com.br/brasil/policiais-sao-denunciados-por-tortura-na-operacao-contencao-no-rj/",
     "https://altapaulistanews.com.br/brasil/fux-acompanha-toffoli-e-stf-tem-2-votos-para-adiar-reforma-tributaria/",
     "https://altapaulistanews.com.br/brasil/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online/",
@@ -6947,7 +6945,9 @@
     "https://altapaulistanews.com.br/brasil/quilombolas-compartilham-saberes-sobre-dinheiro-defesa-de-direitos/",
     "https://altapaulistanews.com.br/policia/pm-liberta-vigilante-rendido-durante-roubo-a-obra-e-recupera-mais-de-r-100-mil-em-equipamentos-em-sp/",
     "https://altapaulistanews.com.br/economia/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor/",
-    "https://altapaulistanews.com.br/geral/policia-civil-de-sp-prende-homem-suspeito-de-feminicidio-em-cotia/"
+    "https://altapaulistanews.com.br/geral/policia-civil-de-sp-prende-homem-suspeito-de-feminicidio-em-cotia/",
+    "https://altapaulistanews.com.br/saopaulo/governo-de-sp-promulga-orcamento-recorde-de-r-4112-bilhoes-para-2027/",
+    "https://altapaulistanews.com.br/brasil/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11911,7 +11911,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 13:12",
+  "ultima_varredura": "2026-12-31 13:19",
   "instagram": {
     "vistos": [
       "18091356485703234",
