@@ -6348,8 +6348,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online/",
-    "https://altapaulistanews.com.br/brasil/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico/",
     "https://altapaulistanews.com.br/brasil/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes/",
     "https://altapaulistanews.com.br/brasil/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta/",
     "https://altapaulistanews.com.br/brasil/vanessa-dolce-de-faria-sera-secretaria-geral-do-itamaraty/",
@@ -6947,7 +6945,9 @@
     "https://altapaulistanews.com.br/saopaulo/governo-de-sp-promulga-orcamento-recorde-de-r-4112-bilhoes-para-2027/",
     "https://altapaulistanews.com.br/brasil/chuvas-no-rio-grande-do-sul-causam-duas-mortes-e-deixam-16-feridos/",
     "https://altapaulistanews.com.br/policia/apos-furto-a-residencia-em-dois-corregos-criminoso-e-preso-em-cajamar-com-acao-integrada-da-pm/",
-    "https://altapaulistanews.com.br/geral/forca-tarefa-do-governo-de-sp-monitora-abastecimento-de-agua-em-tempo-real-e-reforca-fiscalizacao-no-reveillon/"
+    "https://altapaulistanews.com.br/geral/forca-tarefa-do-governo-de-sp-monitora-abastecimento-de-agua-em-tempo-real-e-reforca-fiscalizacao-no-reveillon/",
+    "https://altapaulistanews.com.br/saopaulo/operacao-verao-integrada-mobilizacao-do-governo-de-sp-para-o-fim-de-ano-garante-reducao-de-tempo-nas-balsas-mais-seguranca-e-reforco-na-saude/",
+    "https://altapaulistanews.com.br/brasil/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11911,7 +11911,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 14:11",
+  "ultima_varredura": "2026-12-31 14:18",
   "instagram": {
     "vistos": [
       "18091356485703234",
