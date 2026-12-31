@@ -3729,15 +3729,6 @@
   "imprensa_news": [
     {
       "fonte": "Alta Paulista JÁ",
-      "titulo": "ELEIÇÕES 2026: 27 PARTIDOS RECONHECERAM VITÓRIA DE LULA NAS URNAS; UM NÃO SE MANIFESTOU",
-      "resumo": "Levantamento da TV Globo e do g1 considera notas oficiais e manifestações públicas de dirigentes e assessorias após o resultado",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/eleicoes-2026-27-partidos-reconheceram-vitoria-de-lula-nas-urnas-um-nao-se-manifestou/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
       "titulo": "BRASILEIRA ESTÁ ENTRE OS FERIDOS POR ACIDENTE COM TRENS DE ALTA VELOCIDADE NA ESPANHA",
       "resumo": "Itamaraty está prestando assistência à vítima, que acionou os serviços consulares nesta quinta-feira (29). Ao menos 69 pessoas morreram e",
       "data": "29/10/2026",
@@ -6341,6 +6332,15 @@
         "Dracena"
       ],
       "visto_em": "31/12/2026 10:38"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "FINADOS: CEMITÉRIO MUNICIPAL TERÁ HORÁRIO ESPECIAL NOS DIAS 1º E 2 DE NOVEMBRO",
+      "resumo": "Local ficará aberto das 6h às 18h durante o período de Finados; Prefeitura orienta sobre limpeza de túmulos, acesso de",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/finados-cemiterio-municipal-tera-horario-especial-nos-dias-1o-e-2-de-novembro/",
+      "cidades": [],
+      "visto_em": "31/12/2026 10:46"
     }
   ],
   "imprensa_descartados": [
@@ -11907,7 +11907,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:37",
+  "ultima_varredura": "2026-12-31 10:45",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13580,7 +13580,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-31T10:30",
+    "ultima_analise": "2026-12-31T10:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
