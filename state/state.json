@@ -3737,17 +3737,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Dracena",
-      "titulo": "Mulher de 67 anos morre por complicações da Covid-19 em Dracena",
-      "resumo": "A Prefeitura de Dracena (SP) confirmou, nesta quarta-feira (2), a morte de uma mulher de 67 anos por complicações da Covid-19. A paciente tinha comorbidades.",
-      "data": "03/12/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/morte-covid-19-dracena.ghtml",
-      "cidades": [
-        "Dracena"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Dracena",
       "titulo": "Shows musicais, espetáculos teatrais e estreia de 'A Última Praia': confira as atrações culturais no Oeste Paulista",
       "resumo": "O g1 preparou uma seleção de eventos imperdíveis para você se programar e se divertir. Confira as atrações e marque na sua agenda.",
       "data": "03/12/2026",
@@ -6345,6 +6334,17 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
       "cidades": [],
       "visto_em": "31/12/2026 11:59"
+    },
+    {
+      "fonte": "Alta Paulista News",
+      "titulo": "Operação Impacto: PM apreende duas armas de fogo e 22 munições em Pauliceia – Portal de Comunicação da PMESP",
+      "resumo": "Uma carabina e uma espingarda foram apreendidas durante averiguação de denúncia. Policiais militares do 25º Batalhão de Polícia Militar do Interior (BPM/I) apreenderam duas…",
+      "data": "31/12/2026",
+      "link": "https://altapaulistanews.com.br/policia/operacao-impacto-pm-apreende-duas-armas-de-fogo-e-22-municoes-em-pauliceia/",
+      "cidades": [
+        "Paulicéia"
+      ],
+      "visto_em": "31/12/2026 12:58"
     }
   ],
   "imprensa_descartados": [
@@ -11911,7 +11911,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 12:50",
+  "ultima_varredura": "2026-12-31 12:57",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13584,7 +13584,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-31T12:45",
+    "ultima_analise": "2026-12-31T13:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
