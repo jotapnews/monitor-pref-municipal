@@ -6198,8 +6198,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/policia/pm-prende-dupla-e-recupera-cobre-furtado-de-transformador-na-regiao-de-botucatu/",
-    "https://altapaulistanews.com.br/saopaulo/governo-de-sp-reune-secretarias-e-orgaos-para-reforcar-ajuda-aos-moradores-do-jardim-pantanal-atingidos-pelas-enchentes/",
     "https://altapaulistanews.com.br/brasil/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro/",
     "https://altapaulistanews.com.br/geral/poupatempo-jardim-pantanal/",
     "https://altapaulistanews.com.br/policia/com-apoio-de-drones-pm-aborda-sete-pessoas-em-duas-ocorrencias-em-santos/",
@@ -6797,7 +6795,9 @@
     "https://altapaulistanews.com.br/geral/onibus-sp-por-todas-marca-presenca-no-reveillon-da-paulista-pelo-segundo-ano-consecutivo/",
     "https://altapaulistanews.com.br/brasil/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal/",
     "https://altapaulistanews.com.br/economia/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
-    "https://altapaulistanews.com.br/brasil/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/"
+    "https://altapaulistanews.com.br/brasil/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/",
+    "https://altapaulistanews.com.br/brasil/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios/",
+    "https://altapaulistanews.com.br/geral/secretaria-de-estado-da-saude-de-sp-estabelece-medidas-emergenciais-para-ampliar-climatizacao-em-hospitais-paulistas/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11766,7 +11766,7 @@
       "em": "2026-12-30 20:02"
     }
   ],
-  "ultima_varredura": "2026-12-30 21:47",
+  "ultima_varredura": "2026-12-30 21:54",
   "instagram": {
     "vistos": [
       "18091356485703234",
