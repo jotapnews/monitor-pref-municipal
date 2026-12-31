@@ -6379,7 +6379,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano/",
     "https://altapaulistanews.com.br/geral/uma-obra-a-cada-4-horas-sp-investe-cerca-de-r-4-bilhoes-e-entrega-seis-obras-por-dia-em-escolas-e-creches/",
     "https://altapaulistanews.com.br/policia/pm-e-mp-de-sp-prendem-21-pessoas-em-operacao-contra-o-crime-organizado-na-regiao-de-franca/",
     "https://altapaulistanews.com.br/saopaulo/mpox-tire-suas-duvidas-sobre-vacinacao-sintomas-e-prevencao/",
@@ -6978,7 +6977,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/mulher-trans-registra-ocorrencia-apos-se-sentir-constrangida-por-seguranca-em-hospital-no-interior-de-sp.ghtml",
     "https://altapaulistanews.com.br/economia/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha/",
     "https://altapaulistanews.com.br/policia/passageira-de-onibus-e-presa-com-quase-18-kg-de-drogas-durante-fiscalizacao-em-penapolis/",
-    "https://altapaulistanews.com.br/brasil/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz/"
+    "https://altapaulistanews.com.br/brasil/parte-de-porto-alegre-pode-passar-virada-de-ano-sem-agua-e-luz/",
+    "https://altapaulistanews.com.br/policia/a-mais-de-180-km-h-pm-rodoviaria-flagra-excesso-de-velocidade-na-castello-branco/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11947,7 +11947,7 @@
       "em": "2026-12-31 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-31 18:27",
+  "ultima_varredura": "2026-12-31 18:35",
   "instagram": {
     "vistos": [
       "18091356485703234",
