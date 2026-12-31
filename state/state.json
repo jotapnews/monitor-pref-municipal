@@ -3737,26 +3737,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Junqueirópolis",
-      "titulo": "Homem é condenado a 30 anos por estupro de vulnerável contra a própria filha em Junqueirópolis",
-      "resumo": "Um homem foi condenado a 30 anos por estupro de vulnerável contra filha em Junqueirópolis (SP). O caso foi divulgado nesta quarta-feira (4).",
-      "data": "04/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/04/homem-e-condenado-a-30-anos-por-estupro-de-vulneravel-contra-a-propria-filha-em-junqueiropolis.ghtml",
-      "cidades": [
-        "Junqueirópolis"
-      ],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "G1 Junqueirópolis",
-      "titulo": "Polícia Ambiental apreende itens de pesca proibidos e adverte pescadores durante pré-piracema no interior de SP",
-      "resumo": "A Polícia Ambiental apreendeu diversos itens de pesca considerados proibidos e advertiu pescadores durante a operação pré-piracema na região de Presidente Prudente (SP).",
-      "data": "21/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Junqueirópolis",
       "titulo": "VÍDEO: motociclista fica ferido após colidir contra carro em cruzamento de avenida no interior de SP",
       "resumo": "Um motociclista ficou ferido após colidir contra um carro no cruzamento da Avenida Sete de Setembro, em Junqueirópolis, na manhã deste sábado (10).",
       "data": "10/10/2026",
@@ -6347,6 +6327,26 @@
         "Junqueirópolis"
       ],
       "visto_em": "31/12/2026 11:30"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Empresa é multada em R$ 3 mil por vender madeira sem licença ambiental no interior de SP",
+      "resumo": "Empresa de Lucélia é multada em R$ 3 mil após a Polícia Ambiental flagrar a venda de madeira sem licença e divergências no estoque durante vistoria no pátio.",
+      "data": "31/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/empresa-e-multada-em-r-3-mil-por-vender-madeira-sem-licenca-ambiental-no-interior-de-sp.ghtml",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "31/12/2026 11:37"
+    },
+    {
+      "fonte": "G1 Junqueirópolis",
+      "titulo": "Aniversários com shows, espetáculos teatrais e estreia de 'Entrando Numa Grande Fria': confira as atrações culturais do Oeste Paulista",
+      "resumo": "A programação de atrações culturais no Oeste Paulista destaca os aniversários de Mirante do Paranapanema e Álvares Machado, além de shows, teatro e cinema.",
+      "data": "05/11/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/05/confira-as-atracoes-culturais-do-oeste-paulista-em-novembro.ghtml",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:37"
     }
   ],
   "imprensa_descartados": [
@@ -11913,7 +11913,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 11:29",
+  "ultima_varredura": "2026-12-31 11:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
