@@ -3737,15 +3737,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Junqueirópolis",
-      "titulo": "Aniversários com shows, espetáculos teatrais e estreia de 'Entrando Numa Grande Fria': confira as atrações culturais do Oeste Paulista",
-      "resumo": "A programação de atrações culturais no Oeste Paulista destaca os aniversários de Mirante do Paranapanema e Álvares Machado, além de shows, teatro e cinema.",
-      "data": "05/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/05/confira-as-atracoes-culturais-do-oeste-paulista-em-novembro.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "G1 Junqueirópolis",
       "titulo": "Homem é condenado a 30 anos por estupro de vulnerável contra a própria filha em Junqueirópolis",
       "resumo": "Um homem foi condenado a 30 anos por estupro de vulnerável contra filha em Junqueirópolis (SP). O caso foi divulgado nesta quarta-feira (4).",
       "data": "04/11/2026",
@@ -6345,6 +6336,17 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/17/com-el-nino-forte-a-vista-defesa-civil-distribui-kits-e-reforca-estrutura-de-municipios-do-oeste-paulista.ghtml",
       "cidades": [],
       "visto_em": "31/12/2026 11:22"
+    },
+    {
+      "fonte": "G1 Junqueirópolis",
+      "titulo": "Cadela caramelo coloca cabeça em cano para espiar faxina, fica presa e mobiliza bombeiros no interior de SP",
+      "resumo": "Uma curiosidade de Mel, uma cachorrinha de apenas seis meses, acabou em um resgate inusitado do Corpo de Bombeiros em Junqueirópolis (SP), na tarde desta terça-feira (10).",
+      "data": "11/11/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/11/cadela-caramelo-coloca-cabeca-em-cano-para-espiar-faxina-fica-presa-e-mobiliza-bombeiros-no-interior-de-sp.ghtml",
+      "cidades": [
+        "Junqueirópolis"
+      ],
+      "visto_em": "31/12/2026 11:30"
     }
   ],
   "imprensa_descartados": [
@@ -11911,7 +11913,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 11:22",
+  "ultima_varredura": "2026-12-31 11:29",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13584,7 +13586,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-31T11:15",
+    "ultima_analise": "2026-12-31T11:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
