@@ -6348,7 +6348,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/saopaulo/policia-civil-e-mp-fazem-trafico-de-drogas-e-lavagem-de-dinheiro-em-sp/",
     "https://altapaulistanews.com.br/brasil/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao/",
     "https://altapaulistanews.com.br/policia/policia-e-mp-fazem-operacao-contra-o-trafico-de-drogas-e-lavagem-de-dinheiro/",
     "https://altapaulistanews.com.br/geral/auxilio-aluguel-do-estado-abre-caminho-para-recomeco-a-mais-de-11-mil-mulheres-vitimas-de-violencia/",
@@ -6947,7 +6946,8 @@
     "https://altapaulistanews.com.br/policia/monitoramento-por-cameras-auxilia-pm-na-prisao-de-homem-por-furto-a-paroquia-em-aracatuba/",
     "https://altapaulistanews.com.br/economia/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado/",
     "https://altapaulistanews.com.br/policia/operacao-verao-aguia-pm-pousa-na-praia-para-socorrer-vitima-de-afogamento-em-bertioga/",
-    "https://altapaulistanews.com.br/brasil/porto-alegre-decreta-situacao-de-emergencia-apos-temporal/"
+    "https://altapaulistanews.com.br/brasil/porto-alegre-decreta-situacao-de-emergencia-apos-temporal/",
+    "https://altapaulistanews.com.br/policia/motorista-oferece-r-10-mil-a-cada-policial-ao-ser-flagrado-dirigindo-embriagado-e-acaba-preso/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11916,7 +11916,7 @@
       "em": "2026-12-31 15:01"
     }
   ],
-  "ultima_varredura": "2026-12-31 17:29",
+  "ultima_varredura": "2026-12-31 17:36",
   "instagram": {
     "vistos": [
       "18091356485703234",
