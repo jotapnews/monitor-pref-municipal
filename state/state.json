@@ -3736,37 +3736,6 @@
   ],
   "imprensa_news": [
     {
-      "fonte": "Alta Paulista JÁ",
-      "titulo": "EUA PEDIRAM A FLÁVIO BOLSONARO QUE RETIRASSE DE CARTA TRECHO EM QUE SE DIZIA ‘PRESIDENTE ELEITO’",
-      "resumo": "Segundo assessores do Departamento de Estado dos Estados Unidos, expressão poderia dar a entender que o governo americano havia acolhido",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/eua-pediram-a-flavio-bolsonaro-que-retirasse-de-carta-trecho-em-que-se-dizia-presidente-eleito/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "G1 Presidente Prudente e região",
-      "titulo": "VÍDEO: Jiboia de quase dois metros é encontrada no jardim de casa no interior de SP",
-      "resumo": "Após o flagrante no bairro Areia Branca, em Panorama (SP), a jiboia de dois metros foi contida por um salva-vidas e devolvida à natureza em uma área de reserva segura.",
-      "data": "13/12/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/video-jiboia-de-quase-dois-metros-e-encontrada-no-jardim-de-casa-no-interior-de-sp.ghtml",
-      "cidades": [
-        "Panorama"
-      ],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "G1 Presidente Prudente e região",
-      "titulo": "Ambulância atropela cavalo, deixa três feridos e interdita rodovia no interior de SP",
-      "resumo": "Três pessoas ficaram feridas após uma ambulância colidir com um cavalo na SPA 592/294, em Lucélia; o acidente causou a interdição total da pista durante a madrugada.",
-      "data": "13/12/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/ambulancia-atropela-cavalo-deixa-feridos-e-interdita-rodovia-no-interior-de-sp.ghtml",
-      "cidades": [
-        "Lucélia"
-      ],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
       "fonte": "G1 Presidente Prudente e região",
       "titulo": "'Pantaninho Paulista' ganha 419 hectares e conclui plantio de 240 mil mudas nativas no interior de SP",
       "resumo": "O Parque Estadual Rio do Peixe incorporou 419 hectares em Dracena e concluiu o plantio de 240 mil mudas nativas para restaurar a fauna e flora no oeste paulista.",
@@ -6353,10 +6322,36 @@
       "link": "https://altapaulistaja.com.br/novembro-tera-tres-feriados-veja-datas-e-possiveis-emendas-em-2026/",
       "cidades": [],
       "visto_em": "31/12/2026 11:01"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "EXPORTAÇÕES BENEFICIADAS POR ACORDO COM A UNIÃO EUROPEIA CRESCEM 21% EM CINCO MESES; MEL E ABACATE SÃO DESTAQUES",
+      "resumo": "Exportações beneficiadas por acordo com a União Europeia crescem 21% em cinco meses; mel e abacate são destaques, diz Mdic.",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/exportacoes-beneficiadas-por-acordo-com-a-uniao-europeia-crescem-21-em-cinco-meses-mel-e-abacate-sao-destaques/",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:07"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "CONTAS PÚBLICAS TÊM DÉFICIT DE R$ 5,5 BILHÕES EM SETEMBRO; DÍVIDA SOMA 82,9% DO PIB, MAIOR NÍVEL EM CINCO ANOS E MEIO",
+      "resumo": "No acumulado do governo do presidente Luiz Inácio Lula da Silva (PT), ou seja, em pouco mais de três anos,",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/contas-publicas-tem-deficit-de-r-55-bilhoes-em-setembro-divida-soma-829-do-pib-maior-nivel-em-cinco-anos-e-meio/",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:07"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "INADIMPLÊNCIA E ENDIVIDAMENTO DAS FAMÍLIAS SÃO RECORDE EM SETEMBRO, INFORMA BANCO CENTRAL",
+      "resumo": "No caso das pessoas físicas, a inadimplência permaneceu em 6% em setembro, o maior patamar da série histórica. Já entre",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/inadimplencia-e-endividamento-das-familias-sao-recorde-em-setembro-informa-banco-central/",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:07"
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/taxa-de-informalidade-em-goias-e-menor-que-a-media-nacional-pelo-5o-ano-consecutivo",
     "https://www.panoramadanoticia.com/agrodefesa-alerta-para-importancia-da-destruicao-de-restos-culturais-e-tigueras",
     "https://www.panoramadanoticia.com/daniel-vilela-envia-modernizacao-da-estrutura-administrativa-do-estado-a-alego",
     "https://www.panoramadanoticia.com/goias-investira-r-1087-milhoes-em-projetos-de-acesso-a-ciencia",
@@ -6955,7 +6950,8 @@
     "https://altapaulistanews.com.br/geral/agenda-viva-sp-supera-780-mil-acessos-e-oferece-ingressos-gratuitos-e-descontos-em-atracoes-culturais/",
     "https://altapaulistanews.com.br/saopaulo/siga-facil-tem-inicio-em-novos-pontos-da-rota-sorocabana-com-descontos-progressivos-de-ate-20/",
     "https://altapaulistanews.com.br/brasil/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao/",
-    "https://altapaulistanews.com.br/policia/gate-resgata-mulher-mantida-refem-pelo-companheiro-em-joanopolis/"
+    "https://altapaulistanews.com.br/policia/gate-resgata-mulher-mantida-refem-pelo-companheiro-em-joanopolis/",
+    "https://altapaulistanews.com.br/geral/fundacao-casa-pactuado/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11919,7 +11915,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 11:00",
+  "ultima_varredura": "2026-12-31 11:07",
   "instagram": {
     "vistos": [
       "18091356485703234",
