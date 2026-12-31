@@ -3724,36 +3724,17 @@
       "data": "30/12/2026",
       "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7553/atencao/",
       "visto_em": "30/12/2026 16:26"
+    },
+    {
+      "cidade": "Adamantina",
+      "titulo": "Importante",
+      "resumo": "Adamantina conquista Selo FNAS 2026 em reconhecimento à qualidade da gestão dos recursos da...",
+      "data": "31/12/2026",
+      "link": "https://www.adamantina.sp.gov.br/portal/noticias/0/3/7554/importante/",
+      "visto_em": "31/12/2026 11:00"
     }
   ],
   "imprensa_news": [
-    {
-      "fonte": "Alta Paulista JÁ",
-      "titulo": "EXPORTAÇÕES BENEFICIADAS POR ACORDO COM A UNIÃO EUROPEIA CRESCEM 21% EM CINCO MESES; MEL E ABACATE SÃO DESTAQUES",
-      "resumo": "Exportações beneficiadas por acordo com a União Europeia crescem 21% em cinco meses; mel e abacate são destaques, diz Mdic.",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/exportacoes-beneficiadas-por-acordo-com-a-uniao-europeia-crescem-21-em-cinco-meses-mel-e-abacate-sao-destaques/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
-      "titulo": "CONTAS PÚBLICAS TÊM DÉFICIT DE R$ 5,5 BILHÕES EM SETEMBRO; DÍVIDA SOMA 82,9% DO PIB, MAIOR NÍVEL EM CINCO ANOS E MEIO",
-      "resumo": "No acumulado do governo do presidente Luiz Inácio Lula da Silva (PT), ou seja, em pouco mais de três anos,",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/contas-publicas-tem-deficit-de-r-55-bilhoes-em-setembro-divida-soma-829-do-pib-maior-nivel-em-cinco-anos-e-meio/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
-      "titulo": "INADIMPLÊNCIA E ENDIVIDAMENTO DAS FAMÍLIAS SÃO RECORDE EM SETEMBRO, INFORMA BANCO CENTRAL",
-      "resumo": "No caso das pessoas físicas, a inadimplência permaneceu em 6% em setembro, o maior patamar da série histórica. Já entre",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/inadimplencia-e-endividamento-das-familias-sao-recorde-em-setembro-informa-banco-central/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
     {
       "fonte": "Alta Paulista JÁ",
       "titulo": "EUA PEDIRAM A FLÁVIO BOLSONARO QUE RETIRASSE DE CARTA TRECHO EM QUE SE DIZIA ‘PRESIDENTE ELEITO’",
@@ -6343,6 +6324,35 @@
       "link": "https://altapaulistaja.com.br/eleicoes-2026-27-partidos-reconheceram-vitoria-de-lula-nas-urnas-um-nao-se-manifestou/",
       "cidades": [],
       "visto_em": "31/12/2026 10:53"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Adamantina conquista Selo FNAS 2026 em reconhecimento à qualidade da gestão dos recursos da Assistência Social",
+      "resumo": "",
+      "data": "31/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/adamantina-conquista-selo-fnas-2026-em-reconhecimento-a-qualidade-da-gestao-dos-recursos-da-assistencia-social/",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "31/12/2026 11:01"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "BRASILEIRA ESTÁ ENTRE OS FERIDOS POR ACIDENTE COM TRENS DE ALTA VELOCIDADE NA ESPANHA",
+      "resumo": "Itamaraty está prestando assistência à vítima, que acionou os serviços consulares nesta quinta-feira (29). Ao menos 69 pessoas morreram e",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/brasileira-esta-entre-os-feridos-por-acidente-com-trens-de-alta-velocidade-na-espanha/",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:01"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "NOVEMBRO TERÁ TRÊS FERIADOS; VEJA DATAS E POSSÍVEIS EMENDAS EM 2026",
+      "resumo": "Dos quatro feriados nacionais que restam no ano, três caem em novembro. Duas datas podem garantir períodos prolongados de descanso;",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/novembro-tera-tres-feriados-veja-datas-e-possiveis-emendas-em-2026/",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:01"
     }
   ],
   "imprensa_descartados": [
@@ -11909,7 +11919,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:52",
+  "ultima_varredura": "2026-12-31 11:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13582,7 +13592,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-31T10:45",
+    "ultima_analise": "2026-12-31T11:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
