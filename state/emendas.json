@@ -1,11 +1,11 @@
 {
- "ultima_coleta": "2026-12-31T12:07:14",
+ "ultima_coleta": "2026-12-31T18:13:40",
  "cidade": "junqueiropolis",
  "ibge": "3526001",
  "transferencias": [
   {
    "mesAno": 202612,
-   "id": 1186118647,
+   "id": 1208765751,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -44,85 +44,7 @@
   },
   {
    "mesAno": 202612,
-   "id": 1179062386,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "55001",
-    "descricao": "Fundo Nacional de Assistência Social"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "17.196.542/0001-84",
-    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
-   },
-   "funcao": {
-    "codigo": "08",
-    "descricao": "Assistência social"
-   },
-   "programa": {
-    "codigo": "5128",
-    "descricao": "BOLSA FAMILIA: PROTECAO SOCIAL POR MEIO DA TRANSFERENCIA DE RENDA E DA ARTICULACAO DE POLITICAS PUBLICAS"
-   },
-   "acao": {
-    "codigo": "00US",
-    "descricao": "APOIO AOS ENTES FEDERADOS POR MEIO DO INDICE DE GESTAO DESCENTRALIZADA DO PROGRAMA BOLSA FAMILIA E DO CADASTRO UNICO PARA PROGRAMAS SOCIAIS DO GOVERNO FEDERAL - IGD"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "3.567,55"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1179058098,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "55001",
-    "descricao": "Fundo Nacional de Assistência Social"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "17.196.542/0001-84",
-    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
-   },
-   "funcao": {
-    "codigo": "08",
-    "descricao": "Assistência social"
-   },
-   "programa": {
-    "codigo": "5131",
-    "descricao": "PROTECAO SOCIAL PELO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)"
-   },
-   "acao": {
-    "codigo": "219F",
-    "descricao": "COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "4.885,50"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1179058034,
+   "id": 1205463666,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "55001",
@@ -161,28 +83,28 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154209412,
+   "id": 1203678706,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+    "codigo": "55001",
+    "descricao": "Fundo Nacional de Assistência Social"
    },
    "tipoFavorecido": "Administração Pública",
    "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+    "codigo": "17.196.542/0001-84",
+    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
    },
    "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
+    "codigo": "08",
+    "descricao": "Assistência social"
    },
    "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
+    "codigo": "5128",
+    "descricao": "BOLSA FAMILIA: PROTECAO SOCIAL POR MEIO DA TRANSFERENCIA DE RENDA E DA ARTICULACAO DE POLITICAS PUBLICAS"
    },
    "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+    "codigo": "00US",
+    "descricao": "APOIO AOS ENTES FEDERADOS POR MEIO DO INDICE DE GESTAO DESCENTRALIZADA DO PROGRAMA BOLSA FAMILIA E DO CADASTRO UNICO PARA PROGRAMAS SOCIAIS DO GOVERNO FEDERAL - IGD"
    },
    "grupoDespesa": {
     "codigo": "3",
@@ -196,11 +118,50 @@
     "codigo": "41",
     "descricao": "Contribuições"
    },
-   "valor": "10.382,25"
+   "valor": "3.567,55"
   },
   {
    "mesAno": 202612,
-   "id": 1154200388,
+   "id": 1195197106,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "55001",
+    "descricao": "Fundo Nacional de Assistência Social"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "17.196.542/0001-84",
+    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
+   },
+   "funcao": {
+    "codigo": "08",
+    "descricao": "Assistência social"
+   },
+   "programa": {
+    "codigo": "5131",
+    "descricao": "PROTECAO SOCIAL PELO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)"
+   },
+   "acao": {
+    "codigo": "219F",
+    "descricao": "COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "4.885,50"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1180558788,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -239,7 +200,46 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154199748,
+   "id": 1179454020,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AB",
+    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "1.049,00"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1177441796,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -278,7 +278,7 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154198596,
+   "id": 1176711172,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -317,358 +317,7 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154189252,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "251.393,40"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154188932,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AL",
-    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "3.359,66"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154186372,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AB",
-    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "1.049,00"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154185732,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "32.782,79"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154185412,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "00UC",
-    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES COMUNITARIOS DE SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "298.264,00"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154184580,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8535",
-    "descricao": "ESTRUTURACAO DE UNIDADES DE ATENCAO ESPECIALIZADA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "4",
-    "descricao": "Investimentos"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "42",
-    "descricao": "Auxílios"
-   },
-   "valor": "304.600,00"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154184516,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5121",
-    "descricao": "GESTAO, TRABALHO, EDUCACAO E TRANSFORMACAO DIGITAL NA SAUDE"
-   },
-   "acao": {
-    "codigo": "00UW",
-    "descricao": "ASSISTENCIA FINANCEIRA COMPLEMENTAR AOS ESTADOS, AO DISTRITO FEDERAL E AOS MUNICIPIOS PARA O PAGAMENTO DO PISO SALARIAL DOS PROFISSIONAIS DA ENFERMAGEM"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "36.788,36"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154183428,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5117",
-    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
-   },
-   "acao": {
-    "codigo": "20AE",
-    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "6.924,60"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154182660,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "75.304,94"
-  },
-  {
-   "mesAno": 202612,
-   "id": 1154182148,
+   "id": 1176707460,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -707,7 +356,241 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154181444,
+   "id": 1176652164,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5121",
+    "descricao": "GESTAO, TRABALHO, EDUCACAO E TRANSFORMACAO DIGITAL NA SAUDE"
+   },
+   "acao": {
+    "codigo": "00UW",
+    "descricao": "ASSISTENCIA FINANCEIRA COMPLEMENTAR AOS ESTADOS, AO DISTRITO FEDERAL E AOS MUNICIPIOS PARA O PAGAMENTO DO PISO SALARIAL DOS PROFISSIONAIS DA ENFERMAGEM"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "56.152,99"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1176609348,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "00UC",
+    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES COMUNITARIOS DE SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "298.264,00"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1175028228,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "32.782,79"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1174822340,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AL",
+    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "3.359,66"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1172314436,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "251.393,40"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1171284676,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8535",
+    "descricao": "ESTRUTURACAO DE UNIDADES DE ATENCAO ESPECIALIZADA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "4",
+    "descricao": "Investimentos"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "42",
+    "descricao": "Auxílios"
+   },
+   "valor": "304.600,00"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1166935300,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -746,7 +629,46 @@
   },
   {
    "mesAno": 202612,
-   "id": 1154177668,
+   "id": 1166471044,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "75.304,94"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1164967172,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -784,8 +706,86 @@
    "valor": "22.244,60"
   },
   {
+   "mesAno": 202612,
+   "id": 1164632068,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "10.382,25"
+  },
+  {
+   "mesAno": 202612,
+   "id": 1164063748,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5117",
+    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
+   },
+   "acao": {
+    "codigo": "20AE",
+    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "6.924,60"
+  },
+  {
    "mesAno": 202611,
-   "id": 1220262016,
+   "id": 1246335936,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "46000",
@@ -824,7 +824,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1212871578,
+   "id": 1232969498,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -863,7 +863,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1186118519,
+   "id": 1211545527,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -902,7 +902,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1179835426,
+   "id": 1204382114,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -941,7 +941,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1179060786,
+   "id": 1200988850,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "55001",
@@ -980,7 +980,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1164834482,
+   "id": 1185128050,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -1019,475 +1019,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1154204548,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5117",
-    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
-   },
-   "acao": {
-    "codigo": "20AE",
-    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "6.924,60"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154191428,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "32.500,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154190020,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "76.304,94"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154189380,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "217.928,37"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154188420,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "251.393,40"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154187716,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "00UB",
-    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES DE COMBATE AS ENDEMIAS"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "19.452,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154184900,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "00UC",
-    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES COMUNITARIOS DE SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "152.374,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154184708,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AB",
-    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "1.049,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154182852,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "4.000,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154180164,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "110,00"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154180036,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AL",
-    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "3.359,66"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154179780,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "10.382,25"
-  },
-  {
-   "mesAno": 202611,
-   "id": 1154178820,
+   "id": 1181334020,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -1526,7 +1058,475 @@
   },
   {
    "mesAno": 202611,
-   "id": 1141906982,
+   "id": 1180374596,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "00UC",
+    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES COMUNITARIOS DE SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "152.374,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1179664644,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "00UB",
+    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES DE COMBATE AS ENDEMIAS"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "19.452,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1179225668,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "110,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1177530948,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AL",
+    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "3.359,66"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1176497732,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "32.500,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1174487300,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "217.928,37"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1173125636,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AB",
+    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "1.049,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1172479876,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "76.304,94"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1172105732,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "4.000,00"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1170034884,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5117",
+    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
+   },
+   "acao": {
+    "codigo": "20AE",
+    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "6.924,60"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1169485444,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "10.382,25"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1166311876,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "251.393,40"
+  },
+  {
+   "mesAno": 202611,
+   "id": 1164693222,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -1565,7 +1565,7 @@
   },
   {
    "mesAno": 202611,
-   "id": 1123504186,
+   "id": 1146316922,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -1604,7 +1604,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1236309829,
+   "id": 1261748037,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -1643,7 +1643,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1225146389,
+   "id": 1250309013,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -1682,7 +1682,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1216743631,
+   "id": 1249905679,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -1721,7 +1721,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1206278068,
+   "id": 1228093428,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -1760,46 +1760,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1186542379,
-   "tipoTransferencia": "Constitucionais e Royalties",
-   "orgao": {
-    "codigo": "-1",
-    "descricao": "Sem informação"
-   },
-   "tipoFavorecido": "Administração Pública Municipal",
-   "favorecido": {
-    "codigo": "44.881.449/0001-81",
-    "descricao": "MUNICIPIO DE JUNQUEIROPOLIS"
-   },
-   "funcao": {
-    "codigo": "28",
-    "descricao": "Encargos especiais"
-   },
-   "programa": {
-    "codigo": "0903",
-    "descricao": "OPERACOES ESPECIAIS: TRANSFERENCIAS CONSTITUCIONAIS E AS DECORRENTES DE LEGISLACAO ESPECIFICA"
-   },
-   "acao": {
-    "codigo": "0045",
-    "descricao": "TRANSFERENCIA AO FUNDO DE PARTICIPACAO DOS MUNICIPIOS - FPM (CF, ART.159)"
-   },
-   "grupoDespesa": {
-    "codigo": "-1",
-    "descricao": "Sem informação"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "-1",
-    "descricao": "Sem informação"
-   },
-   "elementoDespesa": {
-    "codigo": "-1",
-    "descricao": "Sem informação"
-   },
-   "valor": "2.034.370,02"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1186118839,
+   "id": 1212524983,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -1838,7 +1799,46 @@
   },
   {
    "mesAno": 202610,
-   "id": 1180683988,
+   "id": 1207389163,
+   "tipoTransferencia": "Constitucionais e Royalties",
+   "orgao": {
+    "codigo": "-1",
+    "descricao": "Sem informação"
+   },
+   "tipoFavorecido": "Administração Pública Municipal",
+   "favorecido": {
+    "codigo": "44.881.449/0001-81",
+    "descricao": "MUNICIPIO DE JUNQUEIROPOLIS"
+   },
+   "funcao": {
+    "codigo": "28",
+    "descricao": "Encargos especiais"
+   },
+   "programa": {
+    "codigo": "0903",
+    "descricao": "OPERACOES ESPECIAIS: TRANSFERENCIAS CONSTITUCIONAIS E AS DECORRENTES DE LEGISLACAO ESPECIFICA"
+   },
+   "acao": {
+    "codigo": "0045",
+    "descricao": "TRANSFERENCIA AO FUNDO DE PARTICIPACAO DOS MUNICIPIOS - FPM (CF, ART.159)"
+   },
+   "grupoDespesa": {
+    "codigo": "-1",
+    "descricao": "Sem informação"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "-1",
+    "descricao": "Sem informação"
+   },
+   "elementoDespesa": {
+    "codigo": "-1",
+    "descricao": "Sem informação"
+   },
+   "valor": "2.034.370,02"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1204198420,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -1877,46 +1877,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1179058738,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "55001",
-    "descricao": "Fundo Nacional de Assistência Social"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "17.196.542/0001-84",
-    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
-   },
-   "funcao": {
-    "codigo": "08",
-    "descricao": "Assistência social"
-   },
-   "programa": {
-    "codigo": "5131",
-    "descricao": "PROTECAO SOCIAL PELO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)"
-   },
-   "acao": {
-    "codigo": "219F",
-    "descricao": "COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "4.885,78"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1179057650,
+   "id": 1199964082,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "55001",
@@ -1955,7 +1916,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1179057138,
+   "id": 1199431538,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "55001",
@@ -1994,28 +1955,28 @@
   },
   {
    "mesAno": 202610,
-   "id": 1154201988,
+   "id": 1189724850,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+    "codigo": "55001",
+    "descricao": "Fundo Nacional de Assistência Social"
    },
    "tipoFavorecido": "Administração Pública",
    "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+    "codigo": "17.196.542/0001-84",
+    "descricao": "FUNDO MUNICIPAL DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL"
    },
    "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
+    "codigo": "08",
+    "descricao": "Assistência social"
    },
    "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
+    "codigo": "5131",
+    "descricao": "PROTECAO SOCIAL PELO SISTEMA UNICO DE ASSISTENCIA SOCIAL (SUAS)"
    },
    "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+    "codigo": "219F",
+    "descricao": "COFINANCIAMENTO DA PROTECAO SOCIAL ESPECIAL DE MEDIA E ALTA COMPLEXIDADE"
    },
    "grupoDespesa": {
     "codigo": "3",
@@ -2029,479 +1990,11 @@
     "codigo": "41",
     "descricao": "Contribuições"
    },
-   "valor": "203.992,00"
+   "valor": "4.885,78"
   },
   {
    "mesAno": 202610,
-   "id": 1154199172,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "251.393,40"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154188804,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "14.700,96"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154188484,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5117",
-    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
-   },
-   "acao": {
-    "codigo": "20AH",
-    "descricao": "ORGANIZACAO DOS SERVICOS DE ASSISTENCIA FARMACEUTICA NO SUS"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "6.000,00"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154185540,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "00UB",
-    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES DE COMBATE AS ENDEMIAS"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "19.452,00"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154184772,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "110,00"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154184388,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "34.000,00"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154183684,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5118",
-    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
-   },
-   "acao": {
-    "codigo": "8585",
-    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "1.071,72"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154182596,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "10.382,25"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154182532,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5117",
-    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
-   },
-   "acao": {
-    "codigo": "20AE",
-    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "6.924,60"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154182212,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AL",
-    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "6.719,32"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154181572,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5123",
-    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
-   },
-   "acao": {
-    "codigo": "20AB",
-    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "3.147,00"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154177924,
-   "tipoTransferencia": "Legais, Voluntárias e Específicas",
-   "orgao": {
-    "codigo": "36000",
-    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
-   },
-   "tipoFavorecido": "Administração Pública",
-   "favorecido": {
-    "codigo": "13.816.220/0001-30",
-    "descricao": "FUNDO MUNICIPAL DE SAUDE"
-   },
-   "funcao": {
-    "codigo": "10",
-    "descricao": "Saúde"
-   },
-   "programa": {
-    "codigo": "5119",
-    "descricao": "ATENCAO PRIMARIA A SAUDE"
-   },
-   "acao": {
-    "codigo": "219A",
-    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
-   },
-   "grupoDespesa": {
-    "codigo": "3",
-    "descricao": "Outras Despesas Correntes"
-   },
-   "modalidadeAplicacaoDespesa": {
-    "codigo": "41",
-    "descricao": "Transferências a Municípios - Fundo a Fundo"
-   },
-   "elementoDespesa": {
-    "codigo": "41",
-    "descricao": "Contribuições"
-   },
-   "valor": "76.304,94"
-  },
-  {
-   "mesAno": 202610,
-   "id": 1154177476,
+   "id": 1181403844,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "36000",
@@ -2540,7 +2033,358 @@
   },
   {
    "mesAno": 202610,
-   "id": 1145289127,
+   "id": 1180890372,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "00UB",
+    "descricao": "TRANSFERENCIA AOS ENTES FEDERATIVOS PARA O PAGAMENTO DOS VENCIMENTOS DOS AGENTES DE COMBATE AS ENDEMIAS"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "19.452,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1180300676,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "1.071,72"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1178540868,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AL",
+    "descricao": "APOIO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA A VIGILANCIA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "6.719,32"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1177928388,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "110,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1175212292,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "34.000,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1174308484,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5117",
+    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
+   },
+   "acao": {
+    "codigo": "20AH",
+    "descricao": "ORGANIZACAO DOS SERVICOS DE ASSISTENCIA FARMACEUTICA NO SUS"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "6.000,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1174050820,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5123",
+    "descricao": "VIGILANCIA EM SAUDE E AMBIENTE"
+   },
+   "acao": {
+    "codigo": "20AB",
+    "descricao": "INCENTIVO FINANCEIRO AOS ESTADOS, DISTRITO FEDERAL E MUNICIPIOS PARA EXECUCAO DE ACOES DE VIGILANCIA SANITARIA"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "3.147,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1173842756,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "203.992,00"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1171272388,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "76.304,94"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1170810663,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -2579,7 +2423,124 @@
   },
   {
    "mesAno": 202610,
-   "id": 1144159910,
+   "id": 1170537924,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "14.700,96"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1169368260,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5117",
+    "descricao": "QUALIFICACAO DA ASSISTENCIA FARMACEUTICA NO SISTEMA UNICO DE SAUDE"
+   },
+   "acao": {
+    "codigo": "20AE",
+    "descricao": "PROMOCAO DA ASSISTENCIA FARMACEUTICA E INSUMOS ESTRATEGICOS NA ATENCAO BASICA EM SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "6.924,60"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1168814852,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5119",
+    "descricao": "ATENCAO PRIMARIA A SAUDE"
+   },
+   "acao": {
+    "codigo": "219A",
+    "descricao": "PISO DE ATENCAO PRIMARIA A SAUDE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "10.382,25"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1168733926,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -2618,7 +2579,46 @@
   },
   {
    "mesAno": 202610,
-   "id": 1141311809,
+   "id": 1167520068,
+   "tipoTransferencia": "Legais, Voluntárias e Específicas",
+   "orgao": {
+    "codigo": "36000",
+    "descricao": "Ministério da Saúde - Unidades com vínculo direto"
+   },
+   "tipoFavorecido": "Administração Pública",
+   "favorecido": {
+    "codigo": "13.816.220/0001-30",
+    "descricao": "FUNDO MUNICIPAL DE SAUDE"
+   },
+   "funcao": {
+    "codigo": "10",
+    "descricao": "Saúde"
+   },
+   "programa": {
+    "codigo": "5118",
+    "descricao": "ATENCAO ESPECIALIZADA A SAUDE"
+   },
+   "acao": {
+    "codigo": "8585",
+    "descricao": "ATENCAO A SAUDE DA POPULACAO PARA PROCEDIMENTOS EM MEDIA E ALTA COMPLEXIDADE"
+   },
+   "grupoDespesa": {
+    "codigo": "3",
+    "descricao": "Outras Despesas Correntes"
+   },
+   "modalidadeAplicacaoDespesa": {
+    "codigo": "41",
+    "descricao": "Transferências a Municípios - Fundo a Fundo"
+   },
+   "elementoDespesa": {
+    "codigo": "41",
+    "descricao": "Contribuições"
+   },
+   "valor": "251.393,40"
+  },
+  {
+   "mesAno": 202610,
+   "id": 1165073985,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -2657,7 +2657,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1137446216,
+   "id": 1160402248,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -2696,7 +2696,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1136654943,
+   "id": 1157147487,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
@@ -2735,7 +2735,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1128261373,
+   "id": 1155976381,
    "tipoTransferencia": "Legais, Voluntárias e Específicas",
    "orgao": {
     "codigo": "26298",
@@ -2774,7 +2774,7 @@
   },
   {
    "mesAno": 202610,
-   "id": 1090534727,
+   "id": 1112122439,
    "tipoTransferencia": "Constitucionais e Royalties",
    "orgao": {
     "codigo": "-1",
