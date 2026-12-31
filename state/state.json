@@ -3737,17 +3737,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Dracena",
-      "titulo": "Homem é preso por dívida de R$ 25,8 mil em pensão alimentícia ao registrar BO por perda de documentos em Dracena",
-      "resumo": "Homem preso por pensão alimentícia em Dracena tinha dívida de R$ 25,8 mil; mandado foi descoberto enquanto ele registrava perda de documentos na delegacia.",
-      "data": "01/12/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/homem-e-preso-por-divida-de-r-258-mil-em-pensao-alimenticia-ao-registrar-bo-por-perda-de-documentos-em-dracena.ghtml",
-      "cidades": [
-        "Dracena"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Dracena",
       "titulo": "Chuva provoca alagamentos e afunda trecho de avenida em Dracena",
       "resumo": "A chuva forte que atingiu Dracena (SP) nesta segunda-feira (30) causou alagamentos e fez o asfalto ceder na Vila Barros. O trecho afetado foi interditado.",
       "data": "01/12/2026",
@@ -6347,6 +6336,15 @@
         "Tupi Paulista"
       ],
       "visto_em": "31/12/2026 13:27"
+    },
+    {
+      "fonte": "G1 Junqueirópolis",
+      "titulo": "Festival de viola, Vale dos Dinossauros e 'Vingadores: Doutor Destino' em cartaz: confira as atrações culturais no Oeste Paulista",
+      "resumo": "O g1 preparou uma seleção de eventos imperdíveis para você se programar e se divertir. Confira as atrações e marque na sua agenda.",
+      "data": "03/12/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml",
+      "cidades": [],
+      "visto_em": "31/12/2026 13:34"
     }
   ],
   "imprensa_descartados": [
@@ -11913,7 +11911,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 13:27",
+  "ultima_varredura": "2026-12-31 13:34",
   "instagram": {
     "vistos": [
       "18091356485703234",
