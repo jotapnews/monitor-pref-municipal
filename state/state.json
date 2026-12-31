@@ -6269,10 +6269,20 @@
         "Sagres"
       ],
       "visto_em": "31/12/2026 06:02"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Empresa é multada em mais de R$ 3 mil por vender madeira sem licença em Lucélia",
+      "resumo": "",
+      "data": "31/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/empresa-e-multada-em-mais-de-r-3-mil-por-vender-madeira-sem-licenca-em-lucelia/",
+      "cidades": [
+        "Lucélia"
+      ],
+      "visto_em": "31/12/2026 09:03"
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/goias-registra-89-mil-ocorrencias-de-resgate-de-animais-silvestres-em-2026",
     "https://www.panoramadanoticia.com/produtor-rural-pessoa-fisica-que-atua-em-goias-ja-pode-emitir-cnpj",
     "https://www.panoramadanoticia.com/daniel-vilela-reforca-parceria-com-municipios-durante-encontro-de-gestores-em-goiania",
     "https://www.panoramadanoticia.com/estudantes-de-aguas-lindas-de-goias-conquistam-ouro-e-bronze-na-olimpiada-brasileira-de-geografia",
@@ -6871,7 +6881,8 @@
     "https://altapaulistanews.com.br/geral/escola-da-inclusao-capacita-mais-de-50-mil-pessoas-em-cursos-como-de-libras-e-tea/",
     "https://altapaulistanews.com.br/saopaulo/investimento-historico-no-saneamento-de-sp-e-acompanhado-por-avancos-sociais-e-tarifa-abaixo-do-que-seria-cobrado-com-a-sabesp-estatal/",
     "https://altapaulistanews.com.br/brasil/ano-paralimpico-brasileiro-tem-podio-na-neve-e-recordes-mundiais/",
-    "https://altapaulistanews.com.br/policia/pm-detem-sete-envolvidos-em-furto-e-recupera-quatro-motocicletas-em-itupeva/"
+    "https://altapaulistanews.com.br/policia/pm-detem-sete-envolvidos-em-furto-e-recupera-quatro-motocicletas-em-itupeva/",
+    "https://altapaulistanews.com.br/geral/plano-integrado-acoes-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11835,7 +11846,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 08:55",
+  "ultima_varredura": "2026-12-31 09:02",
   "instagram": {
     "vistos": [
       "18091356485703234",
