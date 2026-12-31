@@ -1,5 +1,5 @@
 {
-  "last_update_id": 416236632,
+  "last_update_id": 416236633,
   "chats": {
     "-5550199099": {
       "autorizado": true,
@@ -24,7 +24,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 14:43",
           "vistos": [],
-          "sig": "33b956c027f26990f6c7bc1b560036dbbf361b04",
+          "sig": "0b56d3733950dc78fddd0fecfbd6afce702fc582",
           "ja_vistos": [],
           "links": {},
           "urls_vistas": [
@@ -1098,9 +1098,7 @@
           "links": {}
         }
       ],
-      "aguardando": {
-        "551453458": "verificar"
-      },
+      "aguardando": {},
       "detetives": {
         "ligado": true,
         "cidades": [
@@ -1334,7 +1332,8 @@
         "c13a720a": "Neto furini",
         "11b19639": "/VIGIAR https://www.dracena.sp.gov.br/portal/prefeito/13/1 https://www.instagram.com/geniloboprefeita/ https://www.dracena.sp.gov.br/portal/editais/3",
         "993d2e8f": "https://www.dracena.sp.gov.br/",
-        "d1fd40ea": "https://www.pesmodding.com/search/label/SP%20Football%20Life"
+        "d1fd40ea": "https://www.pesmodding.com/search/label/SP%20Football%20Life",
+        "e26b1fe2": "qume morreu hoej em junqueiropolis"
       },
       "materias_enviadas": [
         "www.dracena.sp.gov.br:113831",
@@ -1981,7 +1980,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "14/12 16:20",
           "vistos": [],
-          "sig": "2cd2f142494767866c4b0d5fceb8ba3f1151f5f7",
+          "sig": "ccefd569d9590ba34a65408444378a73b3fbbc79",
           "ja_vistos": [],
           "urls_vistas": [
             "https://www.dracena.sp.gov.br/portal/noticias",
@@ -5509,7 +5508,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:40",
           "vistos": [],
-          "sig": "e3e953bf537760fa8053bbd26c1e18bcfc342972",
+          "sig": "88c4ae98f888d69eaa41b39de194ba3d08abb07f",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6027,7 +6026,7 @@
           "termo": "https://www.junqueiropolis.sp.gov.br/",
           "criado": "15/12 09:54",
           "vistos": [],
-          "sig": "b2840cf0f81cb9e37763c81d957c37005fee12c1",
+          "sig": "80f0eb4e0bb719540c3e50344edb58e02735bd55",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -6529,7 +6528,7 @@
           "termo": "https://www.dracena.sp.gov.br/",
           "criado": "15/12 09:55",
           "vistos": [],
-          "sig": "aeef9c09cefb0f2885c85372c9f520891621e4da",
+          "sig": "36d09960217fa5db5b0695f8680c825ccca2b1b2",
           "ja_vistos": [],
           "chave_v": 3,
           "urls_vistas": [
@@ -9385,7 +9384,7 @@
   },
   "menu_ids": {
     "-1005740504197": 1877,
-    "-5550199099": 769,
+    "-5550199099": 772,
     "551453458": 767,
     "-5429060426": 612
   }
