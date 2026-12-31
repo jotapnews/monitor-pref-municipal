@@ -3729,24 +3729,6 @@
   "imprensa_news": [
     {
       "fonte": "Alta Paulista JÁ",
-      "titulo": "BRASILEIRA ESTÁ ENTRE OS FERIDOS POR ACIDENTE COM TRENS DE ALTA VELOCIDADE NA ESPANHA",
-      "resumo": "Itamaraty está prestando assistência à vítima, que acionou os serviços consulares nesta quinta-feira (29). Ao menos 69 pessoas morreram e",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/brasileira-esta-entre-os-feridos-por-acidente-com-trens-de-alta-velocidade-na-espanha/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
-      "titulo": "NOVEMBRO TERÁ TRÊS FERIADOS; VEJA DATAS E POSSÍVEIS EMENDAS EM 2026",
-      "resumo": "Dos quatro feriados nacionais que restam no ano, três caem em novembro. Duas datas podem garantir períodos prolongados de descanso;",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/novembro-tera-tres-feriados-veja-datas-e-possiveis-emendas-em-2026/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
       "titulo": "EXPORTAÇÕES BENEFICIADAS POR ACORDO COM A UNIÃO EUROPEIA CRESCEM 21% EM CINCO MESES; MEL E ABACATE SÃO DESTAQUES",
       "resumo": "Exportações beneficiadas por acordo com a União Europeia crescem 21% em cinco meses; mel e abacate são destaques, diz Mdic.",
       "data": "29/10/2026",
@@ -6341,6 +6323,26 @@
       "link": "https://altapaulistaja.com.br/finados-cemiterio-municipal-tera-horario-especial-nos-dias-1o-e-2-de-novembro/",
       "cidades": [],
       "visto_em": "31/12/2026 10:46"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Saída temporária de fim de ano beneficia 1.469 presos na região da Nova Alta Paulista",
+      "resumo": "",
+      "data": "31/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/saida-temporaria-de-fim-de-ano-beneficia-1-469-presos-na-regiao-da-nova-alta-paulista/",
+      "cidades": [
+        "Alta Paulista"
+      ],
+      "visto_em": "31/12/2026 10:53"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "ELEIÇÕES 2026: 27 PARTIDOS RECONHECERAM VITÓRIA DE LULA NAS URNAS; UM NÃO SE MANIFESTOU",
+      "resumo": "Levantamento da TV Globo e do g1 considera notas oficiais e manifestações públicas de dirigentes e assessorias após o resultado",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/eleicoes-2026-27-partidos-reconheceram-vitoria-de-lula-nas-urnas-um-nao-se-manifestou/",
+      "cidades": [],
+      "visto_em": "31/12/2026 10:53"
     }
   ],
   "imprensa_descartados": [
@@ -11907,7 +11909,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:45",
+  "ultima_varredura": "2026-12-31 10:52",
   "instagram": {
     "vistos": [
       "18091356485703234",
