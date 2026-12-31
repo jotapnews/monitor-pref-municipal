@@ -3729,15 +3729,6 @@
   "imprensa_news": [
     {
       "fonte": "Alta Paulista JÁ",
-      "titulo": "FINADOS: CEMITÉRIO MUNICIPAL TERÁ HORÁRIO ESPECIAL NOS DIAS 1º E 2 DE NOVEMBRO",
-      "resumo": "Local ficará aberto das 6h às 18h durante o período de Finados; Prefeitura orienta sobre limpeza de túmulos, acesso de",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/finados-cemiterio-municipal-tera-horario-especial-nos-dias-1o-e-2-de-novembro/",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
       "titulo": "ELEIÇÕES 2026: 27 PARTIDOS RECONHECERAM VITÓRIA DE LULA NAS URNAS; UM NÃO SE MANIFESTOU",
       "resumo": "Levantamento da TV Globo e do g1 considera notas oficiais e manifestações públicas de dirigentes e assessorias após o resultado",
       "data": "29/10/2026",
@@ -6339,6 +6330,17 @@
       "link": "https://altapaulistaja.com.br/operacao-finados-tem-inicio-e-intensificara-fiscalizacao-em-mais-de-15-mil-km-de-rodovias-no-oeste-paulista/",
       "cidades": [],
       "visto_em": "31/12/2026 10:31"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "PONTO FACULTATIVO DO DIA DO SERVIDOR PÚBLICO É TRANSFERIDO PARA ESTA SEXTA-FEIRA (30) EM DRACENA",
+      "resumo": "Por tanto não haverá expediente nas repartições públicas municipais. Os atendimentos serão mantidos apenas para os serviços essenciais. Departamento de",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/ponto-facultativo-do-dia-do-servidor-publico-e-transferido-para-esta-sexta-feira-30-em-dracena/",
+      "cidades": [
+        "Dracena"
+      ],
+      "visto_em": "31/12/2026 10:38"
     }
   ],
   "imprensa_descartados": [
@@ -11905,7 +11907,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:30",
+  "ultima_varredura": "2026-12-31 10:37",
   "instagram": {
     "vistos": [
       "18091356485703234",
