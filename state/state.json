@@ -3729,17 +3729,6 @@
   "imprensa_news": [
     {
       "fonte": "Alta Paulista JÁ",
-      "titulo": "PONTO FACULTATIVO DO DIA DO SERVIDOR PÚBLICO É TRANSFERIDO PARA ESTA SEXTA-FEIRA (30) EM DRACENA",
-      "resumo": "Por tanto não haverá expediente nas repartições públicas municipais. Os atendimentos serão mantidos apenas para os serviços essenciais. Departamento de",
-      "data": "29/10/2026",
-      "link": "https://altapaulistaja.com.br/ponto-facultativo-do-dia-do-servidor-publico-e-transferido-para-esta-sexta-feira-30-em-dracena/",
-      "cidades": [
-        "Dracena"
-      ],
-      "visto_em": "13/12/2026 18:53"
-    },
-    {
-      "fonte": "Alta Paulista JÁ",
       "titulo": "FINADOS: CEMITÉRIO MUNICIPAL TERÁ HORÁRIO ESPECIAL NOS DIAS 1º E 2 DE NOVEMBRO",
       "resumo": "Local ficará aberto das 6h às 18h durante o período de Finados; Prefeitura orienta sobre limpeza de túmulos, acesso de",
       "data": "29/10/2026",
@@ -6341,6 +6330,15 @@
       "link": "https://folharegionalnet.com.br/cidades/florida-show-da-virada-acontece-hoje-com-show-de-vinny-gustavo/",
       "cidades": [],
       "visto_em": "31/12/2026 10:23"
+    },
+    {
+      "fonte": "Alta Paulista JÁ",
+      "titulo": "OPERAÇÃO ‘FINADOS’ TEM INÍCIO E INTENSIFICARÁ FISCALIZAÇÃO EM MAIS DE 1,5 MIL KM DE RODOVIAS NO OESTE PAULISTA",
+      "resumo": "Ação começou nesta quinta-feira (29) e seguirá até segunda-feira (02). Por Carlos Volpi A Polícia Militar Rodoviária deu início nesta",
+      "data": "29/10/2026",
+      "link": "https://altapaulistaja.com.br/operacao-finados-tem-inicio-e-intensificara-fiscalizacao-em-mais-de-15-mil-km-de-rodovias-no-oeste-paulista/",
+      "cidades": [],
+      "visto_em": "31/12/2026 10:31"
     }
   ],
   "imprensa_descartados": [
@@ -11907,7 +11905,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:23",
+  "ultima_varredura": "2026-12-31 10:30",
   "instagram": {
     "vistos": [
       "18091356485703234",
