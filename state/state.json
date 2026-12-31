@@ -3736,15 +3736,6 @@
   ],
   "imprensa_news": [
     {
-      "fonte": "G1 Junqueirópolis",
-      "titulo": "Daniel, João Bosco e Vinicius, festival de cerâmicas e festas: confira as principais atrações culturais do Oeste Paulista",
-      "resumo": "O g1 reuniu uma seleção de atrações culturais e eventos que vão movimentar o Oeste Paulista para você aproveitar a programação. Veja as opções e anote na agenda.",
-      "data": "01/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/01/confira-as-principais-atracoes-culturais-de-outubro-no-oeste-paulista.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
       "fonte": "G1 Dracena",
       "titulo": "Polícia apreende carro vendido por revendedora que não repassou R$ 103 mil à proprietária em Dracena",
       "resumo": "A Polícia Civil apreendeu, nesta quinta-feira (3), um carro que teria sido vendido por uma garagem de veículos de Dracena (SP), mas cujo valor não foi repassado à proprietária.",
@@ -6347,6 +6338,15 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/21/policia-ambiental-apreende-itens-de-pesca-proibidos-e-adverte-pescadores-durante-pre-piracema-no-interior-de-sp.ghtml",
       "cidades": [],
       "visto_em": "31/12/2026 11:44"
+    },
+    {
+      "fonte": "G1 Flora Rica",
+      "titulo": "Veja o resultado da votação em cada cidade da região de Presidente Prudente",
+      "resumo": "O g1 Presidente Prudente e Região compilou o resultado da votação em cada um dos 55 municípios da região neste primeiro turno das eleições de 2026.",
+      "data": "04/10/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/veja-o-resultado-da-votacao-em-cada-cidade-da-regiao-de-presidente-prudente.ghtml",
+      "cidades": [],
+      "visto_em": "31/12/2026 11:51"
     }
   ],
   "imprensa_descartados": [
@@ -11913,7 +11913,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 11:43",
+  "ultima_varredura": "2026-12-31 11:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
