@@ -6329,11 +6329,21 @@
       "link": "https://folharegionalnet.com.br/policia/florida-homem-e-preso-em-flagrante-apos-agredir-ex-esposa-no-jardim-bela-vista/",
       "cidades": [],
       "visto_em": "31/12/2026 10:09"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Polícia Militar faz megaoperação em Panorama e Paulicéia",
+      "resumo": "",
+      "data": "31/12/2026",
+      "link": "https://folharegionalnet.com.br/manchetes/policia-militar-faz-megaoperacao-em-panorama-e-pauliceia/",
+      "cidades": [
+        "Panorama",
+        "Paulicéia"
+      ],
+      "visto_em": "31/12/2026 10:16"
     }
   ],
   "imprensa_descartados": [
-    "https://www.panoramadanoticia.com/contribuinte-goiano-tera-desconto-de-8-para-pagamento-a-vista-do-ipva-2027",
-    "https://www.panoramadanoticia.com/governo-de-goias-disponibiliza-servicos-da-detran-e-saneago-pelo-whatsapp",
     "https://www.panoramadanoticia.com/governo-de-goias-premia-100-municipios-pelos-avancos-na-imunizacao",
     "https://www.panoramadanoticia.com/taxa-de-informalidade-em-goias-e-menor-que-a-media-nacional-pelo-5o-ano-consecutivo",
     "https://www.panoramadanoticia.com/agrodefesa-alerta-para-importancia-da-destruicao-de-restos-culturais-e-tigueras",
@@ -6931,7 +6941,9 @@
     "https://altapaulistanews.com.br/policia/motocicleta-roubada-em-novembro-e-recuperado-pela-pm-no-capao-redondo/",
     "https://altapaulistanews.com.br/saopaulo/governo-de-sao-paulo-e-pioneiro-em-bem-estar-animal-com-o-uso-de-bottons-na-vacinacao-contra-brucelose-em-assentamentos/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/31/presidente-epitacio-espera-50-mil-pessoas-na-orla-para-a-virada-veja-esquema-especial-e-regras.ghtml",
-    "https://altapaulistanews.com.br/geral/agenda-viva-sp-supera-780-mil-acessos-e-oferece-ingressos-gratuitos-e-descontos-em-atracoes-culturais/"
+    "https://altapaulistanews.com.br/geral/agenda-viva-sp-supera-780-mil-acessos-e-oferece-ingressos-gratuitos-e-descontos-em-atracoes-culturais/",
+    "https://altapaulistanews.com.br/saopaulo/siga-facil-tem-inicio-em-novos-pontos-da-rota-sorocabana-com-descontos-progressivos-de-ate-20/",
+    "https://altapaulistanews.com.br/brasil/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11895,7 +11907,7 @@
       "em": "2026-12-31 08:46"
     }
   ],
-  "ultima_varredura": "2026-12-31 10:08",
+  "ultima_varredura": "2026-12-31 10:16",
   "instagram": {
     "vistos": [
       "18091356485703234",
