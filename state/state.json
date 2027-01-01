@@ -6381,9 +6381,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/economia/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/policia-prende-suspeitos-e-apreende-mais-de-r-11-mil-durante-operacao-no-oeste-paulista.ghtml",
-    "https://altapaulistanews.com.br/policia/homem-e-preso-por-estupro-de-vulneravel-apos-denuncia-de-moradores-no-campo-limpo/",
     "https://altapaulistanews.com.br/brasil/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste/",
     "https://altapaulistanews.com.br/economia/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix/",
     "https://altapaulistanews.com.br/brasil/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais/",
@@ -6980,7 +6977,10 @@
     "https://altapaulistanews.com.br/brasil/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula/",
     "https://altapaulistanews.com.br/policia/operacao-verao-pm-prende-condutor-de-moto-aquatica-envolvido-em-acidente-fatal-no-guaruja/",
     "https://altapaulistanews.com.br/economia/salario-minimo-de-r-1-743-passa-a-valer-nesta-sexta/",
-    "https://altapaulistanews.com.br/policia/pm-recupera-carro-roubado-minutos-antes-e-prende-criminoso-em-itaquaquecetuba/"
+    "https://altapaulistanews.com.br/policia/pm-recupera-carro-roubado-minutos-antes-e-prende-criminoso-em-itaquaquecetuba/",
+    "https://altapaulistanews.com.br/saopaulo/ferias-sao-paulo-todas-as-idades/",
+    "https://altapaulistanews.com.br/brasil/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/ola-nathan-primeiro-bebe-nascido-em-hospital-de-presidente-prudente-em-2027-e-um-menino.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11944,7 +11944,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 13:45",
+  "ultima_varredura": "2027-01-01 13:52",
   "instagram": {
     "vistos": [
       "18091356485703234",
