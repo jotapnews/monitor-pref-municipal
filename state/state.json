@@ -3805,15 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flora Rica",
-      "titulo": "Ventos de até 107,8 km/h provocam estragos em cidades da região de Presidente Prudente no dia da eleição",
-      "resumo": "Presidente Prudente e cidades da região foram atingidas por rajadas de vento e chuva forte na manhã deste domingo (4), dia de eleição.",
-      "data": "04/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/chuva-no-oeste-paulista.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flora Rica",
       "titulo": "Shows musicais, espetáculos teatrais e estreia de 'Coração Selvagem': confira as principais atrações culturais do Oeste Paulista",
       "resumo": "O g1 reuniu uma seleção de atrações culturais e eventos que vão movimentar o Oeste Paulista para você aproveitar a programação. Veja as opções e anote na agenda.",
       "data": "03/09/2026",
@@ -6417,10 +6408,18 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/05/ventos-de-ate-107-kmh-deixam-familias-desalojadas-e-suspendem-aulas-na-regiao-de-presidente-prudente.ghtml",
       "cidades": [],
       "visto_em": "01/01/2027 14:59"
+    },
+    {
+      "fonte": "G1 Flora Rica",
+      "titulo": "Defesa Civil alerta para chuvas intensas em cidades do interior de SP",
+      "resumo": "A Defesa Civil prevê chuvas intensas de até 100 mm em regiões como Bauru e Presidente Prudente nesta segunda-feira, após temporais causarem mortes e estragos no interior de SP.",
+      "data": "05/10/2026",
+      "link": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/10/05/defesa-civil-alerta-para-chuvas-intensas-em-cidades-do-interior-de-sp.ghtml",
+      "cidades": [],
+      "visto_em": "01/01/2027 15:06"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/economia/celina-envia-a-camara-projeto-para-executar-reestruturacao-do-brb/",
     "https://altapaulistanews.com.br/brasil/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo/",
     "https://altapaulistanews.com.br/brasil/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio/",
     "https://altapaulistanews.com.br/brasil/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados/",
@@ -7019,7 +7018,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/ola-nathan-primeiro-bebe-nascido-em-hospital-de-presidente-prudente-em-2027-e-um-menino.ghtml",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/mega-da-virada-apostas-na-regiao-de-presidente-prudente-somam-mais-de-r-244-mil.ghtml",
     "https://altapaulistanews.com.br/saopaulo/esquiadores-do-time-sao-paulo-cristian-ribera-e-aline-rocha-protagonizam-temporada-historica-no-paradesporto-de-inverno/",
-    "https://altapaulistanews.com.br/brasil/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta/"
+    "https://altapaulistanews.com.br/brasil/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta/",
+    "https://altapaulistanews.com.br/policia/operacao-verao-policiais-militares-percorrem-25-km-de-praia-para-reunir-crianca-e-mae-em-praia-grande/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11988,7 +11988,7 @@
       "em": "2027-01-01 15:00"
     }
   ],
-  "ultima_varredura": "2027-01-01 14:58",
+  "ultima_varredura": "2027-01-01 15:05",
   "instagram": {
     "vistos": [
       "18091356485703234",
