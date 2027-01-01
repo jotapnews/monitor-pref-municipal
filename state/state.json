@@ -3805,17 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flórida Paulista",
-      "titulo": "Motorista fica gravemente ferida após carro bater e capotar em rodovia do interior de SP",
-      "resumo": "Uma motorista de 35 anos ficou gravemente ferida nesta segunda-feira (16) ao capotar na Rodovia SP-294, em Pacaembu (SP). Ela perdeu o controle do veículo.",
-      "data": "17/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/17/motorista-fica-gravemente-ferida-apos-carro-bater-e-capotar-em-rodovia-do-interior-de-sp.ghtml",
-      "cidades": [
-        "Pacaembu"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flórida Paulista",
       "titulo": "Viatura da Polícia Militar bate em pneu sobre pista de rodovia em Flórida Paulista",
       "resumo": "Uma viatura da Polícia Militar ficou danificada após atingir um pneu na Rodovia SP-294, em Flórida Paulista, mas o policial que dirigia o veículo não se feriu.",
       "data": "16/11/2026",
@@ -6417,6 +6406,15 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/04/chuva-no-oeste-paulista.ghtml",
       "cidades": [],
       "visto_em": "01/01/2027 15:13"
+    },
+    {
+      "fonte": "G1 Flora Rica",
+      "titulo": "Shows musicais, espetáculos teatrais e estreia de 'Coração Selvagem': confira as principais atrações culturais do Oeste Paulista",
+      "resumo": "O g1 reuniu uma seleção de atrações culturais e eventos que vão movimentar o Oeste Paulista para você aproveitar a programação. Veja as opções e anote na agenda.",
+      "data": "03/09/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/09/03/confira-as-principais-atracoes-culturais-de-setembro-no-oeste-paulista.ghtml",
+      "cidades": [],
+      "visto_em": "01/01/2027 15:21"
     }
   ],
   "imprensa_descartados": [
@@ -11988,7 +11986,7 @@
       "em": "2027-01-01 15:00"
     }
   ],
-  "ultima_varredura": "2027-01-01 15:13",
+  "ultima_varredura": "2027-01-01 15:20",
   "instagram": {
     "vistos": [
       "18091356485703234",
