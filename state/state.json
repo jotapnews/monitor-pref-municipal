@@ -212,7 +212,8 @@
     "fed_202612_20_1612823",
     "ac_701b9e23f4",
     "fed_202612_20_1632187",
-    "vt_6b106bb6fc"
+    "vt_6b106bb6fc",
+    "vt_c516357f78"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -343,14 +344,15 @@
     "e1e8f89d1403",
     "2db2dc34af6a",
     "3218db61d968",
-    "243b75fa0950"
+    "243b75fa0950",
+    "f0bb4590233c"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
     "chuva:dracena": "2027-01-01T13:16:05.174475-03:00",
     "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
     "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00",
-    "vento:junqueiropolis": "2026-12-25T14:34:00.963064-03:00",
+    "vento:junqueiropolis": "2027-01-01T14:21:51.777336-03:00",
     "vento:dracena": "2027-01-01T14:07:07.161770-03:00"
   },
   "covid_cache": {
@@ -2739,6 +2741,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "01/01/2027 14:07",
       "message_id": 1920
+    },
+    "vt_c516357f78": {
+      "id": "vt_c516357f78",
+      "priority": 2,
+      "etiqueta": "VENTO CHEGANDO — JUNQUEIRÓPOLIS",
+      "tag_header": "🟢 [JUNQUEIRÓPOLIS] 💨 VENTO CHEGANDO",
+      "titulo": "Previsão de vento forte em Junqueirópolis (24 km/h)",
+      "resumo": "Previsão de vento para Junqueirópolis por volta de 01/01/2027 15:15: velocidade prevista de 24 km/h, com rajadas previstas de até 51 km/h.",
+      "fonte": "Open-Meteo (Modelo Meteorológico Oficial)",
+      "link": "https://open-meteo.com/",
+      "data_dado": "01/01/2027 14:21",
+      "aviso": "Previsão meteorológica — pode errar ou mudar.",
+      "content_hash": "f0bb4590233c",
+      "status": "AUTOMÁTICO",
+      "created_at": "01/01/2027 14:22",
+      "message_id": 1923
     }
   },
   "viagens_cache": {
@@ -11915,7 +11933,7 @@
     "tarde": "2026-12-31",
     "noite": "2026-12-31"
   },
-  "aviso_varredura_id": 1921,
+  "aviso_varredura_id": 1924,
   "audios_enviados": [
     {
       "id": 1801,
@@ -11963,7 +11981,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 14:14",
+  "ultima_varredura": "2027-01-01 14:21",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13735,7 +13753,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1922
+    "-1005740504197": 1925
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
