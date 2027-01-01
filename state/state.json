@@ -211,7 +211,8 @@
     "fed_202611_21_4714118",
     "fed_202612_20_1612823",
     "ac_701b9e23f4",
-    "fed_202612_20_1632187"
+    "fed_202612_20_1632187",
+    "vt_6b106bb6fc"
   ],
   "content_hashes": [
     "9863aaa33f33",
@@ -341,14 +342,16 @@
     "27af4207ec19",
     "e1e8f89d1403",
     "2db2dc34af6a",
-    "3218db61d968"
+    "3218db61d968",
+    "243b75fa0950"
   ],
   "cooldowns": {
     "chuva:junqueiropolis": "2026-12-20T08:00:45.651896-03:00",
     "chuva:dracena": "2027-01-01T13:16:05.174475-03:00",
     "chuva6h:junqueiropolis": "2026-12-14T15:30:23.507956-03:00",
     "chuva6h:dracena": "2026-12-14T15:30:23.599987-03:00",
-    "vento:junqueiropolis": "2026-12-25T14:34:00.963064-03:00"
+    "vento:junqueiropolis": "2026-12-25T14:34:00.963064-03:00",
+    "vento:dracena": "2027-01-01T14:07:07.161770-03:00"
   },
   "covid_cache": {
     "last_modified": "",
@@ -2720,6 +2723,22 @@
       "status": "AUTOMÁTICO",
       "created_at": "31/12/2026 18:13",
       "message_id": 1900
+    },
+    "vt_6b106bb6fc": {
+      "id": "vt_6b106bb6fc",
+      "priority": 2,
+      "etiqueta": "VENTO CHEGANDO — DRACENA",
+      "tag_header": "🔵 [DRACENA] 💨 VENTO CHEGANDO",
+      "titulo": "Previsão de vento forte em Dracena (15 km/h)",
+      "resumo": "Previsão de vento para Dracena por volta de 01/01/2027 15:00: velocidade prevista de 15 km/h, com rajadas previstas de até 53 km/h.",
+      "fonte": "Open-Meteo (Modelo Meteorológico Oficial)",
+      "link": "https://open-meteo.com/",
+      "data_dado": "01/01/2027 14:07",
+      "aviso": "Previsão meteorológica — pode errar ou mudar.",
+      "content_hash": "243b75fa0950",
+      "status": "AUTOMÁTICO",
+      "created_at": "01/01/2027 14:07",
+      "message_id": 1920
     }
   },
   "viagens_cache": {
@@ -11896,7 +11915,7 @@
     "tarde": "2026-12-31",
     "noite": "2026-12-31"
   },
-  "aviso_varredura_id": 1894,
+  "aviso_varredura_id": 1921,
   "audios_enviados": [
     {
       "id": 1801,
@@ -11944,7 +11963,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 13:59",
+  "ultima_varredura": "2027-01-01 14:06",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13716,7 +13735,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1919
+    "-1005740504197": 1922
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
