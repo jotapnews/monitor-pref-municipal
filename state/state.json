@@ -6418,8 +6418,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/helena-miguel-cecilia-e-mais-confira-o-ranking-de-nomes-mais-registrados-em-presidente-prudente-em-2026.ghtml",
-    "https://altapaulistanews.com.br/policia/operacao-verao-pm-apreende-drogas-captura-procurado-e-atende-ocorrencia-de-violencia-domestica-no-litoral-norte/",
     "https://altapaulistanews.com.br/geral/1o-premio-de-monografia-vai-pagar-ate-r-8-mil-pelo-seu-tcc/",
     "https://altapaulistanews.com.br/brasil/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano/",
     "https://altapaulistanews.com.br/brasil/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo/",
@@ -7017,7 +7015,9 @@
     "https://altapaulistanews.com.br/brasil/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/homem-e-encontrado-morto-com-sinais-de-violencia-as-margens-de-estrada-de-teodoro-sampaio.ghtml",
     "https://altapaulistanews.com.br/saopaulo/condenado-pelo-caso-eloa-e-recapturado-em-bertioga-apos-descumprir-saida-temporaria/",
-    "https://altapaulistanews.com.br/brasil/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza/"
+    "https://altapaulistanews.com.br/brasil/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza/",
+    "https://altapaulistanews.com.br/saopaulo/forca-tarefa-do-governo-de-sp-monitora-o-abastecimento-de-agua-e-alinha-acoes-para-a-alta-temporada/",
+    "https://altapaulistanews.com.br/brasil/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11991,7 +11991,7 @@
       "em": "2027-01-01 20:01"
     }
   ],
-  "ultima_varredura": "2027-01-01 19:53",
+  "ultima_varredura": "2027-01-01 20:01",
   "instagram": {
     "vistos": [
       "18091356485703234",
