@@ -3805,17 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flórida Paulista",
-      "titulo": "Memórias dos tios e evolução da ferrovia compõem filme de cineasta sobre Flórida Paulista",
-      "resumo": "O curta Elídio e Adélia Dream, de Fábio Bardella, utiliza a estação ferroviária de Flórida Paulista para narrar a imigração e a passagem do tempo no Oeste Paulista.",
-      "data": "07/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/07/memorias-dos-tios-e-evolucao-da-ferrovia-compoem-filme-de-cineasta-sobre-florida-paulista.ghtml",
-      "cidades": [
-        "Flórida Paulista"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flórida Paulista",
       "titulo": "Oito bois são encontrados mortos por suspeita de terem sido atingidos por raio no interior de SP",
       "resumo": "As cabeças de gado de um proprietário rural de Flórida Paulista (SP) foram encontradas mortas após as fortes chuvas que atingiram a região na última semana.",
       "data": "17/10/2026",
@@ -6415,10 +6404,20 @@
         "Pacaembu"
       ],
       "visto_em": "01/01/2027 15:28"
+    },
+    {
+      "fonte": "G1 Flórida Paulista",
+      "titulo": "Viatura da Polícia Militar bate em pneu sobre pista de rodovia em Flórida Paulista",
+      "resumo": "Uma viatura da Polícia Militar ficou danificada após atingir um pneu na Rodovia SP-294, em Flórida Paulista, mas o policial que dirigia o veículo não se feriu.",
+      "data": "16/11/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/16/viatura-da-policia-militar-bate-em-pneu-sobre-pista-de-rodovia-em-florida-paulista.ghtml",
+      "cidades": [
+        "Flórida Paulista"
+      ],
+      "visto_em": "01/01/2027 15:35"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo/",
     "https://altapaulistanews.com.br/brasil/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio/",
     "https://altapaulistanews.com.br/brasil/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados/",
     "https://altapaulistanews.com.br/brasil/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos/",
@@ -7017,7 +7016,8 @@
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/mega-da-virada-apostas-na-regiao-de-presidente-prudente-somam-mais-de-r-244-mil.ghtml",
     "https://altapaulistanews.com.br/saopaulo/esquiadores-do-time-sao-paulo-cristian-ribera-e-aline-rocha-protagonizam-temporada-historica-no-paradesporto-de-inverno/",
     "https://altapaulistanews.com.br/brasil/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta/",
-    "https://altapaulistanews.com.br/policia/operacao-verao-policiais-militares-percorrem-25-km-de-praia-para-reunir-crianca-e-mae-em-praia-grande/"
+    "https://altapaulistanews.com.br/policia/operacao-verao-policiais-militares-percorrem-25-km-de-praia-para-reunir-crianca-e-mae-em-praia-grande/",
+    "https://altapaulistanews.com.br/policia/pm-de-sp-prende-condutor-de-moto-aquatica-envolvido-em-acidente-fatal-no-guaruja/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11986,7 +11986,7 @@
       "em": "2027-01-01 15:00"
     }
   ],
-  "ultima_varredura": "2027-01-01 15:27",
+  "ultima_varredura": "2027-01-01 15:34",
   "instagram": {
     "vistos": [
       "18091356485703234",
