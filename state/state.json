@@ -3805,15 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flora Rica",
-      "titulo": "Eleições 2026: Presidente Prudente tem alteração em local de votação no 2º turno",
-      "resumo": "O TRE-SP informou, nesta segunda-feira (19), as cidades que tiveram alteração de locais de votação no 2º turno, entre elas a capital e Presidente Prudente (SP).",
-      "data": "19/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/eleicoes/2026/noticia/2026/10/19/eleicoes-2026-presidente-prudente-e-a-unica-cidade-do-interior-paulista-que-alterou-local-de-votacao-no-2o-turno.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flora Rica",
       "titulo": "Ventos de até 107 km/h deixam famílias desalojadas e suspendem aulas na região de Presidente Prudente",
       "resumo": "Devido ao temporal que atingiu a região de Presidente Prudente (SP) no último domingo (4), famílias ficaram desalojadas e aulas foram suspensas.",
       "data": "05/10/2026",
@@ -6415,6 +6406,17 @@
         "Sagres"
       ],
       "visto_em": "01/01/2027 06:02"
+    },
+    {
+      "fonte": "Folha Regional",
+      "titulo": "Carro capota na alça de acesso da SP-294, em Adamantina",
+      "resumo": "",
+      "data": "01/01/2027",
+      "link": "https://folharegionalnet.com.br/manchetes/carro-capota-na-alca-de-acesso-da-sp-294-em-adamantina/",
+      "cidades": [
+        "Adamantina"
+      ],
+      "visto_em": "01/01/2027 14:44"
     }
   ],
   "imprensa_descartados": [
@@ -11981,7 +11983,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 14:36",
+  "ultima_varredura": "2027-01-01 14:43",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13722,7 +13724,7 @@
         "em": "2027-01-01T13:00"
       }
     },
-    "ultima_analise": "2027-01-01T14:30",
+    "ultima_analise": "2027-01-01T14:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12272000": "🗞️ <b>JUNQUEIRÓPOLIS, 20h00</b> — Pode chover em Junqueirópolis a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 1,0 mm, pico às 21h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 14% às 21h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 20h00</b> — Pode chover em Dracena a partir das 21h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 1,3 mm, pico às 21h (1,3 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 35% às 22h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
