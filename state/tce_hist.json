@@ -12457,7 +12457,25 @@
         "maiores": []
       },
       "fornecedores": {},
-      "fetched_at": "2026-12-31T21:38:47-03:00",
+      "fetched_at": "2027-01-01T06:02:39-03:00",
+      "linhas": 0
+    },
+    "2027-01": {
+      "pessoas": {},
+      "cats": {
+        "alimentacao": [],
+        "hospedagem": [],
+        "viagem": [],
+        "combustivel": []
+      },
+      "geral": {
+        "total_pago": 0.0,
+        "total_empenhado": 0.0,
+        "top": [],
+        "maiores": []
+      },
+      "fornecedores": {},
+      "fetched_at": "2027-01-01T06:02:39-03:00",
       "linhas": 0
     }
   },

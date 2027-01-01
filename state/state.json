@@ -355,7 +355,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2026-12-31"
+    "tentou_em": "2027-01-01"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -3767,48 +3767,6 @@
   ],
   "imprensa_news": [
     {
-      "fonte": "G1 Dracena",
-      "titulo": "Chuva provoca alagamentos e afunda trecho de avenida em Dracena",
-      "resumo": "A chuva forte que atingiu Dracena (SP) nesta segunda-feira (30) causou alagamentos e fez o asfalto ceder na Vila Barros. O trecho afetado foi interditado.",
-      "data": "01/12/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/01/chuva-provoca-alagamentos-e-afunda-trecho-de-avenida-em-dracena.ghtml",
-      "cidades": [
-        "Dracena"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Dracena",
-      "titulo": "Pai é preso por violência doméstica após filhos de 7 e 11 anos pedirem ajuda em batalhão da PM no interior de SP",
-      "resumo": "Homem é preso por violência doméstica em Dracena (SP) após filhos de 7 e 11 anos irem ao batalhão da PM denunciar agressões contra a mãe com faca e porrete de arame.",
-      "data": "30/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/30/pai-e-preso-por-violencia-domestica-apos-filhos-de-7-e-11-anos-pedirem-ajuda-em-batalhao-da-pm-no-interior-de-sp.ghtml",
-      "cidades": [
-        "Dracena"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Dracena",
-      "titulo": "Motorista morre após carro bater de frente com caminhão em rodovia do interior de SP",
-      "resumo": "Um motorista morreu após o carro que dirigia bater de frente com um caminhão nesta segunda-feira (30). O acidente ocorreu na Rodovia SP-563, em Presidente Venceslau (SP).",
-      "data": "30/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/30/motorista-morre-apos-carro-bater-de-frente-com-caminhao-em-rodovia-do-interior-de-sp.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Dracena",
-      "titulo": "Polícia Civil prende homem de 63 anos condenado por estupro de vulnerável em Ouro Verde",
-      "resumo": "Estupro de vulnerável em Ouro Verde (SP) motivou a prisão de um idoso de 63 anos, condenado a nove anos de reclusão por ordem judicial expedida ainda em 2021.",
-      "data": "26/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/26/homem-e-condenado-a-mais-de-9-anos-de-prisao-por-crime-de-estupro-de-vulneravel-em-ouro-verde.ghtml",
-      "cidades": [
-        "Ouro Verde"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
       "fonte": "G1 Flora Rica",
       "titulo": "Eleições 2026: Presidente Prudente tem alteração em local de votação no 2º turno",
       "resumo": "O TRE-SP informou, nesta segunda-feira (19), as cidades que tiveram alteração de locais de votação no 2º turno, entre elas a capital e Presidente Prudente (SP).",
@@ -6376,15 +6334,53 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/03/confira-as-atracoes-culturais-de-dezembro-no-oeste-paulista.ghtml",
       "cidades": [],
       "visto_em": "31/12/2026 13:34"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (1): máxima de 37°C, mínima de 26°C e 68% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "01/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "01/01/2027 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "01/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "01/01/2027 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (1): máxima de 38°C, mínima de 25°C e 71% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "01/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "01/01/2027 06:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Sagres (SP): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+      "resumo": "Previsão do tempo em Sagres (SP) hoje (1): máxima de 36°C, mínima de 25°C e 59% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "01/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sagres-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Sagres"
+      ],
+      "visto_em": "01/01/2027 06:02"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/defesa-civil-de-sao-paulo-alerta-para-temporais-em-partes-do-estado/",
-    "https://www.panoramadanoticia.com/governo-de-goias-lanca-novo-posicionamento-de-comunicacao-com-o-conceito-sempre-a-frente",
-    "https://www.panoramadanoticia.com/governo-de-goias-amplia-calendario-internacional-de-motociclismo",
-    "https://altapaulistanews.com.br/policia/quase-700-kg-de-maconha-sao-apreendidos-em-caminhao-na-rodovia-castello-branco/",
-    "https://www.panoramadanoticia.com/governo-de-goias-registra-terceira-maior-alta-do-turismo-no-pais-em-outubro",
-    "https://altapaulistanews.com.br/brasil/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas/",
     "https://altapaulistanews.com.br/geral/sp-610-mi-icms-terca-22/",
     "https://altapaulistanews.com.br/policia/produtos-agricolas-avaliados-em-r-500-mil-sao-localizados-em-area-rural-de-altair/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/vespera-e-feriado-de-natal-mudam-horarios-de-servicos-e-comercio-em-presidente-prudente-confira.ghtml",
@@ -6978,7 +6974,13 @@
     "https://altapaulistanews.com.br/policia/a-mais-de-180-km-h-pm-rodoviaria-flagra-excesso-de-velocidade-na-castello-branco/",
     "https://altapaulistanews.com.br/brasil/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para/",
     "https://altapaulistanews.com.br/brasil/sul-do-pais-tera-maiores-volumes-de-chuva-ate-4-de-janeiro/",
-    "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/31/ano-novo-com-pets-veja-cuidados-para-proteger-caes-e-gatos-de-fogos-e-alimentos-toxicos.ghtml"
+    "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/31/ano-novo-com-pets-veja-cuidados-para-proteger-caes-e-gatos-de-fogos-e-alimentos-toxicos.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-tarabai-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-taciba-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sandovalina-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11937,7 +11939,7 @@
       "em": "2026-12-31 20:01"
     }
   ],
-  "ultima_varredura": "2026-12-31 21:53",
+  "ultima_varredura": "2027-01-01 06:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13682,7 +13684,7 @@
         "em": "2026-12-27T20:00"
       }
     },
-    "ultima_analise": "2026-12-31T21:45",
+    "ultima_analise": "2027-01-01T06:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12271400": "🗞️ <b>JUNQUEIRÓPOLIS, 14h00</b> — Pode chover em Junqueirópolis a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,8 mm, pico às 17h (0,7 mm)\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>\n\n🗞️ <b>DRACENA, 14h00</b> — Pode chover em Dracena a partir das 17h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 14h e 19h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌧️ Americano (NOAA): 0,9 mm, pico às 17h (0,8 mm)\n🌤️ Alemão (DWD): sem chuva\n🌧️ Canadense (GEM): 7,2 mm, pico às 17h (5,4 mm)\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 32% às 18h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -13694,7 +13696,7 @@
     }
   },
   "srag": {
-    "checado_em": "2026-12-31"
+    "checado_em": "2027-01-01"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
