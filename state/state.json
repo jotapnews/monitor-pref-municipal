@@ -3805,15 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flora Rica",
-      "titulo": "Ventos de até 107 km/h deixam famílias desalojadas e suspendem aulas na região de Presidente Prudente",
-      "resumo": "Devido ao temporal que atingiu a região de Presidente Prudente (SP) no último domingo (4), famílias ficaram desalojadas e aulas foram suspensas.",
-      "data": "05/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/05/ventos-de-ate-107-kmh-deixam-familias-desalojadas-e-suspendem-aulas-na-regiao-de-presidente-prudente.ghtml",
-      "cidades": [],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flora Rica",
       "titulo": "Defesa Civil alerta para chuvas intensas em cidades do interior de SP",
       "resumo": "A Defesa Civil prevê chuvas intensas de até 100 mm em regiões como Bauru e Presidente Prudente nesta segunda-feira, após temporais causarem mortes e estragos no interior de SP.",
       "data": "05/10/2026",
@@ -6417,10 +6408,18 @@
         "Adamantina"
       ],
       "visto_em": "01/01/2027 14:44"
+    },
+    {
+      "fonte": "G1 Flora Rica",
+      "titulo": "Eleições 2026: Presidente Prudente tem alteração em local de votação no 2º turno",
+      "resumo": "O TRE-SP informou, nesta segunda-feira (19), as cidades que tiveram alteração de locais de votação no 2º turno, entre elas a capital e Presidente Prudente (SP).",
+      "data": "19/10/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/eleicoes/2026/noticia/2026/10/19/eleicoes-2026-presidente-prudente-e-a-unica-cidade-do-interior-paulista-que-alterou-local-de-votacao-no-2o-turno.ghtml",
+      "cidades": [],
+      "visto_em": "01/01/2027 14:52"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste/",
     "https://altapaulistanews.com.br/economia/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix/",
     "https://altapaulistanews.com.br/brasil/anac-amplia-presenca-de-fiscais-em-19-aeroportos-do-pais/",
     "https://altapaulistanews.com.br/economia/celina-envia-a-camara-projeto-para-executar-reestruturacao-do-brb/",
@@ -7019,7 +7018,8 @@
     "https://altapaulistanews.com.br/policia/pm-recupera-carro-roubado-minutos-antes-e-prende-criminoso-em-itaquaquecetuba/",
     "https://altapaulistanews.com.br/saopaulo/ferias-sao-paulo-todas-as-idades/",
     "https://altapaulistanews.com.br/brasil/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/ola-nathan-primeiro-bebe-nascido-em-hospital-de-presidente-prudente-em-2027-e-um-menino.ghtml"
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/ola-nathan-primeiro-bebe-nascido-em-hospital-de-presidente-prudente-em-2027-e-um-menino.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2027/01/01/mega-da-virada-apostas-na-regiao-de-presidente-prudente-somam-mais-de-r-244-mil.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11983,7 +11983,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 14:43",
+  "ultima_varredura": "2027-01-01 14:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
