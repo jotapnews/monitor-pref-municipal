@@ -6381,8 +6381,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso/",
-    "https://altapaulistanews.com.br/policia/homem-e-preso-e-adolescente-apreendido-apos-tentativa-de-furto-de-motocicleta-em-barueri/",
     "https://altapaulistanews.com.br/brasil/seis-em-cada-dez-roubos-na-capital-paulista-tem-celulares-como-alvo/",
     "https://altapaulistanews.com.br/geral/rodovias-estaduais-de-sp-devem-receber-mais-de-105-milhoes-de-veiculos-durante-as-festas-de-natal-e-ano-novo/",
     "https://altapaulistanews.com.br/policia/acoes-da-pm-apreendem-mais-de-2-mil-porcoes-de-drogas-no-jardim-cacique-em-suzano/",
@@ -6980,7 +6978,9 @@
     "https://altapaulistanews.com.br/saopaulo/estado-amplia-reparacao-de-danos-ambientais-com-o-spverde/",
     "https://altapaulistanews.com.br/brasil/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos/",
     "https://altapaulistanews.com.br/policia/pm-apreende-mais-de-mil-porcoes-de-drogas-e-sistema-de-monitoramento-em-ponto-de-trafico-na-zona-sul-de-sp/",
-    "https://altapaulistanews.com.br/geral/roubos-caem-693-em-quatro-anos-na-antiga-cracolandia-e-atingem-minima-historica/"
+    "https://altapaulistanews.com.br/geral/roubos-caem-693-em-quatro-anos-na-antiga-cracolandia-e-atingem-minima-historica/",
+    "https://altapaulistanews.com.br/brasil/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao/",
+    "https://altapaulistanews.com.br/tecnologia/parque-da-ciencia-do-instituto-butantan-confira-programacao-da-primeira-semana-de-janeiro/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11944,7 +11944,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 09:42",
+  "ultima_varredura": "2027-01-01 09:50",
   "instagram": {
     "vistos": [
       "18091356485703234",
