@@ -3805,17 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flórida Paulista",
-      "titulo": "Oito bois são encontrados mortos por suspeita de terem sido atingidos por raio no interior de SP",
-      "resumo": "As cabeças de gado de um proprietário rural de Flórida Paulista (SP) foram encontradas mortas após as fortes chuvas que atingiram a região na última semana.",
-      "data": "17/10/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/10/17/bois-sao-encontrados-mortos-com-suspeita-de-terem-sido-atingidos-por-raio-no-interior-de-sp.ghtml",
-      "cidades": [
-        "Flórida Paulista"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flórida Paulista",
       "titulo": "Motorista morre após carro bater contra carreta no interior de SP",
       "resumo": "Um acidente foi registrado na Rodovia Arlindo Bettio (SP 613), próximo ao km 57,4, em Rosana (SP), por volta das 18h desta terça-feira (13).",
       "data": "13/10/2026",
@@ -6415,6 +6404,17 @@
         "Flórida Paulista"
       ],
       "visto_em": "01/01/2027 15:35"
+    },
+    {
+      "fonte": "G1 Flórida Paulista",
+      "titulo": "Memórias dos tios e evolução da ferrovia compõem filme de cineasta sobre Flórida Paulista",
+      "resumo": "O curta Elídio e Adélia Dream, de Fábio Bardella, utiliza a estação ferroviária de Flórida Paulista para narrar a imigração e a passagem do tempo no Oeste Paulista.",
+      "data": "07/11/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/07/memorias-dos-tios-e-evolucao-da-ferrovia-compoem-filme-de-cineasta-sobre-florida-paulista.ghtml",
+      "cidades": [
+        "Flórida Paulista"
+      ],
+      "visto_em": "01/01/2027 15:43"
     }
   ],
   "imprensa_descartados": [
@@ -11986,7 +11986,7 @@
       "em": "2027-01-01 15:00"
     }
   ],
-  "ultima_varredura": "2027-01-01 15:34",
+  "ultima_varredura": "2027-01-01 15:42",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13726,7 +13726,7 @@
         "em": "2027-01-01T13:00"
       }
     },
-    "ultima_analise": "2027-01-01T15:30",
+    "ultima_analise": "2027-01-01T15:45",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12272030": "🗞️ <b>JUNQUEIRÓPOLIS, 20h30</b> — Pode chover em Junqueirópolis a partir das 23h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌧️ Francês (Météo-France): 5,3 mm, pico às 23h (4,3 mm)\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 35% às 23h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
