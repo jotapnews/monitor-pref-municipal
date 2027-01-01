@@ -6381,7 +6381,6 @@
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/geral/casa-paulista-150-aracatuba/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/22/suspeito-de-matar-a-facadas-homem-em-situacao-de-rua-perto-do-terminal-rodoviario-e-preso-em-presidente-prudente.ghtml",
     "https://altapaulistanews.com.br/brasil/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso/",
     "https://altapaulistanews.com.br/policia/homem-e-preso-e-adolescente-apreendido-apos-tentativa-de-furto-de-motocicleta-em-barueri/",
@@ -6980,7 +6979,8 @@
     "https://altapaulistanews.com.br/social/com-investimento-superior-a-r-1-bilhao-vivaleite-distribui-quase-195-milhoes-de-litros-nos-645-municipios-de-sp/",
     "https://altapaulistanews.com.br/policia/pm-prende-homem-que-ameacava-a-esposa-e-apreende-duas-armas-de-fogo-em-brodowski/",
     "https://altapaulistanews.com.br/saopaulo/estado-amplia-reparacao-de-danos-ambientais-com-o-spverde/",
-    "https://altapaulistanews.com.br/brasil/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos/"
+    "https://altapaulistanews.com.br/brasil/brasileiros-60-fazem-planos-para-2027-e-muitos-outros-anos/",
+    "https://altapaulistanews.com.br/policia/pm-apreende-mais-de-mil-porcoes-de-drogas-e-sistema-de-monitoramento-em-ponto-de-trafico-na-zona-sul-de-sp/"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11944,7 +11944,7 @@
       "em": "2027-01-01 08:46"
     }
   ],
-  "ultima_varredura": "2027-01-01 08:44",
+  "ultima_varredura": "2027-01-01 08:51",
   "instagram": {
     "vistos": [
       "18091356485703234",
