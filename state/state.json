@@ -3805,17 +3805,6 @@
   "imprensa_news": [
     {
       "fonte": "G1 Flórida Paulista",
-      "titulo": "Viatura da Polícia Militar bate em pneu sobre pista de rodovia em Flórida Paulista",
-      "resumo": "Uma viatura da Polícia Militar ficou danificada após atingir um pneu na Rodovia SP-294, em Flórida Paulista, mas o policial que dirigia o veículo não se feriu.",
-      "data": "16/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/16/viatura-da-policia-militar-bate-em-pneu-sobre-pista-de-rodovia-em-florida-paulista.ghtml",
-      "cidades": [
-        "Flórida Paulista"
-      ],
-      "visto_em": "13/12/2026 18:54"
-    },
-    {
-      "fonte": "G1 Flórida Paulista",
       "titulo": "Memórias dos tios e evolução da ferrovia compõem filme de cineasta sobre Flórida Paulista",
       "resumo": "O curta Elídio e Adélia Dream, de Fábio Bardella, utiliza a estação ferroviária de Flórida Paulista para narrar a imigração e a passagem do tempo no Oeste Paulista.",
       "data": "07/11/2026",
@@ -6415,6 +6404,17 @@
       "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/09/03/confira-as-principais-atracoes-culturais-de-setembro-no-oeste-paulista.ghtml",
       "cidades": [],
       "visto_em": "01/01/2027 15:21"
+    },
+    {
+      "fonte": "G1 Flórida Paulista",
+      "titulo": "Motorista fica gravemente ferida após carro bater e capotar em rodovia do interior de SP",
+      "resumo": "Uma motorista de 35 anos ficou gravemente ferida nesta segunda-feira (16) ao capotar na Rodovia SP-294, em Pacaembu (SP). Ela perdeu o controle do veículo.",
+      "data": "17/11/2026",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/17/motorista-fica-gravemente-ferida-apos-carro-bater-e-capotar-em-rodovia-do-interior-de-sp.ghtml",
+      "cidades": [
+        "Pacaembu"
+      ],
+      "visto_em": "01/01/2027 15:28"
     }
   ],
   "imprensa_descartados": [
@@ -11986,7 +11986,7 @@
       "em": "2027-01-01 15:00"
     }
   ],
-  "ultima_varredura": "2027-01-01 15:20",
+  "ultima_varredura": "2027-01-01 15:27",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13726,7 +13726,7 @@
         "em": "2027-01-01T13:00"
       }
     },
-    "ultima_analise": "2027-01-01T15:15",
+    "ultima_analise": "2027-01-01T15:30",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "12272030": "🗞️ <b>JUNQUEIRÓPOLIS, 20h30</b> — Pode chover em Junqueirópolis a partir das 23h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (2 de 8 fontes preveem chuva entre 20h e 01h).\n📡 O que cada uma diz:\n🌤️ Europeu (ECMWF): sem chuva\n🌤️ Americano (NOAA): sem chuva\n🌤️ Alemão (DWD): sem chuva\n🌤️ Canadense (GEM): sem chuva\n🌧️ Francês (Météo-France): 5,3 mm, pico às 23h (4,3 mm)\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): manha: Muitas nuvens com possibilidade de chuva isolada; noite: Muitas nuvens\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 35% às 23h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
