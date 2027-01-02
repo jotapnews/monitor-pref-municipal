@@ -11993,7 +11993,7 @@
       "em": "2027-01-01 20:01"
     }
   ],
-  "ultima_varredura": "2027-01-01 21:52",
+  "ultima_varredura": "2027-01-01 21:59",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13608,7 +13608,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "possível",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "junq01011800",
@@ -13762,7 +13762,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1948
+    "-1005740504197": 1950
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
