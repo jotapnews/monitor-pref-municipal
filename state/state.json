@@ -13627,7 +13627,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "drac01011800",
@@ -13646,7 +13646,7 @@
           "MSN Clima (Microsoft)": false
         },
         "nivel": "provável",
-        "conferida": false
+        "conferida": true
       },
       {
         "id": "junq01012100",
@@ -13762,7 +13762,7 @@
   ],
   "concursos_iniciado": true,
   "menu_ids": {
-    "-1005740504197": 1950
+    "-1005740504197": 1953
   },
   "boletim_ditos": [
     "prop_0b18b32ab3",
