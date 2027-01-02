@@ -360,7 +360,7 @@
     "etag": "",
     "last_date": "",
     "last_totals": {},
-    "tentou_em": "2027-01-01"
+    "tentou_em": "2027-01-02"
   },
   "queue": {
     "ac_8317a3917a": {
@@ -3804,56 +3804,6 @@
   ],
   "imprensa_news": [
     {
-      "fonte": "G1 Dracena",
-      "titulo": "VÍDEO: bugio é resgatado após ficar dois dias em poste de energia no interior de SP",
-      "resumo": "Após dois dias em um poste em Panorama (SP), o bugio-preto ferido foi salvo por uma força-tarefa e encaminhado para receber cuidados veterinários especializados em Dracena.",
-      "data": "26/11/2026",
-      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/11/26/video-bugio-e-resgatado-apos-ficar-dois-dias-em-poste-de-energia-no-interior-de-sp.ghtml",
-      "cidades": [
-        "Dracena",
-        "Panorama"
-      ],
-      "visto_em": "13/12/2026 19:08"
-    },
-    {
-      "fonte": "Folha Regional",
-      "titulo": "FLÓRIDA: Homem ameaça companheira com faca e espingarda e é preso com duas armas",
-      "resumo": "",
-      "data": "13/12/2026",
-      "link": "https://folharegionalnet.com.br/manchetes/florida-homem-ameaca-companheira-com-faca-e-espingarda-e-e-preso-com-duas-armas/",
-      "cidades": [],
-      "visto_em": "13/12/2026 19:22"
-    },
-    {
-      "fonte": "Folha Regional",
-      "titulo": "Ambulância da Prefeitura de Mariápolis bate em cavalo em vicinal e deixa três pessoas feridas",
-      "resumo": "",
-      "data": "13/12/2026",
-      "link": "https://folharegionalnet.com.br/manchetes/ambulancia-da-prefeitura-de-mariapolis-bate-em-cavalo-em-vicinal-e-deixa-tres-pessoas-feridas/",
-      "cidades": [
-        "Mariápolis"
-      ],
-      "visto_em": "13/12/2026 19:22"
-    },
-    {
-      "fonte": "Folha Regional",
-      "titulo": "FLÓRIDA: Moradores de Indaiá do Aguapeí cobram melhorias e recuperação de estrada após rompimento",
-      "resumo": "",
-      "data": "12/12/2026",
-      "link": "https://folharegionalnet.com.br/manchetes/florida-moradores-de-indaia-do-aguapei-cobram-melhorias-e-recuperacao-de-estrada-apos-rompimento/",
-      "cidades": [],
-      "visto_em": "13/12/2026 19:22"
-    },
-    {
-      "fonte": "Folha Regional",
-      "titulo": "Dupla é presa com drogas, câmeras e rádio comunicador",
-      "resumo": "",
-      "data": "12/12/2026",
-      "link": "https://folharegionalnet.com.br/manchetes/dupla-e-presa-com-drogas-cameras-e-radio-comunicador/",
-      "cidades": [],
-      "visto_em": "13/12/2026 19:22"
-    },
-    {
       "fonte": "Folha Regional",
       "titulo": "FLÓRIDA: Mais uma “moto barulhenta” é apreendida e proprietário acaba preso",
       "resumo": "",
@@ -6417,19 +6367,64 @@
         "Ouro Verde"
       ],
       "visto_em": "01/01/2027 20:23"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Tupi Paulista (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+      "resumo": "Previsão do tempo em Tupi Paulista (SP) hoje (2): máxima de 33°C, mínima de 23°C e 74% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-tupi-paulista-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "cidades": [
+        "Tupi Paulista"
+      ],
+      "visto_em": "02/01/2027 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para São João do Pau d'Alho (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+      "resumo": "Previsão do tempo em São João do Pau d",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-joao-do-pau-d-alho-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "cidades": [
+        "São João do Pau d'Alho"
+      ],
+      "visto_em": "02/01/2027 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Salmourão (SP): Dia nublado com possibilidade de garoa de manhã e aberturas de sol à tarde; à noite ocorrem pancadas de chuva",
+      "resumo": "Previsão do tempo em Salmourão (SP) hoje (2): máxima de 33°C, mínima de 23°C e 67% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-salmourao-sp-dia-nublado-com-possibilidade-de-garoa-de-manha-e-aberturas-de-sol-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+      "cidades": [
+        "Salmourão"
+      ],
+      "visto_em": "02/01/2027 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Santa Mercedes (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+      "resumo": "Previsão do tempo em Santa Mercedes (SP) hoje (2): máxima de 34°C, mínima de 23°C e 76% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-santa-mercedes-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "cidades": [
+        "Santa Mercedes"
+      ],
+      "visto_em": "02/01/2027 08:02"
+    },
+    {
+      "fonte": "G1 Presidente Prudente e região",
+      "titulo": "Previsão do tempo hoje para Sagres (SP): Sol o dia todo; pancadas de chuva de manhã e à noite",
+      "resumo": "Previsão do tempo em Sagres (SP) hoje (2): máxima de 32°C, mínima de 23°C e 61% de chance de chuva. Veja a previsão para os próximos 8 dias.",
+      "data": "02/01/2027",
+      "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sagres-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "cidades": [
+        "Sagres"
+      ],
+      "visto_em": "02/01/2027 08:02"
     }
   ],
   "imprensa_descartados": [
-    "https://altapaulistanews.com.br/brasil/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano/",
-    "https://altapaulistanews.com.br/brasil/policia-investiga-morte-durante-abordagem-da-guarda-civil-de-sao-paulo/",
-    "https://altapaulistanews.com.br/geral/corpo-de-bombeiros-de-sp-resgata-duas-vitimas-e-mantem-buscas-em-desabamento-em-franco-da-rocha/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/bom-prato-de-presidente-prudente-celebra-5-anos-com-lombo-suino-e-bolo-no-pote-em-almoco-especial-de-natal.ghtml",
-    "https://altapaulistanews.com.br/brasil/operacao-busca-prevenir-ataques-durante-posse-presidencial/",
-    "https://altapaulistanews.com.br/geral/verao-orientacoes-praia/",
-    "https://altapaulistanews.com.br/brasil/ibge-previa-da-inflacao-sobe-067-em-dezembro/",
-    "https://altapaulistanews.com.br/social/disciplina-paulista-de-acessibilidade-e-inclusao-alcanca-30-mil-estudantes-aprovados/",
-    "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/coleta-de-lixo-tem-horario-alterado-no-fim-de-ano-e-contratacao-de-nova-equipe-para-escala-5x2-em-prudente.ghtml",
-    "https://altapaulistanews.com.br/geral/projeto-do-governo-de-sp-leva-conectividade-e-melhorias-na-infraestrutura-rodoviaria-ao-sudoeste-paulista/",
     "https://altapaulistanews.com.br/brasil/paraguai-declara-catastrofe-climatica-em-todo-o-pais/",
     "https://altapaulistanews.com.br/economia/mte-240-mil-pessoas-ainda-nao-sacaram-o-abono-salarial-de-2026/",
     "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/23/homem-morre-apos-bater-carro-na-traseira-de-caminhao-estacionado-em-teodoro-sampaio.ghtml",
@@ -7019,7 +7014,17 @@
     "https://altapaulistanews.com.br/brasil/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza/",
     "https://altapaulistanews.com.br/saopaulo/forca-tarefa-do-governo-de-sp-monitora-o-abastecimento-de-agua-e-alinha-acoes-para-a-alta-temporada/",
     "https://altapaulistanews.com.br/brasil/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar/",
-    "https://altapaulistanews.com.br/brasil/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america/"
+    "https://altapaulistanews.com.br/brasil/campea-da-libertadores-byanca-brasil-se-consagra-rainha-da-america/",
+    "https://altapaulistanews.com.br/policia/interior-de-sp-registra-primeiro-novembro-sem-latrocinios-desde-2001/",
+    "https://altapaulistanews.com.br/brasil/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde/",
+    "https://altapaulistanews.com.br/brasil/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido/",
+    "https://altapaulistanews.com.br/brasil/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos/",
+    "https://altapaulistanews.com.br/brasil/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados/",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-teodoro-sampaio-sp-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-tarabai-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-taciba-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-santo-anastacio-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+    "https://g1.globo.com/sp/presidente-prudente-e-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-santo-expedito-sp-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml"
   ],
   "proposicoes": {
     "PLC:72/2026:fa00fe4f": {
@@ -11983,7 +11988,7 @@
       "em": "2027-01-01 20:01"
     }
   ],
-  "ultima_varredura": "2027-01-01 21:59",
+  "ultima_varredura": "2027-01-02 08:00",
   "instagram": {
     "vistos": [
       "18091356485703234",
@@ -13725,7 +13730,7 @@
         "em": "2027-01-01T21:00"
       }
     },
-    "ultima_analise": "2027-01-02T07:45",
+    "ultima_analise": "2027-01-02T08:00",
     "inicio": "2026-12-14T15:51",
     "detalhes": {
       "01011200": "🗞️ <b>JUNQUEIRÓPOLIS, 12h00</b> — Pode chover em Junqueirópolis a partir das 16h, mas as previsões não batem.\n<b>Veredito: chuva POSSÍVEL</b> (3 de 8 fontes preveem chuva entre 12h e 17h).\n📡 O que cada uma diz:\n🌧️ Europeu (ECMWF): 8,8 mm, pico às 16h (3,7 mm)\n🌤️ Americano (NOAA): sem chuva\n🌧️ Alemão (DWD): 1,0 mm, pico às 16h (0,5 mm)\n🌤️ Canadense (GEM): sem chuva\n🌤️ Francês (Météo-France): sem chuva\n🌤️ Britânico (Met Office): sem chuva\n🌧️ INMET (oficial): tarde: Muitas nuvens com pancadas de chuva e trovoadas isoladas\n🌤️ MSN Clima (Microsoft): sem chuva (máx. 16% às 16h)\n📅 Amanhã, segundo o CPTEC/INPE (oficial): parcialmente nublado.\n<i>O Windy mostra os mesmos modelos europeu, americano e alemão. IPMet e Google Tempo não têm acesso aberto. Passado o horário, eu pergunto se choveu para ver quem acertou.</i>",
@@ -13737,7 +13742,7 @@
     }
   },
   "srag": {
-    "checado_em": "2027-01-01"
+    "checado_em": "2027-01-02"
   },
   "covid_noticias_vistas": [
     "mulherde67anosmorreporcomplicaçõesdacovid19emdracena",
